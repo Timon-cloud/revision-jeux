@@ -2,6 +2,19 @@
 
 Site de révision généré à partir de cours annotés (.docx).
 
+## Lancer le site en local
+
+```bash
+npm install
+npm run dev
+```
+
+puis ouvrir http://localhost:5173.
+
+- `npm test` : tests de la correction tolérante.
+- `node tests/e2e-citer.cjs` (site lancé) : joue les jeux CITER de la séance 1 dans un vrai navigateur.
+- `npm run build` : produit le site statique dans `dist/`, prêt à héberger.
+
 ## Ajouter une séance
 
 1. Déposer le fichier dans `cours/<Matière>/`, par ex. `cours/Économie/Economie_Seance2_annote.docx`

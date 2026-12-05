@@ -1,0 +1,76 @@
+// Types des données produites par scripts/extract.py.
+// Ils décrivent le contenu des fichiers public/data/.../seance.json.
+
+export interface Index {
+  matieres: { id: string; nom: string; seances: ResumeSeance[] }[];
+}
+
+export interface ResumeSeance {
+  id: string;
+  titre: string | null;
+  titre_cours: string | null;
+  chemin: string;
+  jeux: { id: string; type: string; titre: string | null; hors_cours: boolean; valide: boolean }[];
+}
+
+export type BlocCours =
+  | { type: "paragraphe" | "citation" | "legende" | "numero"; texte: string }
+  | { type: "puce"; niveau: number; texte: string }
+  | { type: "image"; fichier: string }
+  | { type: "tableau"; lignes: string[][] };
+
+export interface Section {
+  id: string;
+  titre: string;
+  niveau: number;
+  chemin: string[];
+  contenu: BlocCours[];
+}
+
+/** Champs présents dans tous les jeux. */
+export interface JeuBase {
+  id: string;
+  type: string;
+  titre: string | null;
+  consigne: string | null;
+  origine: string | null;
+  hors_cours: boolean;
+  section: string | null;
+  valide: boolean;
+  bonus: string | null;
+  question_suite: string | null;
+}
+
+export interface JeuCiter extends JeuBase {
+  type: "CITER";
+  chrono: number | null;
+  ordre: boolean;
+  reponses: { reponse: string; variantes: string[] }[];
+}
+
+// Les autres types seront détaillés au fur et à mesure.
+export type Jeu = JeuCiter | (JeuBase & Record<string, unknown>);
+
+export interface Seance {
+  matiere: string;
+  matiere_id: string;
+  seance: string;
+  titre_cours: string | null;
+  titre_seance: string | null;
+  sections: Section[];
+  jeux: Jeu[];
+}
+
+/** Une ligne de la correction affichée à la fin d'une partie. */
+export interface LigneCorrection {
+  cle: string; // identifiant stable de l'élément (sert à « Rejouer mes erreurs »)
+  attendu: string;
+  donne?: string;
+  ok: boolean;
+}
+
+export interface Resultat {
+  score: number;
+  total: number;
+  lignes: LigneCorrection[];
+}

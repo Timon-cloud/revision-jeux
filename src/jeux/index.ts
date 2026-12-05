@@ -1,0 +1,16 @@
+// La liste des types de jeux déjà jouables. On en ajoute un à chaque étape.
+import type { Jeu } from "../types";
+import { citer } from "./citer";
+import type { Moteur } from "./moteur";
+
+export const MOTEURS: Record<string, Moteur<any>> = {
+  CITER: citer,
+};
+
+export const NOMS_TYPES: Record<string, string> = {
+  CITER: "Citer", TROUS: "Texte à trous", RELIER: "Relier", TRIER: "Trier", CLASSER: "Classer",
+  CAS: "Cas pratique", ANALYSE: "Analyse", CALCUL: "Calcul", ERREUR: "Trouver l'erreur",
+  CARTE: "Carte", SCHEMA: "Schéma", GRAPHIQUE: "Graphique",
+};
+
+export const jouable = (jeu: Pick<Jeu, "type" | "valide">) => jeu.valide && jeu.type in MOTEURS;

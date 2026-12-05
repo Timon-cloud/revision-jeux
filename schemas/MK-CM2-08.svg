@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 545" font-family="system-ui, sans-serif">
+<defs>
+  <marker id="fl" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" fill="context-stroke"/></marker>
+  <pattern id="hachures" width="8" height="8" patternUnits="userSpaceOnUse"><path d="M4 0 V8" stroke="#555" stroke-width="1.2"/></pattern>
+</defs>
+<path d="M80 150 H880" stroke="#e8453c" stroke-width="4" fill="none"/>
+<path d="M80 132 V150" stroke="#e8453c" stroke-width="4"/>
+<rect x="25" y="170" width="110" height="297" fill="#e8453c"/>
+<text x="80" y="326" text-anchor="middle" font-size="17" font-weight="600" fill="#fff">Market</text>
+<rect class="zone" data-etiquettes="0" x="2" y="10" width="156" height="110"/>
+<path d="M240 132 V150" stroke="#e8453c" stroke-width="4"/>
+<rect x="185" y="170" width="110" height="97" fill="#e8453c"/>
+<text x="240" y="226" text-anchor="middle" font-size="17" font-weight="600" fill="#fff">A</text>
+<rect x="185" y="270" width="110" height="97" fill="#f4cccc"/>
+<text x="240" y="326" text-anchor="middle" font-size="17" font-weight="600" fill="#222">B</text>
+<rect x="185" y="370" width="110" height="97" fill="#fae6e6"/>
+<text x="240" y="426" text-anchor="middle" font-size="17" font-weight="600" fill="#222">C</text>
+<rect class="zone" data-etiquettes="1" x="162" y="10" width="156" height="110"/>
+<path d="M400 132 V150" stroke="#e8453c" stroke-width="4"/>
+<rect x="345" y="170" width="110" height="97" fill="#e8453c"/>
+<text x="400" y="226" text-anchor="middle" font-size="17" font-weight="600" fill="#fff">A</text>
+<rect x="345" y="270" width="110" height="97" fill="#f4cccc"/>
+<text x="400" y="326" text-anchor="middle" font-size="17" font-weight="600" fill="#222">B</text>
+<rect x="345" y="370" width="110" height="97" fill="#fae6e6"/>
+<rect class="zone" data-etiquettes="2" x="322" y="10" width="156" height="110"/>
+<path d="M560 132 V150" stroke="#e8453c" stroke-width="4"/>
+<rect x="505" y="170" width="110" height="97" fill="#e8453c"/>
+<rect x="505" y="270" width="110" height="97" fill="#f4cccc"/>
+<rect x="505" y="370" width="110" height="97" fill="#fae6e6"/>
+<text x="560" y="426" text-anchor="middle" font-size="17" font-weight="600" fill="#222">C</text>
+<rect class="zone" data-etiquettes="3" x="482" y="10" width="156" height="110"/>
+<path d="M720 132 V150" stroke="#e8453c" stroke-width="4"/>
+<rect x="665" y="170" width="110" height="97" fill="#e8453c"/>
+<rect x="665" y="270" width="110" height="97" fill="#f4cccc"/>
+<rect x="665" y="370" width="110" height="47" fill="#fae6e6"/>
+<rect x="665" y="420.0" width="110" height="57" fill="#f4cccc"/>
+<text x="720" y="456" text-anchor="middle" font-size="17" font-weight="600" fill="#222">C2</text>
+<rect class="zone" data-etiquettes="4" x="642" y="10" width="156" height="110"/>
+<path d="M880 132 V150" stroke="#e8453c" stroke-width="4"/>
+<rect x="825" y="170" width="110" height="57" fill="#e8453c"/>
+<text x="880" y="206" text-anchor="middle" font-size="17" font-weight="600" fill="#fff">A1</text>
+<rect x="825" y="230.0" width="110" height="57" fill="#f4cccc"/>
+<text x="880" y="266" text-anchor="middle" font-size="17" font-weight="600" fill="#222">A2</text>
+<rect x="825" y="290.0" width="110" height="57" fill="#fae6e6"/>
+<text x="880" y="326" text-anchor="middle" font-size="17" font-weight="600" fill="#222">B1</text>
+<rect x="825" y="350.0" width="110" height="57" fill="#f4cccc"/>
+<text x="880" y="386" text-anchor="middle" font-size="17" font-weight="600" fill="#222">B2</text>
+<rect x="825" y="410.0" width="110" height="57" fill="#fae6e6"/>
+<text x="880" y="446" text-anchor="middle" font-size="17" font-weight="600" fill="#222">C1</text>
+<rect x="825" y="470.0" width="110" height="57" fill="#f4cccc"/>
+<text x="880" y="506" text-anchor="middle" font-size="17" font-weight="600" fill="#222">C2</text>
+<rect class="zone" data-etiquettes="5" x="802" y="10" width="156" height="110"/>
+</svg>

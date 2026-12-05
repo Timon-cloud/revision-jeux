@@ -1,0 +1,1636 @@
+{
+  "matiere": "Marketing",
+  "matiere_id": "marketing",
+  "seance": "CM4",
+  "fichier": "Marketing_CM1-CM4_annote.docx",
+  "titre_cours": "Marketing Principles",
+  "titre_seance": "CM4 – Marketing Mix (Part 2): Place & Promotion + Activation and Control",
+  "legende": {
+    "texte": [
+      "Ce document est un cours annoté pour générer des jeux de révision (type JetPunk). Il regroupe 4 séances : CM1 à CM4. Chaque séance commence par son Titre et son Sous-titre.",
+      "Tout ce qui est entre [[JEU id | TYPE]] et [[/JEU]] est une annotation de jeu ; tout le reste est le cours. Chaque jeu porte sur la partie du cours juste au-dessus de lui.",
+      "Identifiants : MK-CMn-xx (MK = marketing, n = séance).",
+      "Langue des jeux : anglais, comme le cours. Les noms des champs restent en français.",
+      "Champs communs : titre, consigne, origine (cours = tiré du cours ; ajouté = situation, donnée ou fait qui ne vient pas du cours, à vérifier).",
+      "Listes : une ligne par élément, qui commence par « - ». Images : « image » donne le nom du fichier dans word/media/ du .docx.",
+      "CITER = tout citer avec chrono, réservé aux listes à savoir mot pour mot. Champs : chrono (secondes), ordre (oui/non). Réponses : « - réponse || variantes acceptées séparées par / ». Correction tolérante (casse, accents, petites fautes).",
+      "TROUS = texte à trous. Les mots entre {accolades} disparaissent ; le joueur les tape ou les choisit parmi les mots retirés + distracteurs.",
+      "RELIER = deux colonnes. « - gauche ⇄ droite ».",
+      "TRIER = ranger des situations concrètes dans des catégories. « catégories : A / B » puis « - situation → catégorie ».",
+      "CLASSER = ordonner des chiffres. Champs : critère, sens. « - élément = valeur ». Les ex aequo sont acceptés dans les deux ordres.",
+      "CAS = cas pratique à choix. Champs : énoncé, choix (« - A) … »), bonne, explication.",
+      "ANALYSE = reconstituer problème → cause → solution → résultat à partir d'étiquettes mélangées.",
+      "CALCUL = calcul express. Champs : formule, exemple, générateur (plages pour créer de nouvelles données), réponse, tolérance.",
+      "ERREUR = trouver l'erreur. Champs : texte, puis « - passage fautif → correction ».",
+      "CARTE = placer sur une carte. Champs : niveau (pays / ville). « - élément → lieu ».",
+      "SCHEMA = compléter un schéma. Champs : image (ou « à dessiner »), conseil, puis « - étiquette → emplacement ».",
+      "GRAPHIQUE = lire un graphique comme un cas pratique. Champs : image, puis « - question → réponse »."
+    ],
+    "types": [
+      "CITER",
+      "TROUS",
+      "RELIER",
+      "TRIER",
+      "CLASSER",
+      "CAS",
+      "ANALYSE",
+      "CALCUL",
+      "ERREUR",
+      "CARTE",
+      "SCHEMA",
+      "GRAPHIQUE"
+    ],
+    "langue": "en"
+  },
+  "sections": [
+    {
+      "id": "outline",
+      "titre": "Outline",
+      "niveau": 1,
+      "chemin": [
+        "Outline"
+      ],
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "1. Place Decisions"
+        },
+        {
+          "type": "paragraphe",
+          "texte": "A. The purpose of distribution"
+        },
+        {
+          "type": "paragraphe",
+          "texte": "B. Choosing distribution channels and points of sale"
+        },
+        {
+          "type": "paragraphe",
+          "texte": "C. E-commerce facts and figures"
+        },
+        {
+          "type": "paragraphe",
+          "texte": "D. From multichannel to omnichannel distribution"
+        },
+        {
+          "type": "paragraphe",
+          "texte": "2. Promotion Decisions"
+        },
+        {
+          "type": "paragraphe",
+          "texte": "A. The promotion mix: communication process and channels"
+        },
+        {
+          "type": "paragraphe",
+          "texte": "B. Communication objectives"
+        },
+        {
+          "type": "paragraphe",
+          "texte": "C. Digital communication"
+        },
+        {
+          "type": "paragraphe",
+          "texte": "3. Activation and Control"
+        },
+        {
+          "type": "paragraphe",
+          "texte": "A. Planning and budgeting marketing activities"
+        },
+        {
+          "type": "paragraphe",
+          "texte": "B. Monitoring marketing activities"
+        }
+      ]
+    },
+    {
+      "id": "1-place-decisions",
+      "titre": "1. Place Decisions",
+      "niveau": 1,
+      "chemin": [
+        "1. Place Decisions"
+      ],
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "Marketing process: market analysis → STP & branding → marketing mix (4 Ps) → activation & control (KPIs). This session ends the mix (Place, Promotion) and covers the last step."
+        }
+      ]
+    },
+    {
+      "id": "a-the-purpose-of-distribution",
+      "titre": "A. The purpose of distribution",
+      "niveau": 2,
+      "chemin": [
+        "1. Place Decisions",
+        "A. The purpose of distribution"
+      ],
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "Purpose of distribution = make goods available from producers to final consumers."
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Distribution channel: a chain of businesses or intermediaries through which a good or service passes until it reaches the final buyer or the end consumer."
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Direct sales vs one intermediary: with direct sales, every producer must reach every consumer (many links); an intermediary centralizes the flows and reduces the number of contacts."
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Points of sale are very diverse: bakery, supermarket, clothing store, open-air market, vending machine, online shopping from home."
+        }
+      ]
+    },
+    {
+      "id": "b-choosing-distribution-channels-and-poi",
+      "titre": "B. Choosing distribution channels and points of sale",
+      "niveau": 2,
+      "chemin": [
+        "1. Place Decisions",
+        "B. Choosing distribution channels and points of sale"
+      ],
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "The point of sale, physical or digital, shapes the brand image (e.g. Jacquemus could not sell its bags in metro vending machines without damaging its image)."
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Pop-up stores = “Instagrammable” retail spaces (e.g. Jacquemus pop-ups)."
+        }
+      ]
+    },
+    {
+      "id": "the-3-traditional-distribution-modes",
+      "titre": "The 3 traditional distribution modes",
+      "niveau": 3,
+      "chemin": [
+        "1. Place Decisions",
+        "B. Choosing distribution channels and points of sale",
+        "The 3 traditional distribution modes"
+      ],
+      "contenu": [
+        {
+          "type": "tableau",
+          "lignes": [
+            [
+              "Mode",
+              "Principle",
+              "Examples"
+            ],
+            [
+              "Exclusive",
+              "The brand sells only through its own stores",
+              "Nespresso, Yves Rocher"
+            ],
+            [
+              "Selective",
+              "A limited number of chosen outlets",
+              "Luxury perfumes: specialized outlets and prestigious department-store corners; organic brands: independent stores and chains (Biocoop, Naturalia)"
+            ],
+            [
+              "Intensive",
+              "Be present in as many places as possible",
+              "Coca-Cola: supermarkets, hypermarkets, bars, hotels, etc."
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "c-e-commerce-facts-and-figures",
+      "titre": "C. E-commerce facts and figures",
+      "niveau": 2,
+      "chemin": [
+        "1. Place Decisions",
+        "C. E-commerce facts and figures"
+      ],
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "Source: Online Distribution – 2026 Fevad report (Fevad = Fédération e-commerce et vente à distance)."
+        }
+      ]
+    },
+    {
+      "id": "e-commerce-is-growing-in-europe-the-us-a",
+      "titre": "E-commerce is growing in Europe, the US and China",
+      "niveau": 3,
+      "chemin": [
+        "1. Place Decisions",
+        "C. E-commerce facts and figures",
+        "E-commerce is growing in Europe, the US and China"
+      ],
+      "contenu": [
+        {
+          "type": "tableau",
+          "lignes": [
+            [
+              "Market",
+              "Online product sales",
+              "Growth"
+            ],
+            [
+              "United Kingdom",
+              "€156.3bn (2025)",
+              "+4%"
+            ],
+            [
+              "Germany",
+              "€83.1bn",
+              "+3%"
+            ],
+            [
+              "France",
+              "€76.1bn",
+              "+4%"
+            ],
+            [
+              "Spain",
+              "€54.5bn",
+              "+12%"
+            ],
+            [
+              "Italy",
+              "€40.0bn",
+              "+5%"
+            ],
+            [
+              "Netherlands",
+              "€21.8bn",
+              "+2%"
+            ],
+            [
+              "China",
+              "$1,854bn (2024) – 26% of retail sales",
+              "+6.5%"
+            ],
+            [
+              "United States",
+              "$1,231bn (2025) – 16.4% of retail sales",
+              "+5.5%"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "france-an-essential-channel-across-secto",
+      "titre": "France: an essential channel across sectors",
+      "niveau": 3,
+      "chemin": [
+        "1. Place Decisions",
+        "C. E-commerce facts and figures",
+        "France: an essential channel across sectors"
+      ],
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "E-commerce turnover (products + services): €106.5bn in 2019 → €196.4bn in 2025 (services €120.4bn, products €76.0bn)."
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Most bought online (% of e-buyers, 2025): fashion/clothing 58%, footwear 46%, hygiene/beauty 44%, holiday stays 44%, travel tickets 44%; home meal delivery 19%."
+        }
+      ]
+    },
+    {
+      "id": "france-the-second-hand-e-market",
+      "titre": "France: the second-hand e-market",
+      "niveau": 3,
+      "chemin": [
+        "1. Place Decisions",
+        "C. E-commerce facts and figures",
+        "France: the second-hand e-market"
+      ],
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "41.4% of online shoppers bought at least one second-hand product in the last 12 months; popular with young people and families."
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Reasons: 1) save money; 2) pleasure of finding bargains and negotiating; 3) more ecological / budget leaves no other choice."
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Players: Vinted, Back Market, Too Good To Go, Brico Dépôt."
+        }
+      ]
+    },
+    {
+      "id": "france-online-ai-and-agentic-commerce-an",
+      "titre": "France: online AI and agentic commerce, an emerging key trend",
+      "niveau": 3,
+      "chemin": [
+        "1. Place Decisions",
+        "C. E-commerce facts and figures",
+        "France: online AI and agentic commerce, an emerging key trend"
+      ],
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "E-tailers: 94% of e-commerce site managers use generative AI (+12 pts); greatest potential in customer relations (85%) and marketing (84%), far ahead of e-logistics (32%) and security/fraud (31%)."
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Consumers (regular AI users) use AI agents before the purchase (research, decision support: 58%), after it (monitoring, relations: 35%) and at the purchase (journey, payment: 27%)."
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Agentic commerce: e.g. 14% already use AI to compare products and 28% plan to."
+        }
+      ]
+    },
+    {
+      "id": "d-from-multichannel-to-omnichannel-distr",
+      "titre": "D. From multichannel to omnichannel distribution",
+      "niveau": 2,
+      "chemin": [
+        "1. Place Decisions",
+        "D. From multichannel to omnichannel distribution"
+      ],
+      "contenu": []
+    },
+    {
+      "id": "customer-purchasing-motivations",
+      "titre": "Customer purchasing motivations",
+      "niveau": 3,
+      "chemin": [
+        "1. Place Decisions",
+        "D. From multichannel to omnichannel distribution",
+        "Customer purchasing motivations"
+      ],
+      "contenu": [
+        {
+          "type": "tableau",
+          "lignes": [
+            [
+              "Online",
+              "Offline"
+            ],
+            [
+              "Avoid going out Get better prices Get special deals and promotions Save time Shop anytime, anywhere, from any device",
+              "See what the product looks like in real life Feel and touch the product Try the product Get the product immediately Avoid shipping costs"
+            ]
+          ]
+        },
+        {
+          "type": "paragraphe",
+          "texte": "80% of consumers shop both online and offline."
+        }
+      ]
+    },
+    {
+      "id": "multichannel-distribution",
+      "titre": "Multichannel distribution",
+      "niveau": 3,
+      "chemin": [
+        "1. Place Decisions",
+        "D. From multichannel to omnichannel distribution",
+        "Multichannel distribution"
+      ],
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "Different channels depending on the customer segment (tech, software…):"
+        },
+        {
+          "type": "tableau",
+          "lignes": [
+            [
+              "Customer segment",
+              "Sales channel",
+              "Interaction",
+              "Cost per sale"
+            ],
+            [
+              "High selling potential (big professional buyers)",
+              "Direct personal sales",
+              "Face-to-face, personalized and dedicated",
+              "High"
+            ],
+            [
+              "Medium potential (average professional buyers)",
+              "Tele-sales",
+              "Remote human (phone, video, assisted sales)",
+              "Medium"
+            ],
+            [
+              "Low potential (small professional buyers, individuals)",
+              "Digital / Internet",
+              "Automated (100% self-serve, online checkout)",
+              "Low"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "omnichannel-distribution",
+      "titre": "Omnichannel distribution",
+      "niveau": 3,
+      "chemin": [
+        "1. Place Decisions",
+        "D. From multichannel to omnichannel distribution",
+        "Omnichannel distribution"
+      ],
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "Requires flawless integration of channels: click & collect, web-to-store, store-to-web…"
+        },
+        {
+          "type": "tableau",
+          "lignes": [
+            [
+              "Advantages",
+              "Risks"
+            ],
+            [
+              "Reinforces customer relationships by multiplying touchpoints Increases customer loyalty",
+              "Channel integration can be difficult and costly Customer dissatisfaction in case of friction"
+            ]
+          ]
+        },
+        {
+          "type": "paragraphe",
+          "texte": "An effective omnichannel strategy includes: good support services; checking availability and choosing the most convenient pickup channel; stock information across channels; returning online purchases in store; discounts based on total purchases on- and offline."
+        },
+        {
+          "type": "paragraphe",
+          "texte": "The large amount of data collected across channels helps to better understand and serve clients."
+        }
+      ]
+    },
+    {
+      "id": "2-promotion-decisions",
+      "titre": "2. Promotion Decisions",
+      "niveau": 1,
+      "chemin": [
+        "2. Promotion Decisions"
+      ],
+      "contenu": []
+    },
+    {
+      "id": "a-the-promotion-mix-communication-proces",
+      "titre": "A. The promotion mix: communication process and channels",
+      "niveau": 2,
+      "chemin": [
+        "2. Promotion Decisions",
+        "A. The promotion mix: communication process and channels"
+      ],
+      "contenu": [
+        {
+          "type": "citation",
+          "texte": "The Promotion mix is the specific blend of advertising, public relations, personal selling, sales promotion, and direct-marketing tools that the company uses to persuasively communicate customer value and build customer relationships. — Kotler et al., Principles of Marketing, 2021"
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Marketing communications = companies sending signals to target audiences or engaging in dialogue with them through one or more channels (MOOC UCL, 2017)."
+        }
+      ]
+    },
+    {
+      "id": "the-communication-process-shannon-weaver",
+      "titre": "The communication process (Shannon & Weaver, 1948)",
+      "niveau": 3,
+      "chemin": [
+        "2. Promotion Decisions",
+        "A. The promotion mix: communication process and channels",
+        "The communication process (Shannon & Weaver, 1948)"
+      ],
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "Sender → coding → message via a media → decoding → receiver."
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Noise disturbs the transmission; the receiver’s response goes back to the sender as feedback."
+        }
+      ]
+    },
+    {
+      "id": "marketing-communication-channels",
+      "titre": "Marketing communication channels",
+      "niveau": 3,
+      "chemin": [
+        "2. Promotion Decisions",
+        "A. The promotion mix: communication process and channels",
+        "Marketing communication channels"
+      ],
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "A multichannel promotion strategy creates a larger set of experiences by connecting the brand to different dimensions."
+        },
+        {
+          "type": "tableau",
+          "lignes": [
+            [
+              "Channel",
+              "Definition",
+              "Tools / examples"
+            ],
+            [
+              "Advertising",
+              "Any presentation or promotion of an offer signed by a company to bring attention to it, offline and/or online",
+              "Offline: printed media (press), electronic media (TV, radio), expositive media (flyers, out-of-home billboards) Online: display ads, in-stream/out-stream video ads, mobile ads (app, display, search, social), native ads (blog posts, videos, photos)"
+            ],
+            [
+              "Public relations",
+              "Managing and disseminating information to the public to influence its perception",
+              "Coordination of all efforts so messages support business goals; local community communications; media relations; public affairs; social media & influencer communication; crisis management"
+            ],
+            [
+              "Sales promotion",
+              "Short-duration incentives to boost trial and sales",
+              "In-store tastings (e.g. KitKat), gift cards, coupons"
+            ],
+            [
+              "Personal selling",
+              "Personal interaction with (potential) customers to present the offer with an open exchange",
+              "Sales presentations, sales meetings, incentive programs, free samples, trade fairs Mostly B2B or high-involvement categories (cars, houses, jewellery)"
+            ],
+            [
+              "Direct marketing",
+              "Mostly digital tools adapted to mobile",
+              "App-based, social media, location-based marketing; mobile search; newsletters / e-mailing / SMS; QR codes; in-game; voice marketing; mobile wallets; AR tools"
+            ],
+            [
+              "Experiences and events",
+              "Interaction between brand and consumer, continuously or on special occasions",
+              "Red Bull events; Wings for Life World Run (charity run)"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "b-communication-objectives",
+      "titre": "B. Communication objectives",
+      "niveau": 2,
+      "chemin": [
+        "2. Promotion Decisions",
+        "B. Communication objectives"
+      ],
+      "contenu": [
+        {
+          "type": "tableau",
+          "lignes": [
+            [
+              "Objective",
+              "Aim",
+              "Examples"
+            ],
+            [
+              "Cognitive (learn)",
+              "Raise awareness, inform",
+              "Coca-Cola Zero “taste zero calories”; Patagonia “Don’t buy this jacket”"
+            ],
+            [
+              "Affective (feel)",
+              "Make people like the brand, use emotions, build a positive and superior image",
+              "McDonald’s and Burger King emotional / humorous ads"
+            ],
+            [
+              "Conative (do)",
+              "Make people act, induce an immediate behaviour",
+              "Call to action: “book now”, limited-time offers (e.g. hotel booking sites)"
+            ]
+          ]
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Summary formula: Learn → Feel → Do."
+        }
+      ]
+    },
+    {
+      "id": "c-digital-communication",
+      "titre": "C. Digital communication",
+      "niveau": 2,
+      "chemin": [
+        "2. Promotion Decisions",
+        "C. Digital communication"
+      ],
+      "contenu": [
+        {
+          "type": "citation",
+          "texte": "Any online program aimed at customers that directly or indirectly seeks to increase awareness, improve image or stimulate sales. — Kotler et al., 2021"
+        },
+        {
+          "type": "paragraphe",
+          "texte": "= all marketing communication activities deployed online: website or blog, social media, digital advertising."
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Digital = more than $3 in every $5 spent on advertising worldwide (62.7% of ad spend in 2025, vs 42.2% in 2019; forecast 66.1% in 2027 – dentsu)."
+        }
+      ]
+    },
+    {
+      "id": "benefits-and-watchpoints",
+      "titre": "Benefits and watchpoints",
+      "niveau": 3,
+      "chemin": [
+        "2. Promotion Decisions",
+        "C. Digital communication",
+        "Benefits and watchpoints"
+      ],
+      "contenu": [
+        {
+          "type": "tableau",
+          "lignes": [
+            [
+              "",
+              "Digital marketing",
+              "Traditional marketing"
+            ],
+            [
+              "Interaction",
+              "Two-way interaction",
+              "One-way communication"
+            ],
+            [
+              "Measurement",
+              "Real-time measurement",
+              "Delayed measurement"
+            ],
+            [
+              "Targeting",
+              "Precise targeting",
+              "Broad targeting"
+            ]
+          ]
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Watchpoints: information overload / ad saturation (consumers bombarded with messages); GDPR (General Data Protection Regulation) constraints on personal data."
+        }
+      ]
+    },
+    {
+      "id": "visibility-and-image-in-the-age-of-digit",
+      "titre": "Visibility and image in the age of digitalization and AI",
+      "niveau": 3,
+      "chemin": [
+        "2. Promotion Decisions",
+        "C. Digital communication",
+        "Visibility and image in the age of digitalization and AI"
+      ],
+      "contenu": [
+        {
+          "type": "tableau",
+          "lignes": [
+            [
+              "Source of brand visibility",
+              "How people use it",
+              "Examples"
+            ],
+            [
+              "Search and AI",
+              "Ask a question, Google and AI answer",
+              "Google, Bing/Copilot, ChatGPT, Perplexity, Gemini, Claude"
+            ],
+            [
+              "Your own channels",
+              "Come to you to decide and buy",
+              "Website, product pages, email/newsletters, CRM and loyalty, marketplaces"
+            ],
+            [
+              "Social and communities",
+              "Discover brands in conversations and content",
+              "YouTube, TikTok, Instagram, LinkedIn, Reddit, forums"
+            ],
+            [
+              "Trust and evaluation",
+              "Check and compare before choosing",
+              "Customer reviews, news and comparison sites, specialized publications, creator recommendations, customer discussions"
+            ]
+          ]
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Rise of external sources and AI in the communication process: the brand no longer controls all its visibility (credit: K. Rasori, VCOMK)."
+        }
+      ]
+    },
+    {
+      "id": "3-activation-and-control",
+      "titre": "3. Activation and Control",
+      "niveau": 1,
+      "chemin": [
+        "3. Activation and Control"
+      ],
+      "contenu": []
+    },
+    {
+      "id": "a-planning-and-budgeting-marketing-activ",
+      "titre": "A. Planning and budgeting marketing activities",
+      "niveau": 2,
+      "chemin": [
+        "3. Activation and Control",
+        "A. Planning and budgeting marketing activities"
+      ],
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "The marketing plan bridges the gap between strategy and concrete action."
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Key components (Kotler): situation analysis; marketing objectives; marketing strategy; action programs; financial projections & allocations; control and monitoring."
+        }
+      ]
+    },
+    {
+      "id": "marketing-objectives",
+      "titre": "Marketing objectives",
+      "niveau": 3,
+      "chemin": [
+        "3. Activation and Control",
+        "A. Planning and budgeting marketing activities",
+        "Marketing objectives"
+      ],
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "Key to deliver value with impact."
+        },
+        {
+          "type": "paragraphe",
+          "texte": "“Business as usual” / “business first” perspective: objectives tied to commercial and financial growth = sales (volumes), revenue (turnover), profitability (contribution)."
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Societal perspective: financial elements still matter, but socio-environmental outcomes are – or should be – equally important."
+        }
+      ]
+    },
+    {
+      "id": "smart-objectives",
+      "titre": "SMART objectives",
+      "niveau": 3,
+      "chemin": [
+        "3. Activation and Control",
+        "A. Planning and budgeting marketing activities",
+        "SMART objectives"
+      ],
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "Specific, Measurable, Achievable, Relevant, Time-bound."
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Test examples: “Complete an online leadership course to prepare for a management role” → not time-bound (no deadline) and hardly measurable; “Drink 4L of water daily for 6 months…” and “Reach C1 in Spanish within a year by practising 30 min daily” → SMART (4L: achievability debatable)."
+        },
+        {
+          "type": "paragraphe",
+          "texte": "SMART marketing objectives: acquire [x] new customers for [a product line] in 3 years; increase satisfaction on [a service] by 30% in 2027; reduce lost deals by [x]% in 6 months; increase brand awareness by [x]% in 1 year; improve brand image on [a dimension] in 3 years; increase [brand] penetration by [x]% in Southern Europe in 2027."
+        }
+      ]
+    },
+    {
+      "id": "the-action-program",
+      "titre": "The action program",
+      "niveau": 3,
+      "chemin": [
+        "3. Activation and Control",
+        "A. Planning and budgeting marketing activities",
+        "The action program"
+      ],
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "Moves from strategy and marketing-mix decisions to daily execution: What? When? Who? With whom? (e.g. Gantt chart)."
+        }
+      ]
+    },
+    {
+      "id": "financial-projections-and-the-marketing",
+      "titre": "Financial projections and the marketing budget",
+      "niveau": 3,
+      "chemin": [
+        "3. Activation and Control",
+        "A. Planning and budgeting marketing activities",
+        "Financial projections and the marketing budget"
+      ],
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "The budget validates the financial viability of the marketing actions: forecasted revenue − marketing costs = projected profit → “green light”."
+        }
+      ]
+    },
+    {
+      "id": "b-monitoring-marketing-activities",
+      "titre": "B. Monitoring marketing activities",
+      "niveau": 2,
+      "chemin": [
+        "3. Activation and Control",
+        "B. Monitoring marketing activities"
+      ],
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "The control phase ensures the company is meeting its goals and operating efficiently."
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Controls = metrics measuring performance against the marketing goals and strategies."
+        }
+      ]
+    },
+    {
+      "id": "the-marketing-control-process",
+      "titre": "The marketing control process",
+      "niveau": 3,
+      "chemin": [
+        "3. Activation and Control",
+        "B. Monitoring marketing activities",
+        "The marketing control process"
+      ],
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "1) Determine objectives (set marketing goals) → 2) establish performance indicators (benchmarking) → 3) compare results with standards → 4) analyze deviations (areas requiring correction) → 5) rectification and improvement → back to step 1."
+        }
+      ]
+    },
+    {
+      "id": "types-of-controls",
+      "titre": "Types of controls",
+      "niveau": 3,
+      "chemin": [
+        "3. Activation and Control",
+        "B. Monitoring marketing activities",
+        "Types of controls"
+      ],
+      "contenu": [
+        {
+          "type": "tableau",
+          "lignes": [
+            [
+              "Control",
+              "Aim",
+              "Tools / indicators"
+            ],
+            [
+              "Strategic control",
+              "Assess the firm’s ability to increase customer loyalty",
+              "Customer relationship barometer: core values → organization effectiveness → knowledge, skills and attitudes → technology → customer retention Marketing audit: systematic record that periodically examines problem areas and recommends rectifications"
+            ],
+            [
+              "Annual plan control",
+              "Control operational activities; framed by top management; can be broken down by product line, trade channel and territory",
+              "Sales analysis → market share analysis → marketing expense analysis → financial analysis (profit) → customer attitude tracking (surveys, marketing research, customer panels, feedback and suggestion systems)"
+            ],
+            [
+              "Efficiency control",
+              "Find ways to improve marketing performance",
+              "Sales: customer acquisition cost, customer turnover, cost per sales call, market share lost to competitors, average sales per person per day Advertising: brand awareness, media cost per thousand, campaign reach, engagement Distribution: coverage, channel performance vs cost of channel partners"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "examples-of-control-tools",
+      "titre": "Examples of control tools",
+      "niveau": 3,
+      "chemin": [
+        "3. Activation and Control",
+        "B. Monitoring marketing activities",
+        "Examples of control tools"
+      ],
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "SCSB (Swedish Customer Satisfaction Barometer, 1989): customer expectations and perceived performance (value) → customer satisfaction → customer complaints and customer loyalty (complaints also affect loyalty)."
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Net Promoter Score (NPS) (customer survey): % promoters (9–10) − % detractors (0–6); passives (7–8) are not counted."
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Customer Acquisition Cost (CAC) = total expense to attract, engage and convert new customers ÷ number of new customers acquired."
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Cost per acquisition by medium (2017): direct mail $26.40 (prospects $31.10), online display $24.75, social media $20.32, paid search $16.22, email $10.32 (prospects $21.10) → email is the cheapest medium."
+        }
+      ]
+    }
+  ],
+  "jeux": [
+    {
+      "id": "MK-CM4-01",
+      "type": "TRIER",
+      "titre": "Exclusive, selective or intensive distribution?",
+      "consigne": null,
+      "origine": "cours (exemples) ; deux situations ajoutées",
+      "hors_cours": true,
+      "section": "the-3-traditional-distribution-modes",
+      "valide": true,
+      "bonus": null,
+      "question_suite": "why could Jacquemus not sell its bags in metro vending machines? → the point of sale shapes the brand image",
+      "rappel": null,
+      "categories": [
+        "Exclusive",
+        "Selective",
+        "Intensive"
+      ],
+      "cartes": [
+        {
+          "texte": "Nespresso sells only in its own boutiques",
+          "categorie": "Exclusive"
+        },
+        {
+          "texte": "Yves Rocher sells through its own stores",
+          "categorie": "Exclusive"
+        },
+        {
+          "texte": "A luxury perfume is sold only in specialised outlets and department-store corners",
+          "categorie": "Selective"
+        },
+        {
+          "texte": "An organic brand is sold in Biocoop and Naturalia only",
+          "categorie": "Selective"
+        },
+        {
+          "texte": "Coca-Cola is in supermarkets, bars, hotels and vending machines",
+          "categorie": "Intensive"
+        },
+        {
+          "texte": "A chewing-gum brand wants to be at every checkout in the country",
+          "categorie": "Intensive"
+        }
+      ],
+      "brut": "titre : Exclusive, selective or intensive distribution?\ncatégories : Exclusive / Selective / Intensive\norigine : cours (exemples) ; deux situations ajoutées\n- Nespresso sells only in its own boutiques → Exclusive\n- Yves Rocher sells through its own stores → Exclusive\n- A luxury perfume is sold only in specialised outlets and department-store corners → Selective\n- An organic brand is sold in Biocoop and Naturalia only → Selective\n- Coca-Cola is in supermarkets, bars, hotels and vending machines → Intensive\n- A chewing-gum brand wants to be at every checkout in the country → Intensive\nquestion bonus : why could Jacquemus not sell its bags in metro vending machines? → the point of sale shapes the brand image"
+    },
+    {
+      "id": "MK-CM4-02",
+      "type": "CARTE",
+      "titre": "E-commerce around the world (Fevad, 2026)",
+      "consigne": "Étape 1 : placer chaque marché sur la carte. Étape 2 : classer les marchés européens selon leurs ventes en ligne de produits.",
+      "origine": "cours",
+      "hors_cours": false,
+      "section": "e-commerce-is-growing-in-europe-the-us-a",
+      "valide": true,
+      "bonus": null,
+      "question_suite": null,
+      "rappel": null,
+      "niveau": "pays",
+      "niveau_texte": "pays",
+      "lieux": [
+        {
+          "element": "United Kingdom",
+          "groupe": null,
+          "reponses": [
+            "€156.3bn (2025)",
+            "+4%"
+          ],
+          "reponse_texte": "€156.3bn (2025), +4%",
+          "indice": null
+        },
+        {
+          "element": "Germany",
+          "groupe": null,
+          "reponses": [
+            "€83.1bn",
+            "+3%"
+          ],
+          "reponse_texte": "€83.1bn, +3%",
+          "indice": null
+        },
+        {
+          "element": "France",
+          "groupe": null,
+          "reponses": [
+            "€76.1bn",
+            "+4%"
+          ],
+          "reponse_texte": "€76.1bn, +4%",
+          "indice": null
+        },
+        {
+          "element": "Spain",
+          "groupe": null,
+          "reponses": [
+            "€54.5bn",
+            "+12%"
+          ],
+          "reponse_texte": "€54.5bn, +12% (fastest growth)",
+          "indice": "fastest growth"
+        },
+        {
+          "element": "Italy",
+          "groupe": null,
+          "reponses": [
+            "€40.0bn",
+            "+5%"
+          ],
+          "reponse_texte": "€40.0bn, +5%",
+          "indice": null
+        },
+        {
+          "element": "Netherlands",
+          "groupe": null,
+          "reponses": [
+            "€21.8bn",
+            "+2%"
+          ],
+          "reponse_texte": "€21.8bn, +2%",
+          "indice": null
+        },
+        {
+          "element": "China",
+          "groupe": null,
+          "reponses": [
+            "$1",
+            "854bn (2024)",
+            "26% of retail sales",
+            "+6.5%"
+          ],
+          "reponse_texte": "$1,854bn (2024), 26% of retail sales, +6.5%",
+          "indice": null
+        },
+        {
+          "element": "United States",
+          "groupe": null,
+          "reponses": [
+            "$1",
+            "231bn (2025)",
+            "16.4% of retail sales",
+            "+5.5%"
+          ],
+          "reponse_texte": "$1,231bn (2025), 16.4% of retail sales, +5.5%",
+          "indice": null
+        }
+      ],
+      "reglage_carte": true,
+      "brut": "titre : E-commerce around the world (Fevad, 2026)\nconsigne : Étape 1 : placer chaque marché sur la carte. Étape 2 : classer les marchés européens selon leurs ventes en ligne de produits.\nniveau : pays\norigine : cours\n- United Kingdom → €156.3bn (2025), +4%\n- Germany → €83.1bn, +3%\n- France → €76.1bn, +4%\n- Spain → €54.5bn, +12% (fastest growth)\n- Italy → €40.0bn, +5%\n- Netherlands → €21.8bn, +2%\n- China → $1,854bn (2024), 26% of retail sales, +6.5%\n- United States → $1,231bn (2025), 16.4% of retail sales, +5.5%"
+    },
+    {
+      "id": "MK-CM4-03",
+      "type": "TRIER",
+      "titre": "Which sales channel for which customer?",
+      "consigne": null,
+      "origine": "cours (grille) ; situations ajoutées",
+      "hors_cours": true,
+      "section": "multichannel-distribution",
+      "valide": true,
+      "bonus": null,
+      "question_suite": null,
+      "rappel": "high potential = face-to-face, high cost per sale ; low potential = 100% self-serve, low cost per sale",
+      "categories": [
+        "Direct personal sales",
+        "Tele-sales",
+        "Digital (Internet)"
+      ],
+      "cartes": [
+        {
+          "texte": "A software firm sells a €2m licence to a large bank",
+          "categorie": "Direct personal sales"
+        },
+        {
+          "texte": "An average-sized company buys 20 licences after a video call with an adviser",
+          "categorie": "Tele-sales"
+        },
+        {
+          "texte": "A freelancer buys one licence online by credit card",
+          "categorie": "Digital (Internet)"
+        },
+        {
+          "texte": "A big industrial group negotiates a multi-year contract",
+          "categorie": "Direct personal sales"
+        }
+      ],
+      "brut": "titre : Which sales channel for which customer?\ncatégories : Direct personal sales / Tele-sales / Digital (Internet)\norigine : cours (grille) ; situations ajoutées\n- A software firm sells a €2m licence to a large bank → Direct personal sales\n- An average-sized company buys 20 licences after a video call with an adviser → Tele-sales\n- A freelancer buys one licence online by credit card → Digital (Internet)\n- A big industrial group negotiates a multi-year contract → Direct personal sales\nrappel : high potential = face-to-face, high cost per sale ; low potential = 100% self-serve, low cost per sale"
+    },
+    {
+      "id": "MK-CM4-04",
+      "type": "SCHEMA",
+      "titre": "The communication process (Shannon & Weaver, 1948)",
+      "consigne": null,
+      "origine": "cours",
+      "hors_cours": false,
+      "section": "the-communication-process-shannon-weaver",
+      "valide": true,
+      "bonus": null,
+      "question_suite": null,
+      "rappel": null,
+      "image": null,
+      "conseil": "dessiner une chaîne de cases avec flèches, plus une flèche de retour et une perturbation.",
+      "etiquettes": [
+        {
+          "etiquette": "Sender",
+          "emplacement": "1st box"
+        },
+        {
+          "etiquette": "Coding",
+          "emplacement": "2nd box"
+        },
+        {
+          "etiquette": "Message (via a media)",
+          "emplacement": "3rd box"
+        },
+        {
+          "etiquette": "Decoding",
+          "emplacement": "4th box"
+        },
+        {
+          "etiquette": "Receiver",
+          "emplacement": "5th box"
+        },
+        {
+          "etiquette": "Noise",
+          "emplacement": "perturbation on the transmission"
+        },
+        {
+          "etiquette": "Response / feedback",
+          "emplacement": "return arrow from receiver to sender"
+        }
+      ],
+      "svg": "schemas/MK-CM4-04.svg",
+      "brut": "titre : The communication process (Shannon & Weaver, 1948)\nimage : à dessiner (aucune image dans le cours)\nconseil : dessiner une chaîne de cases avec flèches, plus une flèche de retour et une perturbation.\norigine : cours\n- Sender → 1st box\n- Coding → 2nd box\n- Message (via a media) → 3rd box\n- Decoding → 4th box\n- Receiver → 5th box\n- Noise → perturbation on the transmission\n- Response / feedback → return arrow from receiver to sender"
+    },
+    {
+      "id": "MK-CM4-05",
+      "type": "TRIER",
+      "titre": "Which communication channel?",
+      "consigne": null,
+      "origine": "cours (exemples) ; situations ajoutées",
+      "hors_cours": true,
+      "section": "marketing-communication-channels",
+      "valide": true,
+      "bonus": null,
+      "question_suite": null,
+      "rappel": null,
+      "categories": [
+        "Advertising",
+        "Public relations",
+        "Sales promotion",
+        "Personal selling",
+        "Direct marketing",
+        "Experiences and events"
+      ],
+      "cartes": [
+        {
+          "texte": "A TV ad and a billboard signed by the brand",
+          "categorie": "Advertising"
+        },
+        {
+          "texte": "A sponsored native video on YouTube",
+          "categorie": "Advertising"
+        },
+        {
+          "texte": "A brand handles a crisis with press releases after a product recall",
+          "categorie": "Public relations"
+        },
+        {
+          "texte": "KitKat tastings in a supermarket",
+          "categorie": "Sales promotion"
+        },
+        {
+          "texte": "A €5 coupon on your next purchase",
+          "categorie": "Sales promotion"
+        },
+        {
+          "texte": "A car dealer presents a model to a customer and answers questions",
+          "categorie": "Personal selling"
+        },
+        {
+          "texte": "A brand sends a personalised SMS with a QR code",
+          "categorie": "Direct marketing"
+        },
+        {
+          "texte": "Red Bull organises the Wings for Life World Run",
+          "categorie": "Experiences and events"
+        }
+      ],
+      "brut": "titre : Which communication channel?\ncatégories : Advertising / Public relations / Sales promotion / Personal selling / Direct marketing / Experiences and events\norigine : cours (exemples) ; situations ajoutées\n- A TV ad and a billboard signed by the brand → Advertising\n- A sponsored native video on YouTube → Advertising\n- A brand handles a crisis with press releases after a product recall → Public relations\n- KitKat tastings in a supermarket → Sales promotion\n- A €5 coupon on your next purchase → Sales promotion\n- A car dealer presents a model to a customer and answers questions → Personal selling\n- A brand sends a personalised SMS with a QR code → Direct marketing\n- Red Bull organises the Wings for Life World Run → Experiences and events"
+    },
+    {
+      "id": "MK-CM4-06",
+      "type": "TRIER",
+      "titre": "Learn, feel or do?",
+      "consigne": null,
+      "origine": "cours (exemples) ; deux situations ajoutées",
+      "hors_cours": true,
+      "section": "b-communication-objectives",
+      "valide": true,
+      "bonus": null,
+      "question_suite": null,
+      "rappel": null,
+      "categories": [
+        "Cognitive (learn)",
+        "Affective (feel)",
+        "Conative (do)"
+      ],
+      "cartes": [
+        {
+          "texte": "Coca-Cola Zero: \"taste, zero calories\"",
+          "categorie": "Cognitive (learn)"
+        },
+        {
+          "texte": "Patagonia: \"Don't buy this jacket\"",
+          "categorie": "Cognitive (learn)"
+        },
+        {
+          "texte": "A humorous Burger King ad",
+          "categorie": "Affective (feel)"
+        },
+        {
+          "texte": "A moving Christmas ad that makes people love the brand",
+          "categorie": "Affective (feel)"
+        },
+        {
+          "texte": "\"Book now: only 2 rooms left at this price\"",
+          "categorie": "Conative (do)"
+        },
+        {
+          "texte": "An ad informing that a new store opens next month",
+          "categorie": "Cognitive (learn)"
+        }
+      ],
+      "brut": "titre : Learn, feel or do?\ncatégories : Cognitive (learn) / Affective (feel) / Conative (do)\norigine : cours (exemples) ; deux situations ajoutées\n- Coca-Cola Zero: \"taste, zero calories\" → Cognitive (learn)\n- Patagonia: \"Don't buy this jacket\" → Cognitive (learn)\n- A humorous Burger King ad → Affective (feel)\n- A moving Christmas ad that makes people love the brand → Affective (feel)\n- \"Book now: only 2 rooms left at this price\" → Conative (do)\n- An ad informing that a new store opens next month → Cognitive (learn)"
+    },
+    {
+      "id": "MK-CM4-07",
+      "type": "CLASSER",
+      "titre": "The rise of digital advertising (dentsu)",
+      "consigne": null,
+      "origine": "cours",
+      "hors_cours": false,
+      "section": "visibility-and-image-in-the-age-of-digit",
+      "valide": true,
+      "bonus": null,
+      "question_suite": "digital vs traditional → two-way vs one-way ; real-time vs delayed measurement ; precise vs broad targeting",
+      "rappel": null,
+      "critere": "share of digital in global ad spend",
+      "sens": "croissant",
+      "elements": [
+        {
+          "element": "2019",
+          "valeur": 42.2,
+          "valeur_texte": "42.2%",
+          "rang": 1
+        },
+        {
+          "element": "2025",
+          "valeur": 62.7,
+          "valeur_texte": "62.7% (more than $3 in every $5)",
+          "rang": 2
+        },
+        {
+          "element": "2027 (forecast)",
+          "valeur": 66.1,
+          "valeur_texte": "66.1%",
+          "rang": 3
+        }
+      ],
+      "brut": "titre : The rise of digital advertising (dentsu)\ncritère : share of digital in global ad spend\nsens : croissant\norigine : cours\n- 2019 = 42.2%\n- 2025 = 62.7% (more than $3 in every $5)\n- 2027 (forecast) = 66.1%\nquestion bonus : digital vs traditional → two-way vs one-way ; real-time vs delayed measurement ; precise vs broad targeting"
+    },
+    {
+      "id": "MK-CM4-08",
+      "type": "CITER",
+      "titre": "The 6 components of the marketing plan (Kotler)",
+      "consigne": null,
+      "origine": "cours",
+      "hors_cours": false,
+      "section": "smart-objectives",
+      "valide": true,
+      "bonus": null,
+      "question_suite": null,
+      "rappel": null,
+      "chrono": 75,
+      "ordre": true,
+      "reponses": [
+        {
+          "reponse": "Situation analysis",
+          "variantes": [
+            "situation analysis",
+            "situation"
+          ]
+        },
+        {
+          "reponse": "Marketing objectives",
+          "variantes": [
+            "objectives"
+          ]
+        },
+        {
+          "reponse": "Marketing strategy",
+          "variantes": [
+            "strategy"
+          ]
+        },
+        {
+          "reponse": "Action programs",
+          "variantes": [
+            "action programs",
+            "action program",
+            "action plan"
+          ]
+        },
+        {
+          "reponse": "Financial projections & allocations",
+          "variantes": [
+            "financial projections",
+            "budget",
+            "financial"
+          ]
+        },
+        {
+          "reponse": "Control and monitoring",
+          "variantes": [
+            "control",
+            "monitoring"
+          ]
+        }
+      ],
+      "brut": "titre : The 6 components of the marketing plan (Kotler)\nchrono : 75\nordre : oui\norigine : cours\n- Situation analysis || situation analysis / situation\n- Marketing objectives || objectives\n- Marketing strategy || strategy\n- Action programs || action programs / action program / action plan\n- Financial projections & allocations || financial projections / budget / financial\n- Control and monitoring || control / monitoring"
+    },
+    {
+      "id": "MK-CM4-09",
+      "type": "TRIER",
+      "titre": "Is this objective SMART?",
+      "consigne": "Say whether each objective is SMART or which letter is missing.",
+      "origine": "cours (2 exemples) ; autres ajoutés",
+      "hors_cours": true,
+      "section": "smart-objectives",
+      "valide": true,
+      "bonus": null,
+      "question_suite": null,
+      "rappel": "Specific, Measurable, Achievable, Relevant, Time-bound",
+      "categories": [
+        "SMART",
+        "Not specific",
+        "Not measurable",
+        "Not time-bound"
+      ],
+      "cartes": [
+        {
+          "texte": "Reach C1 in Spanish within a year by practising 30 min daily",
+          "categorie": "SMART"
+        },
+        {
+          "texte": "Increase satisfaction on our delivery service by 30% in 2027",
+          "categorie": "SMART"
+        },
+        {
+          "texte": "Complete an online leadership course to prepare for a management role",
+          "categorie": "Not time-bound"
+        },
+        {
+          "texte": "Improve our brand",
+          "categorie": "Not specific"
+        },
+        {
+          "texte": "Become much more popular on social media by June",
+          "categorie": "Not measurable"
+        },
+        {
+          "texte": "Increase sales of our vegan range by 15%",
+          "categorie": "Not time-bound"
+        }
+      ],
+      "brut": "titre : Is this objective SMART?\nconsigne : Say whether each objective is SMART or which letter is missing.\ncatégories : SMART / Not specific / Not measurable / Not time-bound\norigine : cours (2 exemples) ; autres ajoutés\n- Reach C1 in Spanish within a year by practising 30 min daily → SMART\n- Increase satisfaction on our delivery service by 30% in 2027 → SMART\n- Complete an online leadership course to prepare for a management role → Not time-bound\n- Improve our brand → Not specific\n- Become much more popular on social media by June → Not measurable\n- Increase sales of our vegan range by 15% → Not time-bound\nrappel : Specific, Measurable, Achievable, Relevant, Time-bound"
+    },
+    {
+      "id": "MK-CM4-10",
+      "type": "CITER",
+      "titre": "The marketing control process",
+      "consigne": null,
+      "origine": "cours",
+      "hors_cours": false,
+      "section": "the-marketing-control-process",
+      "valide": true,
+      "bonus": null,
+      "question_suite": null,
+      "rappel": null,
+      "chrono": 60,
+      "ordre": true,
+      "reponses": [
+        {
+          "reponse": "Determine objectives",
+          "variantes": [
+            "objectives",
+            "set goals"
+          ]
+        },
+        {
+          "reponse": "Establish performance indicators",
+          "variantes": [
+            "performance indicators",
+            "indicators",
+            "KPIs",
+            "benchmarking"
+          ]
+        },
+        {
+          "reponse": "Compare results with standards",
+          "variantes": [
+            "compare results",
+            "compare"
+          ]
+        },
+        {
+          "reponse": "Analyze deviations",
+          "variantes": [
+            "deviations",
+            "analyze deviations"
+          ]
+        },
+        {
+          "reponse": "Rectification and improvement",
+          "variantes": [
+            "rectification",
+            "improvement",
+            "correct"
+          ]
+        }
+      ],
+      "brut": "titre : The marketing control process\nchrono : 60\nordre : oui\norigine : cours\n- Determine objectives || objectives / set goals\n- Establish performance indicators || performance indicators / indicators / KPIs / benchmarking\n- Compare results with standards || compare results / compare\n- Analyze deviations || deviations / analyze deviations\n- Rectification and improvement || rectification / improvement / correct"
+    },
+    {
+      "id": "MK-CM4-11",
+      "type": "TRIER",
+      "titre": "Strategic, annual plan or efficiency control?",
+      "consigne": null,
+      "origine": "cours",
+      "hors_cours": false,
+      "section": "types-of-controls",
+      "valide": true,
+      "bonus": null,
+      "question_suite": null,
+      "rappel": null,
+      "categories": [
+        "Strategic control",
+        "Annual plan control",
+        "Efficiency control"
+      ],
+      "cartes": [
+        {
+          "texte": "A customer relationship barometer to assess the ability to increase loyalty",
+          "categorie": "Strategic control"
+        },
+        {
+          "texte": "A marketing audit that periodically examines problem areas",
+          "categorie": "Strategic control"
+        },
+        {
+          "texte": "Sales, market share and marketing expense analysis, framed by top management",
+          "categorie": "Annual plan control"
+        },
+        {
+          "texte": "Customer attitude tracking with panels and surveys",
+          "categorie": "Annual plan control"
+        },
+        {
+          "texte": "Customer acquisition cost and cost per sales call",
+          "categorie": "Efficiency control"
+        },
+        {
+          "texte": "Media cost per thousand and campaign reach",
+          "categorie": "Efficiency control"
+        },
+        {
+          "texte": "Channel performance vs the cost of channel partners",
+          "categorie": "Efficiency control"
+        }
+      ],
+      "brut": "titre : Strategic, annual plan or efficiency control?\ncatégories : Strategic control / Annual plan control / Efficiency control\norigine : cours\n- A customer relationship barometer to assess the ability to increase loyalty → Strategic control\n- A marketing audit that periodically examines problem areas → Strategic control\n- Sales, market share and marketing expense analysis, framed by top management → Annual plan control\n- Customer attitude tracking with panels and surveys → Annual plan control\n- Customer acquisition cost and cost per sales call → Efficiency control\n- Media cost per thousand and campaign reach → Efficiency control\n- Channel performance vs the cost of channel partners → Efficiency control"
+    },
+    {
+      "id": "MK-CM4-12",
+      "type": "CALCUL",
+      "titre": "NPS and CAC",
+      "consigne": null,
+      "origine": "formules du cours ; données ajoutées",
+      "hors_cours": true,
+      "section": "examples-of-control-tools",
+      "valide": true,
+      "bonus": null,
+      "question_suite": null,
+      "rappel": null,
+      "formule": "NPS = % promoters (9–10) − % detractors (0–6), passives (7–8) not counted ; CAC = total acquisition expense ÷ number of new customers",
+      "exemple": "200 answers: 110 promoters, 50 passives, 40 detractors → NPS = 55% − 20% = +35 ; €60,000 spent for 1,500 new customers → CAC = €40",
+      "generateur": "NPS : 100 à 1 000 réponses, répartition aléatoire des notes 0–10 ; CAC : dépense 5 000 à 500 000 €, 100 à 20 000 nouveaux clients",
+      "reponse": null,
+      "tolerance_texte": "1 point pour le NPS ; 1 % pour le CAC",
+      "tolerance": {
+        "valeur": 1.0,
+        "relative": true
+      },
+      "recette": true,
+      "brut": "titre : NPS and CAC\nformule : NPS = % promoters (9–10) − % detractors (0–6), passives (7–8) not counted ; CAC = total acquisition expense ÷ number of new customers\nexemple : 200 answers: 110 promoters, 50 passives, 40 detractors → NPS = 55% − 20% = +35 ; €60,000 spent for 1,500 new customers → CAC = €40\ngénérateur : NPS : 100 à 1 000 réponses, répartition aléatoire des notes 0–10 ; CAC : dépense 5 000 à 500 000 €, 100 à 20 000 nouveaux clients\ntolérance : 1 point pour le NPS ; 1 % pour le CAC\norigine : formules du cours ; données ajoutées"
+    },
+    {
+      "id": "MK-CM4-13",
+      "type": "CLASSER",
+      "titre": "Cost per acquisition by medium (2017)",
+      "consigne": null,
+      "origine": "cours",
+      "hors_cours": false,
+      "section": "examples-of-control-tools",
+      "valide": true,
+      "bonus": null,
+      "question_suite": null,
+      "rappel": null,
+      "critere": "cost per acquisition",
+      "sens": "du plus cher au moins cher",
+      "elements": [
+        {
+          "element": "Direct mail",
+          "valeur": 26.4,
+          "valeur_texte": "$26.40",
+          "rang": 1
+        },
+        {
+          "element": "Online display",
+          "valeur": 24.75,
+          "valeur_texte": "$24.75",
+          "rang": 2
+        },
+        {
+          "element": "Social media",
+          "valeur": 20.32,
+          "valeur_texte": "$20.32",
+          "rang": 3
+        },
+        {
+          "element": "Paid search",
+          "valeur": 16.22,
+          "valeur_texte": "$16.22",
+          "rang": 4
+        },
+        {
+          "element": "Email",
+          "valeur": 10.32,
+          "valeur_texte": "$10.32",
+          "rang": 5
+        }
+      ],
+      "brut": "titre : Cost per acquisition by medium (2017)\ncritère : cost per acquisition\nsens : du plus cher au moins cher\norigine : cours\n- Direct mail = $26.40\n- Online display = $24.75\n- Social media = $20.32\n- Paid search = $16.22\n- Email = $10.32"
+    },
+    {
+      "id": "MK-CM4-14",
+      "type": "RELIER",
+      "titre": "Authors and models of the 4 sessions",
+      "consigne": null,
+      "origine": "cours",
+      "hors_cours": false,
+      "section": "examples-of-control-tools",
+      "valide": true,
+      "bonus": null,
+      "question_suite": null,
+      "rappel": null,
+      "paires": [
+        {
+          "gauche": "Kotler et al. (2021)",
+          "droite": "marketing creates value for customers to capture value in return"
+        },
+        {
+          "gauche": "Porter (1979)",
+          "droite": "5 (+1) forces of market attractiveness"
+        },
+        {
+          "gauche": "Belk (1988, 2013)",
+          "droite": "identity and the extended self"
+        },
+        {
+          "gauche": "Maslow",
+          "droite": "pyramid of needs (D-needs and G-needs)"
+        },
+        {
+          "gauche": "Blackwell, Kollat & Engel (1968)",
+          "droite": "5-step purchase decision process"
+        },
+        {
+          "gauche": "Ries & Trout (2001)",
+          "droite": "positioning is what you do to the mind of the prospect"
+        },
+        {
+          "gauche": "Shannon & Weaver (1948)",
+          "droite": "the communication process"
+        },
+        {
+          "gauche": "Ellen MacArthur Foundation",
+          "droite": "ways to improve a product's environmental impact"
+        }
+      ],
+      "brut": "titre : Authors and models of the 4 sessions\norigine : cours\n- Kotler et al. (2021) ⇄ marketing creates value for customers to capture value in return\n- Porter (1979) ⇄ 5 (+1) forces of market attractiveness\n- Belk (1988, 2013) ⇄ identity and the extended self\n- Maslow ⇄ pyramid of needs (D-needs and G-needs)\n- Blackwell, Kollat & Engel (1968) ⇄ 5-step purchase decision process\n- Ries & Trout (2001) ⇄ positioning is what you do to the mind of the prospect\n- Shannon & Weaver (1948) ⇄ the communication process\n- Ellen MacArthur Foundation ⇄ ways to improve a product's environmental impact"
+    }
+  ],
+  "alertes": {
+    "erreurs": [],
+    "avertissements": []
+  }
+}

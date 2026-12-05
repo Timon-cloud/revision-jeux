@@ -1,0 +1,1384 @@
+{
+  "matiere": "Marketing",
+  "matiere_id": "marketing",
+  "seance": "CM2",
+  "fichier": "Marketing_CM1-CM4_annote.docx",
+  "titre_cours": "Marketing Principles",
+  "titre_seance": "CM 2 — Marketing Strategy (STP) and Branding",
+  "legende": {
+    "texte": [
+      "Ce document est un cours annoté pour générer des jeux de révision (type JetPunk). Il regroupe 4 séances : CM1 à CM4. Chaque séance commence par son Titre et son Sous-titre.",
+      "Tout ce qui est entre [[JEU id | TYPE]] et [[/JEU]] est une annotation de jeu ; tout le reste est le cours. Chaque jeu porte sur la partie du cours juste au-dessus de lui.",
+      "Identifiants : MK-CMn-xx (MK = marketing, n = séance).",
+      "Langue des jeux : anglais, comme le cours. Les noms des champs restent en français.",
+      "Champs communs : titre, consigne, origine (cours = tiré du cours ; ajouté = situation, donnée ou fait qui ne vient pas du cours, à vérifier).",
+      "Listes : une ligne par élément, qui commence par « - ». Images : « image » donne le nom du fichier dans word/media/ du .docx.",
+      "CITER = tout citer avec chrono, réservé aux listes à savoir mot pour mot. Champs : chrono (secondes), ordre (oui/non). Réponses : « - réponse || variantes acceptées séparées par / ». Correction tolérante (casse, accents, petites fautes).",
+      "TROUS = texte à trous. Les mots entre {accolades} disparaissent ; le joueur les tape ou les choisit parmi les mots retirés + distracteurs.",
+      "RELIER = deux colonnes. « - gauche ⇄ droite ».",
+      "TRIER = ranger des situations concrètes dans des catégories. « catégories : A / B » puis « - situation → catégorie ».",
+      "CLASSER = ordonner des chiffres. Champs : critère, sens. « - élément = valeur ». Les ex aequo sont acceptés dans les deux ordres.",
+      "CAS = cas pratique à choix. Champs : énoncé, choix (« - A) … »), bonne, explication.",
+      "ANALYSE = reconstituer problème → cause → solution → résultat à partir d'étiquettes mélangées.",
+      "CALCUL = calcul express. Champs : formule, exemple, générateur (plages pour créer de nouvelles données), réponse, tolérance.",
+      "ERREUR = trouver l'erreur. Champs : texte, puis « - passage fautif → correction ».",
+      "CARTE = placer sur une carte. Champs : niveau (pays / ville). « - élément → lieu ».",
+      "SCHEMA = compléter un schéma. Champs : image (ou « à dessiner »), conseil, puis « - étiquette → emplacement ».",
+      "GRAPHIQUE = lire un graphique comme un cas pratique. Champs : image, puis « - question → réponse »."
+    ],
+    "types": [
+      "CITER",
+      "TROUS",
+      "RELIER",
+      "TRIER",
+      "CLASSER",
+      "CAS",
+      "ANALYSE",
+      "CALCUL",
+      "ERREUR",
+      "CARTE",
+      "SCHEMA",
+      "GRAPHIQUE"
+    ],
+    "langue": "en"
+  },
+  "sections": [
+    {
+      "id": "outline",
+      "titre": "Outline",
+      "niveau": 1,
+      "chemin": [
+        "Outline"
+      ],
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "1. Consumer Behavior — Fundamental Concepts"
+        },
+        {
+          "type": "paragraphe",
+          "texte": "A. Who Is the Customer?"
+        },
+        {
+          "type": "paragraphe",
+          "texte": "B. The Traditional Purchase Decision Process"
+        },
+        {
+          "type": "paragraphe",
+          "texte": "2. Strategic Marketing Decisions"
+        },
+        {
+          "type": "paragraphe",
+          "texte": "A. Segmentation"
+        },
+        {
+          "type": "paragraphe",
+          "texte": "B. Targeting"
+        },
+        {
+          "type": "paragraphe",
+          "texte": "C. Positioning"
+        },
+        {
+          "type": "paragraphe",
+          "texte": "3. Branding Principles"
+        },
+        {
+          "type": "paragraphe",
+          "texte": "A. Definition of Brand and Brand Equity"
+        },
+        {
+          "type": "paragraphe",
+          "texte": "B. Brand Dimensions and Storytelling"
+        }
+      ]
+    },
+    {
+      "id": "1-consumer-behavior-fundamental-concepts",
+      "titre": "1. Consumer Behavior — Fundamental Concepts",
+      "niveau": 1,
+      "chemin": [
+        "1. Consumer Behavior — Fundamental Concepts"
+      ],
+      "contenu": []
+    },
+    {
+      "id": "a-who-is-the-customer",
+      "titre": "A. Who Is the Customer?",
+      "niveau": 2,
+      "chemin": [
+        "1. Consumer Behavior — Fundamental Concepts",
+        "A. Who Is the Customer?"
+      ],
+      "contenu": [
+        {
+          "type": "puce",
+          "niveau": 1,
+          "texte": "2 types of transactions: individual consumer (BtoC) or organization (BtoB)."
+        },
+        {
+          "type": "puce",
+          "niveau": 1,
+          "texte": "6 roles: buyer, payer, user/consumer, influencer, decider, filter/gatekeeper (one person may hold several roles)."
+        }
+      ]
+    },
+    {
+      "id": "are-consumers-100-rational",
+      "titre": "Are consumers 100% rational?",
+      "niveau": 3,
+      "chemin": [
+        "1. Consumer Behavior — Fundamental Concepts",
+        "A. Who Is the Customer?",
+        "Are consumers 100% rational?"
+      ],
+      "contenu": [
+        {
+          "type": "puce",
+          "niveau": 1,
+          "texte": "Classical microeconomics — maximization of utility under constraint:"
+        },
+        {
+          "type": "puce",
+          "niveau": 2,
+          "texte": "Homo economicus: fictitious agent with perfect rationality and infinite computing capacity."
+        },
+        {
+          "type": "puce",
+          "niveau": 2,
+          "texte": "Maximizing utility: sole goal = highest possible level of satisfaction."
+        },
+        {
+          "type": "puce",
+          "niveau": 2,
+          "texte": "Budget constraint: choices limited only by income and prices of goods."
+        },
+        {
+          "type": "puce",
+          "niveau": 2,
+          "texte": "Predictable decision: the consumer chooses the tangent point (E), where the marginal rate of substitution = price ratio."
+        },
+        {
+          "type": "image",
+          "fichier": "image3.png"
+        },
+        {
+          "type": "puce",
+          "niveau": 1,
+          "texte": "In reality, consumers are not just rational calculators:"
+        },
+        {
+          "type": "puce",
+          "niveau": 2,
+          "texte": "Identity & extended self (Belk, 1988, 2013): people communicate and reinforce a personal identity through consumption; the symbolic value of goods enables identification (belonging) or differentiation (not belonging) vs a social group."
+        },
+        {
+          "type": "puce",
+          "niveau": 2,
+          "texte": "Emotions (joy, sadness, fear, disgust, anger): basis of many attitudes at every stage of the consumer journey; influence decisions constructively or not; intense emotions spoil processing."
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Consumer behavior constantly oscillates between two forces:"
+        },
+        {
+          "type": "tableau",
+          "lignes": [
+            [
+              "Rational facet",
+              "Irrational facet"
+            ],
+            [
+              "Buying an object for its pure usefulness",
+              "Buying a brand for the image it reflects to self and others"
+            ],
+            [
+              "Extensive, methodical comparison of prices, technical sheets, reviews",
+              "Impulse purchases (emotions, immediate pleasure, stress, packaging design)"
+            ],
+            [
+              "Respect for financial constraints; best value for money",
+              "Cognitive biases (e.g., anchoring effect, loss aversion)"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "does-marketing-create-needs",
+      "titre": "Does marketing create needs?",
+      "niveau": 3,
+      "chemin": [
+        "1. Consumer Behavior — Fundamental Concepts",
+        "A. Who Is the Customer?",
+        "Does marketing create needs?"
+      ],
+      "contenu": [
+        {
+          "type": "puce",
+          "niveau": 1,
+          "texte": "Marketing creates desires more than needs; needs form a hierarchy (Maslow’s pyramid) from less to more complex:"
+        },
+        {
+          "type": "puce",
+          "niveau": 2,
+          "texte": "D-needs (deficiency): motivation decreases as deficiencies are met (physiological, safety…)."
+        },
+        {
+          "type": "puce",
+          "niveau": 2,
+          "texte": "G-needs (growth): motivation arises from the desire to grow as an individual (esteem, self-actualization)."
+        }
+      ]
+    },
+    {
+      "id": "b-the-traditional-purchase-decision-proc",
+      "titre": "B. The Traditional Purchase Decision Process",
+      "niveau": 2,
+      "chemin": [
+        "1. Consumer Behavior — Fundamental Concepts",
+        "B. The Traditional Purchase Decision Process"
+      ],
+      "contenu": [
+        {
+          "type": "puce",
+          "niveau": 1,
+          "texte": "Blackwell, Kollat & Engel’s model (1968): pre-purchase (steps 1–3) → purchase (4) → post-purchase (5)."
+        },
+        {
+          "type": "numero",
+          "texte": "Need/want recognition: awareness of a gap between actual state and desired state, triggered by internal or external stimuli (e.g., tired → need a coffee; Starbucks ad as external stimulus). Marketing can also create a new problem."
+        },
+        {
+          "type": "numero",
+          "texte": "Information search: looking for products/services that can satisfy the need; depth depends on the type of purchase (table below)."
+        },
+        {
+          "type": "numero",
+          "texte": "Evaluation of alternatives: comparison of a shortlist of brands/options (e.g., Samsung S26 vs iPhone 17)."
+        },
+        {
+          "type": "numero",
+          "texte": "Actual purchase decision: final choice and transaction, under constraints (price, special offers, availability)."
+        },
+        {
+          "type": "numero",
+          "texte": "Post-purchase evaluation: use, satisfaction vs expectations, recommendation (or not) to others."
+        },
+        {
+          "type": "tableau",
+          "lignes": [
+            [
+              "Routine response behavior",
+              "Limited problem solving",
+              "Extensive problem solving"
+            ],
+            [
+              "Low-cost products, frequent purchasing",
+              "Intermediate",
+              "More expensive products, infrequent purchasing"
+            ],
+            [
+              "Low consumer involvement",
+              "",
+              "High consumer involvement"
+            ],
+            [
+              "Familiar product class and brands, little time given to purchase",
+              "",
+              "Unfamiliar product class and brands, extensive time given to purchase"
+            ],
+            [
+              "E.g., socks",
+              "E.g., jeans",
+              "E.g., evening dress"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "2-strategic-marketing-decisions",
+      "titre": "2. Strategic Marketing Decisions",
+      "niveau": 1,
+      "chemin": [
+        "2. Strategic Marketing Decisions"
+      ],
+      "contenu": [
+        {
+          "type": "puce",
+          "niveau": 1,
+          "texte": "3 steps: Segmentation → Targeting → Positioning (STP)."
+        },
+        {
+          "type": "tableau",
+          "lignes": [
+            [
+              "Step",
+              "What it does"
+            ],
+            [
+              "1. Segmentation",
+              "Identify the total potential market, then the segments = “breaking down” demand"
+            ],
+            [
+              "2. Targeting",
+              "Analyze segment attractiveness and choose the target segment(s)"
+            ],
+            [
+              "3. Positioning",
+              "Identify the target’s precise expectations and competitors’ positions → choose a positioning"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "a-segmentation",
+      "titre": "A. Segmentation",
+      "niveau": 2,
+      "chemin": [
+        "2. Strategic Marketing Decisions",
+        "A. Segmentation"
+      ],
+      "contenu": [
+        {
+          "type": "puce",
+          "niveau": 1,
+          "texte": "Definition: splitting a market into groups (segments) with observable shared characteristics."
+        },
+        {
+          "type": "citation",
+          "texte": "“A market segment consists of a group of [potential] customers who share a similar set of needs and wants.” — Kotler et al., Marketing Management"
+        },
+        {
+          "type": "citation",
+          "texte": "“Segmentation is the act of dividing a market into distinct groups of buyers who might require separate products and/or marketing mixes.” — Kotler et al., Marketing Management"
+        }
+      ]
+    },
+    {
+      "id": "types-of-segmentation",
+      "titre": "Types of segmentation",
+      "niveau": 3,
+      "chemin": [
+        "2. Strategic Marketing Decisions",
+        "A. Segmentation",
+        "Types of segmentation"
+      ],
+      "contenu": [
+        {
+          "type": "puce",
+          "niveau": 1,
+          "texte": "Benefit-sought: customers’ expectations regarding a product (e.g., whitening vs anti-cavity toothpaste) → customers buy a result (perceived benefit), not a mere product."
+        },
+        {
+          "type": "puce",
+          "niveau": 1,
+          "texte": "Descriptive: sociodemographic profile."
+        },
+        {
+          "type": "puce",
+          "niveau": 1,
+          "texte": "Behavioral: observable purchasing behavior."
+        },
+        {
+          "type": "puce",
+          "niveau": 1,
+          "texte": "Purchase-occasion: purchase context."
+        },
+        {
+          "type": "puce",
+          "niveau": 1,
+          "texte": "Lifestyle: values or interests."
+        }
+      ]
+    },
+    {
+      "id": "4-categories-of-segmentation-criteria",
+      "titre": "4 categories of segmentation criteria",
+      "niveau": 3,
+      "chemin": [
+        "2. Strategic Marketing Decisions",
+        "A. Segmentation",
+        "4 categories of segmentation criteria"
+      ],
+      "contenu": [
+        {
+          "type": "tableau",
+          "lignes": [
+            [
+              "Socio-demographic",
+              "Psychographic",
+              "Geographic",
+              "Behavioral"
+            ],
+            [
+              "Age, sex/gender, marital status, family size, occupation, income level, education level",
+              "Social status, lifestyle choices, beliefs, values, attitudes",
+              "Location, climate, language",
+              "Consumption patterns, spending habits, loyalty"
+            ],
+            [
+              "E.g., durable goods (cars)",
+              "E.g., fashion, food & beverages (energy drinks)",
+              "E.g., tourism (G’day campaign)",
+              "E.g., retail & services (banks)"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "conditions-for-effective-segmentation",
+      "titre": "Conditions for effective segmentation",
+      "niveau": 3,
+      "chemin": [
+        "2. Strategic Marketing Decisions",
+        "A. Segmentation",
+        "Conditions for effective segmentation"
+      ],
+      "contenu": [
+        {
+          "type": "tableau",
+          "lignes": [
+            [
+              "Condition",
+              "Risk if not met"
+            ],
+            [
+              "1. Differentiated response: heterogeneity between segments, homogeneity within segments",
+              "Blurred targeting, cannibalization"
+            ],
+            [
+              "2. Profitability",
+              "Financial loss"
+            ],
+            [
+              "3. Measurability",
+              "Unrealistic abstraction"
+            ],
+            [
+              "4. Selective accessibility",
+              "Dilution of communication and distribution efforts"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "b-targeting",
+      "titre": "B. Targeting",
+      "niveau": 2,
+      "chemin": [
+        "2. Strategic Marketing Decisions",
+        "B. Targeting"
+      ],
+      "contenu": [
+        {
+          "type": "puce",
+          "niveau": 1,
+          "texte": "Definition: selecting one (or sometimes more) of the segments with the best potential and the best fit with the company’s offering."
+        },
+        {
+          "type": "citation",
+          "texte": "“Determining the audience(s) that one wants to reach through a marketing action.” — Lendrevie, Lévy, de Baynast, Mercator"
+        }
+      ]
+    },
+    {
+      "id": "which-segment-s-to-target-2-factors",
+      "titre": "“Which” segment(s) to target? 2 factors",
+      "niveau": 3,
+      "chemin": [
+        "2. Strategic Marketing Decisions",
+        "B. Targeting",
+        "“Which” segment(s) to target? 2 factors"
+      ],
+      "contenu": [
+        {
+          "type": "puce",
+          "niveau": 1,
+          "texte": "Attractiveness of each segment:"
+        },
+        {
+          "type": "puce",
+          "niveau": 2,
+          "texte": "Size (e.g., U.S. college students = 20 million people);"
+        },
+        {
+          "type": "puce",
+          "niveau": 2,
+          "texte": "Growth rate: how fast the business must scale not to lose market share;"
+        },
+        {
+          "type": "puce",
+          "niveau": 2,
+          "texte": "Segment competition: how many competitors serve it, their possible strategies, chances of delivering superior advantages;"
+        },
+        {
+          "type": "puce",
+          "niveau": 2,
+          "texte": "Brand loyalty: high loyalty = hard to win new customers."
+        },
+        {
+          "type": "puce",
+          "niveau": 1,
+          "texte": "The company’s objectives, resources and capabilities."
+        }
+      ]
+    },
+    {
+      "id": "how-many-segments-to-target",
+      "titre": "“How many” segments to target?",
+      "niveau": 3,
+      "chemin": [
+        "2. Strategic Marketing Decisions",
+        "B. Targeting",
+        "“How many” segments to target?"
+      ],
+      "contenu": [
+        {
+          "type": "puce",
+          "niveau": 1,
+          "texte": "From undifferentiated targeting (one marketing program for all customers) → full differentiated → partial differentiated → concentrated → niche → customized / one-to-one (one program for each customer)."
+        },
+        {
+          "type": "image",
+          "fichier": "image4.png"
+        },
+        {
+          "type": "puce",
+          "niveau": 1,
+          "texte": "Buyer persona: ideal target profile (age and income ranges, gender, location, interests, consuming habits, needs and wants vs the product category); marketing analytics helps identify which segment(s) best match it."
+        }
+      ]
+    },
+    {
+      "id": "c-positioning",
+      "titre": "C. Positioning",
+      "niveau": 2,
+      "chemin": [
+        "2. Strategic Marketing Decisions",
+        "C. Positioning"
+      ],
+      "contenu": [
+        {
+          "type": "puce",
+          "niveau": 1,
+          "texte": "Definition: how the company wants its brand/product to be perceived in consumers’ minds; a good positioning makes it unique and a distinct benefit for users."
+        },
+        {
+          "type": "citation",
+          "texte": "“Positioning is not what you do to a product. Positioning is what you do to the mind of the prospect. That is, you position the product in the mind of the prospect.” — Ries & Trout, Positioning: The Battle for Your Mind, 2001"
+        },
+        {
+          "type": "puce",
+          "niveau": 1,
+          "texte": "2 questions for effective positioning:"
+        },
+        {
+          "type": "puce",
+          "niveau": 2,
+          "texte": "Valued position: does it meet the target audience’s expectations?"
+        },
+        {
+          "type": "puce",
+          "niveau": 2,
+          "texte": "Distinct position: does it differentiate the company from competitors?"
+        }
+      ]
+    },
+    {
+      "id": "tool-1-the-perceptual-map",
+      "titre": "Tool 1: the perceptual map",
+      "niveau": 3,
+      "chemin": [
+        "2. Strategic Marketing Decisions",
+        "C. Positioning",
+        "Tool 1: the perceptual map"
+      ],
+      "contenu": [
+        {
+          "type": "puce",
+          "niveau": 1,
+          "texte": "Maps competitors on 2 key attributes to find a free position. E.g., spreadable cheese: neutral ↔ bold taste × classic ↔ convenient format → fictional new product “Le p’tit tube”, bold in flavor and highly convenient."
+        },
+        {
+          "type": "image",
+          "fichier": "image5.png"
+        }
+      ]
+    },
+    {
+      "id": "tool-2-the-positioning-statement",
+      "titre": "Tool 2: the positioning statement",
+      "niveau": 3,
+      "chemin": [
+        "2. Strategic Marketing Decisions",
+        "C. Positioning",
+        "Tool 2: the positioning statement"
+      ],
+      "contenu": [
+        {
+          "type": "puce",
+          "niveau": 1,
+          "texte": "States the added value a brand/product offers. E.g., Amazon: “best online shopping experience: a wide range of products on a one-stop online shopping site with quick delivery”; reason to believe: customer obsession and commitment to operational excellence."
+        }
+      ]
+    },
+    {
+      "id": "positioning-strategies",
+      "titre": "Positioning strategies",
+      "niveau": 3,
+      "chemin": [
+        "2. Strategic Marketing Decisions",
+        "C. Positioning",
+        "Positioning strategies"
+      ],
+      "contenu": [
+        {
+          "type": "tableau",
+          "lignes": [
+            [
+              "Based on",
+              "Principle",
+              "Examples"
+            ],
+            [
+              "Attributes & features",
+              "Associate the brand/product with certain characteristics or beneficial values",
+              "Fairphone (“Sustainable. Long-lasting. Fair.”)"
+            ],
+            [
+              "Quality / price",
+              "Associate it with high quality, or with competitive pricing",
+              "Google Pixel 7"
+            ],
+            [
+              "Product use & application",
+              "Associate it with a specific use",
+              "Apéricube (aperitif)"
+            ],
+            [
+              "Comparison vs competitors",
+              "State, explicitly or implicitly, that it is better than competitors",
+              "Burger King vs McDonald’s; Energizer vs Duracell"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "case-study-spotify-a-successful-repositi",
+      "titre": "Case study: Spotify — a successful repositioning",
+      "niveau": 3,
+      "chemin": [
+        "2. Strategic Marketing Decisions",
+        "C. Positioning",
+        "Case study: Spotify — a successful repositioning"
+      ],
+      "contenu": [
+        {
+          "type": "puce",
+          "niveau": 1,
+          "texte": "Repositioning: a company changes its existing brand or product status in the marketplace, usually due to declining performance or major shifts in the environment."
+        },
+        {
+          "type": "puce",
+          "niveau": 1,
+          "texte": "Spotify: environmental shift = COVID-19 → repositioning of the brand."
+        }
+      ]
+    },
+    {
+      "id": "3-branding-principles",
+      "titre": "3. Branding Principles",
+      "niveau": 1,
+      "chemin": [
+        "3. Branding Principles"
+      ],
+      "contenu": []
+    },
+    {
+      "id": "a-definition-of-brand-and-brand-equity",
+      "titre": "A. Definition of Brand and Brand Equity",
+      "niveau": 2,
+      "chemin": [
+        "3. Branding Principles",
+        "A. Definition of Brand and Brand Equity"
+      ],
+      "contenu": [
+        {
+          "type": "puce",
+          "niveau": 1,
+          "texte": "An effective STP strategy results in a valuable brand."
+        },
+        {
+          "type": "citation",
+          "texte": "“A brand is a name, term, sign, symbol, or design, or a combination of these, that identifies the products or services of one seller or group of sellers and differentiates them from those of competitors.” — Kotler et al., Principles of Marketing"
+        },
+        {
+          "type": "puce",
+          "niveau": 1,
+          "texte": "Brand equity: value premium a company generates from a product with a recognizable name compared to a generic equivalent."
+        },
+        {
+          "type": "puce",
+          "niveau": 2,
+          "texte": "Built by making products memorable, easily recognizable and superior to competition in some way."
+        },
+        {
+          "type": "puce",
+          "niveau": 2,
+          "texte": "High brand equity → higher market share, easy extensions (products/services), premium pricing."
+        }
+      ]
+    },
+    {
+      "id": "b-brand-dimensions-and-storytelling",
+      "titre": "B. Brand Dimensions and Storytelling",
+      "niveau": 2,
+      "chemin": [
+        "3. Branding Principles",
+        "B. Brand Dimensions and Storytelling"
+      ],
+      "contenu": [
+        {
+          "type": "tableau",
+          "lignes": [
+            [
+              "Dimension",
+              "Definition",
+              "Effect"
+            ],
+            [
+              "Brand image",
+              "Customers’ current view and perception of the brand (e.g., fast food: fun, fast service, inexpensive, but unhealthy food, staff sometimes rude)",
+              "Positive, negative or mixed; increases brand equity when positive"
+            ],
+            [
+              "Brand identity",
+              "Visible elements (name, color, design, tagline, logo) that identify and distinguish the brand = expression of its core values (e.g., Nike, “Just Do It”)",
+              "Recognition and differentiation from competition; connection with consumer identity"
+            ],
+            [
+              "Brand personality",
+              "Set of human characteristics and personality traits associated with the brand (e.g., car brands as characters: Peugeot, Volkswagen, Volvo, BMW, Tesla; brand archetypes)",
+              "Creates bonds and emotional connection with consumers"
+            ]
+          ]
+        },
+        {
+          "type": "puce",
+          "niveau": 1,
+          "texte": "Image = what customers perceive; identity = what the brand shows; personality = how it “behaves” as a person."
+        },
+        {
+          "type": "puce",
+          "niveau": 1,
+          "texte": "Brand storytelling: telling stories that connect the brand with people (e.g., Disneyland Paris “The Little Duck” ad, 2018; Carrefour ads)."
+        }
+      ]
+    },
+    {
+      "id": "case-study-mattengas-pizzeria-a-memorabl",
+      "titre": "Case study: Mattenga’s Pizzeria — a memorable branding experience",
+      "niveau": 3,
+      "chemin": [
+        "3. Branding Principles",
+        "B. Brand Dimensions and Storytelling",
+        "Case study: Mattenga’s Pizzeria — a memorable branding experience"
+      ],
+      "contenu": [
+        {
+          "type": "puce",
+          "niveau": 1,
+          "texte": "Facts: pizzeria whose brand experience (packaging, staging, social-media content) makes it memorable and shareable."
+        }
+      ]
+    }
+  ],
+  "jeux": [
+    {
+      "id": "MK-CM2-01",
+      "type": "TRIER",
+      "titre": "The 6 customer roles",
+      "consigne": "A family buys a games console for their 12-year-old son. Who plays which role?",
+      "origine": "ajouté (cas inventé) ; rôles du cours",
+      "hors_cours": true,
+      "section": "a-who-is-the-customer",
+      "valide": true,
+      "bonus": null,
+      "question_suite": null,
+      "rappel": "one person can hold several roles ; BtoC or BtoB",
+      "categories": [
+        "Buyer",
+        "Payer",
+        "User",
+        "Influencer",
+        "Decider",
+        "Gatekeeper (filter)"
+      ],
+      "cartes": [
+        {
+          "texte": "The son, who keeps talking about the console he wants",
+          "categorie": "Influencer"
+        },
+        {
+          "texte": "The son's best friend, who already owns one and praises it",
+          "categorie": "Influencer"
+        },
+        {
+          "texte": "The mother, who makes the final choice of model",
+          "categorie": "Decider"
+        },
+        {
+          "texte": "The grandfather, whose credit card is used",
+          "categorie": "Payer"
+        },
+        {
+          "texte": "The father, who goes to the shop and brings it home",
+          "categorie": "Buyer"
+        },
+        {
+          "texte": "The son, who plays with it every day",
+          "categorie": "User"
+        },
+        {
+          "texte": "The mother, who decides which brochures and ads reach the family",
+          "categorie": "Gatekeeper (filter)"
+        }
+      ],
+      "brut": "titre : The 6 customer roles\nconsigne : A family buys a games console for their 12-year-old son. Who plays which role?\ncatégories : Buyer / Payer / User / Influencer / Decider / Gatekeeper (filter)\norigine : ajouté (cas inventé) ; rôles du cours\n- The son, who keeps talking about the console he wants → Influencer\n- The son's best friend, who already owns one and praises it → Influencer\n- The mother, who makes the final choice of model → Decider\n- The grandfather, whose credit card is used → Payer\n- The father, who goes to the shop and brings it home → Buyer\n- The son, who plays with it every day → User\n- The mother, who decides which brochures and ads reach the family → Gatekeeper (filter)\nrappel : one person can hold several roles ; BtoC or BtoB"
+    },
+    {
+      "id": "MK-CM2-02",
+      "type": "TRIER",
+      "titre": "Rational or irrational?",
+      "consigne": null,
+      "origine": "ajouté (situations inventées) ; grille du cours",
+      "hors_cours": true,
+      "section": "does-marketing-create-needs",
+      "valide": true,
+      "bonus": null,
+      "question_suite": "D-needs vs G-needs (Maslow) → D-needs (deficiency): motivation decreases once met (physiological, safety) ; G-needs (growth): esteem, self-actualization",
+      "rappel": null,
+      "categories": [
+        "Rational facet",
+        "Irrational facet"
+      ],
+      "cartes": [
+        {
+          "texte": "Comparing ten laptops' technical sheets and reviews for two weeks",
+          "categorie": "Rational facet"
+        },
+        {
+          "texte": "Buying a designer bag for the image it gives to others",
+          "categorie": "Irrational facet"
+        },
+        {
+          "texte": "Grabbing a chocolate bar at the checkout because of its packaging",
+          "categorie": "Irrational facet"
+        },
+        {
+          "texte": "Choosing the best value for money within your budget",
+          "categorie": "Rational facet"
+        },
+        {
+          "texte": "Finding €500 a bargain because it is shown next to a struck-out €1,000",
+          "categorie": "Irrational facet"
+        },
+        {
+          "texte": "Buying a drill only because you need to hang shelves",
+          "categorie": "Rational facet"
+        }
+      ],
+      "brut": "titre : Rational or irrational?\ncatégories : Rational facet / Irrational facet\norigine : ajouté (situations inventées) ; grille du cours\n- Comparing ten laptops' technical sheets and reviews for two weeks → Rational facet\n- Buying a designer bag for the image it gives to others → Irrational facet\n- Grabbing a chocolate bar at the checkout because of its packaging → Irrational facet\n- Choosing the best value for money within your budget → Rational facet\n- Finding €500 a bargain because it is shown next to a struck-out €1,000 → Irrational facet\n- Buying a drill only because you need to hang shelves → Rational facet\nquestion bonus : D-needs vs G-needs (Maslow) → D-needs (deficiency): motivation decreases once met (physiological, safety) ; G-needs (growth): esteem, self-actualization"
+    },
+    {
+      "id": "MK-CM2-03",
+      "type": "CITER",
+      "titre": "The purchase decision process (Blackwell, Kollat & Engel, 1968)",
+      "consigne": null,
+      "origine": "cours",
+      "hors_cours": false,
+      "section": "b-the-traditional-purchase-decision-proc",
+      "valide": true,
+      "bonus": null,
+      "question_suite": null,
+      "rappel": null,
+      "chrono": 60,
+      "ordre": true,
+      "reponses": [
+        {
+          "reponse": "Need/want recognition",
+          "variantes": [
+            "need recognition",
+            "want recognition",
+            "problem recognition"
+          ]
+        },
+        {
+          "reponse": "Information search",
+          "variantes": [
+            "information search",
+            "search"
+          ]
+        },
+        {
+          "reponse": "Evaluation of alternatives",
+          "variantes": [
+            "evaluation",
+            "alternatives"
+          ]
+        },
+        {
+          "reponse": "Purchase decision",
+          "variantes": [
+            "purchase",
+            "purchase decision"
+          ]
+        },
+        {
+          "reponse": "Post-purchase evaluation",
+          "variantes": [
+            "post-purchase",
+            "post purchase"
+          ]
+        }
+      ],
+      "brut": "titre : The purchase decision process (Blackwell, Kollat & Engel, 1968)\nchrono : 60\nordre : oui\norigine : cours\n- Need/want recognition || need recognition / want recognition / problem recognition\n- Information search || information search / search\n- Evaluation of alternatives || evaluation / alternatives\n- Purchase decision || purchase / purchase decision\n- Post-purchase evaluation || post-purchase / post purchase"
+    },
+    {
+      "id": "MK-CM2-04",
+      "type": "TRIER",
+      "titre": "How much problem solving?",
+      "consigne": null,
+      "origine": "cours (3 premiers) ; autres ajoutés",
+      "hors_cours": true,
+      "section": "b-the-traditional-purchase-decision-proc",
+      "valide": true,
+      "bonus": null,
+      "question_suite": null,
+      "rappel": "routine = cheap, frequent, low involvement, familiar brands ; extensive = expensive, rare, high involvement, unfamiliar brands",
+      "categories": [
+        "Routine response behavior",
+        "Limited problem solving",
+        "Extensive problem solving"
+      ],
+      "cartes": [
+        {
+          "texte": "Socks",
+          "categorie": "Routine response behavior"
+        },
+        {
+          "texte": "Jeans",
+          "categorie": "Limited problem solving"
+        },
+        {
+          "texte": "An evening dress",
+          "categorie": "Extensive problem solving"
+        },
+        {
+          "texte": "Toothpaste bought every month",
+          "categorie": "Routine response behavior"
+        },
+        {
+          "texte": "A first car",
+          "categorie": "Extensive problem solving"
+        },
+        {
+          "texte": "A new pair of running shoes from a brand you know",
+          "categorie": "Limited problem solving"
+        }
+      ],
+      "brut": "titre : How much problem solving?\ncatégories : Routine response behavior / Limited problem solving / Extensive problem solving\norigine : cours (3 premiers) ; autres ajoutés\n- Socks → Routine response behavior\n- Jeans → Limited problem solving\n- An evening dress → Extensive problem solving\n- Toothpaste bought every month → Routine response behavior\n- A first car → Extensive problem solving\n- A new pair of running shoes from a brand you know → Limited problem solving\nrappel : routine = cheap, frequent, low involvement, familiar brands ; extensive = expensive, rare, high involvement, unfamiliar brands"
+    },
+    {
+      "id": "MK-CM2-05",
+      "type": "TROUS",
+      "titre": "The 4 key definitions of STP and branding",
+      "consigne": null,
+      "origine": "cours",
+      "hors_cours": false,
+      "section": "a-segmentation",
+      "valide": true,
+      "bonus": null,
+      "question_suite": null,
+      "rappel": null,
+      "textes": [
+        [
+          {
+            "texte": "\"A market segment consists of a group of [potential] customers who share a similar set of "
+          },
+          {
+            "trou": "needs and wants"
+          },
+          {
+            "texte": ".\" — Kotler et al."
+          }
+        ],
+        [
+          {
+            "texte": "\"Segmentation is the act of dividing a market into "
+          },
+          {
+            "trou": "distinct groups"
+          },
+          {
+            "texte": " of buyers who might require separate "
+          },
+          {
+            "trou": "products"
+          },
+          {
+            "texte": " and/or "
+          },
+          {
+            "trou": "marketing mixes"
+          },
+          {
+            "texte": ".\" — Kotler et al."
+          }
+        ],
+        [
+          {
+            "texte": "Targeting: \"Determining the "
+          },
+          {
+            "trou": "audience(s)"
+          },
+          {
+            "texte": " that one wants to reach through a marketing action.\" — "
+          },
+          {
+            "trou": "Mercator"
+          }
+        ],
+        [
+          {
+            "texte": "\"Positioning is not what you do to a product. Positioning is what you do to the "
+          },
+          {
+            "trou": "mind"
+          },
+          {
+            "texte": " of the "
+          },
+          {
+            "trou": "prospect"
+          },
+          {
+            "texte": ".\" — "
+          },
+          {
+            "trou": "Ries & Trout"
+          },
+          {
+            "texte": ", 2001"
+          }
+        ],
+        [
+          {
+            "texte": "\"A brand is a name, term, sign, symbol, or design, or a combination of these, that "
+          },
+          {
+            "trou": "identifies"
+          },
+          {
+            "texte": " the products or services of one seller [...] and "
+          },
+          {
+            "trou": "differentiates"
+          },
+          {
+            "texte": " them from those of "
+          },
+          {
+            "trou": "competitors"
+          },
+          {
+            "texte": ".\" — Kotler et al."
+          }
+        ]
+      ],
+      "distracteurs": [
+        "behaviour",
+        "budget",
+        "Porter",
+        "market share",
+        "wallet"
+      ],
+      "brut": "titre : The 4 key definitions of STP and branding\norigine : cours\ntexte : \"A market segment consists of a group of [potential] customers who share a similar set of {needs and wants}.\" — Kotler et al.\ntexte : \"Segmentation is the act of dividing a market into {distinct groups} of buyers who might require separate {products} and/or {marketing mixes}.\" — Kotler et al.\ntexte : Targeting: \"Determining the {audience(s)} that one wants to reach through a marketing action.\" — {Mercator}\ntexte : \"Positioning is not what you do to a product. Positioning is what you do to the {mind} of the {prospect}.\" — {Ries & Trout}, 2001\ntexte : \"A brand is a name, term, sign, symbol, or design, or a combination of these, that {identifies} the products or services of one seller [...] and {differentiates} them from those of {competitors}.\" — Kotler et al.\ndistracteurs : behaviour, budget, Porter, market share, wallet"
+    },
+    {
+      "id": "MK-CM2-06",
+      "type": "TRIER",
+      "titre": "Which segmentation criterion?",
+      "consigne": null,
+      "origine": "cours (critères) ; exemples ajoutés",
+      "hors_cours": true,
+      "section": "conditions-for-effective-segmentation",
+      "valide": true,
+      "bonus": null,
+      "question_suite": null,
+      "rappel": null,
+      "categories": [
+        "Socio-demographic",
+        "Psychographic",
+        "Geographic",
+        "Behavioral"
+      ],
+      "cartes": [
+        {
+          "texte": "A carmaker targets families with three children",
+          "categorie": "Socio-demographic"
+        },
+        {
+          "texte": "A bank targets customers with a high income",
+          "categorie": "Socio-demographic"
+        },
+        {
+          "texte": "An energy drink targets people with an adventurous, extreme-sports lifestyle",
+          "categorie": "Psychographic"
+        },
+        {
+          "texte": "A food brand targets consumers who share vegan values",
+          "categorie": "Psychographic"
+        },
+        {
+          "texte": "Tourism Australia targets English-speaking countries",
+          "categorie": "Geographic"
+        },
+        {
+          "texte": "A clothing brand sells heavier coats in Scandinavia",
+          "categorie": "Geographic"
+        },
+        {
+          "texte": "A bank targets its most loyal customers with a premium offer",
+          "categorie": "Behavioral"
+        },
+        {
+          "texte": "A supermarket targets customers who only shop during promotions",
+          "categorie": "Behavioral"
+        }
+      ],
+      "brut": "titre : Which segmentation criterion?\ncatégories : Socio-demographic / Psychographic / Geographic / Behavioral\norigine : cours (critères) ; exemples ajoutés\n- A carmaker targets families with three children → Socio-demographic\n- A bank targets customers with a high income → Socio-demographic\n- An energy drink targets people with an adventurous, extreme-sports lifestyle → Psychographic\n- A food brand targets consumers who share vegan values → Psychographic\n- Tourism Australia targets English-speaking countries → Geographic\n- A clothing brand sells heavier coats in Scandinavia → Geographic\n- A bank targets its most loyal customers with a premium offer → Behavioral\n- A supermarket targets customers who only shop during promotions → Behavioral"
+    },
+    {
+      "id": "MK-CM2-07",
+      "type": "TRIER",
+      "titre": "Which segmentation condition is broken?",
+      "consigne": "Each segmentation fails one condition. Which one?",
+      "origine": "ajouté (situations inventées) ; conditions et risques du cours",
+      "hors_cours": true,
+      "section": "conditions-for-effective-segmentation",
+      "valide": true,
+      "bonus": null,
+      "question_suite": null,
+      "rappel": null,
+      "categories": [
+        "Differentiated response",
+        "Profitability",
+        "Measurability",
+        "Selective accessibility"
+      ],
+      "cartes": [
+        {
+          "texte": "Two \"segments\" react exactly the same way to every offer",
+          "categorie": "Differentiated response",
+          "precision": "risk: blurred targeting, cannibalization"
+        },
+        {
+          "texte": "The segment is so small that serving it costs more than it brings in",
+          "categorie": "Profitability",
+          "precision": "risk: financial loss"
+        },
+        {
+          "texte": "The segment is \"people who secretly dream of change\": nobody can count or describe them",
+          "categorie": "Measurability",
+          "precision": "risk: unrealistic abstraction"
+        },
+        {
+          "texte": "No medium or shop reaches the segment without also reaching everyone else",
+          "categorie": "Selective accessibility",
+          "precision": "risk: diluted communication and distribution"
+        }
+      ],
+      "brut": "titre : Which segmentation condition is broken?\nconsigne : Each segmentation fails one condition. Which one?\ncatégories : Differentiated response / Profitability / Measurability / Selective accessibility\norigine : ajouté (situations inventées) ; conditions et risques du cours\n- Two \"segments\" react exactly the same way to every offer → Differentiated response (risk: blurred targeting, cannibalization)\n- The segment is so small that serving it costs more than it brings in → Profitability (risk: financial loss)\n- The segment is \"people who secretly dream of change\": nobody can count or describe them → Measurability (risk: unrealistic abstraction)\n- No medium or shop reaches the segment without also reaching everyone else → Selective accessibility (risk: diluted communication and distribution)"
+    },
+    {
+      "id": "MK-CM2-08",
+      "type": "SCHEMA",
+      "titre": "How many segments to target?",
+      "consigne": null,
+      "origine": "cours",
+      "hors_cours": false,
+      "section": "how-many-segments-to-target",
+      "valide": true,
+      "bonus": null,
+      "question_suite": "the 2 factors to choose which segment(s) → attractiveness of each segment (size, growth rate, competition, brand loyalty) + the company's objectives, resources and capabilities",
+      "rappel": null,
+      "image": "image4.png",
+      "conseil": "redessiner l'échelle en SVG sans les noms ; le joueur place les 6 stratégies de gauche à droite.",
+      "etiquettes": [
+        {
+          "etiquette": "Undifferentiated targeting",
+          "emplacement": "far left (one program for the whole market)"
+        },
+        {
+          "etiquette": "Full differentiated targeting",
+          "emplacement": "2nd (a program for every segment)"
+        },
+        {
+          "etiquette": "Partial differentiated targeting",
+          "emplacement": "3rd (a program for some segments)"
+        },
+        {
+          "etiquette": "Concentrated targeting",
+          "emplacement": "4th (one segment)"
+        },
+        {
+          "etiquette": "Niche",
+          "emplacement": "5th (a sub-segment)"
+        },
+        {
+          "etiquette": "Customized (one-to-one) targeting",
+          "emplacement": "far right (one program for each customer)"
+        }
+      ],
+      "svg": "schemas/MK-CM2-08.svg",
+      "brut": "titre : How many segments to target?\nimage : image2.png (CM2)\nconseil : redessiner l'échelle en SVG sans les noms ; le joueur place les 6 stratégies de gauche à droite.\norigine : cours\n- Undifferentiated targeting → far left (one program for the whole market)\n- Full differentiated targeting → 2nd (a program for every segment)\n- Partial differentiated targeting → 3rd (a program for some segments)\n- Concentrated targeting → 4th (one segment)\n- Niche → 5th (a sub-segment)\n- Customized (one-to-one) targeting → far right (one program for each customer)\nquestion bonus : the 2 factors to choose which segment(s) → attractiveness of each segment (size, growth rate, competition, brand loyalty) + the company's objectives, resources and capabilities"
+    },
+    {
+      "id": "MK-CM2-09",
+      "type": "GRAPHIQUE",
+      "titre": "The perceptual map of spreadable cheese",
+      "consigne": null,
+      "origine": "cours",
+      "hors_cours": false,
+      "section": "tool-1-the-perceptual-map",
+      "valide": true,
+      "bonus": null,
+      "question_suite": null,
+      "rappel": null,
+      "image": "image5.png",
+      "questions": [
+        {
+          "question": "What are the two attributes on the axes?",
+          "reponse": "Taste (neutral ↔ bold) and format (classic ↔ convenient)"
+        },
+        {
+          "question": "Which brands combine a neutral taste and a convenient format?",
+          "reponse": "La Vache qui rit, Kiri"
+        },
+        {
+          "question": "Which quadrant has no brand before \"Le p'tit tube\"?",
+          "reponse": "Bold taste + convenient format"
+        },
+        {
+          "question": "Why is \"Le p'tit tube\" a good positioning?",
+          "reponse": "It is distinct (free position) and valued (meets an expectation): the 2 questions of an effective positioning"
+        }
+      ],
+      "distracteurs": true,
+      "brut": "titre : The perceptual map of spreadable cheese\nimage : image3.png (CM2)\norigine : cours\n- What are the two attributes on the axes? → Taste (neutral ↔ bold) and format (classic ↔ convenient)\n- Which brands combine a neutral taste and a convenient format? → La Vache qui rit, Kiri\n- Which quadrant has no brand before \"Le p'tit tube\"? → Bold taste + convenient format\n- Why is \"Le p'tit tube\" a good positioning? → It is distinct (free position) and valued (meets an expectation): the 2 questions of an effective positioning"
+    },
+    {
+      "id": "MK-CM2-10",
+      "type": "TRIER",
+      "titre": "Which positioning strategy?",
+      "consigne": null,
+      "origine": "cours (exemples) ; une situation ajoutée",
+      "hors_cours": true,
+      "section": "positioning-strategies",
+      "valide": true,
+      "bonus": null,
+      "question_suite": null,
+      "rappel": null,
+      "categories": [
+        "Attributes & features",
+        "Quality–price",
+        "Product use & application",
+        "Comparison vs competitors"
+      ],
+      "cartes": [
+        {
+          "texte": "Fairphone: \"Sustainable. Long-lasting. Fair.\"",
+          "categorie": "Attributes & features"
+        },
+        {
+          "texte": "Google Pixel 7",
+          "categorie": "Quality–price"
+        },
+        {
+          "texte": "Apéricube, the cheese for the aperitif",
+          "categorie": "Product use & application"
+        },
+        {
+          "texte": "Burger King's ads mocking McDonald's",
+          "categorie": "Comparison vs competitors"
+        },
+        {
+          "texte": "Energizer vs Duracell",
+          "categorie": "Comparison vs competitors"
+        },
+        {
+          "texte": "A supermarket brand claiming \"the same quality, 30% cheaper\"",
+          "categorie": "Quality–price"
+        }
+      ],
+      "brut": "titre : Which positioning strategy?\ncatégories : Attributes & features / Quality–price / Product use & application / Comparison vs competitors\norigine : cours (exemples) ; une situation ajoutée\n- Fairphone: \"Sustainable. Long-lasting. Fair.\" → Attributes & features\n- Google Pixel 7 → Quality–price\n- Apéricube, the cheese for the aperitif → Product use & application\n- Burger King's ads mocking McDonald's → Comparison vs competitors\n- Energizer vs Duracell → Comparison vs competitors\n- A supermarket brand claiming \"the same quality, 30% cheaper\" → Quality–price"
+    },
+    {
+      "id": "MK-CM2-11",
+      "type": "TRIER",
+      "titre": "Brand image, identity or personality?",
+      "consigne": null,
+      "origine": "ajouté (situations inventées) ; définitions du cours",
+      "hors_cours": true,
+      "section": "case-study-mattengas-pizzeria-a-memorabl",
+      "valide": true,
+      "bonus": null,
+      "question_suite": "3 effects of high brand equity → higher market share, easy extensions, premium pricing",
+      "rappel": "image = what customers perceive ; identity = what the brand shows ; personality = how it behaves as a person",
+      "categories": [
+        "Brand image",
+        "Brand identity",
+        "Brand personality"
+      ],
+      "cartes": [
+        {
+          "texte": "Customers think a fast-food chain is fun and cheap but unhealthy",
+          "categorie": "Brand image"
+        },
+        {
+          "texte": "A survey shows people find the brand \"old-fashioned\"",
+          "categorie": "Brand image"
+        },
+        {
+          "texte": "Nike's swoosh and its tagline \"Just Do It\"",
+          "categorie": "Brand identity"
+        },
+        {
+          "texte": "A brand changes its logo, colours and font",
+          "categorie": "Brand identity"
+        },
+        {
+          "texte": "Volvo is seen as a calm, reliable father ; Tesla as a bold rebel",
+          "categorie": "Brand personality"
+        },
+        {
+          "texte": "A brand chooses the \"explorer\" archetype",
+          "categorie": "Brand personality"
+        }
+      ],
+      "brut": "titre : Brand image, identity or personality?\ncatégories : Brand image / Brand identity / Brand personality\norigine : ajouté (situations inventées) ; définitions du cours\n- Customers think a fast-food chain is fun and cheap but unhealthy → Brand image\n- A survey shows people find the brand \"old-fashioned\" → Brand image\n- Nike's swoosh and its tagline \"Just Do It\" → Brand identity\n- A brand changes its logo, colours and font → Brand identity\n- Volvo is seen as a calm, reliable father ; Tesla as a bold rebel → Brand personality\n- A brand chooses the \"explorer\" archetype → Brand personality\nrappel : image = what customers perceive ; identity = what the brand shows ; personality = how it behaves as a person\nquestion bonus : 3 effects of high brand equity → higher market share, easy extensions, premium pricing"
+    }
+  ],
+  "alertes": {
+    "erreurs": [],
+    "avertissements": []
+  }
+}

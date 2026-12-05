@@ -1,4 +1,4 @@
-"""Dessine les schémas SVG de la séance 1 (sans leurs textes), dans schemas/<id>.svg.
+"""Dessine les schémas SVG des jeux SCHEMA (sans leurs textes), dans schemas/<id>.svg.
 
 Chaque emplacement d'étiquette est un <rect class="zone" data-etiquettes="…">,
 où data-etiquettes liste les numéros (dans l'ordre du .docx) des étiquettes
@@ -130,4 +130,71 @@ c += f'<g font-size="24" font-style="italic" fill="#222"><text x="{ax - 32}" y="
 c += zone(0, 10, yc - 25, 190, 50) + zone(1, 10, yp - 10, 190, 50) + zone(2, 10, ym - 25, 190, 50)
 c += zone(3, ts + 4, yc + 8, 70, 40) + zone(4, ax + 70, yc + 12, 130, 46) + zone(5, ts + 60, 225, 130, 46)
 ecrire("S1-44", 860, 490, c)
-print("6 schémas écrits dans", DOSSIER)
+
+# --- Marketing (non encore validés) ------------------------------------------------
+
+# MK-CM2-08 : combien de segments cibler ? L'échelle de 6 stratégies, de gauche à droite.
+ROUGE, ROSE, PALE = "#e8453c", "#f4cccc", "#fae6e6"
+colonnes = [  # (hauteur relative, couleur, texte) de chaque bloc, de haut en bas
+    [(3, ROUGE, "Market")],
+    [(1, ROUGE, "A"), (1, ROSE, "B"), (1, PALE, "C")],
+    [(1, ROUGE, "A"), (1, ROSE, "B"), (1, PALE, "")],
+    [(1, ROUGE, ""), (1, ROSE, ""), (1, PALE, "C")],
+    [(1, ROUGE, ""), (1, ROSE, ""), (0.5, PALE, ""), (0.6, ROSE, "C2")],
+    [(0.6, ROUGE, "A1"), (0.6, ROSE, "A2"), (0.6, PALE, "B1"), (0.6, ROSE, "B2"), (0.6, PALE, "C1"), (0.6, ROSE, "C2")],
+]
+c = f'<path d="M80 150 H880" stroke="{ROUGE}" stroke-width="4" fill="none"/>\n'
+for i, blocs in enumerate(colonnes):
+    x = 80 + 160 * i
+    c += f'<path d="M{x} 132 V150" stroke="{ROUGE}" stroke-width="4"/>\n'
+    y = 170
+    for hauteur, couleur, texte in blocs:
+        hh = 100 * hauteur
+        c += f'<rect x="{x - 55}" y="{y}" width="110" height="{hh - 3:.0f}" fill="{couleur}"/>\n'
+        if texte:
+            blanc = couleur == ROUGE
+            c += (f'<text x="{x}" y="{y + hh / 2 + 6:.0f}" text-anchor="middle" font-size="17" font-weight="600" '
+                  f'fill="{"#fff" if blanc else "#222"}">{texte}</text>\n')
+        y += hh
+    c += zone(i, x - 78, 10, 156, 110)
+ecrire("MK-CM2-08", 960, 545, c)
+
+# MK-CM3-04 : les 5 niveaux de produit de Kotler. Cercles emboîtés, tangents en bas ;
+# à gauche le nom du niveau (dans son anneau), à droite l'exemple de l'hôtel.
+cx, bas = 290, 550
+rayons = [265, 218, 171, 124, 77]  # Potential → Core
+couleurs = ["#7030a0", "#002060", "#0070c0", "#92d050", "#ffc000"]
+c = ""
+for r, coul in zip(rayons, couleurs):
+    c += f'<circle cx="{cx}" cy="{bas - r}" r="{r}" fill="{coul}" stroke="#fff" stroke-width="2"/>\n'
+c += '<text x="770" y="24" text-anchor="middle" font-size="18" font-style="italic" fill="#555">e.g. a hotel</text>\n'
+for k, r in enumerate(rayons):
+    niveau = 4 - k  # 0 = Core … 4 = Potential (ordre du .docx)
+    interieur = rayons[k + 1] if k + 1 < len(rayons) else 0
+    haut = bas - 2 * r
+    yz = haut + 18 if interieur else bas - r - 25
+    hz = 2 * (r - interieur) - 36 if interieur else 50
+    c += zone(niveau, cx - 85, yz, 170, hz)
+    # Trait de rappel de l'anneau vers la case de l'exemple.
+    ym = yz + hz / 2
+    xa = cx + math.sqrt(max(r * r - (bas - r - ym) ** 2, 0)) - 12
+    ye = 40 + 102 * k
+    c += f'<path d="M{xa:.0f} {ym:.0f} L585 {ye + 40}" stroke="#888" stroke-width="2" stroke-dasharray="5 4" fill="none"/>\n'
+    c += f'<circle cx="{xa:.0f}" cy="{ym:.0f}" r="5" fill="#fff" stroke="#333" stroke-width="2"/>\n'
+    c += zone(5 + niveau, 590, ye, 380, 80)
+ecrire("MK-CM3-04", 990, 560, c)
+
+# MK-CM4-04 : le processus de communication (Shannon & Weaver), à dessiner :
+# une chaîne de 5 cases fléchées, le bruit sur la transmission, le retour.
+c = '<g fill="none" stroke="#333" stroke-width="2.5">\n'
+for i in range(4):
+    x = 15 + 200 * i + 170
+    c += f'<path d="M{x + 2} 175 H{x + 28}" marker-end="url(#fl)"/>\n'
+c += '<path d="M500 95 L485 108 L512 118 L497 136" stroke="#d7263d" marker-end="url(#fl)"/>\n'
+c += '<path d="M900 212 V300 H100 V218" marker-end="url(#fl)" stroke-dasharray="9 6"/>\n'
+c += '</g>\n'
+for i in range(5):
+    c += zone(i, 15 + 200 * i, 140, 170, 70)
+c += zone(5, 405, 15, 190, 70) + zone(6, 330, 310, 340, 60)
+ecrire("MK-CM4-04", 1000, 385, c)
+print("Schémas écrits dans", DOSSIER)

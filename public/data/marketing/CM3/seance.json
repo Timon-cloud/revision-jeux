@@ -1,0 +1,1660 @@
+{
+  "matiere": "Marketing",
+  "matiere_id": "marketing",
+  "seance": "CM3",
+  "fichier": "Marketing_CM1-CM4_annote.docx",
+  "titre_cours": "Marketing Principles",
+  "titre_seance": "CM3 – Marketing Mix (Part 1): Product & Price",
+  "legende": {
+    "texte": [
+      "Ce document est un cours annoté pour générer des jeux de révision (type JetPunk). Il regroupe 4 séances : CM1 à CM4. Chaque séance commence par son Titre et son Sous-titre.",
+      "Tout ce qui est entre [[JEU id | TYPE]] et [[/JEU]] est une annotation de jeu ; tout le reste est le cours. Chaque jeu porte sur la partie du cours juste au-dessus de lui.",
+      "Identifiants : MK-CMn-xx (MK = marketing, n = séance).",
+      "Langue des jeux : anglais, comme le cours. Les noms des champs restent en français.",
+      "Champs communs : titre, consigne, origine (cours = tiré du cours ; ajouté = situation, donnée ou fait qui ne vient pas du cours, à vérifier).",
+      "Listes : une ligne par élément, qui commence par « - ». Images : « image » donne le nom du fichier dans word/media/ du .docx.",
+      "CITER = tout citer avec chrono, réservé aux listes à savoir mot pour mot. Champs : chrono (secondes), ordre (oui/non). Réponses : « - réponse || variantes acceptées séparées par / ». Correction tolérante (casse, accents, petites fautes).",
+      "TROUS = texte à trous. Les mots entre {accolades} disparaissent ; le joueur les tape ou les choisit parmi les mots retirés + distracteurs.",
+      "RELIER = deux colonnes. « - gauche ⇄ droite ».",
+      "TRIER = ranger des situations concrètes dans des catégories. « catégories : A / B » puis « - situation → catégorie ».",
+      "CLASSER = ordonner des chiffres. Champs : critère, sens. « - élément = valeur ». Les ex aequo sont acceptés dans les deux ordres.",
+      "CAS = cas pratique à choix. Champs : énoncé, choix (« - A) … »), bonne, explication.",
+      "ANALYSE = reconstituer problème → cause → solution → résultat à partir d'étiquettes mélangées.",
+      "CALCUL = calcul express. Champs : formule, exemple, générateur (plages pour créer de nouvelles données), réponse, tolérance.",
+      "ERREUR = trouver l'erreur. Champs : texte, puis « - passage fautif → correction ».",
+      "CARTE = placer sur une carte. Champs : niveau (pays / ville). « - élément → lieu ».",
+      "SCHEMA = compléter un schéma. Champs : image (ou « à dessiner »), conseil, puis « - étiquette → emplacement ».",
+      "GRAPHIQUE = lire un graphique comme un cas pratique. Champs : image, puis « - question → réponse »."
+    ],
+    "types": [
+      "CITER",
+      "TROUS",
+      "RELIER",
+      "TRIER",
+      "CLASSER",
+      "CAS",
+      "ANALYSE",
+      "CALCUL",
+      "ERREUR",
+      "CARTE",
+      "SCHEMA",
+      "GRAPHIQUE"
+    ],
+    "langue": "en"
+  },
+  "sections": [
+    {
+      "id": "outline",
+      "titre": "Outline",
+      "niveau": 1,
+      "chemin": [
+        "Outline"
+      ],
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "1. From Strategic Marketing (STP) to the Marketing Mix (4 Ps)"
+        },
+        {
+          "type": "paragraphe",
+          "texte": "A. Back Market case study"
+        },
+        {
+          "type": "paragraphe",
+          "texte": "B. Understanding the marketing-mix components"
+        },
+        {
+          "type": "paragraphe",
+          "texte": "2. Product Decisions"
+        },
+        {
+          "type": "paragraphe",
+          "texte": "A. What is a product?"
+        },
+        {
+          "type": "paragraphe",
+          "texte": "B. Setting and executing the product roadmap"
+        },
+        {
+          "type": "paragraphe",
+          "texte": "C. Managing the product assortment"
+        },
+        {
+          "type": "paragraphe",
+          "texte": "3. Price Decisions"
+        },
+        {
+          "type": "paragraphe",
+          "texte": "A. Price as a psychological signal"
+        },
+        {
+          "type": "paragraphe",
+          "texte": "B. The case of new products"
+        },
+        {
+          "type": "paragraphe",
+          "texte": "C. Managing assortment pricing"
+        },
+        {
+          "type": "paragraphe",
+          "texte": "D. Price adjustment strategies"
+        }
+      ]
+    },
+    {
+      "id": "1-from-strategic-marketing-stp-to-the-ma",
+      "titre": "1. From Strategic Marketing (STP) to the Marketing Mix (4 Ps)",
+      "niveau": 1,
+      "chemin": [
+        "1. From Strategic Marketing (STP) to the Marketing Mix (4 Ps)"
+      ],
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "Marketing process: Market analysis (market scan) → STP & branding (strategic decisions) → Marketing mix – 4 Ps (action plan) → Activation & control – KPIs (implementation & correction)."
+        }
+      ]
+    },
+    {
+      "id": "a-back-market-case-study",
+      "titre": "A. Back Market case study",
+      "niveau": 2,
+      "chemin": [
+        "1. From Strategic Marketing (STP) to the Marketing Mix (4 Ps)",
+        "A. Back Market case study"
+      ],
+      "contenu": []
+    },
+    {
+      "id": "key-facts-figures",
+      "titre": "Key facts & figures",
+      "niveau": 3,
+      "chemin": [
+        "1. From Strategic Marketing (STP) to the Marketing Mix (4 Ps)",
+        "A. Back Market case study",
+        "Key facts & figures"
+      ],
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "Leader in B2C refurbished electronics; founded in France in 2014; 1st pure-player marketplace for refurbished tech."
+        },
+        {
+          "type": "paragraphe",
+          "texte": "GMV > €3bn in 2025 (+32% year-on-year); revenue €440m in 2025."
+        },
+        {
+          "type": "paragraphe",
+          "texte": "First global profitability in 2025 (Europe profitable since 2024)."
+        },
+        {
+          "type": "paragraphe",
+          "texte": "~18m customers across 17 countries; largest markets: France (~40% market share) and US (rapid growth driven by non-smartphone categories)."
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Valuation €5.1bn (2026); last funding round 2022: €475m; total funds raised ~€1bn."
+        }
+      ]
+    },
+    {
+      "id": "stp-strategy-targeting-wallets-not-just",
+      "titre": "STP strategy: “targeting wallets, not (just) consciences”",
+      "niveau": 3,
+      "chemin": [
+        "1. From Strategic Marketing (STP) to the Marketing Mix (4 Ps)",
+        "A. Back Market case study",
+        "STP strategy: “targeting wallets, not (just) consciences”"
+      ],
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "Broad target: students, young professionals, large families, savvy tech enthusiasts → shared need for recent, reliable tech at a good price."
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Positioning statement: “Affordable Tech, with Reassurance.”"
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Reason to believe: brand-name tech for up to 70% less than new, without the risks of second-hand."
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Environmental benefits are “bonuses”: they do not lead the promise."
+        }
+      ]
+    },
+    {
+      "id": "the-4-ps-reinforce-stp-and-remove-barrie",
+      "titre": "The 4 Ps reinforce STP and remove barriers to choosing refurbished tech",
+      "niveau": 3,
+      "chemin": [
+        "1. From Strategic Marketing (STP) to the Marketing Mix (4 Ps)",
+        "A. Back Market case study",
+        "The 4 Ps reinforce STP and remove barriers to choosing refurbished tech"
+      ],
+      "contenu": [
+        {
+          "type": "tableau",
+          "lignes": [
+            [
+              "P",
+              "Decisions",
+              "Barrier removed"
+            ],
+            [
+              "Product",
+              "Refurbished phones and other tech devices; AI-driven quality checks; warranty",
+              "Risk of buying used"
+            ],
+            [
+              "Price",
+              "30% to 70% lower than new; buy-back service",
+              "Cost (incl. cost of next device)"
+            ],
+            [
+              "Place",
+              "Easy online shopping; physical stores",
+              "Inconvenience; low brand visibility"
+            ],
+            [
+              "Promotion",
+              "Humour and pop culture",
+              "Image of refurbished (makes buying it appealing)"
+            ]
+          ]
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Problem: consumers hesitate to buy refurbished → cause: perceived risk and image of second-hand → solution: each P removes one barrier, all aligned with the positioning → result: aligned and effective marketing, growth and profitability."
+        }
+      ]
+    },
+    {
+      "id": "b-understanding-the-marketing-mix-compon",
+      "titre": "B. Understanding the marketing-mix components",
+      "niveau": 2,
+      "chemin": [
+        "1. From Strategic Marketing (STP) to the Marketing Mix (4 Ps)",
+        "B. Understanding the marketing-mix components"
+      ],
+      "contenu": [
+        {
+          "type": "citation",
+          "texte": "The term “marketing mix” refers to a set of controllable elements or variables that a company uses to both influence and meet the needs of its target customers in the most effective and efficient way possible."
+        },
+        {
+          "type": "paragraphe",
+          "texte": "The marketing mix brings the STP decisions to life: segmentation → targeting → positioning → optimal marketing mix."
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Changing just one element can jeopardize the whole marketing strategy."
+        }
+      ]
+    },
+    {
+      "id": "from-the-traditional-to-the-modern-4-ps",
+      "titre": "From the traditional to the modern 4 Ps",
+      "niveau": 3,
+      "chemin": [
+        "1. From Strategic Marketing (STP) to the Marketing Mix (4 Ps)",
+        "B. Understanding the marketing-mix components",
+        "From the traditional to the modern 4 Ps"
+      ],
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "Scope, complexity and richness of marketing have grown → the traditional 4 Ps are grouped under Programs."
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Modern 4 Ps = Programs (Product, Price, Place, Promotion) + People + Process + Physical Evidence."
+        }
+      ]
+    },
+    {
+      "id": "extended-marketing-mix-the-3-additional",
+      "titre": "Extended marketing mix: the 3 additional Ps",
+      "niveau": 3,
+      "chemin": [
+        "1. From Strategic Marketing (STP) to the Marketing Mix (4 Ps)",
+        "B. Understanding the marketing-mix components",
+        "Extended marketing mix: the 3 additional Ps"
+      ],
+      "contenu": [
+        {
+          "type": "tableau",
+          "lignes": [
+            [
+              "People",
+              "Physical Evidence",
+              "Process"
+            ],
+            [
+              "Internal: people inside the organization = bricks that sustain the whole structure and best brand ambassadors External: key stakeholders, incl. consumers, shape how the brand is perceived",
+              "“Reassurance” elements of the offer; essential lever, especially for intangible goods Labels, store environment, layout, décor, atmosphere (scent, music…), website appearance",
+              "Activities involved in the creation and delivery of goods and services = logistics & IT Product competence depends on process efficiency → constantly upgrade technology"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "benefits-of-the-marketing-mix",
+      "titre": "Benefits of the marketing mix",
+      "niveau": 3,
+      "chemin": [
+        "1. From Strategic Marketing (STP) to the Marketing Mix (4 Ps)",
+        "B. Understanding the marketing-mix components",
+        "Benefits of the marketing mix"
+      ],
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "Guides decisions: the elements are interdependent."
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Reinforces positioning: well merged, the mix gives the offer a unique space in the customer’s mind."
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Increases brand loyalty: a well thought-through mix and flawless action plan raise satisfaction."
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Increases brand value and sales: higher brand equity and greater market share."
+        }
+      ]
+    },
+    {
+      "id": "2-product-decisions",
+      "titre": "2. Product Decisions",
+      "niveau": 1,
+      "chemin": [
+        "2. Product Decisions"
+      ],
+      "contenu": []
+    },
+    {
+      "id": "a-what-is-a-product",
+      "titre": "A. What is a product?",
+      "niveau": 2,
+      "chemin": [
+        "2. Product Decisions",
+        "A. What is a product?"
+      ],
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "Illustrations: a durable aluminium bottle at €5.99 vs a Stanley Quencher at ~€50 pushed by influencers (#ad); why people buy Apple rather than Android."
+        },
+        {
+          "type": "paragraphe",
+          "texte": "A product is more than technical features: it is a promise and a way to express status or identity."
+        },
+        {
+          "type": "paragraphe",
+          "texte": "A product can be a tangible good, a service, or a combination."
+        },
+        {
+          "type": "paragraphe",
+          "texte": "A successful product fills a void in the marketplace or offers a unique experience spiking demand."
+        }
+      ]
+    },
+    {
+      "id": "b-setting-and-executing-the-product-road",
+      "titre": "B. Setting and executing the product roadmap",
+      "niveau": 2,
+      "chemin": [
+        "2. Product Decisions",
+        "B. Setting and executing the product roadmap"
+      ],
+      "contenu": [
+        {
+          "type": "citation",
+          "texte": "The Product Roadmap determines the sequential step of events which need to take place to ensure maximum penetration of the product and maximum product adoption in the market."
+        },
+        {
+          "type": "paragraphe",
+          "texte": "7 steps: Vision → Goals & KPIs → Targeting & positioning → Product levels → Life cycle (environmental perspective) → Features & design → Assortment."
+        }
+      ]
+    },
+    {
+      "id": "product-vision",
+      "titre": "Product vision",
+      "niveau": 3,
+      "chemin": [
+        "2. Product Decisions",
+        "B. Setting and executing the product roadmap",
+        "Product vision"
+      ],
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "What the company (or brand) ultimately wants to achieve with a particular product."
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Back Market corporate vision: make circular tech the #1 global reflex and make the new tech industry look obsolete (ambition: convert 90% of consumers to refurbished goods by 2034)."
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Back Market product vision (smartphones): transform disposable smartphones into ethical devices that are repaired, maintained and kept for 10 years."
+        }
+      ]
+    },
+    {
+      "id": "product-goals",
+      "titre": "Product goals",
+      "niveau": 3,
+      "chemin": [
+        "2. Product Decisions",
+        "B. Setting and executing the product roadmap",
+        "Product goals"
+      ],
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "Aligned with the vision, but more concrete and specific (measurable through KPIs)."
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Fictional Back Market goals (next 12 months, refurbished smartphones):"
+        },
+        {
+          "type": "paragraphe",
+          "texte": "+15% annual unit sales;"
+        },
+        {
+          "type": "paragraphe",
+          "texte": "average customer rating from 4.0/5 to 4.5/5;"
+        },
+        {
+          "type": "paragraphe",
+          "texte": "trade-in service used by 30% of customers (up from ~15%)."
+        }
+      ]
+    },
+    {
+      "id": "product-targeting-positioning",
+      "titre": "Product targeting & positioning",
+      "niveau": 3,
+      "chemin": [
+        "2. Product Decisions",
+        "B. Setting and executing the product roadmap",
+        "Product targeting & positioning"
+      ],
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "Must be coherent with the brand’s STP strategy and relevant against competitors in the product category."
+        },
+        {
+          "type": "paragraphe",
+          "texte": "e.g. Crocs: joyous, fashionable brand for women, men and children, combining casualness and individual style → same positioning across footwear, bags and phone cases."
+        }
+      ]
+    },
+    {
+      "id": "product-levels-kotlers-five-levels",
+      "titre": "Product levels (Kotler’s five levels)",
+      "niveau": 3,
+      "chemin": [
+        "2. Product Decisions",
+        "B. Setting and executing the product roadmap",
+        "Product levels (Kotler’s five levels)"
+      ],
+      "contenu": [
+        {
+          "type": "image",
+          "fichier": "image6.png"
+        },
+        {
+          "type": "tableau",
+          "lignes": [
+            [
+              "Level",
+              "Definition",
+              "Back Market refurbished smartphone"
+            ],
+            [
+              "Core product",
+              "Main benefit the customer seeks",
+              "Staying connected and accessing information anywhere"
+            ],
+            [
+              "Basic product",
+              "The physical offering",
+              "Refurbished smartphone with screen, battery and camera"
+            ],
+            [
+              "Expected product",
+              "Meets normal expectations",
+              "Working phone with the promised specifications and condition"
+            ],
+            [
+              "Augmented product",
+              "Adds services beyond the product",
+              "Trade-in of an old phone to help fund the purchase"
+            ],
+            [
+              "Potential product",
+              "Includes future improvements",
+              "Hypothetical: automatic battery replacement before it fails"
+            ]
+          ]
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Potential level in restaurants: e.g. immersive dining with images projected onto the table."
+        }
+      ]
+    },
+    {
+      "id": "product-environmental-life-cycle",
+      "titre": "Product (environmental) life cycle",
+      "niveau": 3,
+      "chemin": [
+        "2. Product Decisions",
+        "B. Setting and executing the product roadmap",
+        "Product (environmental) life cycle"
+      ],
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "Societal approach of marketing: every company should consider the social and environmental impacts of its products."
+        },
+        {
+          "type": "citation",
+          "texte": "Life Cycle Assessment (LCA) is a way to evaluate the environmental effects associated with any given product from the initial gathering of raw materials from the earth until the point at which all residuals are returned to the earth."
+        },
+        {
+          "type": "paragraphe",
+          "texte": "LCA = “cradle-to-grave”: raw material extraction → processing → manufacturing → assembly → use → disposal."
+        },
+        {
+          "type": "citation",
+          "texte": "Circular Economy is based on the principles of designing out waste and pollution, keeping products and materials in use, and regenerating natural systems."
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Circular economy = “cradle-to-cradle”: make → use → reuse → remake → recycle."
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Ways to improve a product’s environmental impact (Ellen MacArthur Foundation): recycling / upcycling; durability and repairability (e.g. repairability score 9.5/10); buy-back & resell service; bulk sale."
+        }
+      ]
+    },
+    {
+      "id": "product-features-and-design",
+      "titre": "Product features and design",
+      "niveau": 3,
+      "chemin": [
+        "2. Product Decisions",
+        "B. Setting and executing the product roadmap",
+        "Product features and design"
+      ],
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "What will the product look like? Materials, colours, texture, shape, packaging, etc."
+        }
+      ]
+    },
+    {
+      "id": "c-managing-the-product-assortment",
+      "titre": "C. Managing the product assortment",
+      "niveau": 2,
+      "chemin": [
+        "2. Product Decisions",
+        "C. Managing the product assortment"
+      ],
+      "contenu": []
+    },
+    {
+      "id": "product-line-vs-product-assortment",
+      "titre": "Product line vs product assortment",
+      "niveau": 3,
+      "chemin": [
+        "2. Product Decisions",
+        "C. Managing the product assortment",
+        "Product line vs product assortment"
+      ],
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "Product line: a product category marketed by a company (or a brand); its products perform a similar function, offer similar benefits, target similar customers, are similarly priced and use similar distribution channels."
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Product assortment (= range or product mix): the total number of product lines and individual products/services offered by a company."
+        },
+        {
+          "type": "paragraphe",
+          "texte": "A brand can have many product lines but only one product mix."
+        },
+        {
+          "type": "paragraphe",
+          "texte": "e.g. Apple: 4 product lines = iPhones, iPads, Mac, Apple Watches."
+        }
+      ]
+    },
+    {
+      "id": "length-width-and-depth",
+      "titre": "Length, width and depth",
+      "niveau": 3,
+      "chemin": [
+        "2. Product Decisions",
+        "C. Managing the product assortment",
+        "Length, width and depth"
+      ],
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "Length: total number of products in the assortment."
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Width: number of product lines."
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Depth: number of variations within a product line."
+        },
+        {
+          "type": "paragraphe",
+          "texte": "The mix is consistent if the products in all the product lines are similar."
+        },
+        {
+          "type": "image",
+          "fichier": "image7.png"
+        }
+      ]
+    },
+    {
+      "id": "product-mix-strategies",
+      "titre": "Product-mix strategies",
+      "niveau": 3,
+      "chemin": [
+        "2. Product Decisions",
+        "C. Managing the product assortment",
+        "Product-mix strategies"
+      ],
+      "contenu": [
+        {
+          "type": "tableau",
+          "lignes": [
+            [
+              "Strategy",
+              "Definition"
+            ],
+            [
+              "Expansion",
+              "Increase the number of product lines"
+            ],
+            [
+              "Contraction",
+              "Narrow the mix to eliminate lower-performing products, or just for simplification"
+            ],
+            [
+              "Change",
+              "Improve a current product rather than create a completely new one"
+            ],
+            [
+              "Differentiation",
+              "(Re)position products as superior choices against the competition"
+            ],
+            [
+              "Deepening depth",
+              "Keep existing lines but extend them (more variations within lines)"
+            ],
+            [
+              "Developing new uses",
+              "Find and communicate new uses for current products without disturbing lines or products"
+            ],
+            [
+              "Trading-up",
+              "Add a higher-cost product to an existing line to improve brand image and boost demand for its lower-cost products"
+            ],
+            [
+              "Trading-down",
+              "Add a lower-cost product to an existing line of higher-cost products"
+            ]
+          ]
+        },
+        {
+          "type": "paragraphe",
+          "texte": "First four = common strategies; last four = additional strategies."
+        }
+      ]
+    },
+    {
+      "id": "3-price-decisions",
+      "titre": "3. Price Decisions",
+      "niveau": 1,
+      "chemin": [
+        "3. Price Decisions"
+      ],
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "Many companies grow through M&A, but pricing can bring immediate growth for relatively little effort."
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Small variations in pricing can raise or lower revenue by 20–50%."
+        },
+        {
+          "type": "paragraphe",
+          "texte": "An effective pricing strategy solidifies the company’s position by building trust with customers and meeting business goals."
+        }
+      ]
+    },
+    {
+      "id": "a-price-as-a-psychological-signal",
+      "titre": "A. Price as a psychological signal",
+      "niveau": 2,
+      "chemin": [
+        "3. Price Decisions",
+        "A. Price as a psychological signal"
+      ],
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "Price = the amount that consumers are willing to pay."
+        },
+        {
+          "type": "paragraphe",
+          "texte": "A price must: take demand elasticity into account; be profitable for the company."
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Marketers must also consider: the product’s perceived added value over competition; the psychology of customers."
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Result: an acceptable price range, between the point of marginal cheapness (PMC) and the point of marginal expensiveness (PME)."
+        },
+        {
+          "type": "image",
+          "fichier": "image8.png"
+        }
+      ]
+    },
+    {
+      "id": "cognitive-biases-in-pricing",
+      "titre": "Cognitive biases in pricing",
+      "niveau": 3,
+      "chemin": [
+        "3. Price Decisions",
+        "A. Price as a psychological signal",
+        "Cognitive biases in pricing"
+      ],
+      "contenu": [
+        {
+          "type": "tableau",
+          "lignes": [
+            [
+              "Bias",
+              "Mechanism",
+              "Example"
+            ],
+            [
+              "Anchoring effect",
+              "A first reference price shapes how the next one is judged",
+              "$500 looks better next to a struck-out $1,000"
+            ],
+            [
+              "Decoy effect",
+              "An unattractive option is added to push the target option",
+              "Small $2 / large $8; adding a medium at $7 makes the large a “good deal”"
+            ],
+            [
+              "Charm effect",
+              "Prices just below a round number feel much cheaper",
+              "$499 instead of $500"
+            ],
+            [
+              "Framing effect",
+              "The same information presented differently changes perception",
+              "“90% fat free” vs “contains 10% fat”"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "b-the-case-of-new-products",
+      "titre": "B. The case of new products",
+      "niveau": 2,
+      "chemin": [
+        "3. Price Decisions",
+        "B. The case of new products"
+      ],
+      "contenu": [
+        {
+          "type": "tableau",
+          "lignes": [
+            [
+              "",
+              "Market skimming pricing",
+              "Market penetration pricing"
+            ],
+            [
+              "Principle",
+              "High initial price to “skim” the market layer by layer",
+              "Low initial price to penetrate quickly, attract buyers and gain market share"
+            ],
+            [
+              "Conditions",
+              "Quality and image support the price Buyers want the product at that price Costs of a smaller volume do not cancel the advantage of higher prices Competitors cannot easily enter and undercut",
+              "Price-sensitive market Production and distribution costs fall as volume increases Low prices keep competition out"
+            ],
+            [
+              "Examples",
+              "Apple, PlayStation",
+              "Spotify, Temu"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "risks-of-a-wrong-pricing-strategy",
+      "titre": "Risks of a wrong pricing strategy",
+      "niveau": 3,
+      "chemin": [
+        "3. Price Decisions",
+        "B. The case of new products",
+        "Risks of a wrong pricing strategy"
+      ],
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "Failure to portray product value."
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Uncertainty in customers’ purchase intentions."
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Targeting the wrong customer."
+        }
+      ]
+    },
+    {
+      "id": "c-managing-assortment-pricing",
+      "titre": "C. Managing assortment pricing",
+      "niveau": 2,
+      "chemin": [
+        "3. Price Decisions",
+        "C. Managing assortment pricing"
+      ],
+      "contenu": []
+    },
+    {
+      "id": "optional-product-pricing",
+      "titre": "Optional product pricing",
+      "niveau": 3,
+      "chemin": [
+        "3. Price Decisions",
+        "C. Managing assortment pricing",
+        "Optional product pricing"
+      ],
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "Pricing of optional or accessory products sold with the main product: decide what is in the base price and what is an option."
+        },
+        {
+          "type": "paragraphe",
+          "texte": "e.g. new car €59,000 → €60,000 with sports rims."
+        }
+      ]
+    },
+    {
+      "id": "captive-product-pricing",
+      "titre": "Captive product pricing",
+      "niveau": 3,
+      "chemin": [
+        "3. Price Decisions",
+        "C. Managing assortment pricing",
+        "Captive product pricing"
+      ],
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "Pricing of products that must be used with the main product: main product cheap, high margins on the subproducts."
+        },
+        {
+          "type": "paragraphe",
+          "texte": "e.g. HP: low-priced printer, expensive ink cartridges."
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Services → two-part pricing: fixed fee + variable usage fee; the fixed fee must be low enough to induce usage, profit is made on the variable fees."
+        }
+      ]
+    },
+    {
+      "id": "product-bundle-pricing",
+      "titre": "Product bundle pricing",
+      "niveau": 3,
+      "chemin": [
+        "3. Price Decisions",
+        "C. Managing assortment pricing",
+        "Product bundle pricing"
+      ],
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "Several products combined and sold at a reduced price (e.g. Harry’s shaving and skincare sets)."
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Main aim: promote discounted products."
+        }
+      ]
+    },
+    {
+      "id": "d-price-adjustment-strategies",
+      "titre": "D. Price adjustment strategies",
+      "niveau": 2,
+      "chemin": [
+        "3. Price Decisions",
+        "D. Price adjustment strategies"
+      ],
+      "contenu": []
+    },
+    {
+      "id": "promotional-pricing",
+      "titre": "Promotional pricing",
+      "niveau": 3,
+      "chemin": [
+        "3. Price Decisions",
+        "D. Price adjustment strategies",
+        "Promotional pricing"
+      ],
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "Products temporarily priced below list price to increase demand."
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Loss leaders: sold below cost to attract customers who will buy other items at normal markups."
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Special event pricing: attracts customers during certain periods."
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Low-interest financing, longer warranties, free maintenance: lower the consumer’s “total price”."
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Risks: used too often → lower value perception; copied by competitors → “deal-prone” customers; price wars."
+        }
+      ]
+    },
+    {
+      "id": "dynamic-pricing",
+      "titre": "Dynamic pricing",
+      "niveau": 3,
+      "chemin": [
+        "3. Price Decisions",
+        "D. Price adjustment strategies",
+        "Dynamic pricing"
+      ],
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "Prices adjusted in real time to the characteristics and needs of the individual customer and the situation."
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Highly flexible; lets online sellers adjust prices on the fly to market demand."
+        },
+        {
+          "type": "paragraphe",
+          "texte": "e.g. Oasis reunion concert tickets: prices rose with demand during the sale."
+        }
+      ]
+    },
+    {
+      "id": "price-changes",
+      "titre": "Price changes",
+      "niveau": 3,
+      "chemin": [
+        "3. Price Decisions",
+        "D. Price adjustment strategies",
+        "Price changes"
+      ],
+      "contenu": [
+        {
+          "type": "tableau",
+          "lignes": [
+            [
+              "",
+              "Company’s perspective",
+              "Buyers’ possible interpretation"
+            ],
+            [
+              "Price cuts",
+              "Excess capacity Objective = increase market share",
+              "New models will be available soon Models are not selling well Quality issues"
+            ],
+            [
+              "Price increases",
+              "Cost inflation Increased demand and lack of supply",
+              "Company greed Product is “hot”"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "public-policy-rules",
+      "titre": "Public policy rules",
+      "niveau": 3,
+      "chemin": [
+        "3. Price Decisions",
+        "D. Price adjustment strategies",
+        "Public policy rules"
+      ],
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "Price fixing: sellers must set prices without talking to competitors."
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Predatory pricing: selling below cost to punish a competitor or gain higher long-term profits by driving competitors out is prohibited."
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Retail (resale) price maintenance: a manufacturer cannot require a dealer to charge a specific retail price."
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Deceptive pricing: no prices or savings that mislead consumers or are not actually available."
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Price confusion: no pricing methods that make it hard to understand the price paid."
+        }
+      ]
+    }
+  ],
+  "jeux": [
+    {
+      "id": "MK-CM3-01",
+      "type": "ANALYSE",
+      "titre": "Back Market: \"targeting wallets, not (just) consciences\"",
+      "consigne": null,
+      "origine": "cours",
+      "hors_cours": false,
+      "section": "the-4-ps-reinforce-stp-and-remove-barrie",
+      "valide": true,
+      "bonus": null,
+      "question_suite": null,
+      "rappel": null,
+      "etapes": [
+        {
+          "case": "Problème",
+          "etiquette": "consumers hesitate to buy refurbished tech"
+        },
+        {
+          "case": "Cause",
+          "etiquette": "perceived risk of buying used, cost, inconvenience and the image of second-hand"
+        },
+        {
+          "case": "Solution",
+          "etiquette": "positioning \"Affordable Tech, with Reassurance\" ; each P removes one barrier: quality checks + warranty, prices 30–70% lower + buy-back, online + physical stores, humour and pop culture"
+        },
+        {
+          "case": "Résultat",
+          "etiquette": "> €3bn GMV and €440m revenue in 2025, first global profitability in 2025"
+        }
+      ],
+      "brut": "titre : Back Market: \"targeting wallets, not (just) consciences\"\norigine : cours\n- Problème : consumers hesitate to buy refurbished tech\n- Cause : perceived risk of buying used, cost, inconvenience and the image of second-hand\n- Solution : positioning \"Affordable Tech, with Reassurance\" ; each P removes one barrier: quality checks + warranty, prices 30–70% lower + buy-back, online + physical stores, humour and pop culture\n- Résultat : > €3bn GMV and €440m revenue in 2025, first global profitability in 2025"
+    },
+    {
+      "id": "MK-CM3-02",
+      "type": "CITER",
+      "titre": "The 7 Ps of the extended marketing mix",
+      "consigne": null,
+      "origine": "cours",
+      "hors_cours": false,
+      "section": "benefits-of-the-marketing-mix",
+      "valide": true,
+      "bonus": null,
+      "question_suite": null,
+      "rappel": null,
+      "chrono": 60,
+      "ordre": false,
+      "reponses": [
+        {
+          "reponse": "Product",
+          "variantes": [
+            "product"
+          ]
+        },
+        {
+          "reponse": "Price",
+          "variantes": [
+            "price"
+          ]
+        },
+        {
+          "reponse": "Place",
+          "variantes": [
+            "place",
+            "distribution"
+          ]
+        },
+        {
+          "reponse": "Promotion",
+          "variantes": [
+            "promotion",
+            "communication"
+          ]
+        },
+        {
+          "reponse": "People",
+          "variantes": [
+            "people"
+          ]
+        },
+        {
+          "reponse": "Process",
+          "variantes": [
+            "process",
+            "processes"
+          ]
+        },
+        {
+          "reponse": "Physical evidence",
+          "variantes": [
+            "physical evidence"
+          ]
+        }
+      ],
+      "brut": "titre : The 7 Ps of the extended marketing mix\nchrono : 60\nordre : non\norigine : cours\n- Product || product\n- Price || price\n- Place || place / distribution\n- Promotion || promotion / communication\n- People || people\n- Process || process / processes\n- Physical evidence || physical evidence"
+    },
+    {
+      "id": "MK-CM3-03",
+      "type": "TRIER",
+      "titre": "Which P?",
+      "consigne": null,
+      "origine": "ajouté (situations inventées)",
+      "hors_cours": true,
+      "section": "benefits-of-the-marketing-mix",
+      "valide": true,
+      "bonus": null,
+      "question_suite": null,
+      "rappel": null,
+      "categories": [
+        "Product",
+        "Price",
+        "Place",
+        "Promotion",
+        "People",
+        "Process",
+        "Physical evidence"
+      ],
+      "cartes": [
+        {
+          "texte": "A hotel diffuses a signature scent in its lobby",
+          "categorie": "Physical evidence"
+        },
+        {
+          "texte": "A bank displays a quality label on its website",
+          "categorie": "Physical evidence"
+        },
+        {
+          "texte": "A coffee chain trains its baristas to become brand ambassadors",
+          "categorie": "People"
+        },
+        {
+          "texte": "An online retailer upgrades its IT so orders ship within 24 h",
+          "categorie": "Process"
+        },
+        {
+          "texte": "A brand launches a 20% cheaper version of its phone",
+          "categorie": "Price"
+        },
+        {
+          "texte": "A brand opens pop-up stores in five cities",
+          "categorie": "Place"
+        },
+        {
+          "texte": "A brand hires an influencer for a TikTok campaign",
+          "categorie": "Promotion"
+        },
+        {
+          "texte": "A brand adds a two-year warranty to its device",
+          "categorie": "Product"
+        }
+      ],
+      "brut": "titre : Which P?\ncatégories : Product / Price / Place / Promotion / People / Process / Physical evidence\norigine : ajouté (situations inventées)\n- A hotel diffuses a signature scent in its lobby → Physical evidence\n- A bank displays a quality label on its website → Physical evidence\n- A coffee chain trains its baristas to become brand ambassadors → People\n- An online retailer upgrades its IT so orders ship within 24 h → Process\n- A brand launches a 20% cheaper version of its phone → Price\n- A brand opens pop-up stores in five cities → Place\n- A brand hires an influencer for a TikTok campaign → Promotion\n- A brand adds a two-year warranty to its device → Product"
+    },
+    {
+      "id": "MK-CM3-04",
+      "type": "SCHEMA",
+      "titre": "Kotler's five product levels",
+      "consigne": null,
+      "origine": "cours (niveaux) ; exemples d'hôtel ajoutés",
+      "hors_cours": true,
+      "section": "product-levels-kotlers-five-levels",
+      "valide": true,
+      "bonus": null,
+      "question_suite": null,
+      "rappel": null,
+      "image": "image6.png",
+      "conseil": "redessiner les 5 cercles sans texte ; étape 1 : placer les niveaux ; étape 2 : placer les exemples d'un hôtel.",
+      "etiquettes": [
+        {
+          "etiquette": "Core product",
+          "emplacement": "centre (the benefit sought)"
+        },
+        {
+          "etiquette": "Basic product",
+          "emplacement": "2nd circle (the physical offering)"
+        },
+        {
+          "etiquette": "Expected product",
+          "emplacement": "3rd circle (meets normal expectations)"
+        },
+        {
+          "etiquette": "Augmented product",
+          "emplacement": "4th circle (services beyond the product)"
+        },
+        {
+          "etiquette": "Potential product",
+          "emplacement": "outer circle (future improvements)"
+        },
+        {
+          "etiquette": "Hotel: a good night's sleep away from home",
+          "emplacement": "Core product"
+        },
+        {
+          "etiquette": "Hotel: a room with a bed, a shower and a towel",
+          "emplacement": "Basic product"
+        },
+        {
+          "etiquette": "Hotel: a clean, quiet room as described on the booking site",
+          "emplacement": "Expected product"
+        },
+        {
+          "etiquette": "Hotel: free airport shuttle and late check-out",
+          "emplacement": "Augmented product"
+        },
+        {
+          "etiquette": "Hotel: a room that adapts light and temperature to your sleep data",
+          "emplacement": "Potential product"
+        }
+      ],
+      "svg": "schemas/MK-CM3-04.svg",
+      "brut": "titre : Kotler's five product levels\nimage : c7f2cfabec8bf6961aaf380041011cd5575366f1.png (CM3)\nconseil : redessiner les 5 cercles sans texte ; étape 1 : placer les niveaux ; étape 2 : placer les exemples d'un hôtel.\norigine : cours (niveaux) ; exemples d'hôtel ajoutés\n- Core product → centre (the benefit sought)\n- Basic product → 2nd circle (the physical offering)\n- Expected product → 3rd circle (meets normal expectations)\n- Augmented product → 4th circle (services beyond the product)\n- Potential product → outer circle (future improvements)\n- Hotel: a good night's sleep away from home → Core product\n- Hotel: a room with a bed, a shower and a towel → Basic product\n- Hotel: a clean, quiet room as described on the booking site → Expected product\n- Hotel: free airport shuttle and late check-out → Augmented product\n- Hotel: a room that adapts light and temperature to your sleep data → Potential product"
+    },
+    {
+      "id": "MK-CM3-05",
+      "type": "TROUS",
+      "titre": "Life cycle assessment and circular economy",
+      "consigne": null,
+      "origine": "cours",
+      "hors_cours": false,
+      "section": "product-environmental-life-cycle",
+      "valide": true,
+      "bonus": null,
+      "question_suite": null,
+      "rappel": null,
+      "textes": [
+        [
+          {
+            "texte": "LCA evaluates the environmental effects of a product from the gathering of "
+          },
+          {
+            "trou": "raw materials"
+          },
+          {
+            "texte": " until all residuals are "
+          },
+          {
+            "trou": "returned to the earth"
+          },
+          {
+            "texte": ": it is \""
+          },
+          {
+            "trou": "cradle-to-grave"
+          },
+          {
+            "texte": "\"."
+          }
+        ],
+        [
+          {
+            "texte": "The circular economy is based on "
+          },
+          {
+            "trou": "designing out waste"
+          },
+          {
+            "texte": " and pollution, "
+          },
+          {
+            "trou": "keeping products and materials in use"
+          },
+          {
+            "texte": ", and "
+          },
+          {
+            "trou": "regenerating natural systems"
+          },
+          {
+            "texte": ": it is \""
+          },
+          {
+            "trou": "cradle-to-cradle"
+          },
+          {
+            "texte": "\"."
+          }
+        ]
+      ],
+      "distracteurs": [
+        "maximizing sales",
+        "cradle-to-shelf",
+        "planned obsolescence"
+      ],
+      "brut": "titre : Life cycle assessment and circular economy\norigine : cours\ntexte : LCA evaluates the environmental effects of a product from the gathering of {raw materials} until all residuals are {returned to the earth}: it is \"{cradle-to-grave}\".\ntexte : The circular economy is based on {designing out waste} and pollution, {keeping products and materials in use}, and {regenerating natural systems}: it is \"{cradle-to-cradle}\".\ndistracteurs : maximizing sales, cradle-to-shelf, planned obsolescence"
+    },
+    {
+      "id": "MK-CM3-06",
+      "type": "CALCUL",
+      "titre": "Length, width and depth of a product mix",
+      "consigne": null,
+      "origine": "cours (exemple du schéma) ; générateur ajouté",
+      "hors_cours": true,
+      "section": "length-width-and-depth",
+      "valide": true,
+      "bonus": null,
+      "question_suite": null,
+      "rappel": null,
+      "formule": "width = number of product lines ; depth = number of variations within a line ; length = total number of products",
+      "exemple": "3 lines with 2, 1 and 2 products → width = 3 ; depths = 2, 1, 2 ; length = 5",
+      "generateur": "2 à 6 lignes ; 1 à 6 produits par ligne ; afficher l'organigramme et demander largeur, profondeur d'une ligne tirée au hasard, longueur",
+      "reponse": null,
+      "tolerance_texte": "0",
+      "tolerance": {
+        "valeur": 0.0,
+        "relative": false
+      },
+      "recette": true,
+      "brut": "titre : Length, width and depth of a product mix\nformule : width = number of product lines ; depth = number of variations within a line ; length = total number of products\nexemple : 3 lines with 2, 1 and 2 products → width = 3 ; depths = 2, 1, 2 ; length = 5\ngénérateur : 2 à 6 lignes ; 1 à 6 produits par ligne ; afficher l'organigramme et demander largeur, profondeur d'une ligne tirée au hasard, longueur\ntolérance : 0\norigine : cours (exemple du schéma) ; générateur ajouté"
+    },
+    {
+      "id": "MK-CM3-07",
+      "type": "TRIER",
+      "titre": "Which product-mix strategy?",
+      "consigne": null,
+      "origine": "ajouté (situations inventées) ; stratégies du cours",
+      "hors_cours": true,
+      "section": "product-mix-strategies",
+      "valide": true,
+      "bonus": null,
+      "question_suite": null,
+      "rappel": null,
+      "categories": [
+        "Expansion",
+        "Contraction",
+        "Change",
+        "Differentiation",
+        "Deepening depth",
+        "Developing new uses",
+        "Trading-up",
+        "Trading-down"
+      ],
+      "cartes": [
+        {
+          "texte": "A phone maker launches a new line of smartwatches",
+          "categorie": "Expansion"
+        },
+        {
+          "texte": "A food brand drops its three worst-selling recipes",
+          "categorie": "Contraction"
+        },
+        {
+          "texte": "A carmaker improves the battery of its existing model instead of launching a new one",
+          "categorie": "Change"
+        },
+        {
+          "texte": "A brand repositions its yoghurt as the healthiest on the shelf vs rivals",
+          "categorie": "Differentiation"
+        },
+        {
+          "texte": "A crisps brand adds five new flavours to its existing line",
+          "categorie": "Deepening depth"
+        },
+        {
+          "texte": "A baking-soda brand promotes its product for cleaning the fridge",
+          "categorie": "Developing new uses"
+        },
+        {
+          "texte": "A mid-range watch brand adds a €5,000 model to boost its image",
+          "categorie": "Trading-up"
+        },
+        {
+          "texte": "A luxury car brand adds a cheaper compact model",
+          "categorie": "Trading-down"
+        }
+      ],
+      "brut": "titre : Which product-mix strategy?\ncatégories : Expansion / Contraction / Change / Differentiation / Deepening depth / Developing new uses / Trading-up / Trading-down\norigine : ajouté (situations inventées) ; stratégies du cours\n- A phone maker launches a new line of smartwatches → Expansion\n- A food brand drops its three worst-selling recipes → Contraction\n- A carmaker improves the battery of its existing model instead of launching a new one → Change\n- A brand repositions its yoghurt as the healthiest on the shelf vs rivals → Differentiation\n- A crisps brand adds five new flavours to its existing line → Deepening depth\n- A baking-soda brand promotes its product for cleaning the fridge → Developing new uses\n- A mid-range watch brand adds a €5,000 model to boost its image → Trading-up\n- A luxury car brand adds a cheaper compact model → Trading-down"
+    },
+    {
+      "id": "MK-CM3-08",
+      "type": "GRAPHIQUE",
+      "titre": "The acceptable price range",
+      "consigne": null,
+      "origine": "cours (valeurs lues sur le graphique, approchées)",
+      "hors_cours": false,
+      "section": "a-price-as-a-psychological-signal",
+      "valide": true,
+      "bonus": null,
+      "question_suite": null,
+      "rappel": null,
+      "image": "image8.png",
+      "questions": [
+        {
+          "question": "What does the box show?",
+          "reponse": "The range of acceptable prices"
+        },
+        {
+          "question": "Which two curves cross at the PMC?",
+          "reponse": "\"Too cheap\" and \"Not a bargain\" (≈ $3.70)"
+        },
+        {
+          "question": "Which two curves cross at the PME?",
+          "reponse": "\"Not expensive\" and \"Too expensive\" (≈ $5.60)"
+        },
+        {
+          "question": "What is the acceptable range?",
+          "reponse": "Between the PMC and the PME, ≈ $3.70 to $5.60"
+        },
+        {
+          "question": "What happens below the PMC?",
+          "reponse": "Too many people find the product too cheap and doubt its quality"
+        }
+      ],
+      "distracteurs": true,
+      "brut": "titre : The acceptable price range\nimage : b7c6769368462353794b3e1637ef3403eaf13717.png (CM3)\norigine : cours (valeurs lues sur le graphique, approchées)\n- What does the box show? → The range of acceptable prices\n- Which two curves cross at the PMC? → \"Too cheap\" and \"Not a bargain\" (≈ $3.70)\n- Which two curves cross at the PME? → \"Not expensive\" and \"Too expensive\" (≈ $5.60)\n- What is the acceptable range? → Between the PMC and the PME, ≈ $3.70 to $5.60\n- What happens below the PMC? → Too many people find the product too cheap and doubt its quality"
+    },
+    {
+      "id": "MK-CM3-09",
+      "type": "TRIER",
+      "titre": "Which cognitive bias?",
+      "consigne": null,
+      "origine": "cours (exemples) ; deux situations ajoutées",
+      "hors_cours": true,
+      "section": "cognitive-biases-in-pricing",
+      "valide": true,
+      "bonus": null,
+      "question_suite": null,
+      "rappel": null,
+      "categories": [
+        "Anchoring effect",
+        "Decoy effect",
+        "Charm effect",
+        "Framing effect"
+      ],
+      "cartes": [
+        {
+          "texte": "$500 looks cheap next to a struck-out $1,000",
+          "categorie": "Anchoring effect"
+        },
+        {
+          "texte": "Small coffee $2, large $8: adding a medium at $7 makes the large a \"good deal\"",
+          "categorie": "Decoy effect"
+        },
+        {
+          "texte": "$499 instead of $500",
+          "categorie": "Charm effect"
+        },
+        {
+          "texte": "\"90% fat free\" instead of \"contains 10% fat\"",
+          "categorie": "Framing effect"
+        },
+        {
+          "texte": "A shop shows its €2,000 sofa first so the €900 one seems reasonable",
+          "categorie": "Anchoring effect"
+        },
+        {
+          "texte": "\"Only €1 a day\" instead of \"€365 a year\"",
+          "categorie": "Framing effect"
+        }
+      ],
+      "brut": "titre : Which cognitive bias?\ncatégories : Anchoring effect / Decoy effect / Charm effect / Framing effect\norigine : cours (exemples) ; deux situations ajoutées\n- $500 looks cheap next to a struck-out $1,000 → Anchoring effect\n- Small coffee $2, large $8: adding a medium at $7 makes the large a \"good deal\" → Decoy effect\n- $499 instead of $500 → Charm effect\n- \"90% fat free\" instead of \"contains 10% fat\" → Framing effect\n- A shop shows its €2,000 sofa first so the €900 one seems reasonable → Anchoring effect\n- \"Only €1 a day\" instead of \"€365 a year\" → Framing effect"
+    },
+    {
+      "id": "MK-CM3-10",
+      "type": "TRIER",
+      "titre": "Skimming or penetration?",
+      "consigne": null,
+      "origine": "cours (exemples et conditions) ; situations reformulées",
+      "hors_cours": false,
+      "section": "risks-of-a-wrong-pricing-strategy",
+      "valide": true,
+      "bonus": null,
+      "question_suite": "3 risks of a wrong pricing strategy → failure to portray value, uncertain purchase intentions, targeting the wrong customer",
+      "rappel": null,
+      "categories": [
+        "Market skimming pricing",
+        "Market penetration pricing"
+      ],
+      "cartes": [
+        {
+          "texte": "Apple launches its new phone at a very high price",
+          "categorie": "Market skimming pricing"
+        },
+        {
+          "texte": "PlayStation launches a new console at a high price, then lowers it",
+          "categorie": "Market skimming pricing"
+        },
+        {
+          "texte": "Spotify enters with a very low price to win market share fast",
+          "categorie": "Market penetration pricing"
+        },
+        {
+          "texte": "Temu sells at rock-bottom prices to attract buyers quickly",
+          "categorie": "Market penetration pricing"
+        },
+        {
+          "texte": "Quality and image support a high price, and rivals cannot easily undercut it",
+          "categorie": "Market skimming pricing"
+        },
+        {
+          "texte": "The market is price-sensitive and costs fall as volume grows",
+          "categorie": "Market penetration pricing"
+        }
+      ],
+      "brut": "titre : Skimming or penetration?\ncatégories : Market skimming pricing / Market penetration pricing\norigine : cours (exemples et conditions) ; situations reformulées\n- Apple launches its new phone at a very high price → Market skimming pricing\n- PlayStation launches a new console at a high price, then lowers it → Market skimming pricing\n- Spotify enters with a very low price to win market share fast → Market penetration pricing\n- Temu sells at rock-bottom prices to attract buyers quickly → Market penetration pricing\n- Quality and image support a high price, and rivals cannot easily undercut it → Market skimming pricing\n- The market is price-sensitive and costs fall as volume grows → Market penetration pricing\nquestion bonus : 3 risks of a wrong pricing strategy → failure to portray value, uncertain purchase intentions, targeting the wrong customer"
+    },
+    {
+      "id": "MK-CM3-11",
+      "type": "TRIER",
+      "titre": "Which pricing strategy?",
+      "consigne": null,
+      "origine": "cours (exemples) ; deux situations ajoutées",
+      "hors_cours": true,
+      "section": "price-changes",
+      "valide": true,
+      "bonus": null,
+      "question_suite": null,
+      "rappel": null,
+      "categories": [
+        "Optional product pricing",
+        "Captive product pricing",
+        "Product bundle pricing",
+        "Promotional pricing",
+        "Dynamic pricing"
+      ],
+      "cartes": [
+        {
+          "texte": "A car costs €59,000, or €60,000 with sports rims",
+          "categorie": "Optional product pricing"
+        },
+        {
+          "texte": "HP sells cheap printers and expensive ink cartridges",
+          "categorie": "Captive product pricing"
+        },
+        {
+          "texte": "A gym charges a low monthly fee plus a fee per class",
+          "categorie": "Captive product pricing"
+        },
+        {
+          "texte": "Harry's sells shaving and skincare sets at a reduced price",
+          "categorie": "Product bundle pricing"
+        },
+        {
+          "texte": "A supermarket sells milk below cost so shoppers buy other items",
+          "categorie": "Promotional pricing"
+        },
+        {
+          "texte": "Oasis reunion ticket prices rise during the sale as demand grows",
+          "categorie": "Dynamic pricing"
+        },
+        {
+          "texte": "A carmaker offers 0% financing and free maintenance this month",
+          "categorie": "Promotional pricing"
+        }
+      ],
+      "brut": "titre : Which pricing strategy?\ncatégories : Optional product pricing / Captive product pricing / Product bundle pricing / Promotional pricing / Dynamic pricing\norigine : cours (exemples) ; deux situations ajoutées\n- A car costs €59,000, or €60,000 with sports rims → Optional product pricing\n- HP sells cheap printers and expensive ink cartridges → Captive product pricing\n- A gym charges a low monthly fee plus a fee per class → Captive product pricing\n- Harry's sells shaving and skincare sets at a reduced price → Product bundle pricing\n- A supermarket sells milk below cost so shoppers buy other items → Promotional pricing\n- Oasis reunion ticket prices rise during the sale as demand grows → Dynamic pricing\n- A carmaker offers 0% financing and free maintenance this month → Promotional pricing"
+    },
+    {
+      "id": "MK-CM3-12",
+      "type": "TRIER",
+      "titre": "Which public policy rule is broken?",
+      "consigne": null,
+      "origine": "ajouté (situations inventées) ; règles du cours",
+      "hors_cours": true,
+      "section": "public-policy-rules",
+      "valide": true,
+      "bonus": null,
+      "question_suite": null,
+      "rappel": null,
+      "categories": [
+        "Price fixing",
+        "Predatory pricing",
+        "Retail price maintenance",
+        "Deceptive pricing",
+        "Price confusion"
+      ],
+      "cartes": [
+        {
+          "texte": "Three cement makers agree over dinner on next year's prices",
+          "categorie": "Price fixing"
+        },
+        {
+          "texte": "A dominant airline sells below cost on one route until the new rival leaves",
+          "categorie": "Predatory pricing"
+        },
+        {
+          "texte": "A brand forbids its shops from selling its TV below €999",
+          "categorie": "Retail price maintenance"
+        },
+        {
+          "texte": "A shop announces \"−70%\" on a \"regular price\" it never charged",
+          "categorie": "Deceptive pricing"
+        },
+        {
+          "texte": "A phone plan's real monthly cost is buried in 40 pages of options",
+          "categorie": "Price confusion"
+        }
+      ],
+      "brut": "titre : Which public policy rule is broken?\ncatégories : Price fixing / Predatory pricing / Retail price maintenance / Deceptive pricing / Price confusion\norigine : ajouté (situations inventées) ; règles du cours\n- Three cement makers agree over dinner on next year's prices → Price fixing\n- A dominant airline sells below cost on one route until the new rival leaves → Predatory pricing\n- A brand forbids its shops from selling its TV below €999 → Retail price maintenance\n- A shop announces \"−70%\" on a \"regular price\" it never charged → Deceptive pricing\n- A phone plan's real monthly cost is buried in 40 pages of options → Price confusion"
+    }
+  ],
+  "alertes": {
+    "erreurs": [],
+    "avertissements": [
+      {
+        "jeu": "MK-CM3-04",
+        "message": "image « c7f2cfabec8bf6961aaf380041011cd5575366f1.png (CM3) » introuvable : remplacée par l'image du cours juste au-dessus (image6.png)"
+      },
+      {
+        "jeu": "MK-CM3-08",
+        "message": "image « b7c6769368462353794b3e1637ef3403eaf13717.png (CM3) » introuvable : remplacée par l'image du cours juste au-dessus (image8.png)"
+      }
+    ]
+  }
+}

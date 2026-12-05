@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 990 560" font-family="system-ui, sans-serif">
+<defs>
+  <marker id="fl" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" fill="context-stroke"/></marker>
+  <pattern id="hachures" width="8" height="8" patternUnits="userSpaceOnUse"><path d="M4 0 V8" stroke="#555" stroke-width="1.2"/></pattern>
+</defs>
+<circle cx="290" cy="285" r="265" fill="#7030a0" stroke="#fff" stroke-width="2"/>
+<circle cx="290" cy="332" r="218" fill="#002060" stroke="#fff" stroke-width="2"/>
+<circle cx="290" cy="379" r="171" fill="#0070c0" stroke="#fff" stroke-width="2"/>
+<circle cx="290" cy="426" r="124" fill="#92d050" stroke="#fff" stroke-width="2"/>
+<circle cx="290" cy="473" r="77" fill="#ffc000" stroke="#fff" stroke-width="2"/>
+<text x="770" y="24" text-anchor="middle" font-size="18" font-style="italic" fill="#555">e.g. a hotel</text>
+<rect class="zone" data-etiquettes="4" x="205" y="38" width="170" height="58"/>
+<path d="M429 67 L585 80" stroke="#888" stroke-width="2" stroke-dasharray="5 4" fill="none"/>
+<circle cx="429" cy="67" r="5" fill="#fff" stroke="#333" stroke-width="2"/>
+<rect class="zone" data-etiquettes="9" x="590" y="40" width="380" height="80"/>
+<rect class="zone" data-etiquettes="3" x="205" y="132" width="170" height="58"/>
+<path d="M413 161 L585 182" stroke="#888" stroke-width="2" stroke-dasharray="5 4" fill="none"/>
+<circle cx="413" cy="161" r="5" fill="#fff" stroke="#333" stroke-width="2"/>
+<rect class="zone" data-etiquettes="8" x="590" y="142" width="380" height="80"/>
+<rect class="zone" data-etiquettes="2" x="205" y="226" width="170" height="58"/>
+<path d="M396 255 L585 284" stroke="#888" stroke-width="2" stroke-dasharray="5 4" fill="none"/>
+<circle cx="396" cy="255" r="5" fill="#fff" stroke="#333" stroke-width="2"/>
+<rect class="zone" data-etiquettes="7" x="590" y="244" width="380" height="80"/>
+<rect class="zone" data-etiquettes="1" x="205" y="320" width="170" height="58"/>
+<path d="M375 349 L585 386" stroke="#888" stroke-width="2" stroke-dasharray="5 4" fill="none"/>
+<circle cx="375" cy="349" r="5" fill="#fff" stroke="#333" stroke-width="2"/>
+<rect class="zone" data-etiquettes="6" x="590" y="346" width="380" height="80"/>
+<rect class="zone" data-etiquettes="0" x="205" y="448" width="170" height="50"/>
+<path d="M355 473 L585 488" stroke="#888" stroke-width="2" stroke-dasharray="5 4" fill="none"/>
+<circle cx="355" cy="473" r="5" fill="#fff" stroke="#333" stroke-width="2"/>
+<rect class="zone" data-etiquettes="5" x="590" y="448" width="380" height="80"/>
+</svg>

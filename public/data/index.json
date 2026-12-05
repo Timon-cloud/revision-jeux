@@ -8,6 +8,7 @@
           "id": "S1",
           "titre": "Séance 1 – Une innovation ancienne et disruptive : le low cost",
           "titre_cours": "L’économie à l’heure de l’innovation disruptive",
+          "langue": "fr",
           "chemin": "data/economie/S1/seance.json",
           "jeux": [
             {
@@ -413,6 +414,370 @@
               "id": "S1-58",
               "type": "RELIER",
               "titre": "Notions clés et définitions",
+              "hors_cours": false,
+              "valide": true
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "marketing",
+      "nom": "Marketing",
+      "seances": [
+        {
+          "id": "CM1",
+          "titre": "CM 1 — Core Notions and Definitions",
+          "titre_cours": "Marketing Principles",
+          "langue": "en",
+          "chemin": "data/marketing/CM1/seance.json",
+          "jeux": [
+            {
+              "id": "MK-CM1-01",
+              "type": "TRIER",
+              "titre": "Which era of marketing?",
+              "hors_cours": false,
+              "valide": true
+            },
+            {
+              "id": "MK-CM1-02",
+              "type": "TROUS",
+              "titre": "Defining marketing",
+              "hors_cours": false,
+              "valide": true
+            },
+            {
+              "id": "MK-CM1-03",
+              "type": "CITER",
+              "titre": "The 4 fundamental stages of the marketing process",
+              "hors_cours": false,
+              "valide": true
+            },
+            {
+              "id": "MK-CM1-04",
+              "type": "ANALYSE",
+              "titre": "The difficult launch of the Smart Fortwo (1998)",
+              "hors_cours": false,
+              "valide": true
+            },
+            {
+              "id": "MK-CM1-06",
+              "type": "TRIER",
+              "titre": "Fad, trend or megatrend?",
+              "hors_cours": true,
+              "valide": true
+            },
+            {
+              "id": "MK-CM1-05",
+              "type": "CITER",
+              "titre": "Porter's 5 (+1) forces (1979)",
+              "hors_cours": false,
+              "valide": true
+            },
+            {
+              "id": "MK-CM1-07",
+              "type": "TRIER",
+              "titre": "Build a SWOT",
+              "hors_cours": true,
+              "valide": true
+            },
+            {
+              "id": "MK-CM1-08",
+              "type": "TRIER",
+              "titre": "Which research method?",
+              "hors_cours": true,
+              "valide": true
+            },
+            {
+              "id": "MK-CM1-09",
+              "type": "ANALYSE",
+              "titre": "Airbnb's entry strategy in France",
+              "hors_cours": false,
+              "valide": true
+            }
+          ]
+        },
+        {
+          "id": "CM2",
+          "titre": "CM 2 — Marketing Strategy (STP) and Branding",
+          "titre_cours": "Marketing Principles",
+          "langue": "en",
+          "chemin": "data/marketing/CM2/seance.json",
+          "jeux": [
+            {
+              "id": "MK-CM2-01",
+              "type": "TRIER",
+              "titre": "The 6 customer roles",
+              "hors_cours": true,
+              "valide": true
+            },
+            {
+              "id": "MK-CM2-02",
+              "type": "TRIER",
+              "titre": "Rational or irrational?",
+              "hors_cours": true,
+              "valide": true
+            },
+            {
+              "id": "MK-CM2-03",
+              "type": "CITER",
+              "titre": "The purchase decision process (Blackwell, Kollat & Engel, 1968)",
+              "hors_cours": false,
+              "valide": true
+            },
+            {
+              "id": "MK-CM2-04",
+              "type": "TRIER",
+              "titre": "How much problem solving?",
+              "hors_cours": true,
+              "valide": true
+            },
+            {
+              "id": "MK-CM2-05",
+              "type": "TROUS",
+              "titre": "The 4 key definitions of STP and branding",
+              "hors_cours": false,
+              "valide": true
+            },
+            {
+              "id": "MK-CM2-06",
+              "type": "TRIER",
+              "titre": "Which segmentation criterion?",
+              "hors_cours": true,
+              "valide": true
+            },
+            {
+              "id": "MK-CM2-07",
+              "type": "TRIER",
+              "titre": "Which segmentation condition is broken?",
+              "hors_cours": true,
+              "valide": true
+            },
+            {
+              "id": "MK-CM2-08",
+              "type": "SCHEMA",
+              "titre": "How many segments to target?",
+              "hors_cours": false,
+              "valide": true
+            },
+            {
+              "id": "MK-CM2-09",
+              "type": "GRAPHIQUE",
+              "titre": "The perceptual map of spreadable cheese",
+              "hors_cours": false,
+              "valide": true
+            },
+            {
+              "id": "MK-CM2-10",
+              "type": "TRIER",
+              "titre": "Which positioning strategy?",
+              "hors_cours": true,
+              "valide": true
+            },
+            {
+              "id": "MK-CM2-11",
+              "type": "TRIER",
+              "titre": "Brand image, identity or personality?",
+              "hors_cours": true,
+              "valide": true
+            }
+          ]
+        },
+        {
+          "id": "CM3",
+          "titre": "CM3 – Marketing Mix (Part 1): Product & Price",
+          "titre_cours": "Marketing Principles",
+          "langue": "en",
+          "chemin": "data/marketing/CM3/seance.json",
+          "jeux": [
+            {
+              "id": "MK-CM3-01",
+              "type": "ANALYSE",
+              "titre": "Back Market: \"targeting wallets, not (just) consciences\"",
+              "hors_cours": false,
+              "valide": true
+            },
+            {
+              "id": "MK-CM3-02",
+              "type": "CITER",
+              "titre": "The 7 Ps of the extended marketing mix",
+              "hors_cours": false,
+              "valide": true
+            },
+            {
+              "id": "MK-CM3-03",
+              "type": "TRIER",
+              "titre": "Which P?",
+              "hors_cours": true,
+              "valide": true
+            },
+            {
+              "id": "MK-CM3-04",
+              "type": "SCHEMA",
+              "titre": "Kotler's five product levels",
+              "hors_cours": true,
+              "valide": true
+            },
+            {
+              "id": "MK-CM3-05",
+              "type": "TROUS",
+              "titre": "Life cycle assessment and circular economy",
+              "hors_cours": false,
+              "valide": true
+            },
+            {
+              "id": "MK-CM3-06",
+              "type": "CALCUL",
+              "titre": "Length, width and depth of a product mix",
+              "hors_cours": true,
+              "valide": true
+            },
+            {
+              "id": "MK-CM3-07",
+              "type": "TRIER",
+              "titre": "Which product-mix strategy?",
+              "hors_cours": true,
+              "valide": true
+            },
+            {
+              "id": "MK-CM3-08",
+              "type": "GRAPHIQUE",
+              "titre": "The acceptable price range",
+              "hors_cours": false,
+              "valide": true
+            },
+            {
+              "id": "MK-CM3-09",
+              "type": "TRIER",
+              "titre": "Which cognitive bias?",
+              "hors_cours": true,
+              "valide": true
+            },
+            {
+              "id": "MK-CM3-10",
+              "type": "TRIER",
+              "titre": "Skimming or penetration?",
+              "hors_cours": false,
+              "valide": true
+            },
+            {
+              "id": "MK-CM3-11",
+              "type": "TRIER",
+              "titre": "Which pricing strategy?",
+              "hors_cours": true,
+              "valide": true
+            },
+            {
+              "id": "MK-CM3-12",
+              "type": "TRIER",
+              "titre": "Which public policy rule is broken?",
+              "hors_cours": true,
+              "valide": true
+            }
+          ]
+        },
+        {
+          "id": "CM4",
+          "titre": "CM4 – Marketing Mix (Part 2): Place & Promotion + Activation and Control",
+          "titre_cours": "Marketing Principles",
+          "langue": "en",
+          "chemin": "data/marketing/CM4/seance.json",
+          "jeux": [
+            {
+              "id": "MK-CM4-01",
+              "type": "TRIER",
+              "titre": "Exclusive, selective or intensive distribution?",
+              "hors_cours": true,
+              "valide": true
+            },
+            {
+              "id": "MK-CM4-02",
+              "type": "CARTE",
+              "titre": "E-commerce around the world (Fevad, 2026)",
+              "hors_cours": false,
+              "valide": true
+            },
+            {
+              "id": "MK-CM4-03",
+              "type": "TRIER",
+              "titre": "Which sales channel for which customer?",
+              "hors_cours": true,
+              "valide": true
+            },
+            {
+              "id": "MK-CM4-04",
+              "type": "SCHEMA",
+              "titre": "The communication process (Shannon & Weaver, 1948)",
+              "hors_cours": false,
+              "valide": true
+            },
+            {
+              "id": "MK-CM4-05",
+              "type": "TRIER",
+              "titre": "Which communication channel?",
+              "hors_cours": true,
+              "valide": true
+            },
+            {
+              "id": "MK-CM4-06",
+              "type": "TRIER",
+              "titre": "Learn, feel or do?",
+              "hors_cours": true,
+              "valide": true
+            },
+            {
+              "id": "MK-CM4-07",
+              "type": "CLASSER",
+              "titre": "The rise of digital advertising (dentsu)",
+              "hors_cours": false,
+              "valide": true
+            },
+            {
+              "id": "MK-CM4-08",
+              "type": "CITER",
+              "titre": "The 6 components of the marketing plan (Kotler)",
+              "hors_cours": false,
+              "valide": true
+            },
+            {
+              "id": "MK-CM4-09",
+              "type": "TRIER",
+              "titre": "Is this objective SMART?",
+              "hors_cours": true,
+              "valide": true
+            },
+            {
+              "id": "MK-CM4-10",
+              "type": "CITER",
+              "titre": "The marketing control process",
+              "hors_cours": false,
+              "valide": true
+            },
+            {
+              "id": "MK-CM4-11",
+              "type": "TRIER",
+              "titre": "Strategic, annual plan or efficiency control?",
+              "hors_cours": false,
+              "valide": true
+            },
+            {
+              "id": "MK-CM4-12",
+              "type": "CALCUL",
+              "titre": "NPS and CAC",
+              "hors_cours": true,
+              "valide": true
+            },
+            {
+              "id": "MK-CM4-13",
+              "type": "CLASSER",
+              "titre": "Cost per acquisition by medium (2017)",
+              "hors_cours": false,
+              "valide": true
+            },
+            {
+              "id": "MK-CM4-14",
+              "type": "RELIER",
+              "titre": "Authors and models of the 4 sessions",
               "hors_cours": false,
               "valide": true
             }

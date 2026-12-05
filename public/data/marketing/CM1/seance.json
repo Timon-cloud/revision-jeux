@@ -1,0 +1,1245 @@
+{
+  "matiere": "Marketing",
+  "matiere_id": "marketing",
+  "seance": "CM1",
+  "fichier": "Marketing_CM1-CM4_annote.docx",
+  "titre_cours": "Marketing Principles",
+  "titre_seance": "CM 1 — Core Notions and Definitions",
+  "legende": {
+    "texte": [
+      "Ce document est un cours annoté pour générer des jeux de révision (type JetPunk). Il regroupe 4 séances : CM1 à CM4. Chaque séance commence par son Titre et son Sous-titre.",
+      "Tout ce qui est entre [[JEU id | TYPE]] et [[/JEU]] est une annotation de jeu ; tout le reste est le cours. Chaque jeu porte sur la partie du cours juste au-dessus de lui.",
+      "Identifiants : MK-CMn-xx (MK = marketing, n = séance).",
+      "Langue des jeux : anglais, comme le cours. Les noms des champs restent en français.",
+      "Champs communs : titre, consigne, origine (cours = tiré du cours ; ajouté = situation, donnée ou fait qui ne vient pas du cours, à vérifier).",
+      "Listes : une ligne par élément, qui commence par « - ». Images : « image » donne le nom du fichier dans word/media/ du .docx.",
+      "CITER = tout citer avec chrono, réservé aux listes à savoir mot pour mot. Champs : chrono (secondes), ordre (oui/non). Réponses : « - réponse || variantes acceptées séparées par / ». Correction tolérante (casse, accents, petites fautes).",
+      "TROUS = texte à trous. Les mots entre {accolades} disparaissent ; le joueur les tape ou les choisit parmi les mots retirés + distracteurs.",
+      "RELIER = deux colonnes. « - gauche ⇄ droite ».",
+      "TRIER = ranger des situations concrètes dans des catégories. « catégories : A / B » puis « - situation → catégorie ».",
+      "CLASSER = ordonner des chiffres. Champs : critère, sens. « - élément = valeur ». Les ex aequo sont acceptés dans les deux ordres.",
+      "CAS = cas pratique à choix. Champs : énoncé, choix (« - A) … »), bonne, explication.",
+      "ANALYSE = reconstituer problème → cause → solution → résultat à partir d'étiquettes mélangées.",
+      "CALCUL = calcul express. Champs : formule, exemple, générateur (plages pour créer de nouvelles données), réponse, tolérance.",
+      "ERREUR = trouver l'erreur. Champs : texte, puis « - passage fautif → correction ».",
+      "CARTE = placer sur une carte. Champs : niveau (pays / ville). « - élément → lieu ».",
+      "SCHEMA = compléter un schéma. Champs : image (ou « à dessiner »), conseil, puis « - étiquette → emplacement ».",
+      "GRAPHIQUE = lire un graphique comme un cas pratique. Champs : image, puis « - question → réponse »."
+    ],
+    "types": [
+      "CITER",
+      "TROUS",
+      "RELIER",
+      "TRIER",
+      "CLASSER",
+      "CAS",
+      "ANALYSE",
+      "CALCUL",
+      "ERREUR",
+      "CARTE",
+      "SCHEMA",
+      "GRAPHIQUE"
+    ],
+    "langue": "en"
+  },
+  "sections": [
+    {
+      "id": "outline",
+      "titre": "Outline",
+      "niveau": 1,
+      "chemin": [
+        "Outline"
+      ],
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "1. What Is Marketing?"
+        },
+        {
+          "type": "paragraphe",
+          "texte": "A. A Brief History of Marketing"
+        },
+        {
+          "type": "paragraphe",
+          "texte": "B. Purpose and Definitions of Marketing"
+        },
+        {
+          "type": "paragraphe",
+          "texte": "C. The Expanding Scope of Marketing"
+        },
+        {
+          "type": "paragraphe",
+          "texte": "2. The Marketing Process"
+        },
+        {
+          "type": "paragraphe",
+          "texte": "A. The Dual Approach to Marketing"
+        },
+        {
+          "type": "paragraphe",
+          "texte": "B. The 4 Fundamental Stages of Marketing"
+        },
+        {
+          "type": "paragraphe",
+          "texte": "3. Stage 1 of the Marketing Process: Tools & Methods for Analysis & Diagnosis"
+        },
+        {
+          "type": "paragraphe",
+          "texte": "A. Existing Data — Market Research"
+        },
+        {
+          "type": "paragraphe",
+          "texte": "B. New Data — Marketing Research"
+        }
+      ]
+    },
+    {
+      "id": "1-what-is-marketing",
+      "titre": "1. What Is Marketing?",
+      "niveau": 1,
+      "chemin": [
+        "1. What Is Marketing?"
+      ],
+      "contenu": []
+    },
+    {
+      "id": "a-a-brief-history-of-marketing",
+      "titre": "A. A Brief History of Marketing",
+      "niveau": 2,
+      "chemin": [
+        "1. What Is Marketing?",
+        "A. A Brief History of Marketing"
+      ],
+      "contenu": [
+        {
+          "type": "tableau",
+          "lignes": [
+            [
+              "Period",
+              "Approach",
+              "Key idea",
+              "Examples"
+            ],
+            [
+              "1620",
+              "Origins of marketing & branding",
+              "Wine merchants sign and promote their products → first brands",
+              "Grands Vins de Bordeaux (H. & O. Beyerman)"
+            ],
+            [
+              "Early 20th c.",
+              "Production & distribution",
+              "Affordability & availability: mass-produce, cut costs",
+              "Mass-produced cars"
+            ],
+            [
+              "1920s",
+              "Product",
+              "Quality & performance drive sales",
+              "Gillette safety razor"
+            ],
+            [
+              "1945–73",
+              "Selling",
+              "Sell at all costs: sales, promotions, heavy advertising, price cuts",
+              "BIC, Frigidaire"
+            ],
+            [
+              "1973–20??",
+              "Customer",
+              "Reign of the customer: identify needs before designing the product",
+              "Nike (“Just Do It”), L’Oréal (“Because You’re Worth It”)"
+            ],
+            [
+              "Early 21st c.",
+              "Societal",
+              "Brand commitment & authenticity: the brand sells values, not just a product",
+              "Dove (“Real Women, Real Beauty”), Patagonia (“Don’t Buy This Jacket”), No Logo (N. Klein)"
+            ]
+          ]
+        },
+        {
+          "type": "puce",
+          "niveau": 1,
+          "texte": "Production → Product → Selling: the offer pushes the demand."
+        },
+        {
+          "type": "puce",
+          "niveau": 1,
+          "texte": "Customer → Societal: the demand pulls the offer → customer-driven strategies."
+        },
+        {
+          "type": "puce",
+          "niveau": 1,
+          "texte": "Current challenges: AI revolution, geopolitical risk, triple planetary crisis (climate change, pollution, biodiversity loss)."
+        }
+      ]
+    },
+    {
+      "id": "b-purpose-and-definitions-of-marketing",
+      "titre": "B. Purpose and Definitions of Marketing",
+      "niveau": 2,
+      "chemin": [
+        "1. What Is Marketing?",
+        "B. Purpose and Definitions of Marketing"
+      ],
+      "contenu": [
+        {
+          "type": "puce",
+          "niveau": 1,
+          "texte": "Purpose — efficient exchange: organize the voluntary exchange of goods, services and information so that supply (producer) and demand (client) match efficiently in a competitive context."
+        },
+        {
+          "type": "puce",
+          "niveau": 1,
+          "texte": "Stimulates demand: aligns offerings with the market’s needs and wants; seeks to obtain the desired “answer” from the other party."
+        },
+        {
+          "type": "citation",
+          "texte": "“Marketing is the process by which companies create value for customers and build strong relationships in order to capture value from customers in return.” — Kotler et al., 2021"
+        },
+        {
+          "type": "citation",
+          "texte": "“Marketing is the activity, set of institutions, and processes for creating, communicating, delivering, and exchanging offerings that have value for customers, clients, partners, and society at large.” — American Marketing Association"
+        },
+        {
+          "type": "citation",
+          "texte": "“Marketing is the generous act of helping someone solve a problem. Their problem. Marketing helps others become who they seek to become.” — Seth Godin, 2018"
+        }
+      ]
+    },
+    {
+      "id": "c-the-expanding-scope-of-marketing",
+      "titre": "C. The Expanding Scope of Marketing",
+      "niveau": 2,
+      "chemin": [
+        "1. What Is Marketing?",
+        "C. The Expanding Scope of Marketing"
+      ],
+      "contenu": [
+        {
+          "type": "puce",
+          "niveau": 1,
+          "texte": "Social marketing (public sector): public authorities use marketing principles and techniques (e.g., the nudge: encouraging people to take the stairs) to make people:"
+        },
+        {
+          "type": "puce",
+          "niveau": 2,
+          "texte": "accept a behavior;"
+        },
+        {
+          "type": "puce",
+          "niveau": 2,
+          "texte": "reject a behavior;"
+        },
+        {
+          "type": "puce",
+          "niveau": 2,
+          "texte": "modify a behavior;"
+        },
+        {
+          "type": "puce",
+          "niveau": 2,
+          "texte": "voluntarily abandon a behavior."
+        },
+        {
+          "type": "puce",
+          "niveau": 2,
+          "texte": "Main objective: improve individual and collective well-being."
+        },
+        {
+          "type": "puce",
+          "niveau": 1,
+          "texte": "Political marketing: election campaigns use marketing tools (e.g., Obama’s campaigns)."
+        },
+        {
+          "type": "puce",
+          "niveau": 1,
+          "texte": "Non-profit marketing: NGOs and associations adopt marketing tools to reach their goals."
+        }
+      ]
+    },
+    {
+      "id": "case-study-come-and-say-gday-tourism-aus",
+      "titre": "Case study: “Come and Say G’day” (Tourism Australia)",
+      "niveau": 3,
+      "chemin": [
+        "1. What Is Marketing?",
+        "C. The Expanding Scope of Marketing",
+        "Case study: “Come and Say G’day” (Tourism Australia)"
+      ],
+      "contenu": [
+        {
+          "type": "puce",
+          "niveau": 1,
+          "texte": "Facts: destination-marketing video campaign by Tourism Australia."
+        },
+        {
+          "type": "puce",
+          "niveau": 1,
+          "texte": "Analysis grid: what is promoted and what is the key message? → who is the target (type of people interested)? → what is Tourism Australia’s objective, what value is created, and for whom?"
+        }
+      ]
+    },
+    {
+      "id": "2-the-marketing-process",
+      "titre": "2. The Marketing Process",
+      "niveau": 1,
+      "chemin": [
+        "2. The Marketing Process"
+      ],
+      "contenu": []
+    },
+    {
+      "id": "a-the-dual-approach-to-marketing",
+      "titre": "A. The Dual Approach to Marketing",
+      "niveau": 2,
+      "chemin": [
+        "2. The Marketing Process",
+        "A. The Dual Approach to Marketing"
+      ],
+      "contenu": [
+        {
+          "type": "puce",
+          "niveau": 1,
+          "texte": "“Analysis” facet = strategic marketing: put yourself in the customer’s shoes."
+        },
+        {
+          "type": "puce",
+          "niveau": 2,
+          "texte": "Market facts & trends analysis"
+        },
+        {
+          "type": "puce",
+          "niveau": 2,
+          "texte": "Segmentation (market segmentation)"
+        },
+        {
+          "type": "puce",
+          "niveau": 2,
+          "texte": "Targeting (target selection)"
+        },
+        {
+          "type": "puce",
+          "niveau": 2,
+          "texte": "Positioning (positioning choice) → STP"
+        },
+        {
+          "type": "puce",
+          "niveau": 1,
+          "texte": "“Action” facet = operational marketing: the marketing mix = the 4Ps (Product, Price, Place, Promotion), then implementation and control."
+        },
+        {
+          "type": "puce",
+          "niveau": 1,
+          "texte": "Strategic marketing (STP) feeds operational marketing (mix): analysis comes before action."
+        }
+      ]
+    },
+    {
+      "id": "b-the-4-fundamental-stages-of-marketing",
+      "titre": "B. The 4 Fundamental Stages of Marketing",
+      "niveau": 2,
+      "chemin": [
+        "2. The Marketing Process",
+        "B. The 4 Fundamental Stages of Marketing"
+      ],
+      "contenu": [
+        {
+          "type": "numero",
+          "texte": "Understand the marketplace — market analysis & diagnosis (market scan)."
+        },
+        {
+          "type": "numero",
+          "texte": "Design a marketing strategy — STP and branding (strategic decisions)."
+        },
+        {
+          "type": "numero",
+          "texte": "Construct an integrated marketing program — marketing mix, 4Ps (action plan)."
+        },
+        {
+          "type": "numero",
+          "texte": "Build sustainable relationships with customers — activation & control, KPIs (implementation & correction)."
+        },
+        {
+          "type": "puce",
+          "niveau": 1,
+          "texte": "Stages 1–4 create value for customers and build customer relationships → in return the company captures value from customers (profits and equity)."
+        },
+        {
+          "type": "image",
+          "fichier": "image1.png"
+        }
+      ]
+    },
+    {
+      "id": "case-study-the-difficult-launch-of-the-s",
+      "titre": "Case study: the difficult launch of the Smart Fortwo",
+      "niveau": 3,
+      "chemin": [
+        "2. The Marketing Process",
+        "B. The 4 Fundamental Stages of Marketing",
+        "Case study: the difficult launch of the Smart Fortwo"
+      ],
+      "contenu": [
+        {
+          "type": "puce",
+          "niveau": 1,
+          "texte": "Facts: launched in 1998 by Smart (DaimlerChrysler subsidiary), under its own brand; original concept by Nicolas Hayek (Swatch). Idea: combine an automotive group’s technical expertise with an entrepreneur’s creative vision."
+        },
+        {
+          "type": "puce",
+          "niveau": 1,
+          "texte": "Results: < 2,000 units sold in year 1 vs 20,000 expected; loss of nearly €4bn (2003–06); financial break-even only end of 2007, almost 10 years after launch."
+        },
+        {
+          "type": "puce",
+          "niveau": 1,
+          "texte": "Problem 1 — insufficient analysis: relevant idea (city car easy to drive and park, fuel-efficient, expressing social distinction; for young, trendy urban consumers), but who exactly the customers were and how many was never clearly established → sales potential based on weak assumptions."
+        },
+        {
+          "type": "puce",
+          "niveau": 1,
+          "texte": "Problem 2 — weak marketing mix:"
+        },
+        {
+          "type": "puce",
+          "niveau": 2,
+          "texte": "Product: technical defects; only 1 model, no real choice; confusion between brand and model."
+        },
+        {
+          "type": "puce",
+          "niveau": 2,
+          "texte": "Place: only 110 outlets in Europe (16 in France), bad locations, inexperienced sales force."
+        },
+        {
+          "type": "puce",
+          "niveau": 2,
+          "texte": "Price: perceived as extremely high; basic model too stripped down, costly options."
+        },
+        {
+          "type": "puce",
+          "niveau": 2,
+          "texte": "Promotion: ad campaign launched too early; slogan not clearly understood."
+        },
+        {
+          "type": "puce",
+          "niveau": 1,
+          "texte": "Solution — corrective actions: fixes in the mix (technical reliability, new points of sale, sales-force reorganization, better pricing, clearer communication) + range diversification:"
+        },
+        {
+          "type": "puce",
+          "niveau": 2,
+          "texte": "Roadster (2003): consistent with Smart’s spirit but expensive, 2 seats → only 43,000 units by 2005."
+        },
+        {
+          "type": "puce",
+          "niveau": 2,
+          "texte": "Forfour (2004): 4 seats, but head-on competition with mainstream entry-level models → withdrawn early 2006."
+        },
+        {
+          "type": "puce",
+          "niveau": 2,
+          "texte": "New Fortwo (2007): 20 cm longer, micro-hybrid engine, designed for U.S. expansion."
+        },
+        {
+          "type": "puce",
+          "niveau": 1,
+          "texte": "Result: global sales up from 100,000 to 180,000+ in 2008 → from tactical fixes to market fit."
+        }
+      ]
+    },
+    {
+      "id": "3-stage-1-of-the-marketing-process-tools",
+      "titre": "3. Stage 1 of the Marketing Process: Tools & Methods for Analysis & Diagnosis",
+      "niveau": 1,
+      "chemin": [
+        "3. Stage 1 of the Marketing Process: Tools & Methods for Analysis & Diagnosis"
+      ],
+      "contenu": [
+        {
+          "type": "puce",
+          "niveau": 1,
+          "texte": "Marketing Information System (MIS): reduces the element of chance in the marketing process; supports or warns managers in relation to their intuition."
+        },
+        {
+          "type": "puce",
+          "niveau": 1,
+          "texte": "Two research tools: market research (existing data) and marketing research (new data)."
+        }
+      ]
+    },
+    {
+      "id": "a-existing-data-market-research",
+      "titre": "A. Existing Data — Market Research",
+      "niveau": 2,
+      "chemin": [
+        "3. Stage 1 of the Marketing Process: Tools & Methods for Analysis & Diagnosis",
+        "A. Existing Data — Market Research"
+      ],
+      "contenu": [
+        {
+          "type": "puce",
+          "niveau": 1,
+          "texte": "Definition: investigates markets (the company itself, its macro- and micro-environment) → analyze opportunities/threats in a (new) market and develop a competitive advantage."
+        },
+        {
+          "type": "puce",
+          "niveau": 1,
+          "texte": "Combines external analysis (macro- and micro-environment) and internal analysis (company and brand)."
+        },
+        {
+          "type": "puce",
+          "niveau": 1,
+          "texte": "Data sources: generalist actors (Insee, Statista); professional unions (Fevad, Observatoire des métiers du BTP); market research institutes (Ipsos, Kantar, Circana)."
+        },
+        {
+          "type": "puce",
+          "niveau": 1,
+          "texte": "Key data: market size and evolution, market shares."
+        }
+      ]
+    },
+    {
+      "id": "macro-environment-analysis",
+      "titre": "Macro-environment analysis",
+      "niveau": 3,
+      "chemin": [
+        "3. Stage 1 of the Marketing Process: Tools & Methods for Analysis & Diagnosis",
+        "A. Existing Data — Market Research",
+        "Macro-environment analysis"
+      ],
+      "contenu": [
+        {
+          "type": "puce",
+          "niveau": 1,
+          "texte": "No control over it, but successful companies track the needs and trends poorly addressed by the market to seize opportunities."
+        },
+        {
+          "type": "tableau",
+          "lignes": [
+            [
+              "Fad",
+              "Trend",
+              "Megatrend"
+            ],
+            [
+              "Unpredictable, short duration, no social meaning, low-to-no economic and political impact",
+              "Direction or sequence of events, more predictable and long-lasting than a fad",
+              "Forms slowly at first, then impacts the marketplace for a long period"
+            ],
+            [
+              "E.g., Pokémon Go craze",
+              "E.g., “healthy” lifestyle",
+              "E.g., generative AI, planetary crisis"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "micro-environment-analysis",
+      "titre": "Micro-environment analysis",
+      "niveau": 3,
+      "chemin": [
+        "3. Stage 1 of the Marketing Process: Tools & Methods for Analysis & Diagnosis",
+        "A. Existing Data — Market Research",
+        "Micro-environment analysis"
+      ],
+      "contenu": [
+        {
+          "type": "puce",
+          "niveau": 1,
+          "texte": "Actors: customers, current competitors + potential new entrants, suppliers, intermediaries, substitutes, public."
+        },
+        {
+          "type": "puce",
+          "niveau": 1,
+          "texte": "Generally outside the company’s control, but mutual influence: the company’s decisions affect them, and vice versa."
+        },
+        {
+          "type": "puce",
+          "niveau": 1,
+          "texte": "Porter’s 5 (+1) Forces (1979): assesses market attractiveness through the balance of power between the company and other actors:"
+        },
+        {
+          "type": "puce",
+          "niveau": 2,
+          "texte": "rivalry among existing competitors;"
+        },
+        {
+          "type": "puce",
+          "niveau": 2,
+          "texte": "threat of new entrants;"
+        },
+        {
+          "type": "puce",
+          "niveau": 2,
+          "texte": "threat of substitute products;"
+        },
+        {
+          "type": "puce",
+          "niveau": 2,
+          "texte": "bargaining power of suppliers;"
+        },
+        {
+          "type": "puce",
+          "niveau": 2,
+          "texte": "bargaining power of buyers;"
+        },
+        {
+          "type": "puce",
+          "niveau": 2,
+          "texte": "+1: regulatory constraints of government."
+        },
+        {
+          "type": "image",
+          "fichier": "image2.png"
+        }
+      ]
+    },
+    {
+      "id": "internal-analysis",
+      "titre": "Internal analysis",
+      "niveau": 3,
+      "chemin": [
+        "3. Stage 1 of the Marketing Process: Tools & Methods for Analysis & Diagnosis",
+        "A. Existing Data — Market Research",
+        "Internal analysis"
+      ],
+      "contenu": [
+        {
+          "type": "puce",
+          "niveau": 1,
+          "texte": "At company and brand level, based on internal records and benchmarking; builds deep insight into current customers."
+        },
+        {
+          "type": "puce",
+          "niveau": 1,
+          "texte": "CRM systems (Customer Relationship Management): unified customer databases shared throughout the company (e.g., demographics, past purchases)."
+        },
+        {
+          "type": "puce",
+          "niveau": 1,
+          "texte": "Website analysis: vast volumes of data on customer behavior and trends (e.g., Google Analytics)."
+        }
+      ]
+    },
+    {
+      "id": "diagnosis-tool-swot-matrix",
+      "titre": "Diagnosis tool: SWOT matrix",
+      "niveau": 3,
+      "chemin": [
+        "3. Stage 1 of the Marketing Process: Tools & Methods for Analysis & Diagnosis",
+        "A. Existing Data — Market Research",
+        "Diagnosis tool: SWOT matrix"
+      ],
+      "contenu": [
+        {
+          "type": "tableau",
+          "lignes": [
+            [
+              "Strengths (internal analysis)",
+              "Weaknesses (internal analysis)"
+            ],
+            [
+              "What do you do better than others? What unique capabilities do you possess? What is your main strength?",
+              "What do competitors do better than you? What can you improve? What is your main weakness?"
+            ],
+            [
+              "Opportunities (external analysis)",
+              "Threats (external analysis)"
+            ],
+            [
+              "What trends may positively impact you? What great opportunities are available? What is your golden opportunity?",
+              "What trends may negatively impact you? What are the main dangers for your activity? What is your red-alert threat?"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "b-new-data-marketing-research",
+      "titre": "B. New Data — Marketing Research",
+      "niveau": 2,
+      "chemin": [
+        "3. Stage 1 of the Marketing Process: Tools & Methods for Analysis & Diagnosis",
+        "B. New Data — Marketing Research"
+      ],
+      "contenu": [
+        {
+          "type": "puce",
+          "niveau": 1,
+          "texte": "Definition: investigates any specific topic or issue related to the company’s customers and operations (e.g., ad effectiveness, new product design, predicting product/price acceptance)."
+        },
+        {
+          "type": "tableau",
+          "lignes": [
+            [
+              "",
+              "Qualitative",
+              "Quantitative"
+            ],
+            [
+              "Basis",
+              "Observation and discussions (interviews, focus groups)",
+              "Numbers and analysis (surveys)"
+            ],
+            [
+              "Effective for",
+              "In-depth exploration",
+              "Business decisions"
+            ],
+            [
+              "Useful to",
+              "Generate new product ideas, strengthen marketing strategy, understand purchase behavior",
+              "Test prototypes, identify target behavior, replicate results, compare ad effectiveness"
+            ]
+          ]
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Limitations of market & marketing research:"
+        },
+        {
+          "type": "numero",
+          "texte": "Very innovative products do not spontaneously fit into existing habits and practices."
+        },
+        {
+          "type": "numero",
+          "texte": "Consumer behavior is often elusive."
+        },
+        {
+          "type": "numero",
+          "texte": "Sudden changes in the market and its environment (geopolitical moves, competitors’ reactions) can invalidate findings."
+        }
+      ]
+    },
+    {
+      "id": "case-study-airbnbs-entry-strategy-in-fra",
+      "titre": "Case study: Airbnb’s entry strategy in France",
+      "niveau": 3,
+      "chemin": [
+        "3. Stage 1 of the Marketing Process: Tools & Methods for Analysis & Diagnosis",
+        "B. New Data — Marketing Research",
+        "Case study: Airbnb’s entry strategy in France"
+      ],
+      "contenu": [
+        {
+          "type": "puce",
+          "niveau": 1,
+          "texte": "Problem: early European expansion — Airbnb assumed standard digital marketing would scale supply (hosts)."
+        },
+        {
+          "type": "puce",
+          "niveau": 1,
+          "texte": "Research: qualitative customer discovery — face-to-face interviews and focus groups with potential hosts."
+        },
+        {
+          "type": "puce",
+          "niveau": 1,
+          "texte": "Cause (insights): strong distrust of digital trust metrics from foreign platforms; digital ads felt impersonal and untrustworthy → terrible conversion rates; French hosts needed human contact before letting strangers into their homes."
+        },
+        {
+          "type": "puce",
+          "niveau": 1,
+          "texte": "Solution — strategy pivot: hyper-localized grassroots campaign: information booths at local festivals, event sponsoring, neighborhood meetups, physical flyers."
+        },
+        {
+          "type": "puce",
+          "niveau": 1,
+          "texte": "Result: CPA (Cost Per Acquisition) 5× cheaper than Facebook ads; France became one of Airbnb’s most lucrative global markets."
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Airbnb’s market research framework (used when entering any new territory):"
+        },
+        {
+          "type": "tableau",
+          "lignes": [
+            [
+              "Research dimension",
+              "Method",
+              "Strategy outcome"
+            ],
+            [
+              "Cultural validation",
+              "On-the-ground focus groups, face-to-face town halls",
+              "Shift from online ads to community-led field marketing"
+            ],
+            [
+              "Friction identification",
+              "Deep-dive studies of local banking infrastructure and internet penetration",
+              "Partnering with local middlemen (e.g., Casas Particulares in Cuba) and remittance companies to bypass credit-card gaps"
+            ],
+            [
+              "Regulatory mapping",
+              "Compliance research units mapping local zoning and lodging laws",
+              "Joint initiatives with municipal tourism boards to legitimize home-sharing"
+            ]
+          ]
+        }
+      ]
+    }
+  ],
+  "jeux": [
+    {
+      "id": "MK-CM1-01",
+      "type": "TRIER",
+      "titre": "Which era of marketing?",
+      "consigne": "Match each situation with the marketing era it illustrates, then put the eras in chronological order.",
+      "origine": "cours ; situations reformulées",
+      "hors_cours": false,
+      "section": "a-a-brief-history-of-marketing",
+      "valide": true,
+      "bonus": null,
+      "question_suite": "in which eras does the offer push the demand, and in which does the demand pull the offer? → Production, Product, Selling = push ; Customer, Societal = pull (customer-driven)",
+      "rappel": null,
+      "categories": [
+        "Origins (1620)",
+        "Production (early 20th c.)",
+        "Product (1920s)",
+        "Selling (1945–73)",
+        "Customer (1973–)",
+        "Societal (21st c.)"
+      ],
+      "cartes": [
+        {
+          "texte": "Wine merchants sign and promote their bottles, creating the first brands",
+          "categorie": "Origins (1620)"
+        },
+        {
+          "texte": "A carmaker mass-produces one model to cut costs and make it affordable",
+          "categorie": "Production (early 20th c.)"
+        },
+        {
+          "texte": "Gillette sells its safety razor on its quality and performance",
+          "categorie": "Product (1920s)"
+        },
+        {
+          "texte": "BIC and Frigidaire push sales with promotions, heavy advertising and price cuts",
+          "categorie": "Selling (1945–73)"
+        },
+        {
+          "texte": "L'Oréal studies customer needs before designing a product: \"Because You're Worth It\"",
+          "categorie": "Customer (1973–)"
+        },
+        {
+          "texte": "Patagonia runs \"Don't Buy This Jacket\": the brand sells values, not just a product",
+          "categorie": "Societal (21st c.)"
+        }
+      ],
+      "brut": "titre : Which era of marketing?\nconsigne : Match each situation with the marketing era it illustrates, then put the eras in chronological order.\ncatégories : Origins (1620) / Production (early 20th c.) / Product (1920s) / Selling (1945–73) / Customer (1973–) / Societal (21st c.)\norigine : cours ; situations reformulées\n- Wine merchants sign and promote their bottles, creating the first brands → Origins (1620)\n- A carmaker mass-produces one model to cut costs and make it affordable → Production (early 20th c.)\n- Gillette sells its safety razor on its quality and performance → Product (1920s)\n- BIC and Frigidaire push sales with promotions, heavy advertising and price cuts → Selling (1945–73)\n- L'Oréal studies customer needs before designing a product: \"Because You're Worth It\" → Customer (1973–)\n- Patagonia runs \"Don't Buy This Jacket\": the brand sells values, not just a product → Societal (21st c.)\nquestion bonus : in which eras does the offer push the demand, and in which does the demand pull the offer? → Production, Product, Selling = push ; Customer, Societal = pull (customer-driven)"
+    },
+    {
+      "id": "MK-CM1-02",
+      "type": "TROUS",
+      "titre": "Defining marketing",
+      "consigne": null,
+      "origine": "cours",
+      "hors_cours": false,
+      "section": "b-purpose-and-definitions-of-marketing",
+      "valide": true,
+      "bonus": null,
+      "question_suite": null,
+      "rappel": null,
+      "textes": [
+        [
+          {
+            "texte": "\"Marketing is the process by which companies "
+          },
+          {
+            "trou": "create value"
+          },
+          {
+            "texte": " for customers and build strong "
+          },
+          {
+            "trou": "relationships"
+          },
+          {
+            "texte": " in order to "
+          },
+          {
+            "trou": "capture value"
+          },
+          {
+            "texte": " from customers in return.\" — "
+          },
+          {
+            "trou": "Kotler"
+          },
+          {
+            "texte": " et al., 2021"
+          }
+        ],
+        [
+          {
+            "texte": "\"Marketing is the activity, set of institutions, and processes for creating, "
+          },
+          {
+            "trou": "communicating"
+          },
+          {
+            "texte": ", "
+          },
+          {
+            "trou": "delivering"
+          },
+          {
+            "texte": ", and "
+          },
+          {
+            "trou": "exchanging"
+          },
+          {
+            "texte": " offerings that have value for customers, clients, partners, and "
+          },
+          {
+            "trou": "society"
+          },
+          {
+            "texte": " at large.\" — "
+          },
+          {
+            "trou": "American Marketing Association"
+          }
+        ]
+      ],
+      "distracteurs": [
+        "maximize profit",
+        "sell",
+        "Porter",
+        "shareholders"
+      ],
+      "brut": "titre : Defining marketing\norigine : cours\ntexte : \"Marketing is the process by which companies {create value} for customers and build strong {relationships} in order to {capture value} from customers in return.\" — {Kotler} et al., 2021\ntexte : \"Marketing is the activity, set of institutions, and processes for creating, {communicating}, {delivering}, and {exchanging} offerings that have value for customers, clients, partners, and {society} at large.\" — {American Marketing Association}\ndistracteurs : maximize profit, sell, Porter, shareholders"
+    },
+    {
+      "id": "MK-CM1-03",
+      "type": "CITER",
+      "titre": "The 4 fundamental stages of the marketing process",
+      "consigne": "Name the 4 stages in order.",
+      "origine": "cours",
+      "hors_cours": false,
+      "section": "b-the-4-fundamental-stages-of-marketing",
+      "valide": true,
+      "bonus": null,
+      "question_suite": "what does the company get in return? → it captures value from customers (profits and equity)",
+      "rappel": null,
+      "chrono": 60,
+      "ordre": true,
+      "reponses": [
+        {
+          "reponse": "Understand the marketplace (market analysis & diagnosis)",
+          "variantes": [
+            "understand the marketplace",
+            "market analysis",
+            "market scan",
+            "diagnosis"
+          ]
+        },
+        {
+          "reponse": "Design a marketing strategy (STP & branding)",
+          "variantes": [
+            "marketing strategy",
+            "STP",
+            "branding"
+          ]
+        },
+        {
+          "reponse": "Construct an integrated marketing program (marketing mix, 4 Ps)",
+          "variantes": [
+            "marketing program",
+            "marketing mix",
+            "4 Ps",
+            "action plan"
+          ]
+        },
+        {
+          "reponse": "Build sustainable relationships with customers (activation & control, KPIs)",
+          "variantes": [
+            "relationships",
+            "activation",
+            "control",
+            "KPIs"
+          ]
+        }
+      ],
+      "brut": "titre : The 4 fundamental stages of the marketing process\nconsigne : Name the 4 stages in order.\nchrono : 60\nordre : oui\norigine : cours\n- Understand the marketplace (market analysis & diagnosis) || understand the marketplace / market analysis / market scan / diagnosis\n- Design a marketing strategy (STP & branding) || marketing strategy / STP / branding\n- Construct an integrated marketing program (marketing mix, 4 Ps) || marketing program / marketing mix / 4 Ps / action plan\n- Build sustainable relationships with customers (activation & control, KPIs) || relationships / activation / control / KPIs\nquestion bonus : what does the company get in return? → it captures value from customers (profits and equity)"
+    },
+    {
+      "id": "MK-CM1-04",
+      "type": "ANALYSE",
+      "titre": "The difficult launch of the Smart Fortwo (1998)",
+      "consigne": null,
+      "origine": "cours",
+      "hors_cours": false,
+      "section": "case-study-the-difficult-launch-of-the-s",
+      "valide": true,
+      "bonus": null,
+      "question_suite": null,
+      "rappel": null,
+      "etapes": [
+        {
+          "case": "Problème",
+          "etiquette": "< 2,000 units sold in year 1 vs 20,000 expected ; nearly €4bn lost (2003–06)"
+        },
+        {
+          "case": "Cause",
+          "etiquette": "insufficient analysis (who the customers were and how many was never established) + weak mix: technical defects, only 110 outlets, price seen as very high, unclear advertising"
+        },
+        {
+          "case": "Solution",
+          "etiquette": "fix the mix (reliability, new outlets, better pricing, clearer communication) + diversify the range (Roadster, Forfour, New Fortwo for the US)"
+        },
+        {
+          "case": "Résultat",
+          "etiquette": "break-even only end of 2007 ; sales from 100,000 to 180,000+ in 2008 → market fit"
+        }
+      ],
+      "brut": "titre : The difficult launch of the Smart Fortwo (1998)\norigine : cours\n- Problème : < 2,000 units sold in year 1 vs 20,000 expected ; nearly €4bn lost (2003–06)\n- Cause : insufficient analysis (who the customers were and how many was never established) + weak mix: technical defects, only 110 outlets, price seen as very high, unclear advertising\n- Solution : fix the mix (reliability, new outlets, better pricing, clearer communication) + diversify the range (Roadster, Forfour, New Fortwo for the US)\n- Résultat : break-even only end of 2007 ; sales from 100,000 to 180,000+ in 2008 → market fit"
+    },
+    {
+      "id": "MK-CM1-06",
+      "type": "TRIER",
+      "titre": "Fad, trend or megatrend?",
+      "consigne": null,
+      "origine": "cours (3 premiers exemples) ; autres exemples ajoutés",
+      "hors_cours": true,
+      "section": "macro-environment-analysis",
+      "valide": true,
+      "bonus": null,
+      "question_suite": null,
+      "rappel": null,
+      "categories": [
+        "Fad",
+        "Trend",
+        "Megatrend"
+      ],
+      "cartes": [
+        {
+          "texte": "The Pokémon Go craze",
+          "categorie": "Fad"
+        },
+        {
+          "texte": "The \"healthy\" lifestyle",
+          "categorie": "Trend"
+        },
+        {
+          "texte": "Generative AI",
+          "categorie": "Megatrend"
+        },
+        {
+          "texte": "The planetary crisis",
+          "categorie": "Megatrend"
+        },
+        {
+          "texte": "A viral dance challenge that disappears within weeks",
+          "categorie": "Fad"
+        },
+        {
+          "texte": "The growing demand for plant-based food",
+          "categorie": "Trend"
+        },
+        {
+          "texte": "Ageing populations in Europe",
+          "categorie": "Megatrend"
+        }
+      ],
+      "brut": "titre : Fad, trend or megatrend?\ncatégories : Fad / Trend / Megatrend\norigine : cours (3 premiers exemples) ; autres exemples ajoutés\n- The Pokémon Go craze → Fad\n- The \"healthy\" lifestyle → Trend\n- Generative AI → Megatrend\n- The planetary crisis → Megatrend\n- A viral dance challenge that disappears within weeks → Fad\n- The growing demand for plant-based food → Trend\n- Ageing populations in Europe → Megatrend"
+    },
+    {
+      "id": "MK-CM1-05",
+      "type": "CITER",
+      "titre": "Porter's 5 (+1) forces (1979)",
+      "consigne": "Name the forces that determine market attractiveness.",
+      "origine": "cours",
+      "hors_cours": false,
+      "section": "micro-environment-analysis",
+      "valide": true,
+      "bonus": null,
+      "question_suite": null,
+      "rappel": null,
+      "chrono": 75,
+      "ordre": false,
+      "reponses": [
+        {
+          "reponse": "Rivalry among existing competitors",
+          "variantes": [
+            "rivalry",
+            "competitors"
+          ]
+        },
+        {
+          "reponse": "Threat of new entrants",
+          "variantes": [
+            "new entrants"
+          ]
+        },
+        {
+          "reponse": "Threat of substitute products",
+          "variantes": [
+            "substitutes"
+          ]
+        },
+        {
+          "reponse": "Bargaining power of suppliers",
+          "variantes": [
+            "suppliers"
+          ]
+        },
+        {
+          "reponse": "Bargaining power of buyers",
+          "variantes": [
+            "buyers",
+            "customers"
+          ]
+        },
+        {
+          "reponse": "(+1) Regulatory constraints of government",
+          "variantes": [
+            "government",
+            "regulation",
+            "regulatory"
+          ]
+        }
+      ],
+      "brut": "titre : Porter's 5 (+1) forces (1979)\nconsigne : Name the forces that determine market attractiveness.\nchrono : 75\nordre : non\norigine : cours\n- Rivalry among existing competitors || rivalry / competitors\n- Threat of new entrants || new entrants\n- Threat of substitute products || substitutes\n- Bargaining power of suppliers || suppliers\n- Bargaining power of buyers || buyers / customers\n- (+1) Regulatory constraints of government || government / regulation / regulatory"
+    },
+    {
+      "id": "MK-CM1-07",
+      "type": "TRIER",
+      "titre": "Build a SWOT",
+      "consigne": "A French organic cosmetics brand prepares its diagnosis. Place each finding in the right box.",
+      "origine": "ajouté (cas inventé) ; grille du cours",
+      "hors_cours": true,
+      "section": "diagnosis-tool-swot-matrix",
+      "valide": true,
+      "bonus": null,
+      "question_suite": null,
+      "rappel": "S and W come from the internal analysis ; O and T from the external analysis",
+      "categories": [
+        "Strength",
+        "Weakness",
+        "Opportunity",
+        "Threat"
+      ],
+      "cartes": [
+        {
+          "texte": "Its products hold an official organic label that competitors lack",
+          "categorie": "Strength"
+        },
+        {
+          "texte": "Its loyal customers recommend it a lot",
+          "categorie": "Strength"
+        },
+        {
+          "texte": "It is almost absent from online sales",
+          "categorie": "Weakness"
+        },
+        {
+          "texte": "Its production costs are higher than its rivals'",
+          "categorie": "Weakness"
+        },
+        {
+          "texte": "Consumers increasingly want natural ingredients",
+          "categorie": "Opportunity"
+        },
+        {
+          "texte": "A large retailer is looking for organic brands for its shelves",
+          "categorie": "Opportunity"
+        },
+        {
+          "texte": "A global giant launches a cheaper organic range",
+          "categorie": "Threat"
+        },
+        {
+          "texte": "A new regulation will make labelling more expensive",
+          "categorie": "Threat"
+        }
+      ],
+      "brut": "titre : Build a SWOT\nconsigne : A French organic cosmetics brand prepares its diagnosis. Place each finding in the right box.\ncatégories : Strength / Weakness / Opportunity / Threat\norigine : ajouté (cas inventé) ; grille du cours\n- Its products hold an official organic label that competitors lack → Strength\n- Its loyal customers recommend it a lot → Strength\n- It is almost absent from online sales → Weakness\n- Its production costs are higher than its rivals' → Weakness\n- Consumers increasingly want natural ingredients → Opportunity\n- A large retailer is looking for organic brands for its shelves → Opportunity\n- A global giant launches a cheaper organic range → Threat\n- A new regulation will make labelling more expensive → Threat\nrappel : S and W come from the internal analysis ; O and T from the external analysis"
+    },
+    {
+      "id": "MK-CM1-08",
+      "type": "TRIER",
+      "titre": "Which research method?",
+      "consigne": null,
+      "origine": "ajouté (situations inventées) ; catégories du cours",
+      "hors_cours": true,
+      "section": "b-new-data-marketing-research",
+      "valide": true,
+      "bonus": null,
+      "question_suite": "name one limit of research → very innovative products, elusive consumer behaviour, sudden market changes",
+      "rappel": null,
+      "categories": [
+        "Market research (existing data)",
+        "Qualitative marketing research",
+        "Quantitative marketing research"
+      ],
+      "cartes": [
+        {
+          "texte": "Checking the size and growth of the French e-bike market on Insee and Statista",
+          "categorie": "Market research (existing data)"
+        },
+        {
+          "texte": "Reading a Kantar report to get each brand's market share",
+          "categorie": "Market research (existing data)"
+        },
+        {
+          "texte": "Running focus groups to understand why people hesitate to buy second-hand",
+          "categorie": "Qualitative marketing research"
+        },
+        {
+          "texte": "Interviewing 15 potential hosts face to face to generate new service ideas",
+          "categorie": "Qualitative marketing research"
+        },
+        {
+          "texte": "Surveying 2,000 people to test which of two prototypes they prefer",
+          "categorie": "Quantitative marketing research"
+        },
+        {
+          "texte": "Comparing the effectiveness of two ad campaigns with click and sales figures",
+          "categorie": "Quantitative marketing research"
+        }
+      ],
+      "brut": "titre : Which research method?\ncatégories : Market research (existing data) / Qualitative marketing research / Quantitative marketing research\norigine : ajouté (situations inventées) ; catégories du cours\n- Checking the size and growth of the French e-bike market on Insee and Statista → Market research (existing data)\n- Reading a Kantar report to get each brand's market share → Market research (existing data)\n- Running focus groups to understand why people hesitate to buy second-hand → Qualitative marketing research\n- Interviewing 15 potential hosts face to face to generate new service ideas → Qualitative marketing research\n- Surveying 2,000 people to test which of two prototypes they prefer → Quantitative marketing research\n- Comparing the effectiveness of two ad campaigns with click and sales figures → Quantitative marketing research\nquestion bonus : name one limit of research → very innovative products, elusive consumer behaviour, sudden market changes"
+    },
+    {
+      "id": "MK-CM1-09",
+      "type": "ANALYSE",
+      "titre": "Airbnb's entry strategy in France",
+      "consigne": null,
+      "origine": "cours",
+      "hors_cours": false,
+      "section": "case-study-airbnbs-entry-strategy-in-fra",
+      "valide": true,
+      "bonus": null,
+      "question_suite": null,
+      "rappel": null,
+      "etapes": [
+        {
+          "case": "Problème",
+          "etiquette": "early European expansion: Airbnb assumed standard digital marketing would bring enough hosts"
+        },
+        {
+          "case": "Cause",
+          "etiquette": "face-to-face interviews and focus groups showed French hosts distrusted foreign platforms and digital ads ; they needed human contact"
+        },
+        {
+          "case": "Solution",
+          "etiquette": "hyper-local grassroots campaign: booths at festivals, event sponsoring, neighbourhood meetups, flyers"
+        },
+        {
+          "case": "Résultat",
+          "etiquette": "CPA 5× cheaper than Facebook ads ; France became one of Airbnb's most lucrative markets"
+        }
+      ],
+      "brut": "titre : Airbnb's entry strategy in France\norigine : cours\n- Problème : early European expansion: Airbnb assumed standard digital marketing would bring enough hosts\n- Cause : face-to-face interviews and focus groups showed French hosts distrusted foreign platforms and digital ads ; they needed human contact\n- Solution : hyper-local grassroots campaign: booths at festivals, event sponsoring, neighbourhood meetups, flyers\n- Résultat : CPA 5× cheaper than Facebook ads ; France became one of Airbnb's most lucrative markets"
+    }
+  ],
+  "alertes": {
+    "erreurs": [],
+    "avertissements": []
+  }
+}

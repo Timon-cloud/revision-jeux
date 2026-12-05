@@ -1,11 +1,12 @@
 // Affichage d'une partie du cours (« Revoir le cours »).
 import { h } from "../commun/dom";
+import { t } from "../commun/langue";
 import { urlImage } from "../donnees";
 import type { Seance } from "../types";
 
 export function rendreSection(seance: Seance, sectionId: string | null): HTMLElement {
   const section = seance.sections.find((s) => s.id === sectionId);
-  if (!section) return h("div", { class: "cours" }, h("p", {}, "Partie du cours introuvable."));
+  if (!section) return h("div", { class: "cours" }, h("p", {}, t("Partie du cours introuvable.")));
 
   const corps = h("div", { class: "cours-corps" });
   let liste: HTMLElement | null = null; // regroupe les puces / numéros qui se suivent
@@ -41,7 +42,7 @@ export function rendreSection(seance: Seance, sectionId: string | null): HTMLEle
         break;
     }
   }
-  if (!section.contenu.length) corps.append(h("p", { class: "discret" }, "Cette partie n'a pas de texte de cours."));
+  if (!section.contenu.length) corps.append(h("p", { class: "discret" }, t("Cette partie n'a pas de texte de cours.")));
 
   return h("div", { class: "cours" },
     h("p", { class: "cours-chemin" }, section.chemin.join(" › ")),

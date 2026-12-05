@@ -4,6 +4,7 @@
 // réponse serait toujours au même endroit). Après la réponse, chaque choix reprend sa
 // lettre d'origine, pour que l'explication (« D est faux ») reste juste.
 
+import { t } from "../commun/langue";
 import { h, melanger } from "../commun/dom";
 import type { JeuCas } from "../types";
 import type { Moteur } from "./moteur";
@@ -28,7 +29,7 @@ export const cas: Moteur<JeuCas> = {
       return { c, b };
     });
     const explication = h("div", { class: "explication", hidden: true },
-      h("h3", {}, "Explication"), h("p", {}, jeu.explication ?? ""));
+      h("h3", {}, t("Explication")), h("p", {}, jeu.explication ?? ""));
 
     zone.append(
       h("div", { class: "enonce" }, jeu.enonce ?? ""),

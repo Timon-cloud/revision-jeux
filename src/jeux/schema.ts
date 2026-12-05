@@ -7,6 +7,7 @@
 // numéros = étiquettes interchangeables (les 10 pétales de la fleur).
 // À la fin, le schéma d'origine du cours s'affiche en dessous, pour comparer.
 
+import { t } from "../commun/langue";
 import { h, melanger } from "../commun/dom";
 import { urlImage } from "../donnees";
 import type { JeuSchema } from "../types";
@@ -83,7 +84,7 @@ export const schema: Moteur<JeuSchema> = {
     for (const e of etiquettes.filter((x) => !x.enJeu)) poser(e, caseLibre(e)!, "deja-su");
 
     zone.append(
-      h("p", { class: "indication" }, "Glisse une étiquette sur sa case, ou touche l'étiquette puis la case."),
+      h("p", { class: "indication" }, t("Glisse une étiquette sur sa case, ou touche l'étiquette puis la case.")),
       h("div", { class: "reserve-cadre" }, reserve),
       cadre,
     );
@@ -186,7 +187,7 @@ export const schema: Moteur<JeuSchema> = {
         }
         reserve.parentElement!.hidden = true;
         if (jeu.image) {
-          zone.append(h("div", { class: "schema-origine" }, h("h3", {}, "Le schéma du cours"),
+          zone.append(h("div", { class: "schema-origine" }, h("h3", {}, t("Le schéma du cours")),
             h("img", { src: urlImage(ctx.seance, jeu.image), alt: jeu.titre ?? "Schéma du cours" })));
         }
         return {

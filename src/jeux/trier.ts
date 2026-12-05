@@ -5,6 +5,7 @@
 // revient dans la pioche et sera marquée en orange une fois bien placée.
 
 import Sortable from "sortablejs";
+import { t } from "../commun/langue";
 import { h, melanger } from "../commun/dom";
 import type { JeuTrier } from "../types";
 import type { Moteur } from "./moteur";
@@ -13,6 +14,7 @@ interface Carte {
   cle: string;
   texte: string;
   categorie: string;
+  precision?: string;
   placee: boolean;
   ratee: boolean;
   essaiFaux?: string;
@@ -57,7 +59,9 @@ export const trier: Moteur<JeuTrier> = {
     });
 
     zone.append(
-      h("p", { class: "indication" }, `Glisse une carte dans sa ${jeu.nomCase ?? "catégorie"}, ou touche la carte puis la ${jeu.nomCase ?? "catégorie"}.`),
+      h("p", { class: "indication" }, jeu.nomCase === "case"
+        ? t("Glisse une carte dans sa case, ou touche la carte puis la case.")
+        : t("Glisse une carte dans sa catégorie, ou touche la carte puis la catégorie.")),
       h("div", { class: "pioche-cadre" }, pioche),
       h("div", { class: `categories n${jeu.categories.length}${jeu.enchainement ? " enchainement" : ""}` }, blocsCategories),
     );
@@ -146,7 +150,7 @@ export const trier: Moteur<JeuTrier> = {
           total: cartes.length,
           lignes: cartes.map((c) => ({
             cle: c.cle,
-            attendu: `${c.texte} → ${c.categorie}`,
+            attendu: `${c.texte} → ${c.categorie}${c.precision ? ` (${c.precision})` : ""}`,
             donne: c.essaiFaux ? `${c.texte} → ${c.essaiFaux}` : undefined,
             ok: c.placee && !c.ratee,
           })),

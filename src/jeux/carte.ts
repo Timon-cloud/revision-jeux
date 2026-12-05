@@ -16,16 +16,17 @@ import { zoom, type ZoomTransform } from "d3-zoom";
 import type { Feature, FeatureCollection, Geometry, MultiPolygon, Polygon } from "geojson";
 import { feature } from "topojson-client";
 import mondeUrl from "world-atlas/countries-50m.json?url";
+import { t } from "../commun/langue";
 import { h, melanger } from "../commun/dom";
 import { normaliser } from "../commun/texte";
 import type { JeuCarte } from "../types";
-import { nomFr } from "./carte/pays";
+import { ALIAS_PAYS, NOMS_FR, nomFr } from "./carte/pays";
 import type { Cadre, ReglageCarte, Ville } from "./carte/reglage";
 import type { Moteur } from "./moteur";
 
 const fichiers = import.meta.glob<{ default: Record<string, ReglageCarte> }>("../../cartes/*.ts", { eager: true });
-const REGLAGES: Record<string, Record<string, ReglageCarte>> = Object.fromEntries(
-  Object.entries(fichiers).map(([chemin, m]) => [chemin.split("/").pop()!.replace(/\.ts$/, ""), m.default]));
+// Les identifiants de jeux sont uniques : on réunit tous les fichiers.
+const REGLAGES: Record<string, ReglageCarte> = Object.assign({}, ...Object.values(fichiers).map((m) => m.default));
 
 type Pays = Feature<Geometry, { name: string }>;
 let mondeCharge: Promise<Pays[]> | null = null;
@@ -72,6 +73,7 @@ interface Cible {
   etape: Etape;
   lieu: string; // tel qu'écrit dans le .docx
   pays?: Set<string>; // niveau pays : noms anglais acceptés
+  noms?: string[]; // niveau pays : les noms de pays tels qu'écrits dans le .docx
   villes?: Ville[]; // niveau ville : 1 ville, ou 2 pour une ligne
   touchees: Set<Ville>; // extrémités déjà touchées (ligne)
   etat: "juste" | "apres-erreur" | "manquee" | "deja-su" | null;
@@ -83,6 +85,7 @@ interface Etape {
   groupe: string | null;
   indice: string | null;
   indiceVu: boolean;
+  info: string | null; // affichée quand le lieu est trouvé (réglage lieuEstElement)
   erreurs: number; // depuis le dernier lieu trouvé
   cibles: Cible[];
 }
@@ -91,7 +94,7 @@ export const carte: Moteur<JeuCarte> = {
   consigneParDefaut: "Place chaque élément sur la carte.",
 
   monter(zone, jeu, ctx, cles) {
-    const reglage = REGLAGES[ctx.seance.seance]?.[jeu.id];
+    const reglage = REGLAGES[jeu.id];
     if (!reglage) {
       zone.append(h("p", {}, `Réglage de carte introuvable pour ${jeu.id} dans cartes/${ctx.seance.seance}.ts.`));
       return { total: 0, arreter: () => ({ score: 0, total: 0, lignes: [] }) };
@@ -104,7 +107,10 @@ export const carte: Moteur<JeuCarte> = {
 
     // --- Les étapes et les lieux à trouver ------------------------------------
     const etapes: Etape[] = jeu.lieux.map((l, i) => {
-      const e: Etape = { element: l.element, groupe: l.groupe, indice: l.indice, indiceVu: false, erreurs: 0, cibles: [] };
+      const e: Etape = {
+        element: l.element, groupe: l.groupe, indice: l.indice, indiceVu: false, erreurs: 0, cibles: [],
+        info: reglage.lieuEstElement ? l.reponse_texte : null,
+      };
       const nouvelle = (cle: string, lieu: string, extra: Partial<Cible>): Cible =>
         ({ cle, etape: e, lieu, touchees: new Set(), etat: cles && !cles.includes(cle) ? "deja-su" : null, ...extra });
       if (parVille) {
@@ -115,7 +121,8 @@ export const carte: Moteur<JeuCarte> = {
           return nouvelle(`${i}-${j}`, r, { villes: vs as Ville[] });
         });
       } else {
-        e.cibles = [nouvelle(String(i), l.reponses.join(" ou "), { pays: new Set() })];
+        const noms = reglage.lieuEstElement ? [l.element] : l.reponses;
+        e.cibles = [nouvelle(String(i), noms.join(t(" ou ")), { pays: new Set(), noms })];
       }
       return e;
     });
@@ -127,15 +134,15 @@ export const carte: Moteur<JeuCarte> = {
     const nomEl = h("strong", { class: "carte-element" });
     const progression = h("span", { class: "discret" });
     const message = h("p", { class: "carte-message" });
-    const boutonIndice = h("button", { class: "btn btn-discret", type: "button", hidden: true }, "Indice");
+    const boutonIndice = h("button", { class: "btn btn-discret", type: "button", hidden: true }, t("Indice"));
     const bandeau = h("div", { class: "carte-bandeau" },
-      h("p", {}, "À placer : ", nomEl, " ", progression), h("div", { class: "carte-actions" }, boutonIndice), message);
+      h("p", {}, t("À placer : "), nomEl, " ", progression), h("div", { class: "carte-actions" }, boutonIndice), message);
     boutonIndice.addEventListener("click", () => {
       const e = aJouer[courante];
       if (!actif || !e?.indice) return;
       e.indiceVu = true;
       boutonIndice.hidden = true;
-      message.textContent = `Indice : ${e.indice} (sans point)`;
+      message.textContent = t("Indice : {i} (sans point)", { i: e.indice });
     });
 
     // --- La carte -----------------------------------------------------------------
@@ -148,9 +155,9 @@ export const carte: Moteur<JeuCarte> = {
     const calquePastilles = s("g");
     principal.append(calquePays, calqueLignes, calqueVilles, calquePastilles);
     svg.append(fond, principal);
-    const chargement = h("p", { class: "discret" }, "Chargement de la carte…");
+    const chargement = h("p", { class: "discret" }, t("Chargement de la carte…"));
     zone.append(bandeau, chargement, h("div", { class: "carte-cadre" }, svg),
-      h("p", { class: "discret legende-image" }, "Zoom : deux doigts ou molette ; glisser pour déplacer."));
+      h("p", { class: "discret legende-image" }, t("Zoom : deux doigts ou molette ; glisser pour déplacer.")));
 
     const projPrincipale = geoAzimuthalEqualArea()
       .rotate([-(reglage.vue[0] + reglage.vue[2]) / 2, -(reglage.vue[1] + reglage.vue[3]) / 2])
@@ -280,7 +287,7 @@ export const carte: Moteur<JeuCarte> = {
       const restantes = e.cibles.filter((c) => c.etat === null);
       const total = e.cibles.length;
       nomEl.textContent = e.element + (e.groupe ? ` (${e.groupe})` : "");
-      progression.textContent = parVille && total > 1 ? `— ${total - restantes.length} / ${total} trouvé${total > 1 ? "s" : ""}` : "";
+      progression.textContent = parVille && total > 1 ? t(total > 1 ? "— {a} / {n} trouvés" : "— {a} / {n} trouvé", { a: total - restantes.length, n: total }) : "";
       boutonIndice.hidden = !e.indice || e.indiceVu;
     }
 
@@ -306,12 +313,12 @@ export const carte: Moteur<JeuCarte> = {
       const enCours = e.cibles.filter((c) => c.etat === null);
       enCours.forEach((c) => (c.essaiFaux ??= nom));
       if (e.erreurs >= ESSAIS) {
-        message.textContent = `Raté : ${e.cibles.filter((c) => c.etat === null).map((c) => c.lieu).join(", ")}`;
+        message.textContent = t("Raté : {l}", { l: e.cibles.filter((c) => c.etat === null).map((c) => c.lieu).join(", ") });
         enCours.forEach((c) => marquer(c, "manquee"));
         e.erreurs = 0;
         suivante();
       } else {
-        message.textContent = `${parVille ? "Non" : `${nom} : non`} (essai ${e.erreurs} / ${ESSAIS})`;
+        message.textContent = parVille ? t("Non (essai {e} / {n})", { e: e.erreurs, n: ESSAIS }) : t("{p} : non (essai {e} / {n})", { p: nom, e: e.erreurs, n: ESSAIS });
       }
     }
 
@@ -320,7 +327,7 @@ export const carte: Moteur<JeuCarte> = {
       const c = aJouer[courante]?.cibles[0];
       if (!c || c.etat !== null) return;
       if (c.pays!.has(nomAnglais)) {
-        message.textContent = `${nomFr(nomAnglais)} : oui !`;
+        message.textContent = t("{p} : oui !", { p: nomFr(nomAnglais) }) + (c.etape.info ? ` — ${c.etape.info}` : "");
         trouver(c);
       } else {
         rater(nomFr(nomAnglais));
@@ -344,11 +351,11 @@ export const carte: Moteur<JeuCarte> = {
       }
       c.touchees.add(v);
       if (c.touchees.size === c.villes!.length) {
-        message.textContent = "Oui !";
+        message.textContent = t("Oui !");
         trouver(c);
       } else {
         g.classList.add("touchee");
-        message.textContent = "Une extrémité de la ligne : touche l'autre.";
+        message.textContent = t("Une extrémité de la ligne : touche l'autre.");
       }
     }
 
@@ -366,8 +373,9 @@ export const carte: Moteur<JeuCarte> = {
       monde = m;
       for (const e of etapes) for (const c of e.cibles) {
         if (c.pays) {
-          for (const r of jeu.lieux[etapes.indexOf(e)].reponses) {
-            const p = monde.find((x) => memeNom(nomFr(x.properties.name), r));
+          for (const r of c.noms!) {
+            const p = monde.find((x) => memeNom(nomFr(x.properties.name), r) || memeNom(x.properties.name, r)
+              || memeNom(NOMS_FR[x.properties.name] ?? "", r) || memeNom(ALIAS_PAYS[x.properties.name] ?? "", r));
             if (!p) throw new Error(`${jeu.id} : pays « ${r} » introuvable sur la carte`);
             c.pays.add(p.properties.name);
           }
@@ -377,7 +385,7 @@ export const carte: Moteur<JeuCarte> = {
       dessiner();
       if (demande) lancer();
     });
-    pret.catch((err) => { chargement.textContent = `Impossible d'afficher la carte : ${err.message}`; });
+    pret.catch((err) => { chargement.textContent = t("Impossible d'afficher la carte : {m}", { m: err.message }); });
     function lancer() {
       actif = true;
       afficherEtape();
@@ -406,7 +414,7 @@ export const carte: Moteur<JeuCarte> = {
           total: cibles.length,
           lignes: cibles.map((c) => ({
             cle: c.cle,
-            attendu: `${c.etape.element} → ${c.lieu}`,
+            attendu: c.etape.info ? `${c.etape.element} (${c.etape.info})` : `${c.etape.element} → ${c.lieu}`,
             donne: c.etat === "juste" ? undefined : c.essaiFaux,
             ok: c.etat === "juste",
           })),

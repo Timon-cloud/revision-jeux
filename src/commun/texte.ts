@@ -1,6 +1,7 @@
 // Correction tolérante des réponses tapées au clavier.
 
-const ARTICLES = /^(le|la|les|l|un|une|des|du|de|d)\s+/;
+// Articles ignorés en tête de réponse (français et anglais).
+const ARTICLES = /^(le|la|les|l|un|une|des|du|de|d|the|a|an)\s+/;
 
 /** Forme simplifiée : minuscules, sans accents, sans ponctuation, sans article en tête. */
 export function normaliser(texte: string): string {

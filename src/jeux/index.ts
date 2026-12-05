@@ -1,4 +1,5 @@
 // La liste des types de jeux déjà jouables. On en ajoute un à chaque étape.
+import { t } from "../commun/langue";
 import type { Jeu } from "../types";
 import { analyse } from "./analyse";
 import { calcul } from "./calcul";
@@ -34,5 +35,8 @@ export const NOMS_TYPES: Record<string, string> = {
   CAS: "Cas pratique", ANALYSE: "Analyse", CALCUL: "Calcul", ERREUR: "Trouver l'erreur",
   CARTE: "Carte", SCHEMA: "Schéma", GRAPHIQUE: "Graphique",
 };
+
+/** Nom du type de jeu, dans la langue de la séance. */
+export const nomType = (type: string) => (NOMS_TYPES[type] ? t(NOMS_TYPES[type]) : type);
 
 export const jouable = (jeu: Pick<Jeu, "type" | "valide">) => jeu.valide && jeu.type in MOTEURS;

@@ -1,6 +1,8 @@
 // Noms français des pays de la carte (les données Natural Earth sont en anglais).
 // Pays d'Europe, de ses voisins et d'Amérique du Nord ; les autres gardent leur nom anglais.
 
+import { langueActuelle } from "../../commun/langue";
+
 export const NOMS_FR: Record<string, string> = {
   "Albania": "Albanie", "Andorra": "Andorre", "Austria": "Autriche", "Belarus": "Biélorussie",
   "Belgium": "Belgique", "Bosnia and Herz.": "Bosnie-Herzégovine", "Bulgaria": "Bulgarie",
@@ -24,4 +26,11 @@ export const NOMS_FR: Record<string, string> = {
   "Cuba": "Cuba", "Bahamas": "Bahamas", "Guatemala": "Guatemala", "Belize": "Belize",
 };
 
-export const nomFr = (nomAnglais: string) => NOMS_FR[nomAnglais] ?? nomAnglais;
+// Dans une séance en anglais, on garde le nom anglais de la carte.
+export const nomFr = (nomAnglais: string) =>
+  langueActuelle() === "en" ? nomAnglais : (NOMS_FR[nomAnglais] ?? nomAnglais);
+
+/** Noms courts usuels des pays dont le nom Natural Earth est long. */
+export const ALIAS_PAYS: Record<string, string> = {
+  "United States of America": "United States",
+};

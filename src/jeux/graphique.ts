@@ -5,6 +5,7 @@
 //  - Question sans mauvaises réponses : auto-évaluation (« Voir la réponse »,
 //    puis « J'avais juste » / « J'avais faux »).
 
+import { t } from "../commun/langue";
 import { h, melanger } from "../commun/dom";
 import { urlImage } from "../donnees";
 import type { JeuGraphique } from "../types";
@@ -12,8 +13,8 @@ import type { Moteur } from "./moteur";
 
 // Toutes les listes de mauvaises réponses : graphiques/S1.ts, graphiques/S2.ts…
 const fichiers = import.meta.glob<{ default: Record<string, string[][]> }>("../../graphiques/*.ts", { eager: true });
-const DISTRACTEURS: Record<string, Record<string, string[][]>> = Object.fromEntries(
-  Object.entries(fichiers).map(([chemin, m]) => [chemin.split("/").pop()!.replace(/\.ts$/, ""), m.default]));
+// Les identifiants de jeux sont uniques : on réunit tous les fichiers.
+const DISTRACTEURS: Record<string, string[][]> = Object.assign({}, ...Object.values(fichiers).map((m) => m.default));
 
 interface Etat {
   cle: string;
@@ -30,7 +31,7 @@ export const graphique: Moteur<JeuGraphique> = {
   consigneParDefaut: "Observe le graphique, puis réponds aux questions.",
 
   monter(zone, jeu, ctx, cles) {
-    const mauvaises = DISTRACTEURS[ctx.seance.seance]?.[jeu.id] ?? [];
+    const mauvaises = DISTRACTEURS[jeu.id] ?? [];
     let actif = false;
     let points = 0;
 
@@ -66,10 +67,10 @@ export const graphique: Moteur<JeuGraphique> = {
           });
         } else {
           // Auto-évaluation
-          const voir = h("button", { class: "btn", type: "button", disabled: true }, "Voir la réponse");
+          const voir = h("button", { class: "btn", type: "button", disabled: true }, t("Voir la réponse"));
           const reponse = h("p", { class: "explication", hidden: true }, q.reponse);
-          const juste = h("button", { class: "btn", type: "button" }, "J'avais juste");
-          const faux = h("button", { class: "btn", type: "button" }, "J'avais faux");
+          const juste = h("button", { class: "btn", type: "button" }, t("J'avais juste"));
+          const faux = h("button", { class: "btn", type: "button" }, t("J'avais faux"));
           const jugement = h("div", { class: "actions", hidden: true }, juste, faux);
           voir.addEventListener("click", () => { if (!actif) return; voir.remove(); reponse.hidden = false; jugement.hidden = false; });
           juste.addEventListener("click", () => actif && e.ok === null && repondu(e, true));
@@ -87,11 +88,11 @@ export const graphique: Moteur<JeuGraphique> = {
       });
 
     const image = jeu.image
-      ? h("a", { class: "graphique-image", href: urlImage(ctx.seance, jeu.image), target: "_blank", title: "Agrandir" },
+      ? h("a", { class: "graphique-image", href: urlImage(ctx.seance, jeu.image), target: "_blank", title: t("Agrandir") },
           h("img", { src: urlImage(ctx.seance, jeu.image), alt: jeu.titre ?? "Graphique" }))
       : null;
     zone.append(
-      ...(image ? [image, h("p", { class: "discret legende-image" }, "Touche le graphique pour l'agrandir.")] : []),
+      ...(image ? [image, h("p", { class: "discret legende-image" }, t("Touche le graphique pour l'agrandir."))] : []),
       ...etats.map((e) => e.el),
     );
 

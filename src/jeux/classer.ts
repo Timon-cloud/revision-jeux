@@ -3,6 +3,7 @@
 // à n'importe quelle place de leur groupe. Les valeurs s'affichent à la correction.
 
 import Sortable from "sortablejs";
+import { t } from "../commun/langue";
 import { h, melanger } from "../commun/dom";
 import type { JeuClasser } from "../types";
 import type { Moteur } from "./moteur";
@@ -61,8 +62,8 @@ export const classer: Moteur<JeuClasser> = {
     };
 
     for (const e of melange) {
-      const monter = h("button", { class: "fleche monter", type: "button", "aria-label": `Monter ${e.element}`, disabled: true }, "▲");
-      const descendre = h("button", { class: "fleche descendre", type: "button", "aria-label": `Descendre ${e.element}`, disabled: true }, "▼");
+      const monter = h("button", { class: "fleche monter", type: "button", "aria-label": t("Monter {e}", { e: e.element }), disabled: true }, "▲");
+      const descendre = h("button", { class: "fleche descendre", type: "button", "aria-label": t("Descendre {e}", { e: e.element }), disabled: true }, "▼");
       monter.addEventListener("click", () => deplacer(e, -1));
       descendre.addEventListener("click", () => deplacer(e, 1));
       e.li = h("li", { class: "ligne-classer" },
@@ -73,12 +74,12 @@ export const classer: Moteur<JeuClasser> = {
       liste.append(e.li);
     }
 
-    const valider = h("button", { class: "btn btn-principal", type: "button", disabled: true }, "Valider");
+    const valider = h("button", { class: "btn btn-principal", type: "button", disabled: true }, t("Valider"));
     valider.addEventListener("click", () => actif && ctx.fini());
 
     zone.append(
-      jeu.critere ? h("p", { class: "critere" }, "Critère : ", h("strong", {}, jeu.critere), jeu.sens ? ` — ${jeu.sens}` : "") : "",
-      h("p", { class: "indication" }, "Fais glisser les lignes, ou utilise les flèches. Les ex aequo sont acceptés dans les deux ordres."),
+      jeu.critere ? h("p", { class: "critere" }, t("Critère : "), h("strong", {}, jeu.critere), jeu.sens ? ` — ${jeu.sens}` : "") : "",
+      h("p", { class: "indication" }, t("Fais glisser les lignes, ou utilise les flèches. Les ex aequo sont acceptés dans les deux ordres.")),
       liste,
       h("div", { class: "actions" }, valider),
     );
@@ -108,15 +109,15 @@ export const classer: Moteur<JeuClasser> = {
           const position = i + 1;
           const ok = estJuste(e, position);
           if (ok) points++;
-          const attendue = e.debut === e.fin ? `${e.debut}` : `${e.debut} à ${e.fin} (ex aequo)`;
+          const attendue = e.debut === e.fin ? `${e.debut}` : t("{a} à {b} (ex aequo)", { a: e.debut, b: e.fin });
           e.li.classList.add(ok ? "juste" : "faux-place");
           e.li.querySelector(".classer-valeur")!.textContent = e.valeurTexte;
-          if (!ok) e.li.querySelector(".classer-texte")!.append(h("span", { class: "place-attendue" }, ` → place ${attendue}`));
-          return { cle: e.cle, attendu: `${e.element} (${e.valeurTexte}) : place ${attendue}`, donne: ok ? undefined : `placé en ${position}`, ok };
+          if (!ok) e.li.querySelector(".classer-texte")!.append(h("span", { class: "place-attendue" }, t(" → place {p}", { p: attendue })));
+          return { cle: e.cle, attendu: t("{e} ({v}) : place {p}", { e: e.element, v: e.valeurTexte, p: attendue }), donne: ok ? undefined : t("placé en {p}", { p: position }), ok };
         });
         // Correction : la liste dans l'ordre attendu, en dessous.
         zone.append(h("div", { class: "ordre-attendu" },
-          h("h3", {}, "Ordre attendu"),
+          h("h3", {}, t("Ordre attendu")),
           h("ol", {}, elements.map((e) => h("li", {}, e.element, " ", h("span", { class: "classer-valeur" }, e.valeurTexte))))));
         // On garde l'ordre d'origine dans le détail des erreurs.
         lignes.sort((a, b) => Number(a.cle) - Number(b.cle));

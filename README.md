@@ -35,6 +35,15 @@ Sorties : `public/data/index.json` et `public/data/<matiere>/<séance>/seance.js
 
 - `schemas/<id>.svg` : chaque jeu SCHEMA est redessiné à la main en SVG.
 - `recettes/<séance>.ts` : chaque jeu CALCUL a une petite recette qui traduit son « générateur ».
+- `graphiques/<séance>.ts` : les mauvaises réponses des QCM des jeux GRAPHIQUE.
+- `cartes/<séance>.ts` : la zone affichée (et les villes) de chaque jeu CARTE.
+
+## Plusieurs séances dans un .docx, cours en anglais
+
+- Un .docx peut regrouper plusieurs séances : chacune commence par un **Titre** et un
+  **Sous-titre** qui donne son numéro (« CM1 … »).
+- Si la légende du .docx contient « Langue des jeux : anglais », l'interface de ses séances
+  (boutons, consignes, messages) s'affiche en anglais (`src/commun/langue.ts`).
 
 ## Mise en ligne (Vercel)
 

@@ -1,15 +1,21 @@
 // Lecture et écriture des nombres « à la française » (virgule, espaces, €…).
+// Dans une séance en anglais : point décimal et virgule des milliers.
+
+import { langueActuelle } from "./langue";
 
 /**
  * Lit un nombre tapé par le joueur : « 15 000 € », « 0,04 », « −1,87 », « 4 c ».
  * Renvoie null si ce n'est pas un nombre.
  */
 export function lireNombre(saisie: string): number | null {
-  const t = saisie
+  let t = saisie
     .replace(/[−–—]/g, "-") // les différents tirets « moins »
     .replace(/[\s\u00a0\u202f]/g, "") // espaces, y compris insécables (séparateur des milliers)
-    .replace(/(€|euros?|centimes?|c|%)$/i, "") // une unité en fin de saisie
-    .replace(",", ".");
+    .replace(/(€|euros?|centimes?|c|%|\$|£)$/i, "") // une unité en fin de saisie
+    .replace(/^[$£€]/, "");
+  // En anglais, « 15,000 » : la virgule suivie de 3 chiffres sépare les milliers.
+  if (langueActuelle() === "en") t = t.replace(/,(?=\d{3}(?!\d))/g, "");
+  t = t.replace(",", ".");
   if (!/^[+-]?(\d+\.?\d*|\.\d+)$/.test(t)) return null;
   return Number(t);
 }
@@ -19,7 +25,7 @@ export function lireNombre(saisie: string): number | null {
  * (exactement `decimales` si `fixe`, ex. un montant au centime : « 22 848,00 »).
  */
 export function ecrireNombre(n: number, decimales = 2, fixe = false): string {
-  return new Intl.NumberFormat("fr-FR", { maximumFractionDigits: decimales, minimumFractionDigits: fixe ? decimales : 0 })
+  return new Intl.NumberFormat(langueActuelle() === "en" ? "en-GB" : "fr-FR", { maximumFractionDigits: decimales, minimumFractionDigits: fixe ? decimales : 0 })
     .format(n)
     .replace(/[\u00a0\u202f]/g, " ") // espaces ordinaires, plus simples à tester
     .replace(/^-/, "−");

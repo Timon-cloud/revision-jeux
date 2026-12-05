@@ -3,6 +3,7 @@
 //  - choix : on clique une case, puis un mot parmi les mots retirés + les distracteurs.
 // Un trou rempli sans erreur rapporte 1 point ; une tentative fausse le marque comme raté.
 
+import { t as traduire } from "../commun/langue";
 import { h, melanger } from "../commun/dom";
 import { ecartTrou } from "../commun/texte";
 import type { JeuTrous } from "../types";
@@ -71,7 +72,7 @@ export const trous: Moteur<JeuTrous> = {
           t.champ = h("input", {
             class: "trou-saisie", type: "text", autocomplete: "off", autocapitalize: "off",
             autocorrect: "off", spellcheck: "false", enterkeyhint: "next", disabled: true,
-            "aria-label": `Trou ${liste.length}`,
+            "aria-label": traduire("Trou {n}", { n: liste.length }),
           });
           t.champ.style.width = `${Math.max(3, t.attendu.length * 0.62 + 1.2)}em`;
           t.el.append(t.champ);
@@ -98,9 +99,9 @@ export const trous: Moteur<JeuTrous> = {
       h("div", { class: "texte-trous-cadre" }, paragraphes),
       modeChoix
         ? h("div", { class: "banque-cadre" },
-            h("p", { class: "indication" }, "Touche une case, puis le mot qui va dedans."), banque)
+            h("p", { class: "indication" }, traduire("Touche une case, puis le mot qui va dedans.")), banque)
         : h("p", { class: "indication" },
-            "Une réponse exacte est validée toute seule ; une petite faute de frappe, avec Entrée."),
+            traduire("Une réponse exacte est validée toute seule ; une petite faute de frappe, avec Entrée.")),
     );
 
     // --- Commun aux deux modes ---------------------------------------------------

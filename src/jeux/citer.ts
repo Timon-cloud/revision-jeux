@@ -1,6 +1,7 @@
 // CITER : un champ de saisie, chaque bonne réponse vient se placer dans la grille.
 // Avec « ordre : oui », seule la réponse suivante est acceptée.
 
+import { t } from "../commun/langue";
 import { h } from "../commun/dom";
 import { candidats, ecart, normaliser } from "../commun/texte";
 import type { JeuCiter } from "../types";
@@ -23,8 +24,8 @@ export const citer: Moteur<JeuCiter> = {
       .filter((e) => !cles || cles.includes(e.cle));
 
     const champ = h("input", {
-      class: "saisie", type: "text", placeholder: "Tape une réponse…", enterkeyhint: "send", autocomplete: "off",
-      autocapitalize: "off", autocorrect: "off", spellcheck: "false", "aria-label": "Ta réponse", disabled: true,
+      class: "saisie", type: "text", placeholder: t("Tape une réponse…"), enterkeyhint: "send", autocomplete: "off",
+      autocapitalize: "off", autocorrect: "off", spellcheck: "false", "aria-label": t("Ta réponse"), disabled: true,
     });
     const message = h("p", { class: "message", "aria-live": "polite" });
     const grille = h("ol", { class: `grille-citer${jeu.ordre ? " ordonnee" : ""}` });
@@ -34,8 +35,8 @@ export const citer: Moteur<JeuCiter> = {
     }
     zone.append(
       h("div", { class: "zone-saisie" }, champ, message),
-      h("p", { class: "indication" }, jeu.ordre ? "Dans l'ordre ! " : "",
-        "Une réponse exacte est validée toute seule ; une petite faute de frappe, avec Entrée."),
+      h("p", { class: "indication" }, jeu.ordre ? t("Dans l'ordre ! ") : "",
+        t("Une réponse exacte est validée toute seule ; une petite faute de frappe, avec Entrée.")),
       grille,
     );
 
@@ -98,9 +99,9 @@ export const citer: Moteur<JeuCiter> = {
       if (e) return valider(e);
       // La saisie est refusée : on explique pourquoi.
       if (jeu.ordre && chercher(champ.value, restants(), false)) {
-        afficherMessage("Bonne réponse, mais pas encore : respecte l'ordre.", "info");
+        afficherMessage(t("Bonne réponse, mais pas encore : respecte l'ordre."), "info");
       } else {
-        afficherMessage("Pas dans la liste.", "erreur");
+        afficherMessage(t("Pas dans la liste."), "erreur");
         champ.classList.remove("secoue");
         void champ.offsetWidth; // relance l'animation
         champ.classList.add("secoue");

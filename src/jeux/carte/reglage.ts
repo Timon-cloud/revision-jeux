@@ -14,4 +14,9 @@ export interface ReglageCarte {
   vue: Cadre;
   encart?: { titre: string; vue: Cadre };
   villes?: Ville[];
+  /**
+   * Niveau « pays » : le pays à toucher est l'élément lui-même (« - Spain → €54.5bn… »),
+   * et ce qui suit la flèche est une information affichée une fois le pays trouvé.
+   */
+  lieuEstElement?: boolean;
 }

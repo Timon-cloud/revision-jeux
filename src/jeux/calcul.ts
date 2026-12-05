@@ -8,6 +8,7 @@
 // Le tirage suivant apparaît quand toutes les questions du précédent sont répondues ;
 // la question finale éventuelle vient après le dernier tirage. 1 point par question.
 
+import { t as traduire } from "../commun/langue";
 import { h, melanger } from "../commun/dom";
 import { accepte, ecrireNombre, lireNombre } from "../commun/nombres";
 import type { JeuCalcul, LigneCorrection } from "../types";
@@ -17,10 +18,10 @@ import type { Moteur } from "./moteur";
 // Toutes les recettes, quelle que soit la séance : recettes/S1.ts, recettes/S2.ts…
 const fichiers = import.meta.glob<{ default: Record<string, Recette> }>(
   ["../../recettes/*.ts", "!../../recettes/*.test.ts"], { eager: true });
-const RECETTES: Record<string, Record<string, Recette>> = Object.fromEntries(
-  Object.entries(fichiers).map(([chemin, m]) => [chemin.split("/").pop()!.replace(/\.ts$/, ""), m.default]));
+// Les identifiants de jeux sont uniques : on réunit tous les fichiers.
+const RECETTES: Record<string, Recette> = Object.assign({}, ...Object.values(fichiers).map((m) => m.default));
 
-export const trouverRecette = (seance: string, id: string): Recette | undefined => RECETTES[seance]?.[id];
+export const trouverRecette = (id: string): Recette | undefined => RECETTES[id];
 
 /** « **gras** » → <strong>gras</strong> */
 const enrichir = (texte: string) =>
@@ -43,7 +44,7 @@ export const calcul: Moteur<JeuCalcul> = {
   consigneParDefaut: "Calcule, puis tape ta réponse et appuie sur Entrée.",
 
   monter(zone, jeu, ctx, cles) {
-    const recette = trouverRecette(ctx.seance.seance, jeu.id);
+    const recette = trouverRecette(jeu.id);
     if (!recette) {
       zone.append(h("p", {}, `Recette introuvable pour ${jeu.id} dans recettes/${ctx.seance.seance}.ts.`));
       return { total: 0, arreter: () => ({ score: 0, total: 0, lignes: [] }) };
@@ -88,7 +89,7 @@ export const calcul: Moteur<JeuCalcul> = {
             message.replaceChildren("✓");
           } else {
             champ.classList.add("faux-calcul");
-            message.replaceChildren("Réponse : ", h("strong", {}, texteAttendu(q)));
+            message.replaceChildren(traduire("Réponse : "), h("strong", {}, texteAttendu(q)));
           }
         },
       };
@@ -97,7 +98,7 @@ export const calcul: Moteur<JeuCalcul> = {
         if (!champ.value.trim()) return;
         const v = lireNombre(champ.value);
         if (v === null) {
-          message.textContent = "Écris un nombre (ex. 0,04 ou 15 000).";
+          message.textContent = traduire("Écris un nombre (ex. 0,04 ou 15 000).");
           return;
         }
         repondu(r, accepte(v, q.attendu, q.tolerance === undefined ? jeu.tolerance : q.tolerance, q.signeLibre), champ.value.trim());
@@ -141,7 +142,7 @@ export const calcul: Moteur<JeuCalcul> = {
       reponses.push(...rs);
       const conclusion = t.conclusion ? h("p", { class: "calcul-conclusion", hidden: true }, t.conclusion) : null;
       blocs.push(h("section", { class: "calcul-tirage", hidden: i > 0 },
-        h("h3", {}, `Tirage ${i + 1} / ${tirages.length}`),
+        h("h3", {}, traduire("Tirage {i} / {n}", { i: i + 1, n: tirages.length })),
         h("div", { class: "enonce" }, t.donnees.map((d) => h("p", {}, enrichir(d)))),
         rs.map((r) => r.el),
         conclusion));
@@ -149,11 +150,11 @@ export const calcul: Moteur<JeuCalcul> = {
     if (partie.finale && garder(partie.finale)) {
       const r = creer(partie.finale, -1);
       reponses.push(r);
-      blocs.push(h("section", { class: "calcul-tirage", hidden: blocs.length > 0 }, h("h3", {}, "Pour finir"), r.el));
+      blocs.push(h("section", { class: "calcul-tirage", hidden: blocs.length > 0 }, h("h3", {}, traduire("Pour finir")), r.el));
     }
 
     zone.append(
-      ...(jeu.formule ? [h("p", { class: "indication" }, "Formule : ", h("strong", {}, jeu.formule))] : []),
+      ...(jeu.formule ? [h("p", { class: "indication" }, traduire("Formule : "), h("strong", {}, jeu.formule))] : []),
       ...blocs,
     );
 

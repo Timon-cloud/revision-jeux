@@ -5,6 +5,7 @@
 //    et retire un point (sinon il suffirait de tout cliquer).
 // À la correction, chaque passage faux est surligné et sa correction s'affiche.
 
+import { t } from "../commun/langue";
 import { h } from "../commun/dom";
 import type { JeuErreur } from "../types";
 import type { Moteur } from "./moteur";
@@ -59,12 +60,13 @@ export const erreur: Moteur<JeuErreur> = {
       return s;
     });
     const nb = enJeu.filter(Boolean).length;
-    const valider = h("button", { class: "btn btn-principal", type: "button", disabled: true }, "Valider");
+    const valider = h("button", { class: "btn btn-principal", type: "button", disabled: true }, t("Valider"));
     valider.addEventListener("click", () => actif && ctx.fini());
     const corrections = h("ol", { class: "corrections" });
 
     zone.append(
-      h("p", { class: "indication" }, `${nb} erreur${nb > 1 ? "s" : ""} à trouver. Clique sur les mots faux (un mot suffit par erreur) ; un clic sur un mot juste coûte un point.`),
+      h("p", { class: "indication" }, t(nb > 1 ? "{n} erreurs à trouver. Clique sur les mots faux (un mot suffit par erreur) ; un clic sur un mot juste coûte un point."
+        : "{n} erreur à trouver. Clique sur les mots faux (un mot suffit par erreur) ; un clic sur un mot juste coûte un point.", { n: nb })),
       h("p", { class: "texte-erreur" }, spans),
       h("div", { class: "actions" }, valider),
       corrections,
@@ -101,7 +103,7 @@ export const erreur: Moteur<JeuErreur> = {
           if (idx.length) spans[idx.at(-1)!].append(h("sup", { class: "renvoi" }, String(i + 1)));
           corrections.append(h("li", { class: classe },
             h("span", { class: "passage-cite" }, `« ${e.passage} »`), " → ", e.correction,
-            introuvables.includes(i) ? h("em", {}, " (passage introuvable dans le texte)") : null));
+            introuvables.includes(i) ? h("em", {}, t(" (passage introuvable dans le texte)")) : null));
         });
 
         const trouveesEnJeu = jeu.erreurs.filter((_, i) => enJeu[i] && trouvee[i]).length;
@@ -112,7 +114,7 @@ export const erreur: Moteur<JeuErreur> = {
           lignes: [
             ...jeu.erreurs.map((e, i) => ({ cle: String(i), attendu: `« ${e.passage} » → ${e.correction}`, ok: trouvee[i] }))
               .filter((_, i) => enJeu[i]),
-            ...faussesAlertes.map((f, k) => ({ cle: `alerte-${k}`, attendu: `« ${f} » n'était pas faux (−1 point)`, ok: false })),
+            ...faussesAlertes.map((f, k) => ({ cle: `alerte-${k}`, attendu: t("« {f} » n'était pas faux (−1 point)", { f }), ok: false })),
           ],
         };
       },

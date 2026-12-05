@@ -63,3 +63,13 @@ export function ecart(saisie: string, r: ReponseAttendue): number {
 }
 
 export const correspond = (saisie: string, r: ReponseAttendue) => ecart(saisie, r) !== Infinity;
+
+/**
+ * Comparaison pour un trou : comme `ecart`, mais un trou fait uniquement de
+ * symboles (« < », « > ») est comparé tel quel, puisque la normalisation l'effacerait.
+ * Renvoie le nombre de fautes (Infinity si refusé).
+ */
+export function ecartTrou(saisie: string, attendu: string): number {
+  if (!normaliser(attendu)) return saisie.replace(/\s+/g, "") === attendu.replace(/\s+/g, "") ? 0 : Infinity;
+  return ecart(saisie, { reponse: attendu, variantes: [] });
+}

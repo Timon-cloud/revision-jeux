@@ -4,11 +4,13 @@ import { citer } from "./citer";
 import type { Moteur } from "./moteur";
 import { relier } from "./relier";
 import { trier } from "./trier";
+import { trous } from "./trous";
 
 export const MOTEURS: Record<string, Moteur<any>> = {
   CITER: citer,
   RELIER: relier,
   TRIER: trier,
+  TROUS: trous,
 };
 
 export const NOMS_TYPES: Record<string, string> = {

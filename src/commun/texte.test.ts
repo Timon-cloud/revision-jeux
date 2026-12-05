@@ -1,5 +1,5 @@
 import { describe, expect, it } from "vitest";
-import { candidats, correspond, distance, normaliser } from "./texte";
+import { candidats, correspond, distance, ecartTrou, normaliser } from "./texte";
 
 describe("normaliser", () => {
   it("ignore la casse, les accents, la ponctuation et les articles en tête", () => {
@@ -49,5 +49,25 @@ describe("correspond", () => {
     expect(correspond("frontale", critere)).toBe(false);
     expect(correspond("baisse des prix", cask)).toBe(false);
     expect(correspond("", critere)).toBe(false);
+  });
+});
+
+describe("ecartTrou", () => {
+  it("compare les symboles tels quels", () => {
+    expect(ecartTrou("<", "<")).toBe(0);
+    expect(ecartTrou(" < ", "<")).toBe(0);
+    expect(ecartTrou(">", "<")).toBe(Infinity);
+    expect(ecartTrou("", "<")).toBe(Infinity);
+  });
+  it("lettres seules et nombres : sans tolérance", () => {
+    expect(ecartTrou("A", "a")).toBe(0);
+    expect(ecartTrou("b", "a")).toBe(Infinity);
+    expect(ecartTrou("1995", "1995")).toBe(0);
+    expect(ecartTrou("1996", "1995")).toBe(Infinity);
+  });
+  it("mots : casse, accents et petite faute", () => {
+    expect(ecartTrou("numerique", "numérique")).toBe(0);
+    expect(ecartTrou("numeriqe", "numérique")).toBe(1);
+    expect(ecartTrou("Oui souvent", "Oui, souvent")).toBe(0);
   });
 });

@@ -306,3 +306,61 @@ a.jeu:hover { border-color: var(--accent); }
   .carte-trier { font-size: 0.85rem; }
   .categories { grid-template-columns: 1fr; gap: 0.4rem; }
 }
+
+/* Réglage avant de commencer (ex. mode de TROUS) */
+.reglage {
+  display: inline-flex; flex-wrap: wrap; justify-content: center; gap: 0.4rem 1rem;
+  border: 1px solid var(--bord); border-radius: var(--rayon);
+  padding: 0.4rem 0.9rem 0.6rem; margin: 0 0 1rem;
+  background: var(--surface);
+}
+.reglage legend { font-size: 0.8rem; color: var(--discret); padding: 0 0.3rem; }
+.reglage label { cursor: pointer; }
+.intro { display: flex; flex-direction: column; align-items: center; }
+
+/* TROUS */
+.texte-trous-cadre {
+  background: var(--surface);
+  border: 1px solid var(--bord);
+  border-radius: var(--rayon);
+  padding: 0.4rem 1rem;
+}
+.texte-trous { line-height: 2.3; font-size: 1.02rem; }
+.trou { display: inline-block; vertical-align: baseline; border-radius: 6px; line-height: 1.4; }
+.trou-saisie {
+  font: inherit; font-size: 0.95rem;
+  padding: 0.15rem 0.35rem;
+  border: none; border-bottom: 2px solid var(--discret);
+  background: var(--fond);
+  border-radius: 4px 4px 0 0;
+  max-width: 100%;
+}
+.trou-saisie:focus { outline: none; border-bottom-color: var(--accent); background: var(--accent-clair); }
+.trou-choix {
+  min-height: 1.6em;
+  border-bottom: 2px solid var(--discret);
+  background: var(--fond);
+  cursor: pointer;
+  padding: 0 0.3rem;
+}
+.trou-choix.active { border-bottom-color: var(--accent); background: var(--accent-clair); box-shadow: 0 0 0 2px var(--accent); }
+.trou.juste, .trou.apres-erreur, .trou.manquee, .trou.deja-su { padding: 0 0.35rem; font-weight: 600; }
+.trou.juste { background: var(--vert-clair); color: var(--vert); }
+.trou.apres-erreur { background: #fdf1dc; color: var(--orange); }
+.trou.manquee { background: var(--rouge-clair); color: var(--rouge); }
+.trou.deja-su { color: var(--discret); font-weight: 400; }
+.trou.faux { animation: secoue 0.3s; }
+.trou.faux .trou-saisie, .trou-choix.faux { border-bottom-color: var(--rouge); }
+
+.banque-cadre { position: sticky; bottom: 0; background: var(--fond); padding: 0.4rem 0 0.6rem; }
+.banque { display: flex; flex-wrap: wrap; gap: 0.4rem; }
+.mot {
+  font: inherit; font-size: 0.92rem;
+  padding: 0.4rem 0.7rem;
+  background: var(--surface);
+  border: 1px solid var(--bord);
+  border-radius: 999px;
+  cursor: pointer;
+}
+.mot:hover:not(:disabled) { border-color: var(--accent); }
+.mot.faux { animation: secoue 0.3s; border-color: var(--rouge); }

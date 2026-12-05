@@ -49,10 +49,20 @@ export function lancerPartie(conteneur: HTMLElement, seance: Seance, jeu: Jeu, o
   // --- Le jeu -------------------------------------------------------------
   let points = 0;
   let termine = false;
-  const partie = moteur.monter(zoneJeu, jeu, {
-    score(p) { points = p; afficherScore(); },
-    fini() { finir("gagne"); },
-  }, options.cles);
+  // Réglage éventuel (mémorisé d'une partie à l'autre pour ce type de jeu).
+  const cleReglage = `revision-jeux:reglage:${jeu.type}`;
+  let reglage = moteur.reglage
+    ? (localStorage.getItem(cleReglage) ?? moteur.reglage.options[0].valeur)
+    : undefined;
+  const monter = () => {
+    zoneJeu.replaceChildren();
+    points = 0;
+    return moteur.monter(zoneJeu, jeu, {
+      score(p) { points = p; afficherScore(); },
+      fini() { finir("gagne"); },
+    }, options.cles, reglage);
+  };
+  let partie = monter();
   const afficherScore = () => { scoreEl.textContent = `${points} / ${partie.total}`; };
   afficherScore();
 
@@ -70,7 +80,21 @@ export function lancerPartie(conteneur: HTMLElement, seance: Seance, jeu: Jeu, o
   // --- Écran « Commencer » -----------------------------------------------
   const s = stats(jeu.id);
   const commencer = h("button", { class: "btn btn-principal" }, "Commencer");
+  const choixReglage = moteur.reglage
+    ? h("fieldset", { class: "reglage" }, h("legend", {}, moteur.reglage.libelle),
+        moteur.reglage.options.map((o) => {
+          const radio = h("input", { type: "radio", name: `reglage-${jeu.id}`, value: o.valeur, checked: o.valeur === reglage });
+          radio.addEventListener("change", () => {
+            reglage = o.valeur;
+            localStorage.setItem(cleReglage, o.valeur);
+            partie = monter();
+            afficherScore();
+          });
+          return h("label", {}, radio, " ", o.libelle);
+        }))
+    : null;
   const intro = h("div", { class: "intro" },
+    choixReglage,
     commencer,
     s ? h("p", { class: "discret" }, `Meilleur score : ${Math.round(s.meilleurScore * 100)} %`,
       s.meilleurTemps !== null ? ` en ${formatTemps(s.meilleurTemps)}` : "", ` · ${s.parties} partie(s)`) : null,
@@ -132,7 +156,7 @@ export function lancerPartie(conteneur: HTMLElement, seance: Seance, jeu: Jeu, o
       h("p", { class: "fin-score" }, h("strong", {}, `${r.score} / ${r.total}`), ` (${pct} %) en ${formatTemps(temps)}`,
         record ? h("span", { class: "badge record" }, "Nouveau record !") : null),
       erreurs.length
-        ? h("div", { class: "erreurs" }, h("h3", {}, `Réponses manquées (${erreurs.length})`),
+        ? h("div", { class: "erreurs" }, h("h3", {}, `À revoir (${erreurs.length})`),
             h("ul", {}, erreurs.map((e) => h("li", {}, e.donne ? [h("s", {}, e.donne), " → "] : null, h("strong", {}, e.attendu)))))
         : null,
       pourAllerPlusLoin.length

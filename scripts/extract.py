@@ -205,10 +205,12 @@ def analyser_jeu(id_jeu: str, type_jeu: str, lignes: list[str], section: str | N
         "section": section,
         "valide": True,
     }
-    origine = (jeu["origine"] or "").lower()
-    jeu["hors_cours"] = origine.startswith("ajouté")
-    if not jeu["hors_cours"] and "ajouté" in origine:
-        jeu["origine_mixte"] = True  # ex. « cours (exemple) ; générateur ajouté »
+    # Badge « hors cours » dès qu'une partie du jeu est ajoutée
+    # (ex. « ajouté (…) » ou « cours (exemple) ; générateur ajouté »).
+    jeu["hors_cours"] = "ajouté" in (jeu["origine"] or "").lower()
+    # Champs facultatifs, acceptés pour tous les types, affichés après la correction.
+    jeu["bonus"] = un(champs, "bonus")
+    jeu["question_suite"] = un(champs, "question suite")
 
     nb_erreurs_avant = len(rapport.erreurs)
 
@@ -229,7 +231,7 @@ def analyser_jeu(id_jeu: str, type_jeu: str, lignes: list[str], section: str | N
     donnees = analyser_selon_type(id_jeu, type_jeu, champs, sous_listes, items, images, seance, rapport)
     jeu.update(donnees)
     # Champs présents mais non exploités par ce type : on les garde, et on le signale.
-    utilises = {"titre", "consigne", "origine"} | set(donnees.get("_champs_utilises", []))
+    utilises = {"titre", "consigne", "origine", "bonus", "question suite"} | set(donnees.get("_champs_utilises", []))
     jeu.pop("_champs_utilises", None)
     autres = {c: (v if len(v) > 1 else v[0]) for c, v in champs.items() if c not in utilises}
     if autres:
@@ -316,7 +318,6 @@ def analyser_selon_type(id_jeu, t, champs, sous_listes, items, images, seance, r
     elif t == "CLASSER":
         d["critere"] = un(champs, "critère")
         d["sens"] = un(champs, "sens")
-        d["bonus"] = un(champs, "bonus")
         d["elements"] = []
         for it in items:
             p = couper_fleche(it, "=")
@@ -340,7 +341,7 @@ def analyser_selon_type(id_jeu, t, champs, sous_listes, items, images, seance, r
                 rang = i + 1
                 precedent = e["valeur"]
             e["rang"] = rang
-        d["_champs_utilises"] = ["critère", "sens", "bonus"]
+        d["_champs_utilises"] = ["critère", "sens"]
 
     elif t == "CAS":
         d["enonce"] = un(champs, "énoncé")
@@ -372,7 +373,7 @@ def analyser_selon_type(id_jeu, t, champs, sous_listes, items, images, seance, r
             rapport.erreur(id_jeu, f"cases attendues {ETAPES_ANALYSE}, trouvées {cases}")
 
     elif t == "CALCUL":
-        for cle in ("formule", "exemple", "générateur", "réponse", "tolérance", "question suite"):
+        for cle in ("formule", "exemple", "générateur", "réponse", "tolérance"):
             d[slug(cle).replace("-", "_")] = un(champs, cle)
         tol = d.pop("tolerance")
         d["tolerance_texte"] = tol
@@ -387,7 +388,7 @@ def analyser_selon_type(id_jeu, t, champs, sous_listes, items, images, seance, r
         d["recette"] = fichier_recette.exists() and f'"{id_jeu}"' in fichier_recette.read_text(encoding="utf-8")
         if not d["recette"]:
             rapport.avert(id_jeu, f"recette de calcul à écrire dans recettes/{seance}.ts")
-        d["_champs_utilises"] = ["formule", "exemple", "générateur", "réponse", "tolérance", "question suite"]
+        d["_champs_utilises"] = ["formule", "exemple", "générateur", "réponse", "tolérance"]
 
     elif t == "ERREUR":
         d["texte"] = un(champs, "texte")
@@ -431,7 +432,10 @@ def analyser_selon_type(id_jeu, t, champs, sous_listes, items, images, seance, r
         d["_champs_utilises"] = ["niveau"]
 
     elif t == "SCHEMA":
-        d["image"] = ref_image(id_jeu, un(champs, "image"), images, rapport)
+        # « image : aucune » est permis : le schéma n'existe alors qu'en SVG.
+        valeur_image = un(champs, "image") or ""
+        sans_image = valeur_image.lower().startswith("aucune")
+        d["image"] = None if sans_image else ref_image(id_jeu, valeur_image, images, rapport)
         d["conseil"] = un(champs, "conseil")
         if not d["conseil"]:
             rapport.avert(id_jeu, "pas de champ conseil")
@@ -445,7 +449,8 @@ def analyser_selon_type(id_jeu, t, champs, sous_listes, items, images, seance, r
         svg = DOSSIER_SCHEMAS / f"{id_jeu}.svg"
         d["svg"] = f"schemas/{id_jeu}.svg" if svg.exists() else None
         if not svg.exists():
-            rapport.avert(id_jeu, f"schéma SVG à dessiner : schemas/{id_jeu}.svg")
+            rapport.avert(id_jeu, f"schéma SVG à dessiner : schemas/{id_jeu}.svg"
+                          + (" (obligatoire : ce schéma n'a pas d'image)" if sans_image else ""))
         d["_champs_utilises"] = ["image", "conseil"]
 
     elif t == "GRAPHIQUE":

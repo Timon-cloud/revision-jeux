@@ -106,7 +106,7 @@
               "type": "ERREUR",
               "titre": "Le modèle low cost mal compris",
               "hors_cours": true,
-              "valide": false
+              "valide": true
             },
             {
               "id": "S1-15",
@@ -120,7 +120,7 @@
               "type": "SCHEMA",
               "titre": "La fleur du billet classique",
               "hors_cours": false,
-              "valide": false
+              "valide": true
             },
             {
               "id": "S1-17",
@@ -168,7 +168,7 @@
               "id": "S1-23",
               "type": "TRIER",
               "titre": "Ultra low cost ou middle cost ?",
-              "hors_cours": false,
+              "hors_cours": true,
               "valide": true
             },
             {
@@ -182,7 +182,7 @@
               "id": "S1-25",
               "type": "TRIER",
               "titre": "Quel type de revenu annexe ?",
-              "hors_cours": false,
+              "hors_cours": true,
               "valide": true
             },
             {
@@ -231,7 +231,7 @@
               "id": "S1-32",
               "type": "CALCUL",
               "titre": "Calculer une élasticité-prix",
-              "hors_cours": false,
+              "hors_cours": true,
               "valide": true
             },
             {
@@ -252,7 +252,7 @@
               "id": "S1-35",
               "type": "TRIER",
               "titre": "Client loisirs ou client affaires ?",
-              "hors_cours": false,
+              "hors_cours": true,
               "valide": true
             },
             {
@@ -287,7 +287,7 @@
               "id": "S1-40",
               "type": "CALCUL",
               "titre": "Le prix de Cournot",
-              "hors_cours": false,
+              "hors_cours": true,
               "valide": true
             },
             {
@@ -308,7 +308,7 @@
               "id": "S1-43",
               "type": "CALCUL",
               "titre": "S'aligner ou sortir de la ligne ?",
-              "hors_cours": false,
+              "hors_cours": true,
               "valide": true
             },
             {
@@ -378,7 +378,7 @@
               "id": "S1-53",
               "type": "TRIER",
               "titre": "Quel niveau de prix ?",
-              "hors_cours": false,
+              "hors_cours": true,
               "valide": true
             },
             {
@@ -392,7 +392,7 @@
               "id": "S1-55",
               "type": "CALCUL",
               "titre": "Calculer le surplus des consommateurs",
-              "hors_cours": false,
+              "hors_cours": true,
               "valide": true
             },
             {

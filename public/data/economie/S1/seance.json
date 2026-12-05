@@ -1536,6 +1536,15 @@
           "texte": "Tarifs Ryanair (€) selon le nombre de jours avant le départ et l’heure du vol — Journal of Air Transport Management (2009)"
         }
       ]
+    },
+    {
+      "id": "notions-cles",
+      "titre": "Notions clés",
+      "niveau": 1,
+      "chemin": [
+        "Notions clés"
+      ],
+      "contenu": []
     }
   ],
   "jeux": [
@@ -1548,6 +1557,8 @@
       "hors_cours": false,
       "section": "a-quest-ce-que-linnovation-disruptive",
       "valide": true,
+      "bonus": null,
+      "question_suite": null,
       "textes": [
         [
           {
@@ -1631,6 +1642,8 @@
       "hors_cours": false,
       "section": "b-les-cinq-criteres-de-christensen",
       "valide": true,
+      "bonus": null,
+      "question_suite": null,
       "chrono": 120,
       "ordre": true,
       "reponses": [
@@ -1683,6 +1696,8 @@
       "hors_cours": true,
       "section": "b-les-cinq-criteres-de-christensen",
       "valide": true,
+      "bonus": null,
+      "question_suite": null,
       "categories": [
         "Entrée non frontale",
         "Performance initiale dégradée",
@@ -1723,6 +1738,8 @@
       "hors_cours": false,
       "section": "innovation-continue-vs-innovation-disrup",
       "valide": true,
+      "bonus": null,
+      "question_suite": null,
       "image": "image1.png",
       "conseil": "redessiner le schéma en SVG sans ses textes, puis faire glisser les étiquettes.",
       "etiquettes": [
@@ -1763,6 +1780,8 @@
       "hors_cours": false,
       "section": "innovation-continue-vs-innovation-disrup",
       "valide": true,
+      "bonus": null,
+      "question_suite": null,
       "enonce": "Un nouvel entrant propose un produit nettement moins performant que celui du leader. Pourquoi peut-il quand même gagner des clients ?",
       "choix": [
         {
@@ -1795,6 +1814,8 @@
       "hors_cours": false,
       "section": "diffusion-la-courbe-en-s",
       "valide": true,
+      "bonus": null,
+      "question_suite": null,
       "chrono": 90,
       "ordre": true,
       "reponses": [
@@ -1842,6 +1863,8 @@
       "hors_cours": false,
       "section": "diffusion-la-courbe-en-s",
       "valide": true,
+      "bonus": null,
+      "question_suite": null,
       "image": "image2.png",
       "conseil": "redessiner en SVG (courbe en S en haut, courbe en cloche en bas) sans les noms ni les pourcentages.",
       "etiquettes": [
@@ -1882,6 +1905,8 @@
       "hors_cours": true,
       "section": "pourquoi-des-outsiders",
       "valide": true,
+      "bonus": null,
+      "question_suite": null,
       "enonce": "Une grande banque traditionnelle hésite à lancer une banque en ligne sans frais, alors qu'elle en a les moyens techniques. Quel risque la retient ?",
       "choix": [
         {
@@ -1914,9 +1939,10 @@
       "hors_cours": false,
       "section": "c-aux-origines-du-low-cost",
       "valide": true,
+      "bonus": null,
+      "question_suite": null,
       "critere": "année de création",
       "sens": "du plus ancien au plus récent",
-      "bonus": null,
       "elements": [
         {
           "element": "Aldi",
@@ -1960,6 +1986,8 @@
       "hors_cours": true,
       "section": "c-aux-origines-du-low-cost",
       "valide": true,
+      "bonus": null,
+      "question_suite": null,
       "niveau": "pays",
       "niveau_texte": "pays (ville du siège en indice)",
       "lieux": [
@@ -2185,6 +2213,8 @@
       "hors_cours": true,
       "section": "d-low-cost-bas-prix-bas-couts",
       "valide": true,
+      "bonus": null,
+      "question_suite": null,
       "categories": [
         "Durable + liée aux coûts (low cost)",
         "Temporaire + liée aux coûts (remise de quantités)",
@@ -2228,6 +2258,8 @@
       "hors_cours": false,
       "section": "d-low-cost-bas-prix-bas-couts",
       "valide": true,
+      "bonus": null,
+      "question_suite": null,
       "textes": [
         [
           {
@@ -2268,6 +2300,8 @@
       "hors_cours": false,
       "section": "le-modele-low-cost-en-5-etapes-combe-201",
       "valide": true,
+      "bonus": null,
+      "question_suite": null,
       "chrono": 120,
       "ordre": true,
       "reponses": [
@@ -2320,7 +2354,9 @@
       "origine": "ajouté (texte inventé à partir du cours)",
       "hors_cours": true,
       "section": "le-modele-low-cost-en-5-etapes-combe-201",
-      "valide": false,
+      "valide": true,
+      "bonus": null,
+      "question_suite": null,
       "texte": "« Le low cost commence par une forte baisse des coûts, qui permet ensuite de simplifier l'offre. Le modèle est rentable dès que le RSKO de la compagnie est élevé. »",
       "erreurs": [
         {
@@ -2329,12 +2365,12 @@
           "trouve_dans_texte": true
         },
         {
-          "passage": "rentable dès que le RSKO est élevé",
+          "passage": "rentable dès que le RSKO de la compagnie est élevé",
           "correction": "rentable si RSKO > CSKO : c'est l'écart qui compte, pas le niveau du RSKO",
-          "trouve_dans_texte": false
+          "trouve_dans_texte": true
         }
       ],
-      "brut": "titre : Le modèle low cost mal compris\ntexte : « Le low cost commence par une forte baisse des coûts, qui permet ensuite de simplifier l'offre. Le modèle est rentable dès que le RSKO de la compagnie est élevé. »\norigine : ajouté (texte inventé à partir du cours)\n- « commence par une forte baisse des coûts, qui permet ensuite de simplifier l'offre » → c'est l'inverse : on redéfinit les besoins et on simplifie l'offre, et la baisse des coûts en découle (étape 3)\n- « rentable dès que le RSKO est élevé » → rentable si RSKO > CSKO : c'est l'écart qui compte, pas le niveau du RSKO"
+      "brut": "titre : Le modèle low cost mal compris\ntexte : « Le low cost commence par une forte baisse des coûts, qui permet ensuite de simplifier l'offre. Le modèle est rentable dès que le RSKO de la compagnie est élevé. »\norigine : ajouté (texte inventé à partir du cours)\n- « commence par une forte baisse des coûts, qui permet ensuite de simplifier l'offre » → c'est l'inverse : on redéfinit les besoins et on simplifie l'offre, et la baisse des coûts en découle (étape 3)\n- « rentable dès que le RSKO de la compagnie est élevé » → rentable si RSKO > CSKO : c'est l'écart qui compte, pas le niveau du RSKO"
     },
     {
       "id": "S1-15",
@@ -2345,6 +2381,8 @@
       "hors_cours": false,
       "section": "a-etapes-1-et-2-redefinir-les-besoins-et",
       "valide": true,
+      "bonus": null,
+      "question_suite": null,
       "textes": [
         [
           {
@@ -2387,13 +2425,15 @@
       "id": "S1-16",
       "type": "SCHEMA",
       "titre": "La fleur du billet classique",
-      "consigne": "Complète les 9 pétales du billet classique, puis le cœur qui reste quand le low cost a tout retiré.",
+      "consigne": "Complète les 10 pétales du billet classique, puis le cœur qui reste quand le low cost a tout retiré.",
       "origine": "cours",
       "hors_cours": false,
       "section": "exemple-le-transport-aerien-la-fleur-du",
-      "valide": false,
+      "valide": true,
+      "bonus": null,
+      "question_suite": null,
       "image": null,
-      "conseil": null,
+      "conseil": "dessiner en SVG un cœur et 10 pétales vides, puis faire glisser les étiquettes.",
       "etiquettes": [
         {
           "etiquette": "Aéroports primaires et hub",
@@ -2433,7 +2473,7 @@
         },
         {
           "etiquette": "Garantie des correspondances",
-          "emplacement": "pétale (10e : le cours en cite 10 avec les repas et les journaux séparés)"
+          "emplacement": "pétale"
         },
         {
           "etiquette": "Sécurité des vols",
@@ -2441,7 +2481,7 @@
         }
       ],
       "svg": null,
-      "brut": "titre : La fleur du billet classique\nimage : aucune dans le cours (à dessiner en SVG : un cœur et 9 pétales vides)\nconsigne : Complète les 9 pétales du billet classique, puis le cœur qui reste quand le low cost a tout retiré.\norigine : cours\n- Aéroports primaires et hub → pétale\n- Billets flexibles → pétale\n- Service client (au sol et en vol) → pétale\n- Repas à bord → pétale\n- Journaux à bord → pétale\n- Bagage en soute inclus → pétale\n- Confort en vol → pétale\n- Programme de fidélité → pétale\n- Fréquence des vols → pétale\n- Garantie des correspondances → pétale (10e : le cours en cite 10 avec les repas et les journaux séparés)\n- Sécurité des vols → cœur de la fleur (seul élément conservé)"
+      "brut": "titre : La fleur du billet classique\nconseil : dessiner en SVG un cœur et 10 pétales vides, puis faire glisser les étiquettes.\nimage : aucune\nconsigne : Complète les 10 pétales du billet classique, puis le cœur qui reste quand le low cost a tout retiré.\norigine : cours\n- Aéroports primaires et hub → pétale\n- Billets flexibles → pétale\n- Service client (au sol et en vol) → pétale\n- Repas à bord → pétale\n- Journaux à bord → pétale\n- Bagage en soute inclus → pétale\n- Confort en vol → pétale\n- Programme de fidélité → pétale\n- Fréquence des vols → pétale\n- Garantie des correspondances → pétale\n- Sécurité des vols → cœur de la fleur (seul élément conservé)"
     },
     {
       "id": "S1-17",
@@ -2452,6 +2492,8 @@
       "hors_cours": false,
       "section": "comprendre-les-couts",
       "valide": true,
+      "bonus": null,
+      "question_suite": null,
       "textes": [
         [
           {
@@ -2529,6 +2571,8 @@
       "hors_cours": false,
       "section": "comprendre-les-couts",
       "valide": true,
+      "bonus": "part des coûts variables ≈ 51 %, fixes + semi-fixes + équipage ≈ 49 %",
+      "question_suite": null,
       "categories": [
         "Coût variable",
         "Coût fixe (ou semi-fixe, équipage)"
@@ -2575,9 +2619,6 @@
           "categorie": "Coût fixe (ou semi-fixe, équipage)"
         }
       ],
-      "autres_champs": {
-        "bonus": "part des coûts variables ≈ 51 %, fixes + semi-fixes + équipage ≈ 49 %"
-      },
       "brut": "titre : Coût fixe ou variable ?\ncatégories : Coût variable / Coût fixe (ou semi-fixe, équipage)\norigine : cours (classement IATA 2020)\n- Le kérosène → Coût variable\n- Les taxes et redevances aéroportuaires → Coût variable\n- Les services aux passagers → Coût variable\n- L'achat de l'avion (amortissement) → Coût fixe (ou semi-fixe, équipage)\n- L'assurance et la location des avions → Coût fixe (ou semi-fixe, équipage)\n- Le stationnement → Coût fixe (ou semi-fixe, équipage)\n- La maintenance → Coût fixe (ou semi-fixe, équipage)\n- La distribution → Coût fixe (ou semi-fixe, équipage)\n- L'administration → Coût fixe (ou semi-fixe, équipage)\n- L'équipage → Coût fixe (ou semi-fixe, équipage)\nbonus : part des coûts variables ≈ 51 %, fixes + semi-fixes + équipage ≈ 49 %"
     },
     {
@@ -2589,11 +2630,12 @@
       "hors_cours": true,
       "section": "comprendre-les-couts",
       "valide": true,
+      "bonus": null,
+      "question_suite": "ce CASK ressemble-t-il à celui d'une low cost (≈ 0,04) ou d'une compagnie de réseau (≈ 0,13 à 0,16) ?",
       "formule": "ASK = sièges × km ; CASK = coût total / ASK",
       "exemple": "180 sièges, vol de 1 000 km, coût total 7 200 € → ASK = 180 000 ; CASK = 0,04 €",
       "generateur": "sièges 150 à 220 ; distance 500 à 2 500 km ; CASK visé 0,04 à 0,16 € (coût total = CASK × ASK)",
       "reponse": null,
-      "question_suite": "ce CASK ressemble-t-il à celui d'une low cost (≈ 0,04) ou d'une compagnie de réseau (≈ 0,13 à 0,16) ?",
       "tolerance_texte": "1 %",
       "tolerance": {
         "valeur": 1.0,
@@ -2611,6 +2653,8 @@
       "hors_cours": false,
       "section": "les-ecarts-de-cask-en-europe",
       "valide": true,
+      "bonus": null,
+      "question_suite": null,
       "image": "image3.png",
       "questions": [
         {
@@ -2649,9 +2693,10 @@
       "hors_cours": false,
       "section": "pourquoi-de-tels-ecarts-legacy-100-vs-lo",
       "valide": true,
+      "bonus": "total = −33",
+      "question_suite": null,
       "critere": "écart en points d'indice",
       "sens": "du plus grand écart au plus petit",
-      "bonus": "total = −33",
       "elements": [
         {
           "element": "Équipage technique et commercial",
@@ -2713,6 +2758,8 @@
       "hors_cours": false,
       "section": "pourquoi-de-tels-ecarts-legacy-100-vs-lo",
       "valide": true,
+      "bonus": null,
+      "question_suite": null,
       "enonce": "Ryanair achète des avions neufs, qui coûtent cher. Pourquoi est-ce cohérent avec un modèle low cost ?",
       "choix": [
         {
@@ -2742,10 +2789,11 @@
       "titre": "Ultra low cost ou middle cost ?",
       "consigne": null,
       "origine": "cours (Chiambaretto & Combe, 2025) ; formulations en situations ajoutées",
-      "hors_cours": false,
+      "hors_cours": true,
       "section": "c-un-ou-deux-modeles-low-cost",
       "valide": true,
-      "origine_mixte": true,
+      "bonus": null,
+      "question_suite": null,
       "categories": [
         "Ultra low cost",
         "Middle cost"
@@ -2807,6 +2855,8 @@
       "hors_cours": false,
       "section": "a-les-revenus-dans-laerien-rask",
       "valide": true,
+      "bonus": null,
+      "question_suite": null,
       "textes": [
         [
           {
@@ -2874,10 +2924,11 @@
       "titre": "Quel type de revenu annexe ?",
       "consigne": null,
       "origine": "cours ; situations ajoutées",
-      "hors_cours": false,
+      "hors_cours": true,
       "section": "les-revenus-annexes",
       "valide": true,
-      "origine_mixte": true,
+      "bonus": null,
+      "question_suite": null,
       "categories": [
         "Option dégroupée",
         "Frais « punitif »",
@@ -2932,9 +2983,10 @@
       "hors_cours": false,
       "section": "les-revenus-annexes",
       "valide": true,
+      "bonus": null,
+      "question_suite": null,
       "critere": "revenus annexes en % du revenu total",
       "sens": "décroissant",
-      "bonus": null,
       "elements": [
         {
           "element": "Spirit",
@@ -2984,6 +3036,8 @@
       "hors_cours": false,
       "section": "b-etape-4-une-marge-unitaire-positive",
       "valide": true,
+      "bonus": null,
+      "question_suite": null,
       "textes": [
         [
           {
@@ -3055,9 +3109,10 @@
       "hors_cours": false,
       "section": "b-etape-4-une-marge-unitaire-positive",
       "valide": true,
+      "bonus": null,
+      "question_suite": null,
       "critere": "CSKO intra-européen (€/ASK)",
       "sens": "du plus cher au moins cher",
-      "bonus": null,
       "elements": [
         {
           "element": "Air France",
@@ -3137,11 +3192,12 @@
       "hors_cours": false,
       "section": "b-etape-4-une-marge-unitaire-positive",
       "valide": true,
+      "bonus": null,
+      "question_suite": null,
       "formule": "marge unitaire = RSKO − CSKO",
       "exemple": "Air France : RSKO 0,13 − CSKO 0,16 = −0,03 → déficitaire sur le moyen-courrier",
       "generateur": "piocher une compagnie dans le tableau CSKO/RSKO 2024 du cours (section 2.B) ; demander la marge puis « rentable / à l'équilibre / déficitaire »",
       "reponse": "valeur exacte du tableau",
-      "question_suite": null,
       "tolerance_texte": "0",
       "tolerance": {
         "valeur": 0.0,
@@ -3159,6 +3215,8 @@
       "hors_cours": false,
       "section": "b-etape-4-une-marge-unitaire-positive",
       "valide": true,
+      "bonus": null,
+      "question_suite": "que montre la place d'Air France ? → la taille ne garantit pas la rentabilité ; c'est l'écart RASK − CASK qui compte",
       "image": "image4.png",
       "conseil": "redessiner les deux axes et les 4 zones en SVG ; le joueur fait glisser les étiquettes d'axe puis les compagnies dans leur groupe.",
       "etiquettes": [
@@ -3188,9 +3246,6 @@
         }
       ],
       "svg": null,
-      "autres_champs": {
-        "question suite": "que montre la place d'Air France ? → la taille ne garantit pas la rentabilité ; c'est l'écart RASK − CASK qui compte"
-      },
       "brut": "titre : Les 4 groupes de compagnies européennes (moyen-courrier, 2019)\nimage : image4\nconseil : redessiner les deux axes et les 4 zones en SVG ; le joueur fait glisser les étiquettes d'axe puis les compagnies dans leur groupe.\norigine : cours (Chiambaretto & Combe, 2023)\n- Marge unitaire (élevée en haut, faible en bas) → axe vertical\n- Taille de la compagnie (petite à gauche, grande à droite) → axe horizontal\n- Ryanair, easyJet → Groupe D (grande taille, marge élevée)\n- Wizz Air, Transavia, Jet2, Volotea, Vueling, Norwegian → Groupe C (petite taille, marge élevée)\n- Air France, Lufthansa → Groupe B (grande taille, marge faible)\n- TAP, Brussels Airlines, Austrian, Finnair, SAS, KLM, Iberia → Groupe A (petite taille, marge faible)\nquestion bonus : que montre la place d'Air France ? → la taille ne garantit pas la rentabilité ; c'est l'écart RASK − CASK qui compte"
     },
     {
@@ -3202,6 +3257,8 @@
       "hors_cours": false,
       "section": "rappel-la-fonction-de-demande",
       "valide": true,
+      "bonus": null,
+      "question_suite": null,
       "textes": [
         [
           {
@@ -3269,15 +3326,15 @@
       "titre": "Calculer une élasticité-prix",
       "consigne": null,
       "origine": "cours (exemple) ; générateur ajouté",
-      "hors_cours": false,
+      "hors_cours": true,
       "section": "lelasticite-prix-de-la-demande",
       "valide": true,
-      "origine_mixte": true,
+      "bonus": null,
+      "question_suite": "la demande est-elle élastique (|e| > 1), peu élastique (|e| < 1) ou d'élasticité nulle (e = 0) ?",
       "formule": "e = variation en % de Q / variation en % de P",
       "exemple": "P 200 → 180 (−10 %) ; Q 100 → 140 (+40 %) → e = −4 : demande élastique",
       "generateur": "P de départ 50 à 500 ; baisse de 5 à 30 % ; hausse de Q de 0 à 60 %",
       "reponse": null,
-      "question_suite": "la demande est-elle élastique (|e| > 1), peu élastique (|e| < 1) ou d'élasticité nulle (e = 0) ?",
       "tolerance_texte": "0,1",
       "tolerance": {
         "valeur": 0.1,
@@ -3295,6 +3352,8 @@
       "hors_cours": false,
       "section": "lelasticite-prix-de-la-demande",
       "valide": true,
+      "bonus": null,
+      "question_suite": null,
       "image": "image5.png",
       "conseil": "masquer les nombres et les lettres ; le joueur place les étiquettes.",
       "etiquettes": [
@@ -3327,6 +3386,8 @@
       "hors_cours": false,
       "section": "lelasticite-prix-de-la-demande",
       "valide": true,
+      "bonus": null,
+      "question_suite": null,
       "enonce": "Un habitant de la campagne doit prendre sa voiture chaque jour pour aller travailler. Le prix de l'essence augmente de 10 %. Que devient sa consommation ?",
       "choix": [
         {
@@ -3356,10 +3417,11 @@
       "titre": "Client loisirs ou client affaires ?",
       "consigne": null,
       "origine": "cours (DGAC, 2016) ; situations ajoutées",
-      "hors_cours": false,
+      "hors_cours": true,
       "section": "le-low-cost-un-modele-de-volume",
       "valide": true,
-      "origine_mixte": true,
+      "bonus": "élasticité sur l'ensemble du réseau ≈ −0,67 ; loisirs court/moyen-courrier ≈ −1,5",
+      "question_suite": null,
       "categories": [
         "Loisirs (demande élastique, ≈ −1,0 à −1,7)",
         "Affaires (demande peu élastique, ≈ −0,2 à −0,7)"
@@ -3382,9 +3444,6 @@
           "categorie": "Affaires (demande peu élastique, ≈ −0,2 à −0,7)"
         }
       ],
-      "autres_champs": {
-        "bonus": "élasticité sur l'ensemble du réseau ≈ −0,67 ; loisirs court/moyen-courrier ≈ −1,5"
-      },
       "brut": "titre : Client loisirs ou client affaires ?\ncatégories : Loisirs (demande élastique, ≈ −1,0 à −1,7) / Affaires (demande peu élastique, ≈ −0,2 à −0,7)\norigine : cours (DGAC, 2016) ; situations ajoutées\n- Un étudiant cherche un week-end au soleil, peu importe la destination → Loisirs (demande élastique, ≈ −1,0 à −1,7)\n- Une consultante doit être à Milan lundi à 8 h pour un client → Affaires (demande peu élastique, ≈ −0,2 à −0,7)\n- Une famille réserve ses vacances d'été six mois à l'avance en comparant les prix → Loisirs (demande élastique, ≈ −1,0 à −1,7)\n- Un ingénieur doit se rendre en urgence sur un chantier à Madrid demain → Affaires (demande peu élastique, ≈ −0,2 à −0,7)\nbonus : élasticité sur l'ensemble du réseau ≈ −0,67 ; loisirs court/moyen-courrier ≈ −1,5"
     },
     {
@@ -3396,6 +3455,8 @@
       "hors_cours": false,
       "section": "le-low-cost-un-modele-de-volume",
       "valide": true,
+      "bonus": null,
+      "question_suite": null,
       "enonce": "Sur Londres–Barcelone, les compagnies classiques transportent toujours ≈ 1 M de passagers, tandis que les low cost en transportent ≈ 1,5 M. Que montre ce cas ?",
       "choix": [
         {
@@ -3428,6 +3489,8 @@
       "hors_cours": false,
       "section": "d-de-la-marge-au-profit-et-a-la-valeur-b",
       "valide": true,
+      "bonus": null,
+      "question_suite": null,
       "textes": [
         [
           {
@@ -3475,9 +3538,10 @@
       "hors_cours": false,
       "section": "d-de-la-marge-au-profit-et-a-la-valeur-b",
       "valide": true,
+      "bonus": null,
+      "question_suite": null,
       "critere": "évolution du cours de Bourse",
       "sens": "de la meilleure à la pire",
-      "bonus": null,
       "elements": [
         {
           "element": "Ryanair",
@@ -3509,6 +3573,8 @@
       "hors_cours": false,
       "section": "d-de-la-marge-au-profit-et-a-la-valeur-b",
       "valide": true,
+      "bonus": null,
+      "question_suite": null,
       "etapes": [
         {
           "case": "Problème",
@@ -3535,15 +3601,15 @@
       "titre": "Le prix de Cournot",
       "consigne": null,
       "origine": "cours (formule) ; valeurs ajoutées",
-      "hors_cours": false,
+      "hors_cours": true,
       "section": "baisser-les-prix-leffet-cournot",
       "valide": true,
-      "origine_mixte": true,
+      "bonus": null,
+      "question_suite": "quand N augmente, vers quoi tend le prix ? → vers le coût marginal c",
       "formule": "P = (a + N × c) / (N + 1)",
       "exemple": "a = 200, c = 40 → N = 1 : P = 120 ; N = 3 : P = 80 ; N = 9 : P = 56",
       "generateur": "a 100 à 500 ; c 10 à 30 % de a ; N 1 à 10",
       "reponse": null,
-      "question_suite": "quand N augmente, vers quoi tend le prix ? → vers le coût marginal c",
       "tolerance_texte": "1 %",
       "tolerance": {
         "valeur": 1.0,
@@ -3561,9 +3627,10 @@
       "hors_cours": false,
       "section": "baisser-preventivement-les-prix-leffet-s",
       "valide": true,
+      "bonus": null,
+      "question_suite": null,
       "critere": "baisse du prix des billets des compagnies installées",
       "sens": "de la plus forte baisse à la plus faible",
-      "bonus": null,
       "elements": [
         {
           "element": "Concurrence effective, même aéroport de départ et d'arrivée",
@@ -3607,6 +3674,8 @@
       "hors_cours": true,
       "section": "baisser-preventivement-les-prix-leffet-s",
       "valide": true,
+      "bonus": null,
+      "question_suite": null,
       "enonce": "Southwest ouvre une base dans une ville voisine mais ne dessert pas encore la ligne Dallas–Denver. Que font les compagnies déjà présentes sur cette ligne ?",
       "choix": [
         {
@@ -3636,15 +3705,15 @@
       "titre": "S'aligner ou sortir de la ligne ?",
       "consigne": null,
       "origine": "cours (exemple) ; générateur ajouté",
-      "hors_cours": false,
+      "hors_cours": true,
       "section": "cas-limite-la-sortie-du-marche",
       "valide": true,
-      "origine_mixte": true,
+      "bonus": null,
+      "question_suite": "comment appelle-t-on une innovation dont le prix de monopole est inférieur au coût du rival ? → innovation « drastique » (Tirole)",
       "formule": "perte par km si la compagnie s'aligne = son CASK − prix de l'entrant",
       "exemple": "CASK Ryanair 4 c ; CASK Air France 12 c ; Ryanair fixe son prix de monopole à 6 c → Air France perdrait 6 c par km → elle sort de la ligne",
       "generateur": "CASK entrant 3 à 5 c ; CASK historique 8 à 14 c ; prix de l'entrant entre les deux",
       "reponse": null,
-      "question_suite": "comment appelle-t-on une innovation dont le prix de monopole est inférieur au coût du rival ? → innovation « drastique » (Tirole)",
       "tolerance_texte": null,
       "tolerance": null,
       "recette": false,
@@ -3659,6 +3728,8 @@
       "hors_cours": false,
       "section": "b-strategie-2-la-predation",
       "valide": true,
+      "bonus": null,
+      "question_suite": null,
       "image": "image6.png",
       "conseil": "masquer les symboles et les mots « Pertes » et « Profits ».",
       "etiquettes": [
@@ -3699,6 +3770,8 @@
       "hors_cours": true,
       "section": "b-strategie-2-la-predation",
       "valide": true,
+      "bonus": null,
+      "question_suite": null,
       "enonce": "Une compagnie dominante ajoute six vols par jour sur la ligne où vient d'arriver une low cost et les vend sous son coût. Comment qualifier cette pratique ?",
       "choix": [
         {
@@ -3731,6 +3804,8 @@
       "hors_cours": false,
       "section": "c-strategie-3-la-differenciation-des-pro",
       "valide": true,
+      "bonus": null,
+      "question_suite": null,
       "chrono": 90,
       "ordre": false,
       "reponses": [
@@ -3785,6 +3860,8 @@
       "hors_cours": false,
       "section": "d-strategie-4-le-dedoublement",
       "valide": true,
+      "bonus": null,
+      "question_suite": null,
       "paires": [
         {
           "gauche": "Air France",
@@ -3810,6 +3887,8 @@
       "hors_cours": false,
       "section": "d-strategie-4-le-dedoublement",
       "valide": true,
+      "bonus": null,
+      "question_suite": null,
       "textes": [
         [
           {
@@ -3868,6 +3947,8 @@
       "hors_cours": false,
       "section": "d-strategie-4-le-dedoublement",
       "valide": true,
+      "bonus": null,
+      "question_suite": null,
       "niveau": "ville",
       "niveau_texte": "ville",
       "lieux": [
@@ -3923,6 +4004,8 @@
       "hors_cours": false,
       "section": "d-strategie-4-le-dedoublement",
       "valide": true,
+      "bonus": null,
+      "question_suite": null,
       "chrono": 60,
       "ordre": false,
       "reponses": [
@@ -3966,6 +4049,8 @@
       "hors_cours": true,
       "section": "d-strategie-4-le-dedoublement",
       "valide": true,
+      "bonus": null,
+      "question_suite": null,
       "categories": [
         "Adaptation",
         "Prédation",
@@ -4009,6 +4094,8 @@
       "hors_cours": false,
       "section": "a-les-trois-principaux-facteurs-dun-prix",
       "valide": true,
+      "bonus": null,
+      "question_suite": null,
       "chrono": 60,
       "ordre": false,
       "reponses": [
@@ -4040,10 +4127,11 @@
       "titre": "Quel niveau de prix ?",
       "consigne": "À partir des deux matrices de Combe (2019), trouve le niveau de prix.",
       "origine": "cours (matrices) ; situations ajoutées",
-      "hors_cours": false,
+      "hors_cours": true,
       "section": "a-les-trois-principaux-facteurs-dun-prix",
       "valide": true,
-      "origine_mixte": true,
+      "bonus": null,
+      "question_suite": null,
       "categories": [
         "Prix très bas",
         "Prix bas",
@@ -4092,6 +4180,8 @@
       "hors_cours": false,
       "section": "etude-de-cas-la-tarification-de-ryanair",
       "valide": true,
+      "bonus": null,
+      "question_suite": null,
       "textes": [
         [
           {
@@ -4159,15 +4249,15 @@
       "titre": "Calculer le surplus des consommateurs",
       "consigne": null,
       "origine": "cours (exemple) ; générateur ajouté",
-      "hors_cours": false,
+      "hors_cours": true,
       "section": "etude-de-cas-la-tarification-de-ryanair",
       "valide": true,
-      "origine_mixte": true,
+      "bonus": null,
+      "question_suite": null,
       "formule": "surplus = (prix maximal a − prix payé) × quantité / 2",
       "exemple": "a = 500, prix 200, Q = 100 → (500 − 200) × 100 / 2 = 15 000 €",
       "generateur": "a 200 à 800 ; prix 20 à 60 % de a ; Q 50 à 300",
       "reponse": null,
-      "question_suite": null,
       "tolerance_texte": "0",
       "tolerance": {
         "valeur": 0.0,
@@ -4185,6 +4275,8 @@
       "hors_cours": false,
       "section": "etude-de-cas-la-tarification-de-ryanair",
       "valide": true,
+      "bonus": null,
+      "question_suite": null,
       "image": "image7.png",
       "questions": [
         {
@@ -4221,8 +4313,10 @@
       "consigne": null,
       "origine": "cours",
       "hors_cours": false,
-      "section": "etude-de-cas-la-tarification-de-ryanair",
+      "section": "notions-cles",
       "valide": true,
+      "bonus": null,
+      "question_suite": null,
       "paires": [
         {
           "gauche": "Christensen (1995)",
@@ -4262,8 +4356,10 @@
       "consigne": null,
       "origine": "cours",
       "hors_cours": false,
-      "section": "etude-de-cas-la-tarification-de-ryanair",
+      "section": "notions-cles",
       "valide": true,
+      "bonus": null,
+      "question_suite": null,
       "paires": [
         {
           "gauche": "CASK (CSKO)",
@@ -4318,16 +4414,7 @@
     }
   ],
   "alertes": {
-    "erreurs": [
-      {
-        "jeu": "S1-14",
-        "message": "passage fautif introuvable tel quel dans le texte : « rentable dès que le RSKO est élevé »"
-      },
-      {
-        "jeu": "S1-16",
-        "message": "image « aucune dans le cours (à dessiner en SVG : un cœur et 9 pétales vides) » introuvable dans word/media/"
-      }
-    ],
+    "erreurs": [],
     "avertissements": [
       {
         "jeu": "S1-04",
@@ -4339,15 +4426,7 @@
       },
       {
         "jeu": "S1-16",
-        "message": "pas de champ conseil"
-      },
-      {
-        "jeu": "S1-16",
-        "message": "schéma SVG à dessiner : schemas/S1-16.svg"
-      },
-      {
-        "jeu": "S1-18",
-        "message": "champ(s) non prévu(s) pour TRIER : bonus (gardés tels quels)"
+        "message": "schéma SVG à dessiner : schemas/S1-16.svg (obligatoire : ce schéma n'a pas d'image)"
       },
       {
         "jeu": "S1-19",
@@ -4362,20 +4441,12 @@
         "message": "schéma SVG à dessiner : schemas/S1-30.svg"
       },
       {
-        "jeu": "S1-30",
-        "message": "champ(s) non prévu(s) pour SCHEMA : question suite (gardés tels quels)"
-      },
-      {
         "jeu": "S1-32",
         "message": "recette de calcul à écrire dans recettes/S1.ts"
       },
       {
         "jeu": "S1-33",
         "message": "schéma SVG à dessiner : schemas/S1-33.svg"
-      },
-      {
-        "jeu": "S1-35",
-        "message": "champ(s) non prévu(s) pour TRIER : bonus (gardés tels quels)"
       },
       {
         "jeu": "S1-40",

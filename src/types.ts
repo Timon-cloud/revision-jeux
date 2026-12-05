@@ -53,8 +53,14 @@ export interface JeuRelier extends JeuBase {
   paires: { gauche: string; droite: string }[];
 }
 
+export interface JeuTrier extends JeuBase {
+  type: "TRIER";
+  categories: string[];
+  cartes: { texte: string; categorie: string }[];
+}
+
 // Les autres types seront détaillés au fur et à mesure.
-export type Jeu = JeuCiter | JeuRelier | (JeuBase & Record<string, unknown>);
+export type Jeu = JeuCiter | JeuRelier | JeuTrier | (JeuBase & Record<string, unknown>);
 
 export interface Seance {
   matiere: string;

@@ -3,10 +3,12 @@ import type { Jeu } from "../types";
 import { citer } from "./citer";
 import type { Moteur } from "./moteur";
 import { relier } from "./relier";
+import { trier } from "./trier";
 
 export const MOTEURS: Record<string, Moteur<any>> = {
   CITER: citer,
   RELIER: relier,
+  TRIER: trier,
 };
 
 export const NOMS_TYPES: Record<string, string> = {

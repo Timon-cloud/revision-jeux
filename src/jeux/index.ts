@@ -4,6 +4,7 @@ import { analyse } from "./analyse";
 import { cas } from "./cas";
 import { citer } from "./citer";
 import { classer } from "./classer";
+import { erreur } from "./erreur";
 import type { Moteur } from "./moteur";
 import { relier } from "./relier";
 import { trier } from "./trier";
@@ -17,6 +18,7 @@ export const MOTEURS: Record<string, Moteur<any>> = {
   CLASSER: classer,
   CAS: cas,
   ANALYSE: analyse,
+  ERREUR: erreur,
 };
 
 export const NOMS_TYPES: Record<string, string> = {

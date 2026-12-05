@@ -89,8 +89,14 @@ export interface JeuAnalyse extends JeuBase {
   etapes: { case: string; etiquette: string }[];
 }
 
+export interface JeuErreur extends JeuBase {
+  type: "ERREUR";
+  texte: string | null;
+  erreurs: { passage: string; correction: string; trouve_dans_texte: boolean }[];
+}
+
 // Les autres types seront détaillés au fur et à mesure.
-export type Jeu = JeuCiter | JeuRelier | JeuTrier | JeuTrous | JeuClasser | JeuCas | JeuAnalyse | (JeuBase & Record<string, unknown>);
+export type Jeu = JeuCiter | JeuRelier | JeuTrier | JeuTrous | JeuClasser | JeuCas | JeuAnalyse | JeuErreur | (JeuBase & Record<string, unknown>);
 
 export interface Seance {
   matiere: string;

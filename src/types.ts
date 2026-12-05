@@ -73,8 +73,16 @@ export interface JeuClasser extends JeuBase {
   elements: { element: string; valeur: number | null; valeur_texte: string; rang: number }[];
 }
 
+export interface JeuCas extends JeuBase {
+  type: "CAS";
+  enonce: string | null;
+  choix: { lettre: string; texte: string }[];
+  bonne: string;
+  explication: string | null;
+}
+
 // Les autres types seront détaillés au fur et à mesure.
-export type Jeu = JeuCiter | JeuRelier | JeuTrier | JeuTrous | JeuClasser | (JeuBase & Record<string, unknown>);
+export type Jeu = JeuCiter | JeuRelier | JeuTrier | JeuTrous | JeuClasser | JeuCas | (JeuBase & Record<string, unknown>);
 
 export interface Seance {
   matiere: string;

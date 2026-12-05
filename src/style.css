@@ -406,3 +406,35 @@ a.jeu:hover { border-color: var(--accent); }
 
 /* Élément qui suit la souris ou le doigt pendant un glisser-déposer */
 .carte-volante { opacity: 0.9 !important; box-shadow: 0 6px 18px rgba(0, 0, 0, 0.18); transform: rotate(1deg); }
+
+/* CAS */
+.enonce {
+  background: var(--surface);
+  border: 1px solid var(--bord);
+  border-left: 4px solid var(--accent);
+  border-radius: var(--rayon);
+  padding: 0.8rem 1rem;
+  font-size: 1.02rem;
+  margin-bottom: 0.8rem;
+}
+.liste-choix { display: flex; flex-direction: column; gap: 0.45rem; }
+.choix-cas {
+  display: flex; gap: 0.5rem; align-items: baseline;
+  width: 100%; text-align: left;
+  font: inherit; line-height: 1.35;
+  padding: 0.7rem 0.9rem;
+  background: var(--surface);
+  border: 1px solid var(--bord);
+  border-radius: var(--rayon);
+  color: var(--texte);
+  cursor: pointer;
+}
+.choix-cas:hover:not(:disabled) { border-color: var(--accent); background: var(--accent-clair); }
+.choix-cas:disabled { cursor: default; }
+.lettre-cas { font-weight: 700; }
+.lettre-cas:empty { display: none; }
+.choix-cas.juste { background: var(--vert-clair); border-color: #b7dfc6; color: var(--vert); font-weight: 600; }
+.choix-cas.faux-choix { background: var(--rouge-clair); border-color: #efc2bb; color: var(--rouge); }
+.choix-cas.eteint { opacity: 0.6; }
+.explication { background: var(--accent-clair); padding: 0.3rem 1rem; border-radius: var(--rayon); margin-top: 0.8rem; }
+.explication h3 { margin-top: 0.5rem; }

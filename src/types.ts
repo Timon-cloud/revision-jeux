@@ -65,8 +65,16 @@ export interface JeuTrous extends JeuBase {
   distracteurs: string[];
 }
 
+export interface JeuClasser extends JeuBase {
+  type: "CLASSER";
+  critere: string | null;
+  sens: string | null;
+  // Dans l'ordre attendu (celui du .docx) ; rang identique = ex aequo.
+  elements: { element: string; valeur: number | null; valeur_texte: string; rang: number }[];
+}
+
 // Les autres types seront détaillés au fur et à mesure.
-export type Jeu = JeuCiter | JeuRelier | JeuTrier | JeuTrous | (JeuBase & Record<string, unknown>);
+export type Jeu = JeuCiter | JeuRelier | JeuTrier | JeuTrous | JeuClasser | (JeuBase & Record<string, unknown>);
 
 export interface Seance {
   matiere: string;

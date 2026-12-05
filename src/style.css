@@ -364,3 +364,42 @@ a.jeu:hover { border-color: var(--accent); }
 }
 .mot:hover:not(:disabled) { border-color: var(--accent); }
 .mot.faux { animation: secoue 0.3s; border-color: var(--rouge); }
+
+/* CLASSER */
+.critere { margin: 0 0 0.3rem; }
+.liste-classer { list-style: none; padding: 0; margin: 0; display: flex; flex-direction: column; gap: 0.35rem; counter-reset: rang; }
+.ligne-classer {
+  display: flex; align-items: center; gap: 0.5rem;
+  padding: 0.35rem 0.4rem 0.35rem 0.6rem;
+  background: var(--surface);
+  border: 1px solid var(--bord);
+  border-radius: var(--rayon);
+  cursor: grab;
+  user-select: none;
+}
+.ligne-classer::before {
+  counter-increment: rang;
+  content: counter(rang);
+  font-weight: 700; color: var(--discret);
+  min-width: 1.3rem; text-align: right;
+}
+.ligne-classer.fantome { opacity: 0.35; }
+.poignee { color: var(--discret); font-size: 1.1rem; }
+.classer-texte { flex: 1; line-height: 1.3; }
+.classer-valeur { font-weight: 700; white-space: nowrap; font-variant-numeric: tabular-nums; }
+.fleches { display: flex; gap: 0.2rem; }
+.fleche {
+  font-size: 0.75rem; width: 2.1rem; height: 2.1rem;
+  border: 1px solid var(--bord); border-radius: 8px;
+  background: var(--fond); cursor: pointer; color: var(--texte);
+}
+.fleche:hover:not(:disabled) { border-color: var(--accent); }
+.ligne-classer:first-child .monter, .ligne-classer:last-child .descendre { visibility: hidden; }
+.ligne-classer.juste { background: var(--vert-clair); border-color: #b7dfc6; cursor: default; }
+.ligne-classer.faux-place { background: var(--rouge-clair); border-color: #efc2bb; cursor: default; }
+.ligne-classer.juste .fleches, .ligne-classer.faux-place .fleches, .ligne-classer.juste .poignee, .ligne-classer.faux-place .poignee { display: none; }
+.place-attendue { color: var(--rouge); font-size: 0.85rem; font-weight: 600; }
+.ordre-attendu { margin-top: 0.8rem; }
+.ordre-attendu ol { margin: 0; padding-left: 1.5rem; }
+.ordre-attendu li { margin: 0.15rem 0; }
+.ordre-attendu .classer-valeur { color: var(--discret); font-weight: 600; margin-left: 0.3rem; }

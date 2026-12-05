@@ -10,6 +10,7 @@ export interface ResumeSeance {
   titre: string | null;
   titre_cours: string | null;
   chemin: string;
+  langue?: string;
   jeux: { id: string; type: string; titre: string | null; hors_cours: boolean; valide: boolean }[];
 }
 
@@ -39,6 +40,7 @@ export interface JeuBase {
   valide: boolean;
   bonus: string | null;
   question_suite: string | null;
+  rappel?: string | null;
 }
 
 export interface JeuCiter extends JeuBase {
@@ -56,7 +58,7 @@ export interface JeuRelier extends JeuBase {
 export interface JeuTrier extends JeuBase {
   type: "TRIER";
   categories: string[];
-  cartes: { texte: string; categorie: string }[];
+  cartes: { texte: string; categorie: string; precision?: string }[];
   // Options d'affichage utilisées quand ANALYSE réutilise TRIER :
   nomCase?: string; // « case » au lieu de « catégorie » dans l'indication
   enchainement?: boolean; // catégories reliées par des flèches (problème → cause → …)
@@ -135,6 +137,7 @@ export interface Seance {
   seance: string;
   titre_cours: string | null;
   titre_seance: string | null;
+  legende?: { langue?: string | null };
   sections: Section[];
   jeux: Jeu[];
 }

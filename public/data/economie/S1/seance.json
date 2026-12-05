@@ -39,7 +39,8 @@
       "CARTE",
       "SCHEMA",
       "GRAPHIQUE"
-    ]
+    ],
+    "langue": "fr"
   },
   "sections": [
     {
@@ -1559,6 +1560,7 @@
       "valide": true,
       "bonus": null,
       "question_suite": null,
+      "rappel": null,
       "textes": [
         [
           {
@@ -1644,6 +1646,7 @@
       "valide": true,
       "bonus": null,
       "question_suite": null,
+      "rappel": null,
       "chrono": 120,
       "ordre": true,
       "reponses": [
@@ -1698,6 +1701,7 @@
       "valide": true,
       "bonus": null,
       "question_suite": null,
+      "rappel": null,
       "categories": [
         "Entrée non frontale",
         "Performance initiale dégradée",
@@ -1740,6 +1744,7 @@
       "valide": true,
       "bonus": null,
       "question_suite": null,
+      "rappel": null,
       "image": "image1.png",
       "conseil": "redessiner le schéma en SVG sans ses textes, puis faire glisser les étiquettes.",
       "etiquettes": [
@@ -1782,6 +1787,7 @@
       "valide": true,
       "bonus": null,
       "question_suite": null,
+      "rappel": null,
       "enonce": "Un nouvel entrant propose un produit nettement moins performant que celui du leader. Pourquoi peut-il quand même gagner des clients ?",
       "choix": [
         {
@@ -1816,6 +1822,7 @@
       "valide": true,
       "bonus": null,
       "question_suite": null,
+      "rappel": null,
       "chrono": 90,
       "ordre": true,
       "reponses": [
@@ -1865,6 +1872,7 @@
       "valide": true,
       "bonus": null,
       "question_suite": null,
+      "rappel": null,
       "image": "image2.png",
       "conseil": "redessiner en SVG (courbe en S en haut, courbe en cloche en bas) sans les noms ni les pourcentages.",
       "etiquettes": [
@@ -1907,6 +1915,7 @@
       "valide": true,
       "bonus": null,
       "question_suite": null,
+      "rappel": null,
       "enonce": "Une grande banque traditionnelle hésite à lancer une banque en ligne sans frais, alors qu'elle en a les moyens techniques. Quel risque la retient ?",
       "choix": [
         {
@@ -1941,6 +1950,7 @@
       "valide": true,
       "bonus": null,
       "question_suite": null,
+      "rappel": null,
       "critere": "année de création",
       "sens": "du plus ancien au plus récent",
       "elements": [
@@ -1988,6 +1998,7 @@
       "valide": true,
       "bonus": null,
       "question_suite": null,
+      "rappel": null,
       "niveau": "pays",
       "niveau_texte": "pays (ville du siège en indice)",
       "lieux": [
@@ -2216,6 +2227,7 @@
       "valide": true,
       "bonus": null,
       "question_suite": null,
+      "rappel": null,
       "categories": [
         "Durable + liée aux coûts (low cost)",
         "Temporaire + liée aux coûts (remise de quantités)",
@@ -2261,6 +2273,7 @@
       "valide": true,
       "bonus": null,
       "question_suite": null,
+      "rappel": null,
       "textes": [
         [
           {
@@ -2303,6 +2316,7 @@
       "valide": true,
       "bonus": null,
       "question_suite": null,
+      "rappel": null,
       "chrono": 120,
       "ordre": true,
       "reponses": [
@@ -2358,6 +2372,7 @@
       "valide": true,
       "bonus": null,
       "question_suite": null,
+      "rappel": null,
       "texte": "« Le low cost commence par une forte baisse des coûts, qui permet ensuite de simplifier l'offre. Le modèle est rentable dès que le RSKO de la compagnie est élevé. »",
       "erreurs": [
         {
@@ -2384,6 +2399,7 @@
       "valide": true,
       "bonus": null,
       "question_suite": null,
+      "rappel": null,
       "textes": [
         [
           {
@@ -2433,6 +2449,7 @@
       "valide": true,
       "bonus": null,
       "question_suite": null,
+      "rappel": null,
       "image": null,
       "conseil": "dessiner en SVG un cœur et 10 pétales vides, puis faire glisser les étiquettes.",
       "etiquettes": [
@@ -2495,6 +2512,7 @@
       "valide": true,
       "bonus": null,
       "question_suite": null,
+      "rappel": null,
       "textes": [
         [
           {
@@ -2574,6 +2592,7 @@
       "valide": true,
       "bonus": "part des coûts variables ≈ 51 %, fixes + semi-fixes + équipage ≈ 49 %",
       "question_suite": null,
+      "rappel": null,
       "categories": [
         "Coût variable",
         "Coût fixe (ou semi-fixe, équipage)"
@@ -2633,6 +2652,7 @@
       "valide": true,
       "bonus": null,
       "question_suite": "ce CASK ressemble-t-il à celui d'une low cost (≈ 0,04) ou d'une compagnie de réseau (≈ 0,13 à 0,16) ?",
+      "rappel": null,
       "formule": "ASK = sièges × km ; CASK = coût total / ASK",
       "exemple": "180 sièges, vol de 1 000 km, coût total 7 200 € → ASK = 180 000 ; CASK = 0,04 €",
       "generateur": "sièges 150 à 220 ; distance 500 à 2 500 km ; CASK visé 0,04 à 0,16 € (coût total = CASK × ASK)",
@@ -2656,6 +2676,7 @@
       "valide": true,
       "bonus": null,
       "question_suite": null,
+      "rappel": null,
       "image": "image3.png",
       "questions": [
         {
@@ -2697,6 +2718,7 @@
       "valide": true,
       "bonus": "total = −33",
       "question_suite": null,
+      "rappel": null,
       "critere": "écart en points d'indice",
       "sens": "du plus grand écart au plus petit",
       "elements": [
@@ -2762,6 +2784,7 @@
       "valide": true,
       "bonus": null,
       "question_suite": null,
+      "rappel": null,
       "enonce": "Ryanair achète des avions neufs, qui coûtent cher. Pourquoi est-ce cohérent avec un modèle low cost ?",
       "choix": [
         {
@@ -2796,6 +2819,7 @@
       "valide": true,
       "bonus": null,
       "question_suite": null,
+      "rappel": null,
       "categories": [
         "Ultra low cost",
         "Middle cost"
@@ -2859,6 +2883,7 @@
       "valide": true,
       "bonus": null,
       "question_suite": null,
+      "rappel": null,
       "textes": [
         [
           {
@@ -2931,6 +2956,7 @@
       "valide": true,
       "bonus": null,
       "question_suite": null,
+      "rappel": null,
       "categories": [
         "Option dégroupée",
         "Frais « punitif »",
@@ -2987,6 +3013,7 @@
       "valide": true,
       "bonus": null,
       "question_suite": null,
+      "rappel": null,
       "critere": "revenus annexes en % du revenu total",
       "sens": "décroissant",
       "elements": [
@@ -3040,6 +3067,7 @@
       "valide": true,
       "bonus": null,
       "question_suite": null,
+      "rappel": null,
       "textes": [
         [
           {
@@ -3113,6 +3141,7 @@
       "valide": true,
       "bonus": null,
       "question_suite": null,
+      "rappel": null,
       "critere": "CSKO intra-européen (€/ASK)",
       "sens": "du plus cher au moins cher",
       "elements": [
@@ -3196,6 +3225,7 @@
       "valide": true,
       "bonus": null,
       "question_suite": null,
+      "rappel": null,
       "formule": "marge unitaire = RSKO − CSKO",
       "exemple": "Air France : RSKO 0,13 − CSKO 0,16 = −0,03 → déficitaire sur le moyen-courrier",
       "generateur": "piocher une compagnie dans le tableau CSKO/RSKO 2024 du cours (section 2.B) ; demander la marge puis « rentable / à l'équilibre / déficitaire »",
@@ -3219,6 +3249,7 @@
       "valide": true,
       "bonus": null,
       "question_suite": "que montre la place d'Air France ? → la taille ne garantit pas la rentabilité ; c'est l'écart RASK − CASK qui compte",
+      "rappel": null,
       "image": "image4.png",
       "conseil": "redessiner les deux axes et les 4 zones en SVG ; le joueur fait glisser les étiquettes d'axe puis les compagnies dans leur groupe.",
       "etiquettes": [
@@ -3261,6 +3292,7 @@
       "valide": true,
       "bonus": null,
       "question_suite": null,
+      "rappel": null,
       "textes": [
         [
           {
@@ -3333,6 +3365,7 @@
       "valide": true,
       "bonus": null,
       "question_suite": "la demande est-elle élastique (|e| > 1), peu élastique (|e| < 1) ou d'élasticité nulle (e = 0) ?",
+      "rappel": null,
       "formule": "e = variation en % de Q / variation en % de P",
       "exemple": "P 200 → 180 (−10 %) ; Q 100 → 140 (+40 %) → e = −4 : demande élastique",
       "generateur": "P de départ 50 à 500 ; baisse de 5 à 30 % ; hausse de Q de 0 à 60 %",
@@ -3356,6 +3389,7 @@
       "valide": true,
       "bonus": null,
       "question_suite": null,
+      "rappel": null,
       "image": "image5.png",
       "conseil": "masquer les nombres et les lettres ; le joueur place les étiquettes.",
       "etiquettes": [
@@ -3390,6 +3424,7 @@
       "valide": true,
       "bonus": null,
       "question_suite": null,
+      "rappel": null,
       "enonce": "Un habitant de la campagne doit prendre sa voiture chaque jour pour aller travailler. Le prix de l'essence augmente de 10 %. Que devient sa consommation ?",
       "choix": [
         {
@@ -3424,6 +3459,7 @@
       "valide": true,
       "bonus": "élasticité sur l'ensemble du réseau ≈ −0,67 ; loisirs court/moyen-courrier ≈ −1,5",
       "question_suite": null,
+      "rappel": null,
       "categories": [
         "Loisirs (demande élastique, ≈ −1,0 à −1,7)",
         "Affaires (demande peu élastique, ≈ −0,2 à −0,7)"
@@ -3459,6 +3495,7 @@
       "valide": true,
       "bonus": null,
       "question_suite": null,
+      "rappel": null,
       "enonce": "Sur Londres–Barcelone, les compagnies classiques transportent toujours ≈ 1 M de passagers, tandis que les low cost en transportent ≈ 1,5 M. Que montre ce cas ?",
       "choix": [
         {
@@ -3493,6 +3530,7 @@
       "valide": true,
       "bonus": null,
       "question_suite": null,
+      "rappel": null,
       "textes": [
         [
           {
@@ -3542,6 +3580,7 @@
       "valide": true,
       "bonus": null,
       "question_suite": null,
+      "rappel": null,
       "critere": "évolution du cours de Bourse",
       "sens": "de la meilleure à la pire",
       "elements": [
@@ -3577,6 +3616,7 @@
       "valide": true,
       "bonus": null,
       "question_suite": null,
+      "rappel": null,
       "etapes": [
         {
           "case": "Problème",
@@ -3608,6 +3648,7 @@
       "valide": true,
       "bonus": null,
       "question_suite": "quand N augmente, vers quoi tend le prix ? → vers le coût marginal c",
+      "rappel": null,
       "formule": "P = (a + N × c) / (N + 1)",
       "exemple": "a = 200, c = 40 → N = 1 : P = 120 ; N = 3 : P = 80 ; N = 9 : P = 56",
       "generateur": "a 100 à 500 ; c 10 à 30 % de a ; N 1 à 10",
@@ -3631,6 +3672,7 @@
       "valide": true,
       "bonus": null,
       "question_suite": null,
+      "rappel": null,
       "critere": "baisse du prix des billets des compagnies installées",
       "sens": "de la plus forte baisse à la plus faible",
       "elements": [
@@ -3678,6 +3720,7 @@
       "valide": true,
       "bonus": null,
       "question_suite": null,
+      "rappel": null,
       "enonce": "Southwest ouvre une base dans une ville voisine mais ne dessert pas encore la ligne Dallas–Denver. Que font les compagnies déjà présentes sur cette ligne ?",
       "choix": [
         {
@@ -3712,6 +3755,7 @@
       "valide": true,
       "bonus": null,
       "question_suite": "comment appelle-t-on une innovation dont le prix de monopole est inférieur au coût du rival ? → innovation « drastique » (Tirole)",
+      "rappel": null,
       "formule": "perte par km si la compagnie s'aligne = son CASK − prix de l'entrant",
       "exemple": "CASK Ryanair 4 c ; CASK Air France 12 c ; Ryanair fixe son prix de monopole à 6 c → Air France perdrait 6 c par km → elle sort de la ligne",
       "generateur": "CASK entrant 3 à 5 c ; CASK historique 8 à 14 c ; prix de l'entrant entre les deux",
@@ -3732,6 +3776,7 @@
       "valide": true,
       "bonus": null,
       "question_suite": null,
+      "rappel": null,
       "image": "image6.png",
       "conseil": "masquer les symboles et les mots « Pertes » et « Profits ».",
       "etiquettes": [
@@ -3774,6 +3819,7 @@
       "valide": true,
       "bonus": null,
       "question_suite": null,
+      "rappel": null,
       "enonce": "Une compagnie dominante ajoute six vols par jour sur la ligne où vient d'arriver une low cost et les vend sous son coût. Comment qualifier cette pratique ?",
       "choix": [
         {
@@ -3808,6 +3854,7 @@
       "valide": true,
       "bonus": null,
       "question_suite": null,
+      "rappel": null,
       "chrono": 90,
       "ordre": false,
       "reponses": [
@@ -3864,6 +3911,7 @@
       "valide": true,
       "bonus": null,
       "question_suite": null,
+      "rappel": null,
       "paires": [
         {
           "gauche": "Air France",
@@ -3891,6 +3939,7 @@
       "valide": true,
       "bonus": null,
       "question_suite": null,
+      "rappel": null,
       "textes": [
         [
           {
@@ -3951,6 +4000,7 @@
       "valide": true,
       "bonus": null,
       "question_suite": null,
+      "rappel": null,
       "niveau": "ville",
       "niveau_texte": "ville",
       "lieux": [
@@ -4009,6 +4059,7 @@
       "valide": true,
       "bonus": null,
       "question_suite": null,
+      "rappel": null,
       "chrono": 60,
       "ordre": false,
       "reponses": [
@@ -4054,6 +4105,7 @@
       "valide": true,
       "bonus": null,
       "question_suite": null,
+      "rappel": null,
       "categories": [
         "Adaptation",
         "Prédation",
@@ -4099,6 +4151,7 @@
       "valide": true,
       "bonus": null,
       "question_suite": null,
+      "rappel": null,
       "chrono": 60,
       "ordre": false,
       "reponses": [
@@ -4135,6 +4188,7 @@
       "valide": true,
       "bonus": null,
       "question_suite": null,
+      "rappel": null,
       "categories": [
         "Prix très bas",
         "Prix bas",
@@ -4185,6 +4239,7 @@
       "valide": true,
       "bonus": null,
       "question_suite": null,
+      "rappel": null,
       "textes": [
         [
           {
@@ -4257,6 +4312,7 @@
       "valide": true,
       "bonus": null,
       "question_suite": null,
+      "rappel": null,
       "formule": "surplus = (prix maximal a − prix payé) × quantité / 2",
       "exemple": "a = 500, prix 200, Q = 100 → (500 − 200) × 100 / 2 = 15 000 €",
       "generateur": "a 200 à 800 ; prix 20 à 60 % de a ; Q 50 à 300",
@@ -4280,6 +4336,7 @@
       "valide": true,
       "bonus": null,
       "question_suite": null,
+      "rappel": null,
       "image": "image7.png",
       "questions": [
         {
@@ -4321,6 +4378,7 @@
       "valide": true,
       "bonus": null,
       "question_suite": null,
+      "rappel": null,
       "paires": [
         {
           "gauche": "Christensen (1995)",
@@ -4364,6 +4422,7 @@
       "valide": true,
       "bonus": null,
       "question_suite": null,
+      "rappel": null,
       "paires": [
         {
           "gauche": "CASK (CSKO)",

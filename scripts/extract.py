@@ -61,7 +61,7 @@ CHAMPS_CONNUS = {
     "titre", "consigne", "origine", "chrono", "ordre", "texte", "distracteurs",
     "catégories", "critère", "sens", "bonus", "énoncé", "choix", "bonne",
     "explication", "formule", "exemple", "générateur", "réponse", "tolérance",
-    "question suite", "question bonus", "niveau", "image", "conseil",
+    "question suite", "question bonus", "niveau", "image", "conseil", "rappel",
 }
 # Noms différents pour le même champ : on garde un seul nom dans le JSON.
 ALIAS = {"question bonus": "question suite"}
@@ -212,6 +212,7 @@ def analyser_jeu(id_jeu: str, type_jeu: str, lignes: list[str], section: str | N
     # Champs facultatifs, acceptés pour tous les types, affichés après la correction.
     jeu["bonus"] = un(champs, "bonus")
     jeu["question_suite"] = un(champs, "question suite")
+    jeu["rappel"] = un(champs, "rappel")  # aide-mémoire affiché sous la consigne
 
     nb_erreurs_avant = len(rapport.erreurs)
 
@@ -232,7 +233,7 @@ def analyser_jeu(id_jeu: str, type_jeu: str, lignes: list[str], section: str | N
     donnees = analyser_selon_type(id_jeu, type_jeu, champs, sous_listes, items, images, seance, rapport)
     jeu.update(donnees)
     # Champs présents mais non exploités par ce type : on les garde, et on le signale.
-    utilises = {"titre", "consigne", "origine", "bonus", "question suite"} | set(donnees.get("_champs_utilises", []))
+    utilises = {"titre", "consigne", "origine", "bonus", "question suite", "rappel"} | set(donnees.get("_champs_utilises", []))
     jeu.pop("_champs_utilises", None)
     autres = {c: (v if len(v) > 1 else v[0]) for c, v in champs.items() if c not in utilises}
     if autres:
@@ -244,11 +245,35 @@ def analyser_jeu(id_jeu: str, type_jeu: str, lignes: list[str], section: str | N
     return jeu
 
 
+# Dernière image rencontrée dans le texte du cours (mise à jour pendant la lecture).
+DERNIERE_IMAGE: dict = {"nom": None, "vues": set(), "ordre": []}
+
+
+def reglage_present(dossier: Path, id_jeu: str) -> bool:
+    """Le jeu a-t-il ses réglages (recette, QCM, carte) dans un des fichiers .ts du dossier ?"""
+    return dossier.exists() and any(f'"{id_jeu}"' in f.read_text(encoding="utf-8") for f in dossier.glob("*.ts"))
+
+
 def ref_image(id_jeu, valeur, images, rapport):
     if not valeur:
         return None
-    nom = next((f for f in sorted(images) if Path(f).stem == valeur.strip()), None)
-    if nom is None:
+    # « image2.png (CM2) » : la précision entre parenthèses est ignorée.
+    propre = re.sub(r"\s*\(.*\)\s*$", "", valeur).strip()
+    # « image3.png (CM2) » : numérotation propre à la séance (avant la fusion des fichiers),
+    # donc la 3e image du cours de cette séance.
+    m = re.match(r"^image(\d+)(\.\w+)?$", propre)
+    if m and propre != valeur.strip() and 0 < int(m.group(1)) <= len(DERNIERE_IMAGE["ordre"]):
+        return DERNIERE_IMAGE["ordre"][int(m.group(1)) - 1]
+    nom = next((f for f in sorted(images) if propre in (f, Path(f).stem)), None)
+    # Une image d'une autre séance du même fichier (« image2.png (CM2) » quand Word a renuméroté
+    # les images en fusionnant les fichiers) n'est pas la bonne : on se rabat sur le cours.
+    if nom is not None and DERNIERE_IMAGE["vues"] and nom not in DERNIERE_IMAGE["vues"]:
+        nom = None
+    if nom is None and DERNIERE_IMAGE["nom"]:
+        # Fichiers fusionnés : Word renomme les images. On prend celle du cours juste au-dessus du jeu.
+        nom = DERNIERE_IMAGE["nom"]
+        rapport.avert(id_jeu, f"image « {valeur} » introuvable : remplacée par l'image du cours juste au-dessus ({nom})")
+    elif nom is None:
         rapport.erreur(id_jeu, f"image « {valeur} » introuvable dans word/media/")
     return nom
 
@@ -308,9 +333,17 @@ def analyser_selon_type(id_jeu, t, champs, sous_listes, items, images, seance, r
             if p is None:
                 rapport.erreur(id_jeu, f"élément sans « → » : « {it[:60]} »")
                 continue
-            if p[1] not in cats:
+            categorie, precision = p[1], None
+            # « catégorie (précision) » : la précision s'affiche à la correction.
+            m = re.match(r"^(.*?)\s*\(([^)]*)\)$", p[1])
+            if p[1] not in cats and m and m.group(1) in cats:
+                categorie, precision = m.group(1), m.group(2)
+            if categorie not in cats:
                 rapport.erreur(id_jeu, f"catégorie « {p[1]} » absente de la liste des catégories")
-            d["cartes"].append({"texte": p[0], "categorie": p[1]})
+            carte = {"texte": p[0], "categorie": categorie}
+            if precision:
+                carte["precision"] = precision
+            d["cartes"].append(carte)
         vides = [c for c in cats if c not in {x["categorie"] for x in d["cartes"]}]
         if vides:
             rapport.avert(id_jeu, f"catégorie(s) sans aucune carte : {', '.join(vides)}")
@@ -385,8 +418,7 @@ def analyser_selon_type(id_jeu, t, champs, sous_listes, items, images, seance, r
             if v is None:
                 rapport.erreur(id_jeu, f"tolérance illisible : « {tol} »")
             d["tolerance"] = {"valeur": v, "relative": "%" in tol}
-        fichier_recette = DOSSIER_RECETTES / f"{seance}.ts"
-        d["recette"] = fichier_recette.exists() and f'"{id_jeu}"' in fichier_recette.read_text(encoding="utf-8")
+        d["recette"] = reglage_present(DOSSIER_RECETTES, id_jeu)
         if not d["recette"]:
             rapport.avert(id_jeu, f"recette de calcul à écrire dans recettes/{seance}.ts")
         d["_champs_utilises"] = ["formule", "exemple", "générateur", "réponse", "tolérance"]
@@ -430,16 +462,15 @@ def analyser_selon_type(id_jeu, t, champs, sous_listes, items, images, seance, r
             noms = [x for x in re.split(r",\s*|\s+et\s+", cible) if x]
             d["lieux"].append({"element": element, "groupe": groupe, "reponses": noms,
                                "reponse_texte": p[1], "indice": indice})
-        fichier_carte = DOSSIER_CARTES / f"{seance}.ts"
-        d["reglage_carte"] = fichier_carte.exists() and f'"{id_jeu}"' in fichier_carte.read_text(encoding="utf-8")
+        d["reglage_carte"] = reglage_present(DOSSIER_CARTES, id_jeu)
         if not d["reglage_carte"]:
             rapport.avert(id_jeu, f"réglage de carte (zone, villes) à écrire dans cartes/{seance}.ts")
         d["_champs_utilises"] = ["niveau"]
 
     elif t == "SCHEMA":
-        # « image : aucune » est permis : le schéma n'existe alors qu'en SVG.
+        # « image : aucune » (ou « à dessiner ») est permis : le schéma n'existe alors qu'en SVG.
         valeur_image = un(champs, "image") or ""
-        sans_image = valeur_image.lower().startswith("aucune")
+        sans_image = valeur_image.lower().startswith(("aucune", "à dessiner", "a dessiner"))
         d["image"] = None if sans_image else ref_image(id_jeu, valeur_image, images, rapport)
         d["conseil"] = un(champs, "conseil")
         if not d["conseil"]:
@@ -467,8 +498,7 @@ def analyser_selon_type(id_jeu, t, champs, sous_listes, items, images, seance, r
                 rapport.erreur(id_jeu, f"élément sans « → » : « {it[:60]} »")
                 continue
             d["questions"].append({"question": p[0], "reponse": p[1]})
-        fichier_qcm = DOSSIER_GRAPHIQUES / f"{seance}.ts"
-        d["distracteurs"] = fichier_qcm.exists() and f'"{id_jeu}"' in fichier_qcm.read_text(encoding="utf-8")
+        d["distracteurs"] = reglage_present(DOSSIER_GRAPHIQUES, id_jeu)
         if not d["distracteurs"]:
             rapport.avert(id_jeu, f"pas de mauvaises réponses dans graphiques/{seance}.ts : questions en auto-évaluation")
         d["_champs_utilises"] = ["image"]
@@ -491,7 +521,12 @@ def lire_legende(lignes: list[str], rapport: Rapport) -> dict:
     for t in TYPES:
         if types and t not in types:
             rapport.avert(None, f"le type « {t} » n'est pas décrit dans la légende de ce fichier")
-    return {"texte": lignes, "types": types}
+    langue = "fr"
+    for l in lignes:
+        m = re.match(r"^Langue des jeux\s*:\s*(\w+)", l, re.IGNORECASE)
+        if m and m.group(1).lower().startswith(("anglais", "english")):
+            langue = "en"
+    return {"texte": lignes, "types": types, "langue": langue}
 
 
 def identifier(fichier: Path) -> tuple[str, str]:
@@ -506,9 +541,13 @@ def identifier(fichier: Path) -> tuple[str, str]:
     return matiere, seance
 
 
-def traiter_fichier(fichier: Path) -> tuple[dict, Rapport]:
-    matiere, seance = identifier(fichier)
-    rapport = Rapport(str(fichier.relative_to(RACINE)))
+RE_SEANCE_SOUS_TITRE = re.compile(r"^(CM|TD|TP|S[ée]ance|S)\s*(\d+)", re.IGNORECASE)
+
+
+def traiter_fichier(fichier: Path) -> list[tuple[dict, Rapport]]:
+    """Un fichier peut contenir plusieurs séances : chacune commence par un Titre
+    (puis son Sous-titre, qui donne l'identifiant : « CM 1 — … » → CM1)."""
+    matiere, seance_fichier = identifier(fichier)
     document = docx.Document(str(fichier))
 
     # Images : toutes celles de word/media/
@@ -518,6 +557,33 @@ def traiter_fichier(fichier: Path) -> tuple[dict, Rapport]:
             part = rel.target_part
             images[Path(str(part.partname)).name] = part.blob
 
+    blocs = list(blocs_du_document(document))
+    est_titre = lambda b: isinstance(b, Paragraph) and b.style is not None and b.style.name == "Title" and nettoyer(b.text)
+    debuts = [i for i, b in enumerate(blocs) if est_titre(b)]
+    if len(debuts) <= 1:
+        return [traiter_seance(fichier, matiere, seance_fichier, blocs, images, None)]
+    resultats = []
+    legende = None
+    for k, debut in enumerate(debuts):
+        morceau = blocs[(0 if k == 0 else debut):(debuts[k + 1] if k + 1 < len(debuts) else len(blocs))]
+        sous_titre = next((nettoyer(b.text) for b in morceau if isinstance(b, Paragraph) and b.style is not None
+                           and b.style.name == "Subtitle"), "")
+        m = RE_SEANCE_SOUS_TITRE.match(sous_titre)
+        seance = (m.group(1).upper().replace("SÉANCE", "S").replace("SEANCE", "S") + m.group(2)) if m else f"{seance_fichier}-{k + 1}"
+        res, rapport = traiter_seance(fichier, matiere, seance, morceau, images, legende)
+        legende = legende or res["legende"]
+        resultats.append((res, rapport))
+    return resultats
+
+
+def traiter_seance(fichier: Path, matiere: str, seance: str, blocs: list, images_fichier: dict[str, bytes],
+                   legende_commune: dict | None) -> tuple[dict, Rapport]:
+    rapport = Rapport(f"{fichier.relative_to(RACINE)} [{seance}]")
+    images = images_fichier
+    DERNIERE_IMAGE["nom"] = None
+    DERNIERE_IMAGE["vues"] = set()
+    DERNIERE_IMAGE["ordre"] = [n for b in blocs if isinstance(b, Paragraph) for n in images_du_paragraphe(b)]
+
     resultat = {
         "matiere": matiere,
         "matiere_id": slug(matiere),
@@ -525,7 +591,7 @@ def traiter_fichier(fichier: Path) -> tuple[dict, Rapport]:
         "fichier": fichier.name,
         "titre_cours": None,
         "titre_seance": None,
-        "legende": None,
+        "legende": legende_commune,
         "sections": [],
         "jeux": [],
     }
@@ -548,7 +614,7 @@ def traiter_fichier(fichier: Path) -> tuple[dict, Rapport]:
         section = {"id": sid, "titre": titre, "niveau": niveau, "chemin": list(chemin), "contenu": []}
         resultat["sections"].append(section)
 
-    for bloc in blocs_du_document(document):
+    for bloc in blocs:
         if isinstance(bloc, Table):
             lignes_tab = [[nettoyer(c.text) for c in row.cells] for row in bloc.rows]
             if jeu_ouvert:
@@ -616,6 +682,8 @@ def traiter_fichier(fichier: Path) -> tuple[dict, Rapport]:
             continue
         for nom in images_du_paragraphe(bloc):
             section["contenu"].append({"type": "image", "fichier": nom})
+            DERNIERE_IMAGE["nom"] = nom
+            DERNIERE_IMAGE["vues"].add(nom)
         if not texte:
             continue
         if style.startswith("List Bullet"):
@@ -641,6 +709,10 @@ def traiter_fichier(fichier: Path) -> tuple[dict, Rapport]:
     # On réécrit les fichiers sans supprimer le dossier : si le site tourne
     # (npm run dev), il continue de les trouver. Seules les images disparues
     # du .docx sont effacées.
+    # Seulement les images de cette séance (celles du cours et celles des jeux).
+    utilisees = {b["fichier"] for sec in resultat["sections"] for b in sec["contenu"] if b["type"] == "image"}
+    utilisees |= {j.get("image") for j in resultat["jeux"] if j.get("image")}
+    images = {nom: contenu for nom, contenu in images_fichier.items() if nom in utilisees}
     dossier = DOSSIER_SORTIE / resultat["matiere_id"] / seance
     (dossier / "images").mkdir(parents=True, exist_ok=True)
     for ancienne in (dossier / "images").iterdir():
@@ -659,13 +731,13 @@ def main() -> int:
         return 1
     index: dict[str, dict] = {}
     total_erreurs = 0
-    for f in fichiers:
-        res, rapport = traiter_fichier(f)
+    for res, rapport in (r for f in fichiers for r in traiter_fichier(f)):
         mat = index.setdefault(res["matiere_id"], {"id": res["matiere_id"], "nom": res["matiere"], "seances": []})
         mat["seances"].append({
             "id": res["seance"],
             "titre": res["titre_seance"],
             "titre_cours": res["titre_cours"],
+            "langue": (res["legende"] or {}).get("langue", "fr"),
             "chemin": f"data/{res['matiere_id']}/{res['seance']}/seance.json",
             "jeux": [{"id": j["id"], "type": j["type"], "titre": j["titre"],
                       "hors_cours": j["hors_cours"], "valide": j["valide"]} for j in res["jeux"]],
@@ -683,10 +755,15 @@ def main() -> int:
         for a in rapport.avertissements:
             print(f"  \033[33mattention\033[0m [{a['jeu'] or '-'}] {a['message']}")
         total_erreurs += len(rapport.erreurs)
+    # Matières dans l'ordre alphabétique, sans tenir compte des accents (Économie avant Marketing).
+    def sans_accents(t):
+        return "".join(c for c in unicodedata.normalize("NFD", t) if unicodedata.category(c) != "Mn")
+
     for mat in index.values():
-        mat["seances"].sort(key=lambda s: int(s["id"][1:]) if s["id"][1:].isdigit() else 0)
+        mat["seances"].sort(key=lambda s: (re.sub(r"\d+$", "", s["id"]), int(re.search(r"(\d+)$", s["id"]).group(1)) if re.search(r"\d+$", s["id"]) else 0))
     (DOSSIER_SORTIE / "index.json").write_text(
-        json.dumps({"matieres": list(index.values())}, ensure_ascii=False, indent=2), encoding="utf-8")
+        json.dumps({"matieres": sorted(index.values(), key=lambda m: sans_accents(m["nom"]).lower())},
+                   ensure_ascii=False, indent=2), encoding="utf-8")
     print(f"\n{total_erreurs} erreur(s).")
     return 1 if total_erreurs else 0
 

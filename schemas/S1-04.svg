@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 860 490" font-family="system-ui, sans-serif">
+<defs>
+  <marker id="fl" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" fill="context-stroke"/></marker>
+  <pattern id="hachures" width="8" height="8" patternUnits="userSpaceOnUse"><path d="M4 0 V8" stroke="#555" stroke-width="1.2"/></pattern>
+</defs>
+<g fill="none" stroke-width="3">
+<path d="M60 40 V455 H840" stroke="#777" stroke-width="2"/>
+<path d="M90 350 L580 150" stroke="#1f6f8b" marker-end="url(#fl)"/>
+<path d="M125 398 L620 196" stroke="#3aa655" marker-end="url(#fl)"/>
+<path d="M90 330 L700 255" stroke="#d7263d" stroke-dasharray="12 8" marker-end="url(#fl)"/>
+<g stroke="#1f6f8b" stroke-width="2.2" stroke-dasharray="2 4"><path d="M100 342 Q112 292 165 318" marker-end="url(#fl)"/><path d="M190 312 Q212 258 268 276" marker-end="url(#fl)"/><path d="M300 262 Q330 175 430 212" marker-end="url(#fl)"/></g>
+<path d="M95 360 Q85 395 118 400" stroke="#3aa655" marker-end="url(#fl)"/>
+<path d="M640 128 Q700 175 640 222" stroke="#f07c22"/>
+</g>
+<text x="30" y="250" transform="rotate(-90 30 250)" text-anchor="middle" font-size="18" fill="#555">Performance</text>
+<text x="70" y="478" font-size="18" fill="#555">Temps</text>
+<rect class="zone" data-etiquettes="0" x="565" y="282" width="230" height="48"/>
+<rect class="zone" data-etiquettes="1" x="665" y="110" width="185" height="70"/>
+<rect class="zone" data-etiquettes="2" x="62" y="205" width="185" height="55"/>
+<rect class="zone" data-etiquettes="3" x="100" y="405" width="200" height="40"/>
+<rect class="zone" data-etiquettes="4" x="230" y="55" width="300" height="55"/>
+<rect class="zone" data-etiquettes="5" x="330" y="352" width="220" height="50"/>
+</svg>

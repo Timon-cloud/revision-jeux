@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 860 580" font-family="system-ui, sans-serif">
+<defs>
+  <marker id="fl" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" fill="context-stroke"/></marker>
+  <pattern id="hachures" width="8" height="8" patternUnits="userSpaceOnUse"><path d="M4 0 V8" stroke="#555" stroke-width="1.2"/></pattern>
+</defs>
+<g stroke="#222" stroke-width="1.6">
+<ellipse cx="290" cy="150" rx="150" ry="95" fill="#c8c8c8"/>
+<ellipse cx="320" cy="335" rx="155" ry="80" fill="#fff"/>
+<ellipse cx="540" cy="430" rx="130" ry="45" fill="#dcdcdc"/>
+<ellipse cx="715" cy="135" rx="135" ry="55" transform="rotate(-18 715 135)" fill="#a9a9a9"/>
+<path d="M330 40 V480 M110 255 H850" fill="none" stroke-width="2"/>
+</g>
+<rect class="zone" data-etiquettes="0" x="10" y="10" width="220" height="66"/>
+<rect class="zone" data-etiquettes="1" x="580" y="465" width="270" height="50"/>
+<rect class="zone" data-etiquettes="2" x="610" y="110" width="200" height="52"/>
+<rect class="zone" data-etiquettes="3" x="170" y="105" width="250" height="92"/>
+<rect class="zone" data-etiquettes="4" x="440" y="405" width="200" height="50"/>
+<rect class="zone" data-etiquettes="5" x="195" y="290" width="260" height="92"/>
+</svg>

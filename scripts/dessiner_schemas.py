@@ -1,0 +1,133 @@
+"""Dessine les schémas SVG de la séance 1 (sans leurs textes), dans schemas/<id>.svg.
+
+Chaque emplacement d'étiquette est un <rect class="zone" data-etiquettes="…">,
+où data-etiquettes liste les numéros (dans l'ordre du .docx) des étiquettes
+acceptées : plusieurs numéros quand des étiquettes sont interchangeables
+(les 10 pétales de la fleur). Les courbes sont calculées ici, puis le fichier
+SVG est écrit ; on peut ensuite le retoucher à la main.
+"""
+import math
+from pathlib import Path
+
+DOSSIER = Path(__file__).resolve().parent.parent / "schemas"
+
+TETE = """<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 {l} {h}" font-family="system-ui, sans-serif">
+<defs>
+  <marker id="fl" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" fill="context-stroke"/></marker>
+  <pattern id="hachures" width="8" height="8" patternUnits="userSpaceOnUse"><path d="M4 0 V8" stroke="#555" stroke-width="1.2"/></pattern>
+</defs>
+"""
+
+
+def zone(etiquettes, x, y, l, h):
+    return f'<rect class="zone" data-etiquettes="{etiquettes}" x="{x:.0f}" y="{y:.0f}" width="{l:.0f}" height="{h:.0f}"/>\n'
+
+
+def trace(points):
+    return "M" + " L".join(f"{x:.1f} {y:.1f}" for x, y in points)
+
+
+def ecrire(nom, l, h, corps):
+    (DOSSIER / f"{nom}.svg").write_text(TETE.format(l=l, h=h) + corps + "</svg>\n", encoding="utf-8")
+
+
+# S1-04 : innovations continues vs disruptives (Christensen)
+c = '<g fill="none" stroke-width="3">\n'
+c += '<path d="M60 40 V455 H840" stroke="#777" stroke-width="2"/>\n'
+c += '<path d="M90 350 L580 150" stroke="#1f6f8b" marker-end="url(#fl)"/>\n'
+c += '<path d="M125 398 L620 196" stroke="#3aa655" marker-end="url(#fl)"/>\n'
+c += '<path d="M90 330 L700 255" stroke="#d7263d" stroke-dasharray="12 8" marker-end="url(#fl)"/>\n'
+c += '<g stroke="#1f6f8b" stroke-width="2.2" stroke-dasharray="2 4">'
+c += '<path d="M100 342 Q112 292 165 318" marker-end="url(#fl)"/><path d="M190 312 Q212 258 268 276" marker-end="url(#fl)"/><path d="M300 262 Q330 175 430 212" marker-end="url(#fl)"/></g>\n'
+c += '<path d="M95 360 Q85 395 118 400" stroke="#3aa655" marker-end="url(#fl)"/>\n'
+c += '<path d="M640 128 Q700 175 640 222" stroke="#f07c22"/>\n'
+c += '</g>\n'
+c += '<text x="30" y="250" transform="rotate(-90 30 250)" text-anchor="middle" font-size="18" fill="#555">Performance</text>\n'
+c += '<text x="70" y="478" font-size="18" fill="#555">Temps</text>\n'
+c += zone(0, 565, 282, 230, 48) + zone(1, 665, 110, 185, 70) + zone(2, 62, 205, 185, 55)
+c += zone(3, 100, 405, 200, 40) + zone(4, 230, 55, 300, 55) + zone(5, 330, 352, 220, 50)
+ecrire("S1-04", 860, 490, c)
+
+# S1-07 : courbe de diffusion de Rogers
+x0, x1, mu, sd = 80, 760, 440, 85
+def cloche(x):
+    return math.exp(-((x - mu) / sd) ** 2 / 2)
+def cumul(x):
+    return 0.5 * (1 + math.erf((x - mu) / (sd * math.sqrt(2))))
+haut = [(x, 250 - 190 * cumul(x)) for x in range(x0, x1 + 1, 4)]
+bas = [(x, 540 - 175 * cloche(x)) for x in range(x0, x1 + 1, 4)]
+c = '<g fill="none" stroke="#222" stroke-width="2">\n'
+c += f'<path d="M{x0} 250 V22" marker-end="url(#fl)"/><path d="M{x0} 250 H{x1 + 25}" marker-end="url(#fl)"/>\n'
+c += f'<path d="M{x0 + 10} 60 H{x1}" stroke-dasharray="14 10"/>\n'
+c += f'<path d="{trace(haut)}" stroke-width="3"/>\n'
+c += f'<path d="M{x0} 540 V300" marker-end="url(#fl)"/><path d="M{x0} 540 H{x1 + 25}" marker-end="url(#fl)"/>\n'
+c += f'<path d="{trace(bas)}" stroke-width="3"/>\n'
+for xs in (mu - 2 * sd, mu - sd, mu, mu + sd):
+    c += f'<path d="M{xs} 540 V{540 - 175 * cloche(xs):.1f}" stroke-width="1.2"/>\n'
+c += '</g>\n<g font-size="17" fill="#333" text-anchor="middle">\n'
+for i, xm in enumerate(((x0 + mu - 2 * sd) / 2, mu - 1.5 * sd, mu - 0.5 * sd, mu + 0.5 * sd, (mu + sd + x1) / 2)):
+    c += f'<text x="{xm:.0f}" y="565">({i + 1})</text>'
+c += '\n</g>\n'
+c += '<text x="790" y="272" font-size="16" fill="#555" text-anchor="end">temps</text><text x="790" y="585" font-size="16" fill="#555" text-anchor="end">temps</text>\n'
+leaders = [((40, 300, 170, 44), (205, 532)), ((120, 395, 170, 44), (305, 520)), ((240, 300, 170, 44), (400, 470)),
+           ((475, 300, 170, 44), (482, 470)), ((600, 400, 170, 44), (600, 520)), ((525, 140, 150, 44), (452, 146))]
+c += '<g stroke="#999" stroke-width="1.5">' + "".join(
+    f'<line x1="{x + l / 2}" y1="{y + h}" x2="{px}" y2="{py}"/>' if py > y else f'<line x1="{x}" y1="{y + h / 2}" x2="{px}" y2="{py}"/>'
+    for (x, y, l, h), (px, py) in leaders) + '</g>\n'
+for i, ((x, y, l, h), _) in enumerate(leaders):
+    c += zone(i, x, y, l, h)
+ecrire("S1-07", 800, 595, c)
+
+# S1-16 : la fleur du billet classique (10 pétales + cœur)
+cx, cy = 430, 320
+c = '<g stroke="#c9a227" stroke-width="2">\n'
+zones = ""
+for k in range(10):
+    a = -math.pi / 2 + k * 2 * math.pi / 10
+    px, py = cx + 285 * math.cos(a), cy + 235 * math.sin(a)
+    deg = math.degrees(a)
+    c += f'<ellipse cx="{cx + 160 * math.cos(a):.1f}" cy="{cy + 135 * math.sin(a):.1f}" rx="95" ry="38" transform="rotate({deg:.1f} {cx + 160 * math.cos(a):.1f} {cy + 135 * math.sin(a):.1f})" fill="#fdf3c4"/>\n'
+    zones += zone("0 1 2 3 4 5 6 7 8 9", px - 80, py - 27, 160, 54)
+c += f'<circle cx="{cx}" cy="{cy}" r="78" fill="#f4b942"/>\n</g>\n'
+c += zones + zone(10, cx - 72, cy - 28, 144, 56)
+ecrire("S1-16", 860, 640, c)
+
+# S1-30 : les 4 groupes de compagnies européennes
+c = '<g stroke="#222" stroke-width="1.6">\n'
+c += '<ellipse cx="290" cy="150" rx="150" ry="95" fill="#c8c8c8"/>\n'
+c += '<ellipse cx="320" cy="335" rx="155" ry="80" fill="#fff"/>\n'
+c += '<ellipse cx="540" cy="430" rx="130" ry="45" fill="#dcdcdc"/>\n'
+c += '<ellipse cx="715" cy="135" rx="135" ry="55" transform="rotate(-18 715 135)" fill="#a9a9a9"/>\n'
+c += '<path d="M330 40 V480 M110 255 H850" fill="none" stroke-width="2"/>\n</g>\n'
+c += zone(0, 10, 10, 220, 66) + zone(1, 580, 465, 270, 50)
+c += zone(2, 610, 110, 200, 52) + zone(3, 170, 105, 250, 92) + zone(4, 440, 405, 200, 50) + zone(5, 195, 290, 260, 92)
+ecrire("S1-30", 860, 580, c)
+
+# S1-33 : une baisse de prix sur la courbe de demande
+ox, oy = 150, 450
+def yd(x):  # droite de demande
+    return 120 + (x - ox) * 0.46
+x200 = ox + (300 - 120) / 0.46
+x180 = ox + (330 - 120) / 0.46
+c = '<g fill="none" stroke-width="2">\n'
+c += f'<path d="M{ox} {oy} V25" stroke="#666" marker-end="url(#fl)"/><path d="M{ox} {oy} H830" stroke="#666" marker-end="url(#fl)"/>\n'
+c += f'<path d="M{ox} 120 L790 {yd(790):.0f}" stroke="#e00" stroke-width="3.5"/>\n'
+c += f'<path d="M{ox} 300 H{x200:.0f} V{oy} M{ox} 330 H{x180:.0f} V{oy}" stroke="#e00" stroke-dasharray="3 4"/>\n'
+c += f'<path d="M{ox} 200 Q{ox + 55} 190 {ox + 62} 148" stroke="#555"/>\n'
+c += f'<path d="M260 302 V326" stroke="#e00" stroke-width="5" marker-end="url(#fl)"/><path d="M{x200 + 8:.0f} 400 H{x180 - 4:.0f}" stroke="#e00" stroke-width="5" marker-end="url(#fl)"/>\n'
+c += '</g>\n<g font-size="26" fill="#222"><text x="120" y="30">P</text><text x="815" y="488">Q</text><text x="135" y="485">0</text></g>\n'
+c += zone(0, 25, 95, 115, 48) + zone(1, ox + 10, 208, 62, 40) + zone(2, 15, 290, 125, 52) + zone(3, x200 - 40, 460, 190, 46)
+ecrire("S1-33", 860, 520, c)
+
+# S1-44 : la dynamique du prix prédateur
+ax, yc, yp, ym, ts, tf = 210, 330, 400, 170, 470, 720
+c = '<g stroke="#222" stroke-width="2" fill="none">\n'
+c += f'<path d="M{ax} 480 V30" marker-end="url(#fl)"/><path d="M{ax} {yc} H{tf + 40}" marker-end="url(#fl)"/>\n'
+c += f'<rect x="{ax}" y="{yc}" width="{ts - ax}" height="{yp - yc}" fill="#eee"/>\n'
+c += f'<rect x="{ts}" y="{ym}" width="{tf - ts}" height="{yc - ym}" fill="url(#hachures)"/>\n'
+c += f'<path d="M{ax} {ym} H{ts}" stroke-width="1.2" stroke-dasharray="2 3"/>\n</g>\n'
+c += f'<g font-size="24" font-style="italic" fill="#222"><text x="{ax - 32}" y="40">Π</text><text x="{tf + 45}" y="{yc + 40}">t</text></g>\n'
+c += zone(0, 10, yc - 25, 190, 50) + zone(1, 10, yp - 10, 190, 50) + zone(2, 10, ym - 25, 190, 50)
+c += zone(3, ts + 4, yc + 8, 70, 40) + zone(4, ax + 70, yc + 12, 130, 46) + zone(5, ts + 60, 225, 130, 46)
+ecrire("S1-44", 860, 490, c)
+print("6 schémas écrits dans", DOSSIER)

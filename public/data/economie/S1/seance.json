@@ -1768,7 +1768,7 @@
           "emplacement": "sous la flèche du bas"
         }
       ],
-      "svg": null,
+      "svg": "schemas/S1-04.svg",
       "brut": "titre : Innovations continues vs disruptives\nimage : image1\nconseil : redessiner le schéma en SVG sans ses textes, puis faire glisser les étiquettes.\norigine : cours\n- Performance utile aux clients → ligne en pointillés rouges, pente faible\n- Rythme d'amélioration des produits → les deux flèches pleines, pente forte\n- Innovations continues → petits sauts sur la flèche du haut\n- Innovations disruptives → départ de la flèche du bas, sous la performance utile\n- Les acteurs établis gagnent presque toujours → au-dessus de la flèche du haut\n- Les nouveaux entrants gagnent presque toujours → sous la flèche du bas"
     },
     {
@@ -1893,7 +1893,7 @@
           "emplacement": "graphique du haut (fréquence cumulée des adoptants)"
         }
       ],
-      "svg": null,
+      "svg": "schemas/S1-07.svg",
       "brut": "titre : La courbe de diffusion de Rogers\nimage : image2\nconseil : redessiner en SVG (courbe en S en haut, courbe en cloche en bas) sans les noms ni les pourcentages.\norigine : cours\n- Innovateurs, 2,5 % → zone (1), tout à gauche de la cloche\n- Adoptants précoces, 13,5 % → zone (2)\n- Majorité précoce, 34 % → zone (3), jusqu'au sommet de la cloche\n- Majorité tardive, 34 % → zone (4), juste après le sommet\n- Retardataires, 16 % → zone (5), tout à droite\n- Courbe en S → graphique du haut (fréquence cumulée des adoptants)"
     },
     {
@@ -2481,7 +2481,7 @@
           "emplacement": "cœur de la fleur (seul élément conservé)"
         }
       ],
-      "svg": null,
+      "svg": "schemas/S1-16.svg",
       "brut": "titre : La fleur du billet classique\nconseil : dessiner en SVG un cœur et 10 pétales vides, puis faire glisser les étiquettes.\nimage : aucune\nconsigne : Complète les 10 pétales du billet classique, puis le cœur qui reste quand le low cost a tout retiré.\norigine : cours\n- Aéroports primaires et hub → pétale\n- Billets flexibles → pétale\n- Service client (au sol et en vol) → pétale\n- Repas à bord → pétale\n- Journaux à bord → pétale\n- Bagage en soute inclus → pétale\n- Confort en vol → pétale\n- Programme de fidélité → pétale\n- Fréquence des vols → pétale\n- Garantie des correspondances → pétale\n- Sécurité des vols → cœur de la fleur (seul élément conservé)"
     },
     {
@@ -3247,7 +3247,7 @@
           "emplacement": "Groupe A (petite taille, marge faible)"
         }
       ],
-      "svg": null,
+      "svg": "schemas/S1-30.svg",
       "brut": "titre : Les 4 groupes de compagnies européennes (moyen-courrier, 2019)\nimage : image4\nconseil : redessiner les deux axes et les 4 zones en SVG ; le joueur fait glisser les étiquettes d'axe puis les compagnies dans leur groupe.\norigine : cours (Chiambaretto & Combe, 2023)\n- Marge unitaire (élevée en haut, faible en bas) → axe vertical\n- Taille de la compagnie (petite à gauche, grande à droite) → axe horizontal\n- Ryanair, easyJet → Groupe D (grande taille, marge élevée)\n- Wizz Air, Transavia, Jet2, Volotea, Vueling, Norwegian → Groupe C (petite taille, marge élevée)\n- Air France, Lufthansa → Groupe B (grande taille, marge faible)\n- TAP, Brussels Airlines, Austrian, Finnair, SAS, KLM, Iberia → Groupe A (petite taille, marge faible)\nquestion bonus : que montre la place d'Air France ? → la taille ne garantit pas la rentabilité ; c'est l'écart RASK − CASK qui compte"
     },
     {
@@ -3376,7 +3376,7 @@
           "emplacement": "quantités sur l'axe horizontal (Q)"
         }
       ],
-      "svg": null,
+      "svg": "schemas/S1-33.svg",
       "brut": "titre : Lire une baisse de prix sur la courbe de demande\nimage : image5\nconseil : masquer les nombres et les lettres ; le joueur place les étiquettes.\norigine : cours\n- a = 500 → ordonnée à l'origine de la droite de demande\n- b → pente de la droite\n- 200 puis 180 → prix sur l'axe vertical (P)\n- 100 puis 140 → quantités sur l'axe horizontal (Q)"
     },
     {
@@ -3760,7 +3760,7 @@
           "emplacement": "zone entre Πc et ΠM, après t*"
         }
       ],
-      "svg": null,
+      "svg": "schemas/S1-44.svg",
       "brut": "titre : La dynamique du prix prédateur\nimage : image6\nconseil : masquer les symboles et les mots « Pertes » et « Profits ».\norigine : cours (Combe, 2019)\n- Πc (profit de concurrence) → niveau de référence, au milieu de l'axe vertical\n- Πp (profit de prédation) → niveau le plus bas, avant t*\n- ΠM (profit de monopole) → niveau le plus haut, après t*\n- t* → instant où le concurrent est évincé\n- Pertes → zone entre Πc et Πp, avant t*\n- Profits → zone entre Πc et ΠM, après t*"
     },
     {
@@ -4419,31 +4419,6 @@
   ],
   "alertes": {
     "erreurs": [],
-    "avertissements": [
-      {
-        "jeu": "S1-04",
-        "message": "schéma SVG à dessiner : schemas/S1-04.svg"
-      },
-      {
-        "jeu": "S1-07",
-        "message": "schéma SVG à dessiner : schemas/S1-07.svg"
-      },
-      {
-        "jeu": "S1-16",
-        "message": "schéma SVG à dessiner : schemas/S1-16.svg (obligatoire : ce schéma n'a pas d'image)"
-      },
-      {
-        "jeu": "S1-30",
-        "message": "schéma SVG à dessiner : schemas/S1-30.svg"
-      },
-      {
-        "jeu": "S1-33",
-        "message": "schéma SVG à dessiner : schemas/S1-33.svg"
-      },
-      {
-        "jeu": "S1-44",
-        "message": "schéma SVG à dessiner : schemas/S1-44.svg"
-      }
-    ]
+    "avertissements": []
   }
 }

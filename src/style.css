@@ -552,3 +552,37 @@ a.jeu:hover { border-color: var(--accent); }
 .ligne.apres-erreur { stroke: var(--orange); }
 .ligne.manquee { stroke: var(--rouge); }
 .ligne.deja-su { stroke: #9a9890; }
+
+/* SCHEMA */
+.reserve-cadre { position: sticky; top: 0; z-index: 5; background: var(--fond); padding: 0.3rem 0 0.5rem; }
+.reserve-schema { display: flex; flex-wrap: wrap; gap: 0.4rem; }
+.etiquette-schema {
+  background: var(--surface); border: 1px solid var(--bord); border-radius: 8px;
+  padding: 0.35rem 0.6rem; font-size: 0.9rem; line-height: 1.25;
+  cursor: grab; touch-action: none; user-select: none; -webkit-user-select: none;
+}
+.etiquette-schema.choisie { border-color: var(--accent); background: var(--accent-clair); box-shadow: 0 0 0 2px var(--accent); }
+.etiquette-schema.fantome { opacity: 0.35; }
+.etiquette-volante { position: fixed; z-index: 50; pointer-events: none; margin: 0; }
+.schema-cadre {
+  position: relative; container-type: inline-size;
+  background: #fff; border: 1px solid var(--bord); border-radius: var(--rayon); margin-top: 0.4rem;
+}
+.schema-svg { display: block; width: 100%; height: auto; }
+.schema-svg .zone { fill: none; stroke: none; }
+.case-schema {
+  position: absolute; box-sizing: border-box;
+  display: flex; align-items: center; justify-content: center; text-align: center;
+  border: 2px dashed #9aa7c7; border-radius: 6px; background: rgba(255, 255, 255, 0.85);
+  font-size: clamp(9px, 1.65cqw, 15px); line-height: 1.15; font-weight: 600;
+  padding: 1px 3px; cursor: pointer;
+}
+.case-schema.occupee { z-index: 2; }
+.en-choix .case-schema:not(.occupee) { border-color: var(--accent); background: rgba(232, 238, 252, 0.92); }
+.case-schema.occupee { border-style: solid; cursor: default; }
+.case-schema.juste { background: var(--vert-clair); border-color: #8fcca7; color: var(--vert); }
+.case-schema.apres-erreur { background: #fdf0dc; border-color: #e6b66a; color: var(--orange); }
+.case-schema.manquee { background: var(--rouge-clair); border-color: #efc2bb; color: var(--rouge); }
+.case-schema.deja-su { background: #f0efeb; border-color: #cfcdc6; color: var(--discret); }
+.case-schema.faux { animation: secoue 0.35s; border-color: var(--rouge); }
+.schema-origine img { display: block; width: 100%; height: auto; border: 1px solid var(--bord); border-radius: var(--rayon); background: #fff; }

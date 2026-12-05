@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 860 640" font-family="system-ui, sans-serif">
+<defs>
+  <marker id="fl" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" fill="context-stroke"/></marker>
+  <pattern id="hachures" width="8" height="8" patternUnits="userSpaceOnUse"><path d="M4 0 V8" stroke="#555" stroke-width="1.2"/></pattern>
+</defs>
+<g stroke="#c9a227" stroke-width="2">
+<ellipse cx="430.0" cy="185.0" rx="95" ry="38" transform="rotate(-90.0 430.0 185.0)" fill="#fdf3c4"/>
+<ellipse cx="524.0" cy="210.8" rx="95" ry="38" transform="rotate(-54.0 524.0 210.8)" fill="#fdf3c4"/>
+<ellipse cx="582.2" cy="278.3" rx="95" ry="38" transform="rotate(-18.0 582.2 278.3)" fill="#fdf3c4"/>
+<ellipse cx="582.2" cy="361.7" rx="95" ry="38" transform="rotate(18.0 582.2 361.7)" fill="#fdf3c4"/>
+<ellipse cx="524.0" cy="429.2" rx="95" ry="38" transform="rotate(54.0 524.0 429.2)" fill="#fdf3c4"/>
+<ellipse cx="430.0" cy="455.0" rx="95" ry="38" transform="rotate(90.0 430.0 455.0)" fill="#fdf3c4"/>
+<ellipse cx="336.0" cy="429.2" rx="95" ry="38" transform="rotate(126.0 336.0 429.2)" fill="#fdf3c4"/>
+<ellipse cx="277.8" cy="361.7" rx="95" ry="38" transform="rotate(162.0 277.8 361.7)" fill="#fdf3c4"/>
+<ellipse cx="277.8" cy="278.3" rx="95" ry="38" transform="rotate(198.0 277.8 278.3)" fill="#fdf3c4"/>
+<ellipse cx="336.0" cy="210.8" rx="95" ry="38" transform="rotate(234.0 336.0 210.8)" fill="#fdf3c4"/>
+<circle cx="430" cy="320" r="78" fill="#f4b942"/>
+</g>
+<rect class="zone" data-etiquettes="0 1 2 3 4 5 6 7 8 9" x="350" y="58" width="160" height="54"/>
+<rect class="zone" data-etiquettes="0 1 2 3 4 5 6 7 8 9" x="518" y="103" width="160" height="54"/>
+<rect class="zone" data-etiquettes="0 1 2 3 4 5 6 7 8 9" x="621" y="220" width="160" height="54"/>
+<rect class="zone" data-etiquettes="0 1 2 3 4 5 6 7 8 9" x="621" y="366" width="160" height="54"/>
+<rect class="zone" data-etiquettes="0 1 2 3 4 5 6 7 8 9" x="518" y="483" width="160" height="54"/>
+<rect class="zone" data-etiquettes="0 1 2 3 4 5 6 7 8 9" x="350" y="528" width="160" height="54"/>
+<rect class="zone" data-etiquettes="0 1 2 3 4 5 6 7 8 9" x="182" y="483" width="160" height="54"/>
+<rect class="zone" data-etiquettes="0 1 2 3 4 5 6 7 8 9" x="79" y="366" width="160" height="54"/>
+<rect class="zone" data-etiquettes="0 1 2 3 4 5 6 7 8 9" x="79" y="220" width="160" height="54"/>
+<rect class="zone" data-etiquettes="0 1 2 3 4 5 6 7 8 9" x="182" y="103" width="160" height="54"/>
+<rect class="zone" data-etiquettes="10" x="358" y="292" width="144" height="56"/>
+</svg>

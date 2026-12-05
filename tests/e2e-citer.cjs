@@ -27,7 +27,7 @@ async function taper(page, txt) { await page.fill('.saisie', ''); await page.typ
   await page.click('.puce-filtre:has-text("Citer")');
   ok(await page.locator('.liste-jeux li').count() === 6, 'filtre Citer : 6 jeux');
   await page.click('.puce-filtre:has-text("Tous")');
-  const nbBientot = D.jeux.filter(j => !['CITER', 'RELIER', 'TRIER', 'TROUS', 'CLASSER', 'CAS', 'ANALYSE', 'ERREUR', 'CALCUL', 'GRAPHIQUE', 'CARTE'].includes(j.type)).length;
+  const nbBientot = D.jeux.filter(j => !['CITER', 'RELIER', 'TRIER', 'TROUS', 'CLASSER', 'CAS', 'ANALYSE', 'ERREUR', 'CALCUL', 'GRAPHIQUE', 'CARTE', 'SCHEMA'].includes(j.type)).length;
   ok(await page.locator('.jeu.indisponible').count() === nbBientot, `${nbBientot} jeux marqués « bientôt »`);
   ok(await page.locator('.badge.hors-cours').count() === 17, '17 badges hors cours');
 
@@ -98,7 +98,7 @@ async function taper(page, txt) { await page.fill('.saisie', ''); await page.typ
 
   console.log('Séance complète');
   await page.click('text=Séance complète');
-  const nbJouables = D.jeux.filter(j => ['CITER', 'RELIER', 'TRIER', 'TROUS', 'CLASSER', 'CAS', 'ANALYSE', 'ERREUR', 'CALCUL', 'GRAPHIQUE', 'CARTE'].includes(j.type)).length;
+  const nbJouables = D.jeux.filter(j => ['CITER', 'RELIER', 'TRIER', 'TROUS', 'CLASSER', 'CAS', 'ANALYSE', 'ERREUR', 'CALCUL', 'GRAPHIQUE', 'CARTE', 'SCHEMA'].includes(j.type)).length;
   for (let i = 0; i < nbJouables; i++) {
     ok((await page.textContent('.position')).includes(`Jeu ${i + 1} / ${nbJouables}`), `jeu ${i + 1}/${nbJouables} affiché`);
     await page.click('text=Commencer'); await page.click("text=J'abandonne");

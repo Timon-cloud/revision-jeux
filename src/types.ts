@@ -118,8 +118,16 @@ export interface JeuCarte extends JeuBase {
   lieux: { element: string; groupe: string | null; reponses: string[]; reponse_texte: string; indice: string | null }[];
 }
 
+export interface JeuSchema extends JeuBase {
+  type: "SCHEMA";
+  image: string | null;
+  conseil: string | null;
+  etiquettes: { etiquette: string; emplacement: string }[];
+  svg: string | null; // schemas/<id>.svg, s'il est dessiné
+}
+
 // Les autres types seront détaillés au fur et à mesure.
-export type Jeu = JeuCiter | JeuRelier | JeuTrier | JeuTrous | JeuClasser | JeuCas | JeuAnalyse | JeuErreur | JeuCalcul | JeuGraphique | JeuCarte | (JeuBase & Record<string, unknown>);
+export type Jeu = JeuCiter | JeuRelier | JeuTrier | JeuTrous | JeuClasser | JeuCas | JeuAnalyse | JeuErreur | JeuCalcul | JeuGraphique | JeuCarte | JeuSchema | (JeuBase & Record<string, unknown>);
 
 export interface Seance {
   matiere: string;

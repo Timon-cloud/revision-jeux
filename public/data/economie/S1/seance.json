@@ -2641,7 +2641,7 @@
         "valeur": 1.0,
         "relative": true
       },
-      "recette": false,
+      "recette": true,
       "brut": "titre : Calculer un ASK et un CASK\nformule : ASK = sièges × km ; CASK = coût total / ASK\nexemple : 180 sièges, vol de 1 000 km, coût total 7 200 € → ASK = 180 000 ; CASK = 0,04 €\ngénérateur : sièges 150 à 220 ; distance 500 à 2 500 km ; CASK visé 0,04 à 0,16 € (coût total = CASK × ASK)\nquestion bonus : ce CASK ressemble-t-il à celui d'une low cost (≈ 0,04) ou d'une compagnie de réseau (≈ 0,13 à 0,16) ?\ntolérance : 1 %\norigine : ajouté (données inventées)"
     },
     {
@@ -3203,7 +3203,7 @@
         "valeur": 0.0,
         "relative": false
       },
-      "recette": false,
+      "recette": true,
       "brut": "titre : Rentable ou pas ?\nformule : marge unitaire = RSKO − CSKO\nexemple : Air France : RSKO 0,13 − CSKO 0,16 = −0,03 → déficitaire sur le moyen-courrier\ngénérateur : piocher une compagnie dans le tableau CSKO/RSKO 2024 du cours (section 2.B) ; demander la marge puis « rentable / à l'équilibre / déficitaire »\nréponse : valeur exacte du tableau\ntolérance : 0\norigine : cours"
     },
     {
@@ -3340,7 +3340,7 @@
         "valeur": 0.1,
         "relative": false
       },
-      "recette": false,
+      "recette": true,
       "brut": "titre : Calculer une élasticité-prix\nformule : e = variation en % de Q / variation en % de P\nexemple : P 200 → 180 (−10 %) ; Q 100 → 140 (+40 %) → e = −4 : demande élastique\ngénérateur : P de départ 50 à 500 ; baisse de 5 à 30 % ; hausse de Q de 0 à 60 %\nquestion suite : la demande est-elle élastique (|e| > 1), peu élastique (|e| < 1) ou d'élasticité nulle (e = 0) ?\ntolérance : 0,1\norigine : cours (exemple) ; générateur ajouté"
     },
     {
@@ -3615,7 +3615,7 @@
         "valeur": 1.0,
         "relative": true
       },
-      "recette": false,
+      "recette": true,
       "brut": "titre : Le prix de Cournot\nformule : P = (a + N × c) / (N + 1)\nexemple : a = 200, c = 40 → N = 1 : P = 120 ; N = 3 : P = 80 ; N = 9 : P = 56\ngénérateur : a 100 à 500 ; c 10 à 30 % de a ; N 1 à 10\nquestion suite : quand N augmente, vers quoi tend le prix ? → vers le coût marginal c\ntolérance : 1 %\norigine : cours (formule) ; valeurs ajoutées"
     },
     {
@@ -3716,7 +3716,7 @@
       "reponse": null,
       "tolerance_texte": null,
       "tolerance": null,
-      "recette": false,
+      "recette": true,
       "brut": "titre : S'aligner ou sortir de la ligne ?\nformule : perte par km si la compagnie s'aligne = son CASK − prix de l'entrant\nexemple : CASK Ryanair 4 c ; CASK Air France 12 c ; Ryanair fixe son prix de monopole à 6 c → Air France perdrait 6 c par km → elle sort de la ligne\ngénérateur : CASK entrant 3 à 5 c ; CASK historique 8 à 14 c ; prix de l'entrant entre les deux\nquestion suite : comment appelle-t-on une innovation dont le prix de monopole est inférieur au coût du rival ? → innovation « drastique » (Tirole)\norigine : cours (exemple) ; générateur ajouté"
     },
     {
@@ -4263,7 +4263,7 @@
         "valeur": 0.0,
         "relative": false
       },
-      "recette": false,
+      "recette": true,
       "brut": "titre : Calculer le surplus des consommateurs\nformule : surplus = (prix maximal a − prix payé) × quantité / 2\nexemple : a = 500, prix 200, Q = 100 → (500 − 200) × 100 / 2 = 15 000 €\ngénérateur : a 200 à 800 ; prix 20 à 60 % de a ; Q 50 à 300\ntolérance : 0\norigine : cours (exemple) ; générateur ajouté"
     },
     {
@@ -4429,40 +4429,16 @@
         "message": "schéma SVG à dessiner : schemas/S1-16.svg (obligatoire : ce schéma n'a pas d'image)"
       },
       {
-        "jeu": "S1-19",
-        "message": "recette de calcul à écrire dans recettes/S1.ts"
-      },
-      {
-        "jeu": "S1-29",
-        "message": "recette de calcul à écrire dans recettes/S1.ts"
-      },
-      {
         "jeu": "S1-30",
         "message": "schéma SVG à dessiner : schemas/S1-30.svg"
-      },
-      {
-        "jeu": "S1-32",
-        "message": "recette de calcul à écrire dans recettes/S1.ts"
       },
       {
         "jeu": "S1-33",
         "message": "schéma SVG à dessiner : schemas/S1-33.svg"
       },
       {
-        "jeu": "S1-40",
-        "message": "recette de calcul à écrire dans recettes/S1.ts"
-      },
-      {
-        "jeu": "S1-43",
-        "message": "recette de calcul à écrire dans recettes/S1.ts"
-      },
-      {
         "jeu": "S1-44",
         "message": "schéma SVG à dessiner : schemas/S1-44.svg"
-      },
-      {
-        "jeu": "S1-55",
-        "message": "recette de calcul à écrire dans recettes/S1.ts"
       }
     ]
   }

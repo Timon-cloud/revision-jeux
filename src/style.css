@@ -475,3 +475,25 @@ a.jeu:hover { border-color: var(--accent); }
 .corrections li { margin: 0.4rem 0; padding: 0.2rem 0.4rem; border-radius: 6px; }
 .corrections li.passage-trouve, .corrections li.passage-manque { color: var(--texte); }
 .corrections .passage-cite { font-style: italic; }
+
+/* CALCUL */
+.calcul-tirage { margin-bottom: 1.2rem; }
+.calcul-tirage h3 { color: var(--discret); font-size: 0.85rem; text-transform: uppercase; letter-spacing: 0.03em; }
+.calcul-tirage .enonce p { margin: 0.2rem 0; }
+.calcul-question { margin: 0.7rem 0; }
+.calcul-question label, .calcul-libelle { display: block; font-weight: 600; margin: 0 0 0.35rem; }
+.calcul-ligne { display: flex; gap: 0.4rem; align-items: center; }
+.calcul-saisie {
+  font: inherit; font-size: 1.1rem;
+  width: 11rem; max-width: 60%;
+  padding: 0.45rem 0.6rem;
+  border: 1px solid var(--bord); border-radius: var(--rayon);
+  background: var(--surface);
+}
+.calcul-saisie:focus { outline: 2px solid var(--accent); border-color: var(--accent); }
+.calcul-saisie.juste { background: var(--vert-clair); border-color: #b7dfc6; color: var(--vert); font-weight: 600; }
+.calcul-saisie.faux-calcul { background: var(--rouge-clair); border-color: #efc2bb; color: var(--rouge); text-decoration: line-through; }
+.calcul-unite { color: var(--discret); font-weight: 600; }
+.calcul-message { display: block; margin-top: 0.3rem; color: var(--discret); }
+.calcul-question:has(.juste) .calcul-message { color: var(--vert); font-weight: 700; }
+.calcul-conclusion { background: var(--accent-clair); padding: 0.5rem 0.9rem; border-radius: var(--rayon); }

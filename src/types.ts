@@ -95,8 +95,18 @@ export interface JeuErreur extends JeuBase {
   erreurs: { passage: string; correction: string; trouve_dans_texte: boolean }[];
 }
 
+export interface JeuCalcul extends JeuBase {
+  type: "CALCUL";
+  formule: string | null;
+  exemple: string | null;
+  generateur: string | null;
+  reponse: string | null;
+  tolerance: { valeur: number; relative: boolean } | null;
+  recette: boolean; // une recette existe dans recettes/<séance>.ts
+}
+
 // Les autres types seront détaillés au fur et à mesure.
-export type Jeu = JeuCiter | JeuRelier | JeuTrier | JeuTrous | JeuClasser | JeuCas | JeuAnalyse | JeuErreur | (JeuBase & Record<string, unknown>);
+export type Jeu = JeuCiter | JeuRelier | JeuTrier | JeuTrous | JeuClasser | JeuCas | JeuAnalyse | JeuErreur | JeuCalcul | (JeuBase & Record<string, unknown>);
 
 export interface Seance {
   matiere: string;

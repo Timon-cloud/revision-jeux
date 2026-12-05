@@ -4,13 +4,15 @@
 // du bouton « J'abandonne », de l'écran de fin et de la sauvegarde.
 // Le moteur, lui, ne s'occupe que de la mécanique de son jeu.
 
-import type { Jeu, Resultat } from "../types";
+import type { Jeu, Resultat, Seance } from "../types";
 
 export interface Contexte {
   /** À appeler à chaque progrès : met à jour « 3 / 5 » dans la barre. */
   score(points: number): void;
   /** À appeler quand le joueur a tout trouvé : la partie se termine. */
   fini(): void;
+  /** La séance du jeu (CALCUL y lit ses recettes et les tableaux du cours). */
+  seance: Seance;
 }
 
 export interface Partie {

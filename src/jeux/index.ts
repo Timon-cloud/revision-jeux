@@ -1,6 +1,7 @@
 // La liste des types de jeux déjà jouables. On en ajoute un à chaque étape.
 import type { Jeu } from "../types";
 import { analyse } from "./analyse";
+import { calcul } from "./calcul";
 import { cas } from "./cas";
 import { citer } from "./citer";
 import { classer } from "./classer";
@@ -19,6 +20,7 @@ export const MOTEURS: Record<string, Moteur<any>> = {
   CAS: cas,
   ANALYSE: analyse,
   ERREUR: erreur,
+  CALCUL: calcul,
 };
 
 export const NOMS_TYPES: Record<string, string> = {

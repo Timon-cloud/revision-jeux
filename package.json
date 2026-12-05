@@ -9,7 +9,7 @@
     "build": "tsc --noEmit && vite build",
     "preview": "vite preview",
     "test": "vitest run",
-    "e2e": "node tests/e2e-citer.cjs && node tests/e2e-relier.cjs && node tests/e2e-trier.cjs && node tests/e2e-trous.cjs && node tests/e2e-classer.cjs && node tests/e2e-cas.cjs && node tests/e2e-analyse.cjs && node tests/e2e-erreur.cjs"
+    "e2e": "node tests/e2e-citer.cjs && node tests/e2e-relier.cjs && node tests/e2e-trier.cjs && node tests/e2e-trous.cjs && node tests/e2e-classer.cjs && node tests/e2e-cas.cjs && node tests/e2e-analyse.cjs && node tests/e2e-erreur.cjs && node tests/e2e-calcul.cjs"
   },
   "devDependencies": {
     "@types/sortablejs": "^1.15.9",

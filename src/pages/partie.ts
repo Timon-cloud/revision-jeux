@@ -60,6 +60,7 @@ export function lancerPartie(conteneur: HTMLElement, seance: Seance, jeu: Jeu, o
     return moteur.monter(zoneJeu, jeu, {
       score(p) { points = p; afficherScore(); },
       fini() { finir("gagne"); },
+      seance,
     }, options.cles, reglage);
   };
   let partie = monter();
@@ -149,7 +150,8 @@ export function lancerPartie(conteneur: HTMLElement, seance: Seance, jeu: Jeu, o
       boutonCours.textContent = coursEl.hidden ? "Revoir le cours" : "Masquer le cours";
     });
 
-    const pourAllerPlusLoin = [jeu.bonus, jeu.question_suite].filter(Boolean) as string[];
+    // CALCUL pose déjà la question de suite pendant la partie : inutile de la répéter.
+    const pourAllerPlusLoin = [jeu.bonus, jeu.type === "CALCUL" ? null : jeu.question_suite].filter(Boolean) as string[];
 
     return h("section", { class: "fin" },
       h("h2", {}, raison === "gagne" && erreurs.length ? "Terminé" : titres[raison]),

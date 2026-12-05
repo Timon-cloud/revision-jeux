@@ -3,6 +3,7 @@ const { chromium, devices } = require('playwright');
 const fs = require('fs');
 const path = require('path');
 const os = require('os');
+const glisser = require('./glisser.cjs');
 const D = JSON.parse(fs.readFileSync(path.join(__dirname, '../public/data/economie/S1/seance.json')));
 const CLASSER = D.jeux.filter(j => j.type === 'CLASSER');
 const URL = 'http://localhost:5173/';
@@ -90,7 +91,7 @@ async function ranger(page, voulu) {
   await bureau.goto(`${URL}#/j/economie/S1/S1-38`);
   await bureau.click('text=Commencer');
   const avant = await ordreAffiche(bureau);
-  await bureau.locator('.ligne-classer').nth(2).dragTo(bureau.locator('.ligne-classer').nth(0), { targetPosition: { x: 20, y: 5 } });
+  await glisser(bureau, bureau.locator('.ligne-classer').nth(2), bureau.locator('.ligne-classer').nth(0), { y: 4 });
   const apres = await ordreAffiche(bureau);
   ok(apres[0] === avant[2], `la 3e ligne glissée en tête (${avant.join(', ')} → ${apres.join(', ')})`);
 

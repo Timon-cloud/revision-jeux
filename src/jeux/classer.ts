@@ -86,6 +86,7 @@ export const classer: Moteur<JeuClasser> = {
     const sortable = Sortable.create(liste, {
       animation: 150, disabled: true, delay: 120, delayOnTouchOnly: true,
       filter: ".fleche", preventOnFilter: false, ghostClass: "fantome",
+      forceFallback: true, fallbackClass: "carte-volante", // même mécanique à la souris qu'au doigt
     });
 
     return {

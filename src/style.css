@@ -403,3 +403,6 @@ a.jeu:hover { border-color: var(--accent); }
 .ordre-attendu ol { margin: 0; padding-left: 1.5rem; }
 .ordre-attendu li { margin: 0.15rem 0; }
 .ordre-attendu .classer-valeur { color: var(--discret); font-weight: 600; margin-left: 0.3rem; }
+
+/* Élément qui suit la souris ou le doigt pendant un glisser-déposer */
+.carte-volante { opacity: 0.9 !important; box-shadow: 0 6px 18px rgba(0, 0, 0, 0.18); transform: rotate(1deg); }

@@ -71,6 +71,10 @@ export const trier: Moteur<JeuTrier> = {
       delay: 120, delayOnTouchOnly: true, // sur téléphone : un léger appui avant de glisser, pour pouvoir défiler
       filter: ".placee, .manquee",
       ghostClass: "fantome",
+      // Même mécanique à la souris qu'au doigt (le glisser natif du navigateur
+      // perdait des dépôts sur ordinateur).
+      forceFallback: true,
+      fallbackClass: "carte-volante",
     };
     const sortables = [
       Sortable.create(pioche, options),

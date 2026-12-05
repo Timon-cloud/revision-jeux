@@ -12,7 +12,7 @@ npm run dev
 puis ouvrir http://localhost:5173.
 
 - `npm test` : tests de la correction tolérante.
-- `node tests/e2e-citer.cjs`, `e2e-relier.cjs`, `e2e-trier.cjs`, `e2e-trous.cjs`, `e2e-classer.cjs` (site lancé) : jouent les vrais jeux de la séance 1 dans un navigateur.
+- `npm run e2e` (site lancé avec `npm run dev`) : joue les vrais jeux de la séance 1 dans un navigateur ; s'arrête au premier échec.
 - `npm run build` : produit le site statique dans `dist/`, prêt à héberger.
 
 ## Ajouter une séance

@@ -3,6 +3,7 @@ const { chromium, devices } = require('playwright');
 const fs = require('fs');
 const path = require('path');
 const os = require('os');
+const glisser = require('./glisser.cjs');
 const D = JSON.parse(fs.readFileSync(path.join(__dirname, '../public/data/economie/S1/seance.json')));
 const TRIER = D.jeux.filter(j => j.type === 'TRIER');
 const URL = 'http://localhost:5173/';
@@ -74,7 +75,7 @@ const categorie = (page, nom) => page.locator('.categorie').filter({ has: page.l
   await bureau.goto(`${URL}#/j/economie/S1/S1-35`);
   await bureau.click('text=Commencer');
   for (const c of k.cartes) {
-    await carte(bureau, c.texte).dragTo(categorie(bureau, c.categorie).locator('.depot'));
+    await glisser(bureau, carte(bureau, c.texte), categorie(bureau, c.categorie).locator('.depot'));
     ok(await categorie(bureau, c.categorie).locator('.carte-trier.juste', { hasText: exact(c.texte) }).count() === 1, `glissée dans « ${c.categorie.slice(0, 30)} »`);
   }
   await bureau.waitForSelector('.fin', { timeout: 5000 }).catch(() => {});
@@ -82,7 +83,7 @@ const categorie = (page, nom) => page.locator('.categorie').filter({ has: page.l
   // Une carte glissée dans la mauvaise catégorie revient dans la pioche
   await bureau.click('text=Rejouer'); await bureau.click('text=Commencer');
   const m = k.cartes[0]; const mauvaise = k.categories.find(c => c !== m.categorie);
-  await carte(bureau, m.texte).dragTo(categorie(bureau, mauvaise).locator('.depot'));
+  await glisser(bureau, carte(bureau, m.texte), categorie(bureau, mauvaise).locator('.depot'));
   ok(await bureau.locator('.pioche .carte-trier', { hasText: exact(m.texte) }).count() === 1, 'glissée dans la mauvaise catégorie : revenue dans la pioche');
   await bureau.screenshot({ path: os.tmpdir() + '/trier-bureau.png' });
 

@@ -20,6 +20,7 @@
 }
 
 * { box-sizing: border-box; }
+[hidden] { display: none !important; } /* « caché » l'emporte toujours sur le style */
 body { margin: 0; }
 a { color: var(--accent); }
 h1 { font-size: 1.5rem; line-height: 1.25; margin: 0.3rem 0 0.5rem; }
@@ -505,3 +506,49 @@ a.jeu:hover { border-color: var(--accent); }
 .question-graphique { margin-bottom: 1.1rem; }
 .explication.juste { background: var(--vert-clair); color: var(--vert); }
 .explication.faux-auto { background: var(--rouge-clair); color: var(--rouge); }
+
+/* CARTE */
+.carte-bandeau {
+  position: sticky; top: 0; z-index: 5;
+  background: var(--surface); border: 1px solid var(--bord); border-radius: var(--rayon);
+  padding: 0.5rem 0.8rem; margin-bottom: 0.5rem;
+  display: flex; flex-wrap: wrap; align-items: center; gap: 0.2rem 0.8rem;
+}
+.carte-bandeau p { margin: 0; }
+.carte-element { font-size: 1.1rem; color: var(--accent); }
+.carte-message { flex-basis: 100%; font-size: 0.9rem; color: var(--discret); min-height: 1.3em; }
+.carte-cadre { border: 1px solid var(--bord); border-radius: var(--rayon); overflow: hidden; background: #dfeaf3; touch-action: none; }
+.carte-svg { display: block; width: 100%; height: auto; user-select: none; -webkit-user-select: none; }
+.carte-mer { fill: #dfeaf3; }
+.pays { fill: #f3f1ec; stroke: #9a9890; stroke-width: 0.6; vector-effect: non-scaling-stroke; }
+.cliquable .pays { cursor: pointer; }
+.cliquable .pays:hover { fill: #e3e8f6; }
+.pays.pays-trouve { fill: #cfe9d9; }
+.pays.pays-manque { fill: #f6d3cd; }
+.flash-faux { animation: flash-faux 0.6s; }
+@keyframes flash-faux { 0%, 60% { fill: #e8806f; } }
+.encart-fond { fill: #dfeaf3; stroke: #9a9890; stroke-width: 1; }
+.encart-titre { font-size: 15px; fill: var(--discret); font-weight: 600; }
+.pastille circle { stroke: #fff; stroke-width: 1.5; }
+.pastille.bleu circle { fill: #2f5bd3; }
+.pastille.rouge circle { fill: #c23a2b; }
+.pastille.gris circle { fill: #7a7a7a; }
+.pastille.manquee circle { stroke: var(--rouge); stroke-width: 2.5; stroke-dasharray: 3 2; }
+.pastille text { font-size: 12px; font-weight: 600; fill: #1d1d1f; paint-order: stroke; stroke: #fff; stroke-width: 3px; }
+.ville { cursor: pointer; }
+.ville-zone { fill: transparent; }
+.ville-point { fill: #fff; stroke: #1d1d1f; stroke-width: 2; }
+.ville:hover .ville-point { fill: var(--accent-clair); }
+.ville.touchee .ville-point { fill: #ffe7a3; }
+.ville.juste .ville-point { fill: var(--vert); stroke: #fff; }
+.ville.apres-erreur .ville-point { fill: var(--orange); stroke: #fff; }
+.ville.manquee .ville-point { fill: var(--rouge); stroke: #fff; }
+.ville.deja-su .ville-point { fill: #9a9890; stroke: #fff; }
+.ville.flash-faux .ville-point { animation: flash-faux 0.6s; }
+.ville text { font-size: 13px; font-weight: 600; paint-order: stroke; stroke: #fff; stroke-width: 3px; }
+.ville text.nom-leurre { font-weight: 400; fill: var(--discret); font-size: 11px; }
+.ligne { fill: none; stroke-width: 2.5; stroke-dasharray: 6 4; vector-effect: non-scaling-stroke; }
+.ligne.juste { stroke: var(--vert); }
+.ligne.apres-erreur { stroke: var(--orange); }
+.ligne.manquee { stroke: var(--rouge); }
+.ligne.deja-su { stroke: #9a9890; }

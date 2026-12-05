@@ -2202,6 +2202,7 @@
           "indice": null
         }
       ],
+      "reglage_carte": true,
       "brut": "titre : Où sont nées les compagnies du cours ?\nconsigne : Place chaque compagnie sur son pays. Variante : colorie en bleu les low cost et en rouge les compagnies historiques.\nniveau : pays (ville du siège en indice)\norigine : ajouté (pays des sièges, hors cours : à vérifier)\n- Ryanair (low cost) → Irlande (Dublin)\n- easyJet (low cost) → Royaume-Uni (Luton)\n- Wizz Air (low cost) → Hongrie (Budapest)\n- Volotea (low cost) → Espagne (Barcelone)\n- Vueling (low cost) → Espagne (Barcelone)\n- Transavia (low cost) → Pays-Bas et France\n- Jet2 (low cost) → Royaume-Uni\n- Norwegian (low cost) → Norvège\n- Eurowings (low cost) → Allemagne\n- Southwest (low cost) → États-Unis\n- Spirit (low cost) → États-Unis\n- Frontier (low cost) → États-Unis\n- Air France (historique) → France\n- KLM (historique) → Pays-Bas\n- Lufthansa (historique) → Allemagne\n- British Airways (historique) → Royaume-Uni\n- Iberia (historique) → Espagne\n- TAP (historique) → Portugal\n- Brussels Airlines (historique) → Belgique\n- Austrian (historique) → Autriche\n- Finnair (historique) → Finlande\n- SAS (historique) → Suède, Danemark, Norvège\n- Aldi et Lidl (distribution low cost) → Allemagne"
     },
     {
@@ -3994,6 +3995,7 @@
           "indice": null
         }
       ],
+      "reglage_carte": true,
       "brut": "titre : Transavia et les hubs\nniveau : ville\norigine : cours\n- Bases Transavia citées → Orly, Nantes, Lyon, Montpellier\n- Hub de British Airways desservi aussi par Vueling → Londres Heathrow\n- Hubs de Lufthansa que n'alimente pas Eurowings → Francfort, Munich\n- Ligne de l'effet d'induction → Londres–Barcelone"
     },
     {

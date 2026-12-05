@@ -31,6 +31,7 @@ DOSSIER_SORTIE = RACINE / "public" / "data"
 DOSSIER_SCHEMAS = RACINE / "schemas"
 DOSSIER_RECETTES = RACINE / "recettes"
 DOSSIER_GRAPHIQUES = RACINE / "graphiques"
+DOSSIER_CARTES = RACINE / "cartes"
 
 NS = {
     "a": "http://schemas.openxmlformats.org/drawingml/2006/main",
@@ -429,6 +430,10 @@ def analyser_selon_type(id_jeu, t, champs, sous_listes, items, images, seance, r
             noms = [x for x in re.split(r",\s*|\s+et\s+", cible) if x]
             d["lieux"].append({"element": element, "groupe": groupe, "reponses": noms,
                                "reponse_texte": p[1], "indice": indice})
+        fichier_carte = DOSSIER_CARTES / f"{seance}.ts"
+        d["reglage_carte"] = fichier_carte.exists() and f'"{id_jeu}"' in fichier_carte.read_text(encoding="utf-8")
+        if not d["reglage_carte"]:
+            rapport.avert(id_jeu, f"réglage de carte (zone, villes) à écrire dans cartes/{seance}.ts")
         d["_champs_utilises"] = ["niveau"]
 
     elif t == "SCHEMA":

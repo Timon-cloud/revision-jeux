@@ -9,15 +9,25 @@
     "build": "tsc --noEmit && vite build",
     "preview": "vite preview",
     "test": "vitest run",
-    "e2e": "node tests/e2e-citer.cjs && node tests/e2e-relier.cjs && node tests/e2e-trier.cjs && node tests/e2e-trous.cjs && node tests/e2e-classer.cjs && node tests/e2e-cas.cjs && node tests/e2e-analyse.cjs && node tests/e2e-erreur.cjs && node tests/e2e-calcul.cjs && node tests/e2e-graphique.cjs"
+    "e2e": "node tests/e2e-citer.cjs && node tests/e2e-relier.cjs && node tests/e2e-trier.cjs && node tests/e2e-trous.cjs && node tests/e2e-classer.cjs && node tests/e2e-cas.cjs && node tests/e2e-analyse.cjs && node tests/e2e-erreur.cjs && node tests/e2e-calcul.cjs && node tests/e2e-graphique.cjs && node tests/e2e-carte.cjs"
   },
   "devDependencies": {
+    "@types/d3-geo": "^3.1.1",
+    "@types/d3-selection": "^3.0.14",
+    "@types/d3-zoom": "^3.0.9",
+    "@types/geojson": "^7946.0.16",
     "@types/sortablejs": "^1.15.9",
+    "@types/topojson-client": "^3.1.5",
     "typescript": "^7.0.2",
     "vite": "^8.4.1",
     "vitest": "^5.1.2"
   },
   "dependencies": {
-    "sortablejs": "^1.15.7"
+    "d3-geo": "^3.1.2",
+    "d3-selection": "^3.0.1",
+    "d3-zoom": "^3.0.1",
+    "sortablejs": "^1.15.7",
+    "topojson-client": "^3.1.0",
+    "world-atlas": "^2.0.2"
   }
 }

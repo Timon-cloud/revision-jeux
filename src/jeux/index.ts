@@ -2,6 +2,7 @@
 import type { Jeu } from "../types";
 import { analyse } from "./analyse";
 import { calcul } from "./calcul";
+import { carte } from "./carte";
 import { cas } from "./cas";
 import { citer } from "./citer";
 import { classer } from "./classer";
@@ -23,6 +24,7 @@ export const MOTEURS: Record<string, Moteur<any>> = {
   ERREUR: erreur,
   CALCUL: calcul,
   GRAPHIQUE: graphique,
+  CARTE: carte,
 };
 
 export const NOMS_TYPES: Record<string, string> = {

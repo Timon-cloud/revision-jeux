@@ -2682,6 +2682,7 @@
           "reponse": "Elle est bien au-dessus de Ryanair, près de compagnies de réseau : c'est une middle cost"
         }
       ],
+      "distracteurs": true,
       "brut": "titre : Les écarts de CASK en Europe (CAPA, 2023)\nimage : image3\norigine : cours (valeurs lues sur le graphique)\n- Comment évolue le CASK quand la distance moyenne des vols augmente ? → Il baisse, pour les deux types de compagnies\n- Quelle courbe correspond aux low cost ? → La courbe du bas (bleue)\n- Quelle compagnie a le CASK le plus faible ? → Wizz (≈ 4 centimes), juste devant Ryanair (≈ 4,5)\n- Quelles compagnies ont le CASK le plus élevé ? → Air France et KLM (≈ 10,7 à 10,9 centimes)\n- Norse a un CASK proche de 5 centimes : est-ce plus efficace que Ryanair ? → Non : Norse vole sur de très longues distances (≈ 6 500 km), il faut comparer à distance égale\n- easyJet a un CASK d'environ 8 centimes : qu'en conclure ? → Elle est bien au-dessus de Ryanair, près de compagnies de réseau : c'est une middle cost"
     },
     {
@@ -4304,6 +4305,7 @@
           "reponse": "Probablement pas"
         }
       ],
+      "distracteurs": true,
       "brut": "titre : La tarification de Ryanair (Malighetti, Paleari & Redondi, 2009)\nimage : image7\norigine : cours (valeurs lues sur le graphique)\n- Comment évoluent les tarifs à l'approche du départ ? → Ils montent, avec un bond dans les ≈ 10 derniers jours\n- Quel horaire est le moins cher ? → Le vol de 6 h–7 h\n- Quel horaire est le plus cher ? → Le vol de 16 h–18 h\n- À 90 jours du départ, combien coûte le vol de 16 h–18 h ? → ≈ 45 €, contre ≈ 15 € pour celui de 6 h–7 h\n- Pourquoi les prix montent-ils à la fin ? → Les clients qui réservent tard sont peu sensibles au prix : la compagnie capte leur surplus\n- Deux passagers assis côte à côte dans la même classe ont-ils payé le même prix ? → Probablement pas"
     },
     {

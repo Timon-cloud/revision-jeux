@@ -17,7 +17,6 @@ from __future__ import annotations
 
 import json
 import re
-import shutil
 import sys
 import unicodedata
 from pathlib import Path
@@ -31,6 +30,7 @@ DOSSIER_COURS = RACINE / "cours"
 DOSSIER_SORTIE = RACINE / "public" / "data"
 DOSSIER_SCHEMAS = RACINE / "schemas"
 DOSSIER_RECETTES = RACINE / "recettes"
+DOSSIER_GRAPHIQUES = RACINE / "graphiques"
 
 NS = {
     "a": "http://schemas.openxmlformats.org/drawingml/2006/main",
@@ -462,6 +462,10 @@ def analyser_selon_type(id_jeu, t, champs, sous_listes, items, images, seance, r
                 rapport.erreur(id_jeu, f"élément sans « → » : « {it[:60]} »")
                 continue
             d["questions"].append({"question": p[0], "reponse": p[1]})
+        fichier_qcm = DOSSIER_GRAPHIQUES / f"{seance}.ts"
+        d["distracteurs"] = fichier_qcm.exists() and f'"{id_jeu}"' in fichier_qcm.read_text(encoding="utf-8")
+        if not d["distracteurs"]:
+            rapport.avert(id_jeu, f"pas de mauvaises réponses dans graphiques/{seance}.ts : questions en auto-évaluation")
         d["_champs_utilises"] = ["image"]
 
     return d
@@ -629,10 +633,14 @@ def traiter_fichier(fichier: Path) -> tuple[dict, Rapport]:
     resultat["alertes"] = {"erreurs": rapport.erreurs, "avertissements": rapport.avertissements}
 
     # Écriture
+    # On réécrit les fichiers sans supprimer le dossier : si le site tourne
+    # (npm run dev), il continue de les trouver. Seules les images disparues
+    # du .docx sont effacées.
     dossier = DOSSIER_SORTIE / resultat["matiere_id"] / seance
-    if dossier.exists():
-        shutil.rmtree(dossier)
-    (dossier / "images").mkdir(parents=True)
+    (dossier / "images").mkdir(parents=True, exist_ok=True)
+    for ancienne in (dossier / "images").iterdir():
+        if ancienne.name not in images:
+            ancienne.unlink()
     for nom, contenu in images.items():
         (dossier / "images" / nom).write_bytes(contenu)
     (dossier / "seance.json").write_text(json.dumps(resultat, ensure_ascii=False, indent=2), encoding="utf-8")

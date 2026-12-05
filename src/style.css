@@ -497,3 +497,11 @@ a.jeu:hover { border-color: var(--accent); }
 .calcul-message { display: block; margin-top: 0.3rem; color: var(--discret); }
 .calcul-question:has(.juste) .calcul-message { color: var(--vert); font-weight: 700; }
 .calcul-conclusion { background: var(--accent-clair); padding: 0.5rem 0.9rem; border-radius: var(--rayon); }
+
+/* GRAPHIQUE */
+.graphique-image { display: block; background: #fff; border: 1px solid var(--bord); border-radius: var(--rayon); padding: 0.4rem; }
+.graphique-image img { display: block; width: 100%; height: auto; }
+.legende-image { font-size: 0.85rem; margin: 0.3rem 0 0.8rem; }
+.question-graphique { margin-bottom: 1.1rem; }
+.explication.juste { background: var(--vert-clair); color: var(--vert); }
+.explication.faux-auto { background: var(--rouge-clair); color: var(--rouge); }

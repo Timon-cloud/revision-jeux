@@ -105,8 +105,15 @@ export interface JeuCalcul extends JeuBase {
   recette: boolean; // une recette existe dans recettes/<séance>.ts
 }
 
+export interface JeuGraphique extends JeuBase {
+  type: "GRAPHIQUE";
+  image: string | null;
+  questions: { question: string; reponse: string }[];
+  distracteurs: boolean; // des mauvaises réponses existent dans graphiques/<séance>.ts
+}
+
 // Les autres types seront détaillés au fur et à mesure.
-export type Jeu = JeuCiter | JeuRelier | JeuTrier | JeuTrous | JeuClasser | JeuCas | JeuAnalyse | JeuErreur | JeuCalcul | (JeuBase & Record<string, unknown>);
+export type Jeu = JeuCiter | JeuRelier | JeuTrier | JeuTrous | JeuClasser | JeuCas | JeuAnalyse | JeuErreur | JeuCalcul | JeuGraphique | (JeuBase & Record<string, unknown>);
 
 export interface Seance {
   matiere: string;

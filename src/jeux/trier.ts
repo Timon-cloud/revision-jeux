@@ -57,9 +57,9 @@ export const trier: Moteur<JeuTrier> = {
     });
 
     zone.append(
-      h("p", { class: "indication" }, "Glisse une carte dans sa catégorie, ou touche la carte puis la catégorie."),
+      h("p", { class: "indication" }, `Glisse une carte dans sa ${jeu.nomCase ?? "catégorie"}, ou touche la carte puis la ${jeu.nomCase ?? "catégorie"}.`),
       h("div", { class: "pioche-cadre" }, pioche),
-      h("div", { class: `categories n${jeu.categories.length}` }, blocsCategories),
+      h("div", { class: `categories n${jeu.categories.length}${jeu.enchainement ? " enchainement" : ""}` }, blocsCategories),
     );
 
     // --- Glisser-déposer (SortableJS) -----------------------------------------

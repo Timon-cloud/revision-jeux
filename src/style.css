@@ -438,3 +438,19 @@ a.jeu:hover { border-color: var(--accent); }
 .choix-cas.eteint { opacity: 0.6; }
 .explication { background: var(--accent-clair); padding: 0.3rem 1rem; border-radius: var(--rayon); margin-top: 0.8rem; }
 .explication h3 { margin-top: 0.5rem; }
+
+/* ANALYSE : cases reliées par des flèches (réutilise les styles de TRIER) */
+.categories.enchainement { grid-template-columns: repeat(4, 1fr); gap: 1.4rem; }
+.categories.enchainement .categorie { position: relative; border-style: solid; }
+.categories.enchainement .categorie-nom { color: var(--accent); text-transform: uppercase; font-size: 0.8rem; letter-spacing: 0.03em; }
+.categories.enchainement .categorie:not(:last-child)::after {
+  content: "→";
+  position: absolute; right: -1.15rem; top: 50%; transform: translateY(-50%);
+  color: var(--discret); font-weight: 700;
+}
+@media (max-width: 700px) {
+  .categories.enchainement { grid-template-columns: 1fr; gap: 1.3rem; }
+  .categories.enchainement .categorie:not(:last-child)::after {
+    content: "↓"; right: auto; left: 50%; top: auto; bottom: -1.25rem; transform: translateX(-50%);
+  }
+}

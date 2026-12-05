@@ -57,6 +57,9 @@ export interface JeuTrier extends JeuBase {
   type: "TRIER";
   categories: string[];
   cartes: { texte: string; categorie: string }[];
+  // Options d'affichage utilisées quand ANALYSE réutilise TRIER :
+  nomCase?: string; // « case » au lieu de « catégorie » dans l'indication
+  enchainement?: boolean; // catégories reliées par des flèches (problème → cause → …)
 }
 
 export interface JeuTrous extends JeuBase {
@@ -81,8 +84,13 @@ export interface JeuCas extends JeuBase {
   explication: string | null;
 }
 
+export interface JeuAnalyse extends JeuBase {
+  type: "ANALYSE";
+  etapes: { case: string; etiquette: string }[];
+}
+
 // Les autres types seront détaillés au fur et à mesure.
-export type Jeu = JeuCiter | JeuRelier | JeuTrier | JeuTrous | JeuClasser | JeuCas | (JeuBase & Record<string, unknown>);
+export type Jeu = JeuCiter | JeuRelier | JeuTrier | JeuTrous | JeuClasser | JeuCas | JeuAnalyse | (JeuBase & Record<string, unknown>);
 
 export interface Seance {
   matiere: string;

@@ -1,0 +1,4398 @@
+{
+  "matiere": "Économie",
+  "matiere_id": "economie",
+  "seance": "S1",
+  "fichier": "Economie_Seance1_annote.docx",
+  "titre_cours": "L’économie à l’heure de l’innovation disruptive",
+  "titre_seance": "Séance 1 – Une innovation ancienne et disruptive : le low cost",
+  "legende": {
+    "texte": [
+      "Ce document est un cours annoté pour générer des jeux de révision (type JetPunk).",
+      "Tout ce qui est entre [[JEU id | TYPE]] et [[/JEU]] est une annotation de jeu ; tout le reste est le cours.",
+      "Chaque jeu porte sur la partie du cours juste au-dessus de lui.",
+      "Champs communs : titre, consigne, origine (cours = tiré du cours ; ajouté = situation, données ou fait qui ne viennent pas du cours, à vérifier).",
+      "Listes : une ligne par élément, qui commence par « - ».",
+      "Images : « image3 » = word/media/image3.png du fichier .docx.",
+      "CITER = tout citer avec chrono. Champs : chrono (secondes), ordre (oui/non). Réponses : « - réponse || variantes acceptées séparées par / ». Correction tolérante (casse, accents, petites fautes).",
+      "TROUS = texte à trous. Les mots entre {accolades} disparaissent ; le joueur les tape ou les choisit parmi les mots retirés + distracteurs.",
+      "RELIER = deux colonnes. « - gauche ⇄ droite ».",
+      "TRIER = ranger des situations dans des catégories. « catégories : A / B » puis « - situation → catégorie ».",
+      "CLASSER = ordonner des chiffres. Champs : critère, sens. « - élément = valeur ». Les ex aequo sont acceptés dans les deux ordres.",
+      "CAS = cas pratique à choix. Champs : énoncé, choix (« - A) … »), bonne, explication.",
+      "ANALYSE = reconstituer problème → cause → solution → résultat à partir d'étiquettes mélangées.",
+      "CALCUL = calcul express. Champs : formule, exemple, générateur (plages pour créer de nouvelles données), réponse, tolérance.",
+      "ERREUR = trouver l'erreur. Champs : texte, puis « - passage fautif → correction ».",
+      "CARTE = placer sur une carte. Champs : niveau (pays / ville). « - élément → lieu ».",
+      "SCHEMA = compléter un schéma. Champs : image, conseil, puis « - étiquette → emplacement ».",
+      "GRAPHIQUE = lire un graphique comme un cas pratique. Champs : image, puis « - question → réponse »."
+    ],
+    "types": [
+      "CITER",
+      "TROUS",
+      "RELIER",
+      "TRIER",
+      "CLASSER",
+      "CAS",
+      "ANALYSE",
+      "CALCUL",
+      "ERREUR",
+      "CARTE",
+      "SCHEMA",
+      "GRAPHIQUE"
+    ]
+  },
+  "sections": [
+    {
+      "id": "plan",
+      "titre": "Plan",
+      "niveau": 1,
+      "chemin": [
+        "Plan"
+      ],
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "Introduction : l’innovation disruptive et les origines du low cost"
+        },
+        {
+          "type": "paragraphe",
+          "texte": "A. Qu’est-ce que l’innovation disruptive ?"
+        },
+        {
+          "type": "paragraphe",
+          "texte": "B. Les cinq critères de Christensen"
+        },
+        {
+          "type": "paragraphe",
+          "texte": "C. Aux origines du low cost"
+        },
+        {
+          "type": "paragraphe",
+          "texte": "D. Low cost, bas prix, bas coûts"
+        },
+        {
+          "type": "paragraphe",
+          "texte": "1. Le low cost, un modèle qui redéfinit les besoins pour baisser les coûts"
+        },
+        {
+          "type": "paragraphe",
+          "texte": "A. Étapes 1 et 2 : redéfinir les besoins et simplifier l’offre"
+        },
+        {
+          "type": "paragraphe",
+          "texte": "B. Étape 3 : baisser le coût unitaire (CASK)"
+        },
+        {
+          "type": "paragraphe",
+          "texte": "C. Un ou deux modèles low cost ?"
+        },
+        {
+          "type": "paragraphe",
+          "texte": "2. Le low cost, un modèle de revenus"
+        },
+        {
+          "type": "paragraphe",
+          "texte": "A. Les revenus dans l’aérien (RASK)"
+        },
+        {
+          "type": "paragraphe",
+          "texte": "B. Étape 4 : une marge unitaire positive"
+        },
+        {
+          "type": "paragraphe",
+          "texte": "C. Étape 5 : baisse du prix, hausse des volumes"
+        },
+        {
+          "type": "paragraphe",
+          "texte": "D. De la marge au profit et à la valeur boursière"
+        },
+        {
+          "type": "paragraphe",
+          "texte": "3. Les compagnies historiques face à la disruption du low cost"
+        },
+        {
+          "type": "paragraphe",
+          "texte": "A. Stratégie 1 : l’adaptation"
+        },
+        {
+          "type": "paragraphe",
+          "texte": "B. Stratégie 2 : la prédation"
+        },
+        {
+          "type": "paragraphe",
+          "texte": "C. Stratégie 3 : la différenciation des produits"
+        },
+        {
+          "type": "paragraphe",
+          "texte": "D. Stratégie 4 : le dédoublement"
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Annexe : comprendre la détermination d’un prix"
+        },
+        {
+          "type": "paragraphe",
+          "texte": "A. Les trois principaux facteurs d’un prix"
+        },
+        {
+          "type": "paragraphe",
+          "texte": "B. Un prix ou des prix ? Le yield management"
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Notions clés"
+        }
+      ]
+    },
+    {
+      "id": "introduction-linnovation-disruptive-et-l",
+      "titre": "Introduction : l’innovation disruptive et les origines du low cost",
+      "niveau": 1,
+      "chemin": [
+        "Introduction : l’innovation disruptive et les origines du low cost"
+      ],
+      "contenu": []
+    },
+    {
+      "id": "a-quest-ce-que-linnovation-disruptive",
+      "titre": "A. Qu’est-ce que l’innovation disruptive ?",
+      "niveau": 2,
+      "chemin": [
+        "Introduction : l’innovation disruptive et les origines du low cost",
+        "A. Qu’est-ce que l’innovation disruptive ?"
+      ],
+      "contenu": [
+        {
+          "type": "citation",
+          "texte": "« Au sens large : une innovation qui crée un nouveau marché et fait progressivement concurrence aux modèles installés. » — Combe (2026)"
+        },
+        {
+          "type": "puce",
+          "niveau": 1,
+          "texte": "Au sens large : illustration avec la disruption numérique."
+        },
+        {
+          "type": "puce",
+          "niveau": 1,
+          "texte": "Au sens strict : C. Christensen (1995), des critères très précis → illustration avec la disruption du low cost."
+        },
+        {
+          "type": "puce",
+          "niveau": 1,
+          "texte": "Référence : Christensen, Raynor & McDonald, « What Is Disruptive Innovation? », Harvard Business Review, déc. 2015."
+        }
+      ]
+    },
+    {
+      "id": "b-les-cinq-criteres-de-christensen",
+      "titre": "B. Les cinq critères de Christensen",
+      "niveau": 2,
+      "chemin": [
+        "Introduction : l’innovation disruptive et les origines du low cost",
+        "B. Les cinq critères de Christensen"
+      ],
+      "contenu": [
+        {
+          "type": "numero",
+          "texte": "Entrée non frontale : ciblage sur une niche de marché (souvent low cost)."
+        },
+        {
+          "type": "numero",
+          "texte": "Performance initiale dégradée par rapport à l’existant : un produit « good enough »."
+        },
+        {
+          "type": "numero",
+          "texte": "Redéfinition des besoins des clients et des contours du marché → nouveau business model (priorité aux besoins essentiels)."
+        },
+        {
+          "type": "numero",
+          "texte": "Diffusion progressive dans le temps → courbe en S."
+        },
+        {
+          "type": "numero",
+          "texte": "Innovation (souvent) portée par des outsiders → voir le dilemme d’un insider (effet de remplacement)."
+        }
+      ]
+    },
+    {
+      "id": "innovation-continue-vs-innovation-disrup",
+      "titre": "Innovation continue vs innovation disruptive",
+      "niveau": 3,
+      "chemin": [
+        "Introduction : l’innovation disruptive et les origines du low cost",
+        "B. Les cinq critères de Christensen",
+        "Innovation continue vs innovation disruptive"
+      ],
+      "contenu": [
+        {
+          "type": "puce",
+          "niveau": 1,
+          "texte": "Les acteurs établis gagnent presque toujours sur les innovations continues."
+        },
+        {
+          "type": "puce",
+          "niveau": 1,
+          "texte": "Les nouveaux entrants gagnent presque toujours sur les innovations disruptives : produit d’abord en dessous du besoin, puis rattrapage."
+        },
+        {
+          "type": "puce",
+          "niveau": 1,
+          "texte": "Le rythme d’amélioration des produits dépasse la performance utile aux clients → place pour une offre « good enough »."
+        },
+        {
+          "type": "image",
+          "fichier": "image1.png"
+        },
+        {
+          "type": "legende",
+          "texte": "Innovations continues vs disruptives — Christensen, The Innovator’s Solution"
+        }
+      ]
+    },
+    {
+      "id": "diffusion-la-courbe-en-s",
+      "titre": "Diffusion : la courbe en S",
+      "niveau": 3,
+      "chemin": [
+        "Introduction : l’innovation disruptive et les origines du low cost",
+        "B. Les cinq critères de Christensen",
+        "Diffusion : la courbe en S"
+      ],
+      "contenu": [
+        {
+          "type": "puce",
+          "niveau": 1,
+          "texte": "L’adoption cumulée suit une courbe en S : innovateurs 2,5 %, adoptants précoces 13,5 %, majorité précoce 34 %, majorité tardive 34 %, retardataires 16 % (Rogers, 1995)."
+        },
+        {
+          "type": "image",
+          "fichier": "image2.png"
+        },
+        {
+          "type": "legende",
+          "texte": "Diffusion d’une innovation — d’après Rogers (1995)"
+        }
+      ]
+    },
+    {
+      "id": "pourquoi-des-outsiders",
+      "titre": "Pourquoi des outsiders ?",
+      "niveau": 3,
+      "chemin": [
+        "Introduction : l’innovation disruptive et les origines du low cost",
+        "B. Les cinq critères de Christensen",
+        "Pourquoi des outsiders ?"
+      ],
+      "contenu": [
+        {
+          "type": "puce",
+          "niveau": 1,
+          "texte": "Pas toujours vrai, mais fréquent."
+        },
+        {
+          "type": "puce",
+          "niveau": 1,
+          "texte": "Dilemme de l’insider : lancer un produit disruptif ferait partir sa propre clientèle → peur de se cannibaliser, d’où l’hésitation (même avec deux marques pour deux marchés)."
+        }
+      ]
+    },
+    {
+      "id": "c-aux-origines-du-low-cost",
+      "titre": "C. Aux origines du low cost",
+      "niveau": 2,
+      "chemin": [
+        "Introduction : l’innovation disruptive et les origines du low cost",
+        "C. Aux origines du low cost"
+      ],
+      "contenu": [
+        {
+          "type": "puce",
+          "niveau": 1,
+          "texte": "Une innovation ancienne : Aldi (1946), Lidl (1973), Southwest Airlines (1973), Ryanair (41 ans), easyJet (31 ans)."
+        },
+        {
+          "type": "puce",
+          "niveau": 1,
+          "texte": "Triomphe dans le transport aérien ; PDM variable dans les autres secteurs et selon les pays."
+        },
+        {
+          "type": "puce",
+          "niveau": 1,
+          "texte": "Part des low cost dans les vols européens : ≈ 2 % (1998) → ≈ 35 % (2025) ; forte chute en 2020 (Covid) puis reprise (Chiambaretto & Combe, 2026)."
+        }
+      ]
+    },
+    {
+      "id": "d-low-cost-bas-prix-bas-couts",
+      "titre": "D. Low cost, bas prix, bas coûts",
+      "niveau": 2,
+      "chemin": [
+        "Introduction : l’innovation disruptive et les origines du low cost",
+        "D. Low cost, bas prix, bas coûts"
+      ],
+      "contenu": [
+        {
+          "type": "puce",
+          "niveau": 1,
+          "texte": "Low cost = bas prix ? Oui, souvent. Bas prix = low cost ? Non → bien distinguer le low cost des autres pratiques commerciales de « prix bas »."
+        },
+        {
+          "type": "tableau",
+          "lignes": [
+            [
+              "",
+              "Baisse durable du prix",
+              "Baisse temporaire du prix"
+            ],
+            [
+              "Baisse résultant d’une diminution des coûts",
+              "Low cost",
+              "Remise de quantités"
+            ],
+            [
+              "Baisse non liée à une diminution des coûts",
+              "Déstockage, remises de fidélité",
+              "Soldes, prix d’appel, promotions"
+            ]
+          ]
+        },
+        {
+          "type": "legende",
+          "texte": "Différentes pratiques de baisse des prix — Combe (2019)"
+        }
+      ]
+    },
+    {
+      "id": "1-le-low-cost-un-modele-qui-redefinit-le",
+      "titre": "1. Le low cost, un modèle qui redéfinit les besoins pour baisser les coûts",
+      "niveau": 1,
+      "chemin": [
+        "1. Le low cost, un modèle qui redéfinit les besoins pour baisser les coûts"
+      ],
+      "contenu": []
+    },
+    {
+      "id": "le-modele-low-cost-en-5-etapes-combe-201",
+      "titre": "Le modèle low cost en 5 étapes (Combe, 2019)",
+      "niveau": 3,
+      "chemin": [
+        "1. Le low cost, un modèle qui redéfinit les besoins pour baisser les coûts",
+        "Le modèle low cost en 5 étapes (Combe, 2019)"
+      ],
+      "contenu": [
+        {
+          "type": "numero",
+          "texte": "Redéfinition des besoins des consommateurs."
+        },
+        {
+          "type": "numero",
+          "texte": "Simplification de l’offre."
+        },
+        {
+          "type": "numero",
+          "texte": "Baisse du coût unitaire (CSKO) + externalisation de coûts fixes."
+        },
+        {
+          "type": "numero",
+          "texte": "Baisse du prix du billet."
+        },
+        {
+          "type": "numero",
+          "texte": "Hausse des volumes + options payantes → modèle rentable si RSKO > CSKO."
+        },
+        {
+          "type": "puce",
+          "niveau": 1,
+          "texte": "Ne pas passer trop vite à l’étape 3 : la baisse des coûts découle des étapes 1 et 2."
+        }
+      ]
+    },
+    {
+      "id": "a-etapes-1-et-2-redefinir-les-besoins-et",
+      "titre": "A. Étapes 1 et 2 : redéfinir les besoins et simplifier l’offre",
+      "niveau": 2,
+      "chemin": [
+        "1. Le low cost, un modèle qui redéfinit les besoins pour baisser les coûts",
+        "A. Étapes 1 et 2 : redéfinir les besoins et simplifier l’offre"
+      ],
+      "contenu": [
+        {
+          "type": "puce",
+          "niveau": 1,
+          "texte": "Le low cost redéfinit les besoins des clients dans un sens minimaliste."
+        },
+        {
+          "type": "puce",
+          "niveau": 1,
+          "texte": "Distinction entre le besoin nécessaire et le besoin accessoire."
+        },
+        {
+          "type": "puce",
+          "niveau": 1,
+          "texte": "Produit simplifié = simplification de l’offre (« no frills »)."
+        }
+      ]
+    },
+    {
+      "id": "exemple-le-transport-aerien-la-fleur-du",
+      "titre": "Exemple : le transport aérien (la « fleur » du billet classique)",
+      "niveau": 3,
+      "chemin": [
+        "1. Le low cost, un modèle qui redéfinit les besoins pour baisser les coûts",
+        "A. Étapes 1 et 2 : redéfinir les besoins et simplifier l’offre",
+        "Exemple : le transport aérien (la « fleur » du billet classique)"
+      ],
+      "contenu": [
+        {
+          "type": "puce",
+          "niveau": 1,
+          "texte": "Promesses d’un billet classique : aéroports primaires et hub, billets flexibles, service client (au sol et en vol), repas et journaux à bord, bagage en soute inclus, confort en vol, programme de fidélité, fréquence des vols, garantie des correspondances."
+        },
+        {
+          "type": "puce",
+          "niveau": 1,
+          "texte": "Le low cost retire les pétales un à un :"
+        },
+        {
+          "type": "numero",
+          "texte": "Repas, journaux et bagage en soute ne sont plus inclus."
+        },
+        {
+          "type": "numero",
+          "texte": "Garantie des correspondances."
+        },
+        {
+          "type": "numero",
+          "texte": "Programme de fidélité."
+        },
+        {
+          "type": "numero",
+          "texte": "Journaux à bord."
+        },
+        {
+          "type": "numero",
+          "texte": "Repas à bord."
+        },
+        {
+          "type": "numero",
+          "texte": "Fréquence des vols."
+        },
+        {
+          "type": "numero",
+          "texte": "Confort en vol."
+        },
+        {
+          "type": "numero",
+          "texte": "Bagage en soute."
+        },
+        {
+          "type": "numero",
+          "texte": "Service client au sol."
+        },
+        {
+          "type": "numero",
+          "texte": "Aéroports primaires et hub, puis billets flexibles."
+        },
+        {
+          "type": "puce",
+          "niveau": 1,
+          "texte": "Que reste-t-il à la fin ? Juste l’essentiel, c’est-à-dire la sécurité des vols."
+        }
+      ]
+    },
+    {
+      "id": "b-etape-3-baisser-le-cout-unitaire-cask",
+      "titre": "B. Étape 3 : baisser le coût unitaire (CASK)",
+      "niveau": 2,
+      "chemin": [
+        "1. Le low cost, un modèle qui redéfinit les besoins pour baisser les coûts",
+        "B. Étape 3 : baisser le coût unitaire (CASK)"
+      ],
+      "contenu": [
+        {
+          "type": "puce",
+          "niveau": 1,
+          "texte": "Simplification de l’offre → baisse du coût unitaire de production."
+        },
+        {
+          "type": "puce",
+          "niveau": 1,
+          "texte": "La baisse des coûts est la conséquence du low cost, et non son origine."
+        }
+      ]
+    },
+    {
+      "id": "comprendre-les-couts",
+      "titre": "Comprendre les coûts",
+      "niveau": 3,
+      "chemin": [
+        "1. Le low cost, un modèle qui redéfinit les besoins pour baisser les coûts",
+        "B. Étape 3 : baisser le coût unitaire (CASK)",
+        "Comprendre les coûts"
+      ],
+      "contenu": [
+        {
+          "type": "puce",
+          "niveau": 1,
+          "texte": "Coût fixe : ne dépend pas de la quantité produite (ex. l’avion)."
+        },
+        {
+          "type": "puce",
+          "niveau": 1,
+          "texte": "Coût variable : dépend de la quantité produite (ex. le kérosène)."
+        },
+        {
+          "type": "puce",
+          "niveau": 1,
+          "texte": "Coût total (CT) = coûts fixes + coûts variables."
+        },
+        {
+          "type": "puce",
+          "niveau": 1,
+          "texte": "Coût moyen (CM) = coût unitaire = (CF + CV) / quantité."
+        },
+        {
+          "type": "puce",
+          "niveau": 1,
+          "texte": "Dans l’aérien, le coût unitaire = CASK (« CSKO » en français, coût par siège-kilomètre offert) = coût total / ASK."
+        },
+        {
+          "type": "puce",
+          "niveau": 2,
+          "texte": "ASK = sièges offerts × kilomètres parcourus."
+        },
+        {
+          "type": "puce",
+          "niveau": 1,
+          "texte": "Structure des coûts d’une compagnie (IATA, 2020) : coûts variables ≈ 51 % (carburant, taxes et redevances aéroportuaires, services aux passagers, autres coûts des opérations aériennes) vs coûts fixes + semi-fixes + équipage ≈ 49 % (amortissement, assurance et location, stationnement, maintenance, distribution, administration, équipage)."
+        }
+      ]
+    },
+    {
+      "id": "les-ecarts-de-cask-en-europe",
+      "titre": "Les écarts de CASK en Europe",
+      "niveau": 3,
+      "chemin": [
+        "1. Le low cost, un modèle qui redéfinit les besoins pour baisser les coûts",
+        "B. Étape 3 : baisser le coût unitaire (CASK)",
+        "Les écarts de CASK en Europe"
+      ],
+      "contenu": [
+        {
+          "type": "puce",
+          "niveau": 1,
+          "texte": "Le CASK baisse avec la distance moyenne des vols ; les low cost sont sur une courbe bien plus basse que les compagnies de réseau (CAPA, 2023)."
+        },
+        {
+          "type": "image",
+          "fichier": "image3.png"
+        },
+        {
+          "type": "legende",
+          "texte": "Coût unitaire (centimes d’euro par ASK) selon la distance moyenne — CAPA (2023). Rouge : compagnies de réseau ; bleu : low cost"
+        },
+        {
+          "type": "puce",
+          "niveau": 1,
+          "texte": "CSKO intra-européens 2024 (€/ASK) : Air France ≈ 0,16, Lufthansa ≈ 0,14, KLM ≈ 0,13 … Ryanair, Volotea, Wizz Air ≈ 0,04 (voir tableau en 2.B)."
+        }
+      ]
+    },
+    {
+      "id": "pourquoi-de-tels-ecarts-legacy-100-vs-lo",
+      "titre": "Pourquoi de tels écarts ? Legacy (100) vs low cost (67)",
+      "niveau": 3,
+      "chemin": [
+        "1. Le low cost, un modèle qui redéfinit les besoins pour baisser les coûts",
+        "B. Étape 3 : baisser le coût unitaire (CASK)",
+        "Pourquoi de tels écarts ? Legacy (100) vs low cost (67)"
+      ],
+      "contenu": [
+        {
+          "type": "tableau",
+          "lignes": [
+            [
+              "Poste de coût",
+              "Écart (points d’indice)"
+            ],
+            [
+              "Équipage technique et commercial",
+              "−8"
+            ],
+            [
+              "Flotte / MRO (maintenance)",
+              "−8"
+            ],
+            [
+              "Distribution",
+              "−5"
+            ],
+            [
+              "Fonctions support",
+              "−4"
+            ],
+            [
+              "Catering",
+              "−3"
+            ],
+            [
+              "Carburant",
+              "−3"
+            ],
+            [
+              "Assistance au sol (ground handling)",
+              "−2"
+            ],
+            [
+              "ATC / aéroports",
+              "−1"
+            ],
+            [
+              "Total : legacy 100 → low cost 67",
+              "−33"
+            ]
+          ]
+        },
+        {
+          "type": "legende",
+          "texte": "Origine des écarts de coût entre une low cost et une compagnie classique (2019) — Roland Berger (2022)"
+        },
+        {
+          "type": "puce",
+          "niveau": 1,
+          "texte": "Deux postes principaux : salaires (équipage) et flotte/MRO — Ryanair achète des avions neufs → moins de maintenance."
+        },
+        {
+          "type": "puce",
+          "niveau": 1,
+          "texte": "Carburant : avions plus récents et plus sobres ; distribution : vente directe en ligne, service client minimal."
+        }
+      ]
+    },
+    {
+      "id": "c-un-ou-deux-modeles-low-cost",
+      "titre": "C. Un ou deux modèles low cost ?",
+      "niveau": 2,
+      "chemin": [
+        "1. Le low cost, un modèle qui redéfinit les besoins pour baisser les coûts",
+        "C. Un ou deux modèles low cost ?"
+      ],
+      "contenu": [
+        {
+          "type": "tableau",
+          "lignes": [
+            [
+              "Critère",
+              "Ultra low cost",
+              "Middle cost"
+            ],
+            [
+              "Type d’aéroport",
+              "Aéroports secondaires",
+              "Aéroports principaux"
+            ],
+            [
+              "Clientèle cible",
+              "Touristes",
+              "Affaires et visite à la famille/amis (VFR)"
+            ],
+            [
+              "CASK",
+              "Faible (3 centimes en 2019)",
+              "Plus élevé (5–6 centimes en 2019)"
+            ],
+            [
+              "Part des coûts variables",
+              "Au-dessus de la moyenne",
+              "Dans la moyenne"
+            ],
+            [
+              "Prix moyen du billet",
+              "Bas",
+              "Intermédiaire"
+            ],
+            [
+              "Subventions aéroportuaires",
+              "Fréquentes",
+              "Faibles"
+            ],
+            [
+              "Poids des revenus annexes",
+              "Élevé (> 30 % des ventes)",
+              "Intermédiaire (< 20 %)"
+            ],
+            [
+              "Configuration du réseau",
+              "Nombreuses bases régionales",
+              "Peu de bases, grands aéroports"
+            ],
+            [
+              "Concurrence avec les historiques",
+              "Faible",
+              "Forte"
+            ],
+            [
+              "Rentabilité",
+              "Au-dessus du marché",
+              "Dans la norme"
+            ],
+            [
+              "Fréquence sur une ligne",
+              "Faible",
+              "Élevée"
+            ],
+            [
+              "Rémunération des équipages",
+              "Sous le marché ; forte part variable (PNC)",
+              "Dans la norme"
+            ],
+            [
+              "Taux de syndicalisation",
+              "Faible",
+              "Dans la norme"
+            ]
+          ]
+        },
+        {
+          "type": "legende",
+          "texte": "Ultra low cost vs middle cost — Chiambaretto & Combe (2025)"
+        },
+        {
+          "type": "puce",
+          "niveau": 1,
+          "texte": "Ultra low cost : ex. Ryanair, Wizz Air ; middle cost : ex. easyJet, Vueling."
+        }
+      ]
+    },
+    {
+      "id": "2-le-low-cost-un-modele-de-revenus",
+      "titre": "2. Le low cost, un modèle de revenus",
+      "niveau": 1,
+      "chemin": [
+        "2. Le low cost, un modèle de revenus"
+      ],
+      "contenu": []
+    },
+    {
+      "id": "a-les-revenus-dans-laerien-rask",
+      "titre": "A. Les revenus dans l’aérien (RASK)",
+      "niveau": 2,
+      "chemin": [
+        "2. Le low cost, un modèle de revenus",
+        "A. Les revenus dans l’aérien (RASK)"
+      ],
+      "contenu": [
+        {
+          "type": "puce",
+          "niveau": 1,
+          "texte": "Prix × quantités = recettes totales (ou revenu total) ; revenu moyen = revenu total / Q = prix moyen."
+        },
+        {
+          "type": "puce",
+          "niveau": 1,
+          "texte": "Revenus de l’aérien = surtout ventes de billets + options payantes (revenus annexes)."
+        },
+        {
+          "type": "puce",
+          "niveau": 1,
+          "texte": "Revenu moyen = RASK (« RSKO » en français) = revenu total / ASK."
+        },
+        {
+          "type": "puce",
+          "niveau": 2,
+          "texte": "Le prix des billets varie fortement avec le yield management (voir Annexe)."
+        }
+      ]
+    },
+    {
+      "id": "les-revenus-annexes",
+      "titre": "Les revenus annexes",
+      "niveau": 3,
+      "chemin": [
+        "2. Le low cost, un modèle de revenus",
+        "A. Les revenus dans l’aérien (RASK)",
+        "Les revenus annexes"
+      ],
+      "contenu": [
+        {
+          "type": "puce",
+          "niveau": 1,
+          "texte": "À la carte – options dégroupées : bagage en soute, espace pour les jambes, choix du siège, repas et boissons, excédent de bagage, divertissement, connectivité, gel du tarif, surclassement, embarquement prioritaire, salon."
+        },
+        {
+          "type": "puce",
+          "niveau": 1,
+          "texte": "À la carte – frais « punitifs » : frais de modification/annulation, de carte bancaire, de réservation, de centre d’appel, de billet perdu, d’enregistrement à l’aéroport, pénalité de no-show."
+        },
+        {
+          "type": "puce",
+          "niveau": 1,
+          "texte": "Tiers : commissions (hôtels, location de voitures, assurance voyage, attractions, devises, duty free), programmes de fidélité (banques, hôtels…), publicité (magazines, coffres à bagages, dossiers de sièges, tablettes, passerelles, portes)."
+        },
+        {
+          "type": "puce",
+          "niveau": 1,
+          "texte": "Revenus annexes en % du revenu total (2022) : Spirit 51,5 %, Frontier 50,8 %, Wizz Air 48,0 %, Ryanair 35,7 %, easyJet 33,9 %, Southwest 24,9 % (IdeaWorks, 2023)."
+        },
+        {
+          "type": "puce",
+          "niveau": 1,
+          "texte": "Le RASK baisse aussi avec la distance ; les low cost ont un RASK plus faible que les compagnies de réseau (CAPA, 2023)."
+        }
+      ]
+    },
+    {
+      "id": "b-etape-4-une-marge-unitaire-positive",
+      "titre": "B. Étape 4 : une marge unitaire positive",
+      "niveau": 2,
+      "chemin": [
+        "2. Le low cost, un modèle de revenus",
+        "B. Étape 4 : une marge unitaire positive"
+      ],
+      "contenu": [
+        {
+          "type": "puce",
+          "niveau": 1,
+          "texte": "Baisse du coût unitaire → baisse du prix (en moyenne), avec ΔP < ΔC → marge unitaire positive."
+        },
+        {
+          "type": "puce",
+          "niveau": 1,
+          "texte": "Marge unitaire = prix moyen − coût unitaire → dans l’aérien : RASK − CASK."
+        },
+        {
+          "type": "puce",
+          "niveau": 1,
+          "texte": "L’important n’est pas d’avoir un RASK élevé, mais un écart RASK − CASK positif."
+        },
+        {
+          "type": "tableau",
+          "lignes": [
+            [
+              "Compagnie (2024)",
+              "CSKO",
+              "RSKO",
+              "Marge unitaire"
+            ],
+            [
+              "Air France",
+              "0,16",
+              "0,13",
+              "−0,03"
+            ],
+            [
+              "Lufthansa",
+              "0,14",
+              "0,14",
+              "0"
+            ],
+            [
+              "KLM",
+              "0,13",
+              "0,13",
+              "0"
+            ],
+            [
+              "British Airways",
+              "0,10",
+              "0,13",
+              "+0,03"
+            ],
+            [
+              "Iberia",
+              "0,10",
+              "0,10",
+              "0"
+            ],
+            [
+              "easyJet",
+              "0,08",
+              "0,09",
+              "+0,01"
+            ],
+            [
+              "Vueling",
+              "0,07",
+              "0,07",
+              "0"
+            ],
+            [
+              "Transavia",
+              "0,06",
+              "0,06",
+              "0"
+            ],
+            [
+              "Ryanair",
+              "0,04",
+              "0,05",
+              "+0,01"
+            ],
+            [
+              "Volotea",
+              "0,04",
+              "0,05",
+              "+0,01"
+            ],
+            [
+              "Wizz Air",
+              "0,04",
+              "0,05",
+              "+0,01"
+            ]
+          ]
+        },
+        {
+          "type": "legende",
+          "texte": "CSKO et RSKO intra-européens, €/ASK (valeurs lues sur les graphiques, approx.) — Chiambaretto & Combe (2026), données RDC Apex 2025"
+        },
+        {
+          "type": "puce",
+          "niveau": 1,
+          "texte": "Air France est déficitaire sur le moyen-courrier : RASK < CASK."
+        },
+        {
+          "type": "image",
+          "fichier": "image4.png"
+        },
+        {
+          "type": "legende",
+          "texte": "Groupes de compagnies européennes selon leur taille et leur marge unitaire (moyen-courrier, 2019) — adapté de Chiambaretto & Combe (2023)"
+        },
+        {
+          "type": "puce",
+          "niveau": 1,
+          "texte": "Groupe D (grande taille, marge élevée) : Ryanair, easyJet ; Groupe C (petite taille, marge élevée) : Wizz Air, Transavia, Jet2, Volotea, Vueling…"
+        },
+        {
+          "type": "puce",
+          "niveau": 1,
+          "texte": "Groupe B (grande taille, marge faible) : Air France, Lufthansa ; Groupe A (petite taille, marge faible) : TAP, Brussels, Austrian, Finnair, SAS…"
+        }
+      ]
+    },
+    {
+      "id": "c-etape-5-baisse-du-prix-hausse-des-volu",
+      "titre": "C. Étape 5 : baisse du prix, hausse des volumes",
+      "niveau": 2,
+      "chemin": [
+        "2. Le low cost, un modèle de revenus",
+        "C. Étape 5 : baisse du prix, hausse des volumes"
+      ],
+      "contenu": [
+        {
+          "type": "puce",
+          "niveau": 1,
+          "texte": "Baisse du prix → hausse des volumes : tout dépend de la réaction de la demande."
+        }
+      ]
+    },
+    {
+      "id": "rappel-la-fonction-de-demande",
+      "titre": "Rappel : la fonction de demande",
+      "niveau": 3,
+      "chemin": [
+        "2. Le low cost, un modèle de revenus",
+        "C. Étape 5 : baisse du prix, hausse des volumes",
+        "Rappel : la fonction de demande"
+      ],
+      "contenu": [
+        {
+          "type": "puce",
+          "niveau": 1,
+          "texte": "Relation entre la quantité demandée du bien X et son prix : Pₓ = f(Qₓ)."
+        },
+        {
+          "type": "puce",
+          "niveau": 1,
+          "texte": "Exemple linéaire : Prix = a − bQ (a = ordonnée à l’origine, b = pente de la demande)."
+        },
+        {
+          "type": "puce",
+          "niveau": 1,
+          "texte": "La demande est une fonction décroissante du prix : une baisse du prix entraîne une hausse de la quantité demandée, toutes choses égales par ailleurs."
+        }
+      ]
+    },
+    {
+      "id": "lelasticite-prix-de-la-demande",
+      "titre": "L’élasticité-prix de la demande",
+      "niveau": 3,
+      "chemin": [
+        "2. Le low cost, un modèle de revenus",
+        "C. Étape 5 : baisse du prix, hausse des volumes",
+        "L’élasticité-prix de la demande"
+      ],
+      "contenu": [
+        {
+          "type": "puce",
+          "niveau": 1,
+          "texte": "Si le prix baisse de 10 %, de combien augmente la demande ?"
+        },
+        {
+          "type": "puce",
+          "niveau": 1,
+          "texte": "e = variation en % de la quantité demandée / variation en % du prix = (ΔQ/ΔP) × (P/Q)."
+        },
+        {
+          "type": "puce",
+          "niveau": 1,
+          "texte": "Exemple : P 200 → 180 (−10 %), Q 100 → 140 (+40 %) → e = −4 (demande élastique)."
+        },
+        {
+          "type": "image",
+          "fichier": "image5.png"
+        },
+        {
+          "type": "legende",
+          "texte": "Fonction de demande linéaire : une baisse du prix de 200 à 180 fait passer Q de 100 à 140"
+        },
+        {
+          "type": "puce",
+          "niveau": 1,
+          "texte": "Exemple d’élasticité nulle : un rural qui doit aller travailler en voiture ne peut pas réduire sa consommation si l’essence augmente de 10 %."
+        },
+        {
+          "type": "puce",
+          "niveau": 1,
+          "texte": "L’élasticité dépend aussi du point de départ sur la courbe."
+        }
+      ]
+    },
+    {
+      "id": "le-low-cost-un-modele-de-volume",
+      "titre": "Le low cost : un modèle de volume",
+      "niveau": 3,
+      "chemin": [
+        "2. Le low cost, un modèle de revenus",
+        "C. Étape 5 : baisse du prix, hausse des volumes",
+        "Le low cost : un modèle de volume"
+      ],
+      "contenu": [
+        {
+          "type": "puce",
+          "niveau": 1,
+          "texte": "Clientèle loisirs très sensible au prix (price sensitive) → un fort « effet d’induction » (moins pour les middle cost)."
+        },
+        {
+          "type": "puce",
+          "niveau": 1,
+          "texte": "Rôle de l’effet de seuil et du « prix psychologique »."
+        },
+        {
+          "type": "puce",
+          "niveau": 1,
+          "texte": "Élasticités du trafic (DGAC, 2016) : affaires ≈ −0,2 à −0,7 ; loisirs ≈ −1,0 à −1,7 (court/moyen-courrier ≈ −1,5) ; ensemble du réseau ≈ −0,67."
+        },
+        {
+          "type": "puce",
+          "niveau": 1,
+          "texte": "Effet d’induction — Londres–Barcelone (1986–2005) : le trafic des compagnies classiques reste ≈ 1 M de passagers, tandis que les low cost ajoutent ≈ 1,5 M → le low cost crée du trafic nouveau."
+        }
+      ]
+    },
+    {
+      "id": "d-de-la-marge-au-profit-et-a-la-valeur-b",
+      "titre": "D. De la marge au profit et à la valeur boursière",
+      "niveau": 2,
+      "chemin": [
+        "2. Le low cost, un modèle de revenus",
+        "D. De la marge au profit et à la valeur boursière"
+      ],
+      "contenu": [
+        {
+          "type": "puce",
+          "niveau": 1,
+          "texte": "Baisse du prix (en moyenne), ΔP < ΔC → marge positive × volume = profit."
+        },
+        {
+          "type": "puce",
+          "niveau": 1,
+          "texte": "Profit = marge unitaire × volume (Q)."
+        },
+        {
+          "type": "puce",
+          "niveau": 1,
+          "texte": "Valeur boursière d’une entreprise = somme actualisée des profits futurs anticipés."
+        },
+        {
+          "type": "puce",
+          "niveau": 1,
+          "texte": "Illustration boursière (2014–2024) : Ryanair +144 % vs easyJet −67 % et Air France-KLM −81 %."
+        }
+      ]
+    },
+    {
+      "id": "3-les-compagnies-historiques-face-a-la-d",
+      "titre": "3. Les compagnies historiques face à la disruption du low cost",
+      "niveau": 1,
+      "chemin": [
+        "3. Les compagnies historiques face à la disruption du low cost"
+      ],
+      "contenu": []
+    },
+    {
+      "id": "a-strategie-1-ladaptation",
+      "titre": "A. Stratégie 1 : l’adaptation",
+      "niveau": 2,
+      "chemin": [
+        "3. Les compagnies historiques face à la disruption du low cost",
+        "A. Stratégie 1 : l’adaptation"
+      ],
+      "contenu": []
+    },
+    {
+      "id": "baisser-les-prix-leffet-cournot",
+      "titre": "Baisser les prix : l’effet Cournot",
+      "niveau": 3,
+      "chemin": [
+        "3. Les compagnies historiques face à la disruption du low cost",
+        "A. Stratégie 1 : l’adaptation",
+        "Baisser les prix : l’effet Cournot"
+      ],
+      "contenu": [
+        {
+          "type": "puce",
+          "niveau": 1,
+          "texte": "Prix de Cournot avec N firmes et un coût marginal c : P = (a + Nc) / (N + 1) → plus il y a de concurrents, plus le prix se rapproche de c."
+        }
+      ]
+    },
+    {
+      "id": "baisser-preventivement-les-prix-leffet-s",
+      "titre": "Baisser préventivement les prix : l’effet Southwest",
+      "niveau": 3,
+      "chemin": [
+        "3. Les compagnies historiques face à la disruption du low cost",
+        "A. Stratégie 1 : l’adaptation",
+        "Baisser préventivement les prix : l’effet Southwest"
+      ],
+      "contenu": [
+        {
+          "type": "puce",
+          "niveau": 1,
+          "texte": "Les compagnies installées baissent leurs prix dès que l’entrée est menacée → la concurrence potentielle discipline les prix (contestabilité du marché)."
+        },
+        {
+          "type": "tableau",
+          "lignes": [
+            [
+              "Degré de concurrence",
+              "Effet sur le prix des billets des compagnies installées"
+            ],
+            [
+              "Concurrence effective – même aéroport de départ et d’arrivée",
+              "−46,2 %"
+            ],
+            [
+              "Effective – aéroport de départ/d’arrivée substituable",
+              "−26,4 %"
+            ],
+            [
+              "Effective – aéroports de départ et d’arrivée substituables",
+              "−15,4 %"
+            ],
+            [
+              "Concurrence potentielle – même aéroport de départ et d’arrivée",
+              "−33 %"
+            ],
+            [
+              "Potentielle – aéroport de départ/d’arrivée substituable",
+              "−13,1 %"
+            ]
+          ]
+        },
+        {
+          "type": "legende",
+          "texte": "Réaction tarifaire des firmes installées face à Southwest — Journal of Transport Economics and Policy (2001)"
+        }
+      ]
+    },
+    {
+      "id": "cas-limite-la-sortie-du-marche",
+      "titre": "Cas limite : la sortie du marché",
+      "niveau": 3,
+      "chemin": [
+        "3. Les compagnies historiques face à la disruption du low cost",
+        "A. Stratégie 1 : l’adaptation",
+        "Cas limite : la sortie du marché"
+      ],
+      "contenu": [
+        {
+          "type": "puce",
+          "niveau": 1,
+          "texte": "CASK de Ryanair = 4 cent/km ; CASK d’Air France moyen-courrier = 12 cent/km."
+        },
+        {
+          "type": "puce",
+          "niveau": 1,
+          "texte": "Ryanair entre sur une ligne avec un prix de monopole à 6 cent/km → AF ne peut pas s’aligner sans perdre 6 cent/km → décision optimale : sortir de la ligne."
+        },
+        {
+          "type": "puce",
+          "niveau": 1,
+          "texte": "Le prix de monopole de l’entrant est inférieur au coût du rival → innovation « drastique » (Tirole)."
+        }
+      ]
+    },
+    {
+      "id": "b-strategie-2-la-predation",
+      "titre": "B. Stratégie 2 : la prédation",
+      "niveau": 2,
+      "chemin": [
+        "3. Les compagnies historiques face à la disruption du low cost",
+        "B. Stratégie 2 : la prédation"
+      ],
+      "contenu": [
+        {
+          "type": "puce",
+          "niveau": 1,
+          "texte": "Prix prédateur : fixer un prix inférieur au coût pour évincer le concurrent, puis récupérer les pertes grâce aux profits de monopole."
+        },
+        {
+          "type": "puce",
+          "niveau": 1,
+          "texte": "Interdit si l’entreprise est dominante (abus de position dominante) … mais difficile à prouver."
+        },
+        {
+          "type": "puce",
+          "niveau": 1,
+          "texte": "Prédation par les capacités : inonder la ligne de sièges et de fréquences supplémentaires."
+        },
+        {
+          "type": "image",
+          "fichier": "image6.png"
+        },
+        {
+          "type": "legende",
+          "texte": "La dynamique du prix prédateur : pertes jusqu’en t*, profits de monopole ensuite — Combe (2019). Πc : profit de concurrence ; Πp : profit de prédation ; ΠM : profit de monopole"
+        }
+      ]
+    },
+    {
+      "id": "c-strategie-3-la-differenciation-des-pro",
+      "titre": "C. Stratégie 3 : la différenciation des produits",
+      "niveau": 2,
+      "chemin": [
+        "3. Les compagnies historiques face à la disruption du low cost",
+        "C. Stratégie 3 : la différenciation des produits"
+      ],
+      "contenu": [
+        {
+          "type": "puce",
+          "niveau": 1,
+          "texte": "Dans le modèle de Cournot, la différenciation rend les produits moins substituables → atténue la concurrence par les prix."
+        },
+        {
+          "type": "puce",
+          "niveau": 1,
+          "texte": "De multiples leviers de différenciation :"
+        },
+        {
+          "type": "puce",
+          "niveau": 2,
+          "texte": "Maîtrise d’un hub."
+        },
+        {
+          "type": "puce",
+          "niveau": 2,
+          "texte": "Image de compagnie historique / pavillon national."
+        },
+        {
+          "type": "puce",
+          "niveau": 2,
+          "texte": "Fréquence et horaires des vols → rôle des slots."
+        },
+        {
+          "type": "puce",
+          "niveau": 2,
+          "texte": "Service au sol / en vol."
+        },
+        {
+          "type": "puce",
+          "niveau": 2,
+          "texte": "Programme de fidélité."
+        },
+        {
+          "type": "puce",
+          "niveau": 2,
+          "texte": "Alliances internationales."
+        }
+      ]
+    },
+    {
+      "id": "d-strategie-4-le-dedoublement",
+      "titre": "D. Stratégie 4 : le dédoublement",
+      "niveau": 2,
+      "chemin": [
+        "3. Les compagnies historiques face à la disruption du low cost",
+        "D. Stratégie 4 : le dédoublement"
+      ],
+      "contenu": [
+        {
+          "type": "puce",
+          "niveau": 1,
+          "texte": "De nombreuses expériences … peu de réussites."
+        },
+        {
+          "type": "citation",
+          "texte": "« On naît low cost, on ne le devient pas. » — formule citée en cours"
+        },
+        {
+          "type": "puce",
+          "niveau": 1,
+          "texte": "Obstacles au dédoublement : risque de cannibalisation ; deux cultures d’entreprise."
+        },
+        {
+          "type": "tableau",
+          "lignes": [
+            [
+              "Compagnie historique",
+              "Filiale low cost",
+              "Périmètre",
+              "Flotte"
+            ],
+            [
+              "Air France",
+              "Transavia",
+              "Petite partie du moyen-courrier (au départ d’Orly, Nantes, Lyon, Montpellier)",
+              "83 appareils"
+            ],
+            [
+              "IAG",
+              "Vueling",
+              "Ensemble du moyen-courrier, y compris à destination du hub de Heathrow (en complément de British Airways)",
+              "123 appareils"
+            ],
+            [
+              "Lufthansa",
+              "Eurowings",
+              "Ensemble des vols moyen-courriers hors alimentation des hubs de Francfort et Munich",
+              "160 appareils"
+            ]
+          ]
+        },
+        {
+          "type": "legende",
+          "texte": "Les filiales low cost des opérateurs historiques — Fondation pour l’innovation politique / Roland Berger (2020)"
+        },
+        {
+          "type": "puce",
+          "niveau": 1,
+          "texte": "Exemple : Air France quitte Orly au profit de Transavia (chronique d’E. Combe, L’Opinion)."
+        }
+      ]
+    },
+    {
+      "id": "annexe-comprendre-la-determination-dun-p",
+      "titre": "Annexe : comprendre la détermination d’un prix",
+      "niveau": 1,
+      "chemin": [
+        "Annexe : comprendre la détermination d’un prix"
+      ],
+      "contenu": []
+    },
+    {
+      "id": "a-les-trois-principaux-facteurs-dun-prix",
+      "titre": "A. Les trois principaux facteurs d’un prix",
+      "niveau": 2,
+      "chemin": [
+        "Annexe : comprendre la détermination d’un prix",
+        "A. Les trois principaux facteurs d’un prix"
+      ],
+      "contenu": [
+        {
+          "type": "puce",
+          "niveau": 1,
+          "texte": "Le coût unitaire de production."
+        },
+        {
+          "type": "puce",
+          "niveau": 1,
+          "texte": "Les caractéristiques de la demande : niveau, sensibilité au prix, contre-pouvoir des clients."
+        },
+        {
+          "type": "puce",
+          "niveau": 1,
+          "texte": "L’intensité de la concurrence : barrières à l’entrée, nombre de concurrents, degré de différenciation des produits."
+        },
+        {
+          "type": "tableau",
+          "lignes": [
+            [
+              "",
+              "Demande faible (par rapport aux capacités) ou élastique au prix",
+              "Demande forte (par rapport aux capacités) ou peu élastique au prix"
+            ],
+            [
+              "Coût faible",
+              "Low cost avec prix bas",
+              "Low cost avec prix élevé"
+            ],
+            [
+              "Coût élevé",
+              "Opérateur historique avec prix moyen",
+              "Opérateur historique avec prix très élevé"
+            ]
+          ]
+        },
+        {
+          "type": "legende",
+          "texte": "La relation entre le prix, les coûts et la demande — Combe (2019)"
+        },
+        {
+          "type": "tableau",
+          "lignes": [
+            [
+              "",
+              "Concurrence faible",
+              "Concurrence forte"
+            ],
+            [
+              "Coût faible",
+              "Low cost avec prix élevé",
+              "Low cost avec prix très bas"
+            ],
+            [
+              "Coût élevé",
+              "Opérateur historique avec prix élevé",
+              "Opérateur historique avec prix bas"
+            ]
+          ]
+        },
+        {
+          "type": "legende",
+          "texte": "La relation entre le prix, les coûts et l’intensité de la concurrence — Combe (2019)"
+        }
+      ]
+    },
+    {
+      "id": "b-un-prix-ou-des-prix-le-yield-managemen",
+      "titre": "B. Un prix ou des prix ? Le yield management",
+      "niveau": 2,
+      "chemin": [
+        "Annexe : comprendre la détermination d’un prix",
+        "B. Un prix ou des prix ? Le yield management"
+      ],
+      "contenu": [
+        {
+          "type": "puce",
+          "niveau": 1,
+          "texte": "Dans l’aérien, il existe une multiplicité de prix sur un même vol."
+        },
+        {
+          "type": "puce",
+          "niveau": 1,
+          "texte": "Disposition maximale à payer (DAP) : prix le plus élevé qu’un consommateur accepte → lue sur la courbe de demande (ex. la DAP du 100ᵉ client = 200 €)."
+        },
+        {
+          "type": "puce",
+          "niveau": 1,
+          "texte": "Surplus des consommateurs = DAP − prix payé → aire entre la courbe de demande et le prix : (500 − 200) × 100 / 2 = 15 000 €."
+        },
+        {
+          "type": "puce",
+          "niveau": 1,
+          "texte": "Question : existe-t-il plus rentable qu’un prix unique pour tous ? → discrimination par les prix."
+        },
+        {
+          "type": "puce",
+          "niveau": 1,
+          "texte": "Discriminer selon des paramètres « simples » comme la date de réservation (biens périssables : avion, hôtel…) → pratique du « yield management » : capter une partie du surplus des consommateurs."
+        },
+        {
+          "type": "puce",
+          "niveau": 1,
+          "texte": "Les clients sensibles au prix réservent tôt à bas prix ; les clients non sensibles au prix réservent tard à prix élevé → deux passagers d’un même vol et d’une même classe n’ont probablement pas payé le même prix."
+        }
+      ]
+    },
+    {
+      "id": "etude-de-cas-la-tarification-de-ryanair",
+      "titre": "Étude de cas : la tarification de Ryanair (Malighetti, Paleari & Redondi, 2009)",
+      "niveau": 3,
+      "chemin": [
+        "Annexe : comprendre la détermination d’un prix",
+        "B. Un prix ou des prix ? Le yield management",
+        "Étude de cas : la tarification de Ryanair (Malighetti, Paleari & Redondi, 2009)"
+      ],
+      "contenu": [
+        {
+          "type": "puce",
+          "niveau": 1,
+          "texte": "Les tarifs augmentent à l’approche du départ, avec un bond dans les ~10 derniers jours."
+        },
+        {
+          "type": "puce",
+          "niveau": 1,
+          "texte": "Les tarifs dépendent aussi de l’heure de départ : vols tôt le matin les moins chers, fin d’après-midi (16 h–18 h) les plus chers."
+        },
+        {
+          "type": "image",
+          "fichier": "image7.png"
+        },
+        {
+          "type": "legende",
+          "texte": "Tarifs Ryanair (€) selon le nombre de jours avant le départ et l’heure du vol — Journal of Air Transport Management (2009)"
+        }
+      ]
+    }
+  ],
+  "jeux": [
+    {
+      "id": "S1-01",
+      "type": "TROUS",
+      "titre": "Définir l'innovation disruptive",
+      "consigne": null,
+      "origine": "cours",
+      "hors_cours": false,
+      "section": "a-quest-ce-que-linnovation-disruptive",
+      "valide": true,
+      "textes": [
+        [
+          {
+            "texte": "« Au sens large : une innovation qui crée un "
+          },
+          {
+            "trou": "nouveau marché"
+          },
+          {
+            "texte": " et fait "
+          },
+          {
+            "trou": "progressivement"
+          },
+          {
+            "texte": " "
+          },
+          {
+            "trou": "concurrence"
+          },
+          {
+            "texte": " aux "
+          },
+          {
+            "trou": "modèles installés"
+          },
+          {
+            "texte": ". » — "
+          },
+          {
+            "trou": "Combe"
+          },
+          {
+            "texte": " (2026)"
+          }
+        ],
+        [
+          {
+            "texte": "Au sens strict, l'innovation disruptive suit les critères de "
+          },
+          {
+            "trou": "Christensen"
+          },
+          {
+            "texte": " ("
+          },
+          {
+            "trou": "1995"
+          },
+          {
+            "texte": "), illustrés par la disruption du "
+          },
+          {
+            "trou": "low cost"
+          },
+          {
+            "texte": " ; au sens large, on l'illustre par la disruption "
+          },
+          {
+            "trou": "numérique"
+          },
+          {
+            "texte": "."
+          }
+        ]
+      ],
+      "distracteurs": [
+        "brutalement",
+        "Schumpeter",
+        "2008",
+        "high cost"
+      ],
+      "brut": "titre : Définir l'innovation disruptive\norigine : cours\ntexte : « Au sens large : une innovation qui crée un {nouveau marché} et fait {progressivement} {concurrence} aux {modèles installés}. » — {Combe} (2026)\ntexte : Au sens strict, l'innovation disruptive suit les critères de {Christensen} ({1995}), illustrés par la disruption du {low cost} ; au sens large, on l'illustre par la disruption {numérique}.\ndistracteurs : brutalement, Schumpeter, 2008, high cost"
+    },
+    {
+      "id": "S1-02",
+      "type": "CITER",
+      "titre": "Les 5 critères de Christensen",
+      "consigne": "Cite les cinq critères de l'innovation disruptive au sens strict.",
+      "origine": "cours",
+      "hors_cours": false,
+      "section": "b-les-cinq-criteres-de-christensen",
+      "valide": true,
+      "chrono": 120,
+      "ordre": true,
+      "reponses": [
+        {
+          "reponse": "Entrée non frontale",
+          "variantes": [
+            "niche",
+            "niche de marché",
+            "non frontale"
+          ]
+        },
+        {
+          "reponse": "Performance initiale dégradée",
+          "variantes": [
+            "performance dégradée",
+            "good enough"
+          ]
+        },
+        {
+          "reponse": "Redéfinition des besoins des clients et des contours du marché",
+          "variantes": [
+            "redéfinition des besoins",
+            "contours du marché",
+            "nouveau business model"
+          ]
+        },
+        {
+          "reponse": "Diffusion progressive dans le temps",
+          "variantes": [
+            "diffusion progressive",
+            "courbe en S"
+          ]
+        },
+        {
+          "reponse": "Innovation portée par des outsiders",
+          "variantes": [
+            "outsiders",
+            "nouveaux entrants"
+          ]
+        }
+      ],
+      "brut": "titre : Les 5 critères de Christensen\nconsigne : Cite les cinq critères de l'innovation disruptive au sens strict.\nchrono : 120\nordre : oui\norigine : cours\n- Entrée non frontale || niche / niche de marché / non frontale\n- Performance initiale dégradée || performance dégradée / good enough\n- Redéfinition des besoins des clients et des contours du marché || redéfinition des besoins / contours du marché / nouveau business model\n- Diffusion progressive dans le temps || diffusion progressive / courbe en S\n- Innovation portée par des outsiders || outsiders / nouveaux entrants"
+    },
+    {
+      "id": "S1-03",
+      "type": "TRIER",
+      "titre": "Quel critère de Christensen ?",
+      "consigne": "Range chaque situation sous le critère qu'elle illustre.",
+      "origine": "ajouté (situations inventées)",
+      "hors_cours": true,
+      "section": "b-les-cinq-criteres-de-christensen",
+      "valide": true,
+      "categories": [
+        "Entrée non frontale",
+        "Performance initiale dégradée",
+        "Redéfinition des besoins",
+        "Diffusion progressive",
+        "Portée par des outsiders"
+      ],
+      "cartes": [
+        {
+          "texte": "Le nouvel entrant vise d'abord des clients délaissés par les leaders, pas leur cœur de clientèle",
+          "categorie": "Entrée non frontale"
+        },
+        {
+          "texte": "Le produit est moins bon que celui des leaders, mais suffisant pour une partie des clients",
+          "categorie": "Performance initiale dégradée"
+        },
+        {
+          "texte": "L'entrant supprime les services jugés accessoires et invente une autre façon de gagner de l'argent",
+          "categorie": "Redéfinition des besoins"
+        },
+        {
+          "texte": "Le produit ne touche d'abord que quelques pionniers avant de se généraliser en quelques années",
+          "categorie": "Diffusion progressive"
+        },
+        {
+          "texte": "Le leader hésite à lancer une offre bon marché de peur de faire fuir ses propres clients",
+          "categorie": "Portée par des outsiders"
+        }
+      ],
+      "brut": "titre : Quel critère de Christensen ?\nconsigne : Range chaque situation sous le critère qu'elle illustre.\ncatégories : Entrée non frontale / Performance initiale dégradée / Redéfinition des besoins / Diffusion progressive / Portée par des outsiders\norigine : ajouté (situations inventées)\n- Le nouvel entrant vise d'abord des clients délaissés par les leaders, pas leur cœur de clientèle → Entrée non frontale\n- Le produit est moins bon que celui des leaders, mais suffisant pour une partie des clients → Performance initiale dégradée\n- L'entrant supprime les services jugés accessoires et invente une autre façon de gagner de l'argent → Redéfinition des besoins\n- Le produit ne touche d'abord que quelques pionniers avant de se généraliser en quelques années → Diffusion progressive\n- Le leader hésite à lancer une offre bon marché de peur de faire fuir ses propres clients → Portée par des outsiders"
+    },
+    {
+      "id": "S1-04",
+      "type": "SCHEMA",
+      "titre": "Innovations continues vs disruptives",
+      "consigne": null,
+      "origine": "cours",
+      "hors_cours": false,
+      "section": "innovation-continue-vs-innovation-disrup",
+      "valide": true,
+      "image": "image1.png",
+      "conseil": "redessiner le schéma en SVG sans ses textes, puis faire glisser les étiquettes.",
+      "etiquettes": [
+        {
+          "etiquette": "Performance utile aux clients",
+          "emplacement": "ligne en pointillés rouges, pente faible"
+        },
+        {
+          "etiquette": "Rythme d'amélioration des produits",
+          "emplacement": "les deux flèches pleines, pente forte"
+        },
+        {
+          "etiquette": "Innovations continues",
+          "emplacement": "petits sauts sur la flèche du haut"
+        },
+        {
+          "etiquette": "Innovations disruptives",
+          "emplacement": "départ de la flèche du bas, sous la performance utile"
+        },
+        {
+          "etiquette": "Les acteurs établis gagnent presque toujours",
+          "emplacement": "au-dessus de la flèche du haut"
+        },
+        {
+          "etiquette": "Les nouveaux entrants gagnent presque toujours",
+          "emplacement": "sous la flèche du bas"
+        }
+      ],
+      "svg": null,
+      "brut": "titre : Innovations continues vs disruptives\nimage : image1\nconseil : redessiner le schéma en SVG sans ses textes, puis faire glisser les étiquettes.\norigine : cours\n- Performance utile aux clients → ligne en pointillés rouges, pente faible\n- Rythme d'amélioration des produits → les deux flèches pleines, pente forte\n- Innovations continues → petits sauts sur la flèche du haut\n- Innovations disruptives → départ de la flèche du bas, sous la performance utile\n- Les acteurs établis gagnent presque toujours → au-dessus de la flèche du haut\n- Les nouveaux entrants gagnent presque toujours → sous la flèche du bas"
+    },
+    {
+      "id": "S1-05",
+      "type": "CAS",
+      "titre": "Pourquoi une offre « good enough » trouve des clients",
+      "consigne": null,
+      "origine": "cours",
+      "hors_cours": false,
+      "section": "innovation-continue-vs-innovation-disrup",
+      "valide": true,
+      "enonce": "Un nouvel entrant propose un produit nettement moins performant que celui du leader. Pourquoi peut-il quand même gagner des clients ?",
+      "choix": [
+        {
+          "lettre": "A",
+          "texte": "Parce que le rythme d'amélioration des produits dépasse la performance utile aux clients"
+        },
+        {
+          "lettre": "B",
+          "texte": "Parce que les clients choisissent toujours le produit le moins cher"
+        },
+        {
+          "lettre": "C",
+          "texte": "Parce que le leader a cessé d'innover"
+        },
+        {
+          "lettre": "D",
+          "texte": "Parce que l'entrant attaque de front les meilleurs clients du leader"
+        }
+      ],
+      "bonne": "A",
+      "explication": "Les leaders améliorent leurs produits plus vite que ce dont les clients ont besoin ; il reste de la place pour une offre « good enough ». L'entrée est non frontale (D est faux).",
+      "brut": "titre : Pourquoi une offre « good enough » trouve des clients\nénoncé : Un nouvel entrant propose un produit nettement moins performant que celui du leader. Pourquoi peut-il quand même gagner des clients ?\nchoix :\n- A) Parce que le rythme d'amélioration des produits dépasse la performance utile aux clients\n- B) Parce que les clients choisissent toujours le produit le moins cher\n- C) Parce que le leader a cessé d'innover\n- D) Parce que l'entrant attaque de front les meilleurs clients du leader\nbonne : A\nexplication : Les leaders améliorent leurs produits plus vite que ce dont les clients ont besoin ; il reste de la place pour une offre « good enough ». L'entrée est non frontale (D est faux).\norigine : cours"
+    },
+    {
+      "id": "S1-06",
+      "type": "CITER",
+      "titre": "Les 5 catégories d'adoptants de Rogers (1995)",
+      "consigne": "Cite les catégories dans l'ordre d'adoption, avec leur part.",
+      "origine": "cours",
+      "hors_cours": false,
+      "section": "diffusion-la-courbe-en-s",
+      "valide": true,
+      "chrono": 90,
+      "ordre": true,
+      "reponses": [
+        {
+          "reponse": "Innovateurs (2,5 %)",
+          "variantes": [
+            "innovateurs",
+            "innovants"
+          ]
+        },
+        {
+          "reponse": "Adoptants précoces (13,5 %)",
+          "variantes": [
+            "adoptants précoces",
+            "early adopters"
+          ]
+        },
+        {
+          "reponse": "Majorité précoce (34 %)",
+          "variantes": [
+            "majorité précoce"
+          ]
+        },
+        {
+          "reponse": "Majorité tardive (34 %)",
+          "variantes": [
+            "majorité tardive"
+          ]
+        },
+        {
+          "reponse": "Retardataires (16 %)",
+          "variantes": [
+            "retardataires"
+          ]
+        }
+      ],
+      "brut": "titre : Les 5 catégories d'adoptants de Rogers (1995)\nconsigne : Cite les catégories dans l'ordre d'adoption, avec leur part.\nchrono : 90\nordre : oui\norigine : cours\n- Innovateurs (2,5 %) || innovateurs / innovants\n- Adoptants précoces (13,5 %) || adoptants précoces / early adopters\n- Majorité précoce (34 %) || majorité précoce\n- Majorité tardive (34 %) || majorité tardive\n- Retardataires (16 %) || retardataires"
+    },
+    {
+      "id": "S1-07",
+      "type": "SCHEMA",
+      "titre": "La courbe de diffusion de Rogers",
+      "consigne": null,
+      "origine": "cours",
+      "hors_cours": false,
+      "section": "diffusion-la-courbe-en-s",
+      "valide": true,
+      "image": "image2.png",
+      "conseil": "redessiner en SVG (courbe en S en haut, courbe en cloche en bas) sans les noms ni les pourcentages.",
+      "etiquettes": [
+        {
+          "etiquette": "Innovateurs, 2,5 %",
+          "emplacement": "zone (1), tout à gauche de la cloche"
+        },
+        {
+          "etiquette": "Adoptants précoces, 13,5 %",
+          "emplacement": "zone (2)"
+        },
+        {
+          "etiquette": "Majorité précoce, 34 %",
+          "emplacement": "zone (3), jusqu'au sommet de la cloche"
+        },
+        {
+          "etiquette": "Majorité tardive, 34 %",
+          "emplacement": "zone (4), juste après le sommet"
+        },
+        {
+          "etiquette": "Retardataires, 16 %",
+          "emplacement": "zone (5), tout à droite"
+        },
+        {
+          "etiquette": "Courbe en S",
+          "emplacement": "graphique du haut (fréquence cumulée des adoptants)"
+        }
+      ],
+      "svg": null,
+      "brut": "titre : La courbe de diffusion de Rogers\nimage : image2\nconseil : redessiner en SVG (courbe en S en haut, courbe en cloche en bas) sans les noms ni les pourcentages.\norigine : cours\n- Innovateurs, 2,5 % → zone (1), tout à gauche de la cloche\n- Adoptants précoces, 13,5 % → zone (2)\n- Majorité précoce, 34 % → zone (3), jusqu'au sommet de la cloche\n- Majorité tardive, 34 % → zone (4), juste après le sommet\n- Retardataires, 16 % → zone (5), tout à droite\n- Courbe en S → graphique du haut (fréquence cumulée des adoptants)"
+    },
+    {
+      "id": "S1-08",
+      "type": "CAS",
+      "titre": "Le dilemme de l'insider",
+      "consigne": null,
+      "origine": "ajouté (situation inventée)",
+      "hors_cours": true,
+      "section": "pourquoi-des-outsiders",
+      "valide": true,
+      "enonce": "Une grande banque traditionnelle hésite à lancer une banque en ligne sans frais, alors qu'elle en a les moyens techniques. Quel risque la retient ?",
+      "choix": [
+        {
+          "lettre": "A",
+          "texte": "Faire partir sa propre clientèle vers l'offre moins chère (cannibalisation)"
+        },
+        {
+          "lettre": "B",
+          "texte": "Ne pas trouver de clients pour une offre en ligne"
+        },
+        {
+          "lettre": "C",
+          "texte": "Une interdiction réglementaire"
+        },
+        {
+          "lettre": "D",
+          "texte": "Le coût du lancement"
+        }
+      ],
+      "bonne": "A",
+      "explication": "Dilemme de l'insider / effet de remplacement : le produit disruptif remplacerait ses propres ventes. C'est pourquoi la disruption est souvent portée par des outsiders, même quand l'insider pourrait créer une seconde marque.",
+      "brut": "titre : Le dilemme de l'insider\nénoncé : Une grande banque traditionnelle hésite à lancer une banque en ligne sans frais, alors qu'elle en a les moyens techniques. Quel risque la retient ?\nchoix :\n- A) Faire partir sa propre clientèle vers l'offre moins chère (cannibalisation)\n- B) Ne pas trouver de clients pour une offre en ligne\n- C) Une interdiction réglementaire\n- D) Le coût du lancement\nbonne : A\nexplication : Dilemme de l'insider / effet de remplacement : le produit disruptif remplacerait ses propres ventes. C'est pourquoi la disruption est souvent portée par des outsiders, même quand l'insider pourrait créer une seconde marque.\norigine : ajouté (situation inventée)"
+    },
+    {
+      "id": "S1-09",
+      "type": "CLASSER",
+      "titre": "Les pionniers du low cost",
+      "consigne": null,
+      "origine": "cours (Ryanair et easyJet : années déduites de « 41 ans » et « 31 ans » en 2026)",
+      "hors_cours": false,
+      "section": "c-aux-origines-du-low-cost",
+      "valide": true,
+      "critere": "année de création",
+      "sens": "du plus ancien au plus récent",
+      "bonus": null,
+      "elements": [
+        {
+          "element": "Aldi",
+          "valeur": 1946.0,
+          "valeur_texte": "1946",
+          "rang": 1
+        },
+        {
+          "element": "Lidl",
+          "valeur": 1973.0,
+          "valeur_texte": "1973",
+          "rang": 2
+        },
+        {
+          "element": "Southwest Airlines",
+          "valeur": 1973.0,
+          "valeur_texte": "1973",
+          "rang": 2
+        },
+        {
+          "element": "Ryanair",
+          "valeur": 1985.0,
+          "valeur_texte": "≈ 1985",
+          "rang": 4
+        },
+        {
+          "element": "easyJet",
+          "valeur": 1995.0,
+          "valeur_texte": "≈ 1995",
+          "rang": 5
+        }
+      ],
+      "brut": "titre : Les pionniers du low cost\ncritère : année de création\nsens : du plus ancien au plus récent\norigine : cours (Ryanair et easyJet : années déduites de « 41 ans » et « 31 ans » en 2026)\n- Aldi = 1946\n- Lidl = 1973\n- Southwest Airlines = 1973\n- Ryanair = ≈ 1985\n- easyJet = ≈ 1995"
+    },
+    {
+      "id": "S1-10",
+      "type": "CARTE",
+      "titre": "Où sont nées les compagnies du cours ?",
+      "consigne": "Place chaque compagnie sur son pays. Variante : colorie en bleu les low cost et en rouge les compagnies historiques.",
+      "origine": "ajouté (pays des sièges, hors cours : à vérifier)",
+      "hors_cours": true,
+      "section": "c-aux-origines-du-low-cost",
+      "valide": true,
+      "niveau": "pays",
+      "niveau_texte": "pays (ville du siège en indice)",
+      "lieux": [
+        {
+          "element": "Ryanair",
+          "groupe": "low cost",
+          "reponses": [
+            "Irlande"
+          ],
+          "reponse_texte": "Irlande (Dublin)",
+          "indice": "Dublin"
+        },
+        {
+          "element": "easyJet",
+          "groupe": "low cost",
+          "reponses": [
+            "Royaume-Uni"
+          ],
+          "reponse_texte": "Royaume-Uni (Luton)",
+          "indice": "Luton"
+        },
+        {
+          "element": "Wizz Air",
+          "groupe": "low cost",
+          "reponses": [
+            "Hongrie"
+          ],
+          "reponse_texte": "Hongrie (Budapest)",
+          "indice": "Budapest"
+        },
+        {
+          "element": "Volotea",
+          "groupe": "low cost",
+          "reponses": [
+            "Espagne"
+          ],
+          "reponse_texte": "Espagne (Barcelone)",
+          "indice": "Barcelone"
+        },
+        {
+          "element": "Vueling",
+          "groupe": "low cost",
+          "reponses": [
+            "Espagne"
+          ],
+          "reponse_texte": "Espagne (Barcelone)",
+          "indice": "Barcelone"
+        },
+        {
+          "element": "Transavia",
+          "groupe": "low cost",
+          "reponses": [
+            "Pays-Bas",
+            "France"
+          ],
+          "reponse_texte": "Pays-Bas et France",
+          "indice": null
+        },
+        {
+          "element": "Jet2",
+          "groupe": "low cost",
+          "reponses": [
+            "Royaume-Uni"
+          ],
+          "reponse_texte": "Royaume-Uni",
+          "indice": null
+        },
+        {
+          "element": "Norwegian",
+          "groupe": "low cost",
+          "reponses": [
+            "Norvège"
+          ],
+          "reponse_texte": "Norvège",
+          "indice": null
+        },
+        {
+          "element": "Eurowings",
+          "groupe": "low cost",
+          "reponses": [
+            "Allemagne"
+          ],
+          "reponse_texte": "Allemagne",
+          "indice": null
+        },
+        {
+          "element": "Southwest",
+          "groupe": "low cost",
+          "reponses": [
+            "États-Unis"
+          ],
+          "reponse_texte": "États-Unis",
+          "indice": null
+        },
+        {
+          "element": "Spirit",
+          "groupe": "low cost",
+          "reponses": [
+            "États-Unis"
+          ],
+          "reponse_texte": "États-Unis",
+          "indice": null
+        },
+        {
+          "element": "Frontier",
+          "groupe": "low cost",
+          "reponses": [
+            "États-Unis"
+          ],
+          "reponse_texte": "États-Unis",
+          "indice": null
+        },
+        {
+          "element": "Air France",
+          "groupe": "historique",
+          "reponses": [
+            "France"
+          ],
+          "reponse_texte": "France",
+          "indice": null
+        },
+        {
+          "element": "KLM",
+          "groupe": "historique",
+          "reponses": [
+            "Pays-Bas"
+          ],
+          "reponse_texte": "Pays-Bas",
+          "indice": null
+        },
+        {
+          "element": "Lufthansa",
+          "groupe": "historique",
+          "reponses": [
+            "Allemagne"
+          ],
+          "reponse_texte": "Allemagne",
+          "indice": null
+        },
+        {
+          "element": "British Airways",
+          "groupe": "historique",
+          "reponses": [
+            "Royaume-Uni"
+          ],
+          "reponse_texte": "Royaume-Uni",
+          "indice": null
+        },
+        {
+          "element": "Iberia",
+          "groupe": "historique",
+          "reponses": [
+            "Espagne"
+          ],
+          "reponse_texte": "Espagne",
+          "indice": null
+        },
+        {
+          "element": "TAP",
+          "groupe": "historique",
+          "reponses": [
+            "Portugal"
+          ],
+          "reponse_texte": "Portugal",
+          "indice": null
+        },
+        {
+          "element": "Brussels Airlines",
+          "groupe": "historique",
+          "reponses": [
+            "Belgique"
+          ],
+          "reponse_texte": "Belgique",
+          "indice": null
+        },
+        {
+          "element": "Austrian",
+          "groupe": "historique",
+          "reponses": [
+            "Autriche"
+          ],
+          "reponse_texte": "Autriche",
+          "indice": null
+        },
+        {
+          "element": "Finnair",
+          "groupe": "historique",
+          "reponses": [
+            "Finlande"
+          ],
+          "reponse_texte": "Finlande",
+          "indice": null
+        },
+        {
+          "element": "SAS",
+          "groupe": "historique",
+          "reponses": [
+            "Suède",
+            "Danemark",
+            "Norvège"
+          ],
+          "reponse_texte": "Suède, Danemark, Norvège",
+          "indice": null
+        },
+        {
+          "element": "Aldi et Lidl",
+          "groupe": "distribution low cost",
+          "reponses": [
+            "Allemagne"
+          ],
+          "reponse_texte": "Allemagne",
+          "indice": null
+        }
+      ],
+      "brut": "titre : Où sont nées les compagnies du cours ?\nconsigne : Place chaque compagnie sur son pays. Variante : colorie en bleu les low cost et en rouge les compagnies historiques.\nniveau : pays (ville du siège en indice)\norigine : ajouté (pays des sièges, hors cours : à vérifier)\n- Ryanair (low cost) → Irlande (Dublin)\n- easyJet (low cost) → Royaume-Uni (Luton)\n- Wizz Air (low cost) → Hongrie (Budapest)\n- Volotea (low cost) → Espagne (Barcelone)\n- Vueling (low cost) → Espagne (Barcelone)\n- Transavia (low cost) → Pays-Bas et France\n- Jet2 (low cost) → Royaume-Uni\n- Norwegian (low cost) → Norvège\n- Eurowings (low cost) → Allemagne\n- Southwest (low cost) → États-Unis\n- Spirit (low cost) → États-Unis\n- Frontier (low cost) → États-Unis\n- Air France (historique) → France\n- KLM (historique) → Pays-Bas\n- Lufthansa (historique) → Allemagne\n- British Airways (historique) → Royaume-Uni\n- Iberia (historique) → Espagne\n- TAP (historique) → Portugal\n- Brussels Airlines (historique) → Belgique\n- Austrian (historique) → Autriche\n- Finnair (historique) → Finlande\n- SAS (historique) → Suède, Danemark, Norvège\n- Aldi et Lidl (distribution low cost) → Allemagne"
+    },
+    {
+      "id": "S1-11",
+      "type": "TRIER",
+      "titre": "Low cost ou simple prix bas ?",
+      "consigne": "Range chaque situation dans la bonne case du tableau de Combe (2019).",
+      "origine": "ajouté (situations inventées, cases du cours)",
+      "hors_cours": true,
+      "section": "d-low-cost-bas-prix-bas-couts",
+      "valide": true,
+      "categories": [
+        "Durable + liée aux coûts (low cost)",
+        "Temporaire + liée aux coûts (remise de quantités)",
+        "Durable + non liée aux coûts (déstockage, fidélité)",
+        "Temporaire + non liée aux coûts (soldes, prix d'appel, promotions)"
+      ],
+      "cartes": [
+        {
+          "texte": "Une compagnie vend tous ses billets moins cher toute l'année grâce à des avions remplis et sans repas",
+          "categorie": "Durable + liée aux coûts (low cost)"
+        },
+        {
+          "texte": "Un grossiste baisse son prix unitaire pour une commande de 1 000 pièces, car il livre en une seule fois",
+          "categorie": "Temporaire + liée aux coûts (remise de quantités)"
+        },
+        {
+          "texte": "Un supermarché vend du lait sous son prix pendant une semaine pour faire venir des clients",
+          "categorie": "Temporaire + non liée aux coûts (soldes, prix d'appel, promotions)"
+        },
+        {
+          "texte": "Une enseigne accorde en permanence 10 % à ses clients titulaires de la carte",
+          "categorie": "Durable + non liée aux coûts (déstockage, fidélité)"
+        },
+        {
+          "texte": "Une boutique de vêtements fait −50 % en janvier",
+          "categorie": "Temporaire + non liée aux coûts (soldes, prix d'appel, promotions)"
+        },
+        {
+          "texte": "Un magasin écoule à bas prix les invendus d'une ancienne collection",
+          "categorie": "Durable + non liée aux coûts (déstockage, fidélité)"
+        }
+      ],
+      "brut": "titre : Low cost ou simple prix bas ?\nconsigne : Range chaque situation dans la bonne case du tableau de Combe (2019).\ncatégories : Durable + liée aux coûts (low cost) / Temporaire + liée aux coûts (remise de quantités) / Durable + non liée aux coûts (déstockage, fidélité) / Temporaire + non liée aux coûts (soldes, prix d'appel, promotions)\norigine : ajouté (situations inventées, cases du cours)\n- Une compagnie vend tous ses billets moins cher toute l'année grâce à des avions remplis et sans repas → Durable + liée aux coûts (low cost)\n- Un grossiste baisse son prix unitaire pour une commande de 1 000 pièces, car il livre en une seule fois → Temporaire + liée aux coûts (remise de quantités)\n- Un supermarché vend du lait sous son prix pendant une semaine pour faire venir des clients → Temporaire + non liée aux coûts (soldes, prix d'appel, promotions)\n- Une enseigne accorde en permanence 10 % à ses clients titulaires de la carte → Durable + non liée aux coûts (déstockage, fidélité)\n- Une boutique de vêtements fait −50 % en janvier → Temporaire + non liée aux coûts (soldes, prix d'appel, promotions)\n- Un magasin écoule à bas prix les invendus d'une ancienne collection → Durable + non liée aux coûts (déstockage, fidélité)"
+    },
+    {
+      "id": "S1-12",
+      "type": "TROUS",
+      "titre": "Low cost et bas prix",
+      "consigne": null,
+      "origine": "cours",
+      "hors_cours": false,
+      "section": "d-low-cost-bas-prix-bas-couts",
+      "valide": true,
+      "textes": [
+        [
+          {
+            "texte": "Low cost = bas prix ? "
+          },
+          {
+            "trou": "Oui, souvent"
+          },
+          {
+            "texte": ". Bas prix = low cost ? "
+          },
+          {
+            "trou": "Non"
+          },
+          {
+            "texte": " : il faut distinguer le low cost des autres pratiques commerciales de « "
+          },
+          {
+            "trou": "prix bas"
+          },
+          {
+            "texte": " »."
+          }
+        ]
+      ],
+      "distracteurs": [
+        "Toujours",
+        "Jamais"
+      ],
+      "brut": "titre : Low cost et bas prix\norigine : cours\ntexte : Low cost = bas prix ? {Oui, souvent}. Bas prix = low cost ? {Non} : il faut distinguer le low cost des autres pratiques commerciales de « {prix bas} ».\ndistracteurs : Toujours, Jamais"
+    },
+    {
+      "id": "S1-13",
+      "type": "CITER",
+      "titre": "Le modèle low cost en 5 étapes (Combe, 2019)",
+      "consigne": "Cite les cinq étapes dans l'ordre.",
+      "origine": "cours",
+      "hors_cours": false,
+      "section": "le-modele-low-cost-en-5-etapes-combe-201",
+      "valide": true,
+      "chrono": 120,
+      "ordre": true,
+      "reponses": [
+        {
+          "reponse": "Redéfinition des besoins des consommateurs",
+          "variantes": [
+            "redéfinition des besoins",
+            "redéfinir les besoins"
+          ]
+        },
+        {
+          "reponse": "Simplification de l'offre",
+          "variantes": [
+            "simplification",
+            "simplifier l'offre",
+            "no frills"
+          ]
+        },
+        {
+          "reponse": "Baisse du coût unitaire (CSKO)",
+          "variantes": [
+            "baisse du coût unitaire",
+            "baisse des coûts",
+            "CASK",
+            "CSKO"
+          ]
+        },
+        {
+          "reponse": "Baisse du prix du billet",
+          "variantes": [
+            "baisse du prix",
+            "baisse des prix"
+          ]
+        },
+        {
+          "reponse": "Hausse des volumes (+ options payantes)",
+          "variantes": [
+            "hausse des volumes",
+            "volumes"
+          ]
+        }
+      ],
+      "brut": "titre : Le modèle low cost en 5 étapes (Combe, 2019)\nconsigne : Cite les cinq étapes dans l'ordre.\nchrono : 120\nordre : oui\norigine : cours\n- Redéfinition des besoins des consommateurs || redéfinition des besoins / redéfinir les besoins\n- Simplification de l'offre || simplification / simplifier l'offre / no frills\n- Baisse du coût unitaire (CSKO) || baisse du coût unitaire / baisse des coûts / CASK / CSKO\n- Baisse du prix du billet || baisse du prix / baisse des prix\n- Hausse des volumes (+ options payantes) || hausse des volumes / volumes"
+    },
+    {
+      "id": "S1-14",
+      "type": "ERREUR",
+      "titre": "Le modèle low cost mal compris",
+      "consigne": null,
+      "origine": "ajouté (texte inventé à partir du cours)",
+      "hors_cours": true,
+      "section": "le-modele-low-cost-en-5-etapes-combe-201",
+      "valide": false,
+      "texte": "« Le low cost commence par une forte baisse des coûts, qui permet ensuite de simplifier l'offre. Le modèle est rentable dès que le RSKO de la compagnie est élevé. »",
+      "erreurs": [
+        {
+          "passage": "commence par une forte baisse des coûts, qui permet ensuite de simplifier l'offre",
+          "correction": "c'est l'inverse : on redéfinit les besoins et on simplifie l'offre, et la baisse des coûts en découle (étape 3)",
+          "trouve_dans_texte": true
+        },
+        {
+          "passage": "rentable dès que le RSKO est élevé",
+          "correction": "rentable si RSKO > CSKO : c'est l'écart qui compte, pas le niveau du RSKO",
+          "trouve_dans_texte": false
+        }
+      ],
+      "brut": "titre : Le modèle low cost mal compris\ntexte : « Le low cost commence par une forte baisse des coûts, qui permet ensuite de simplifier l'offre. Le modèle est rentable dès que le RSKO de la compagnie est élevé. »\norigine : ajouté (texte inventé à partir du cours)\n- « commence par une forte baisse des coûts, qui permet ensuite de simplifier l'offre » → c'est l'inverse : on redéfinit les besoins et on simplifie l'offre, et la baisse des coûts en découle (étape 3)\n- « rentable dès que le RSKO est élevé » → rentable si RSKO > CSKO : c'est l'écart qui compte, pas le niveau du RSKO"
+    },
+    {
+      "id": "S1-15",
+      "type": "TROUS",
+      "titre": "Redéfinir les besoins",
+      "consigne": null,
+      "origine": "cours",
+      "hors_cours": false,
+      "section": "a-etapes-1-et-2-redefinir-les-besoins-et",
+      "valide": true,
+      "textes": [
+        [
+          {
+            "texte": "Le low cost redéfinit les besoins des clients dans un sens "
+          },
+          {
+            "trou": "minimaliste"
+          },
+          {
+            "texte": ", en distinguant le besoin "
+          },
+          {
+            "trou": "nécessaire"
+          },
+          {
+            "texte": " du besoin "
+          },
+          {
+            "trou": "accessoire"
+          },
+          {
+            "texte": ". Le produit simplifié correspond à l'offre « "
+          },
+          {
+            "trou": "no frills"
+          },
+          {
+            "texte": " »."
+          }
+        ]
+      ],
+      "distracteurs": [
+        "premium",
+        "luxe",
+        "all inclusive"
+      ],
+      "brut": "titre : Redéfinir les besoins\norigine : cours\ntexte : Le low cost redéfinit les besoins des clients dans un sens {minimaliste}, en distinguant le besoin {nécessaire} du besoin {accessoire}. Le produit simplifié correspond à l'offre « {no frills} ».\ndistracteurs : premium, luxe, all inclusive"
+    },
+    {
+      "id": "S1-16",
+      "type": "SCHEMA",
+      "titre": "La fleur du billet classique",
+      "consigne": "Complète les 9 pétales du billet classique, puis le cœur qui reste quand le low cost a tout retiré.",
+      "origine": "cours",
+      "hors_cours": false,
+      "section": "exemple-le-transport-aerien-la-fleur-du",
+      "valide": false,
+      "image": null,
+      "conseil": null,
+      "etiquettes": [
+        {
+          "etiquette": "Aéroports primaires et hub",
+          "emplacement": "pétale"
+        },
+        {
+          "etiquette": "Billets flexibles",
+          "emplacement": "pétale"
+        },
+        {
+          "etiquette": "Service client (au sol et en vol)",
+          "emplacement": "pétale"
+        },
+        {
+          "etiquette": "Repas à bord",
+          "emplacement": "pétale"
+        },
+        {
+          "etiquette": "Journaux à bord",
+          "emplacement": "pétale"
+        },
+        {
+          "etiquette": "Bagage en soute inclus",
+          "emplacement": "pétale"
+        },
+        {
+          "etiquette": "Confort en vol",
+          "emplacement": "pétale"
+        },
+        {
+          "etiquette": "Programme de fidélité",
+          "emplacement": "pétale"
+        },
+        {
+          "etiquette": "Fréquence des vols",
+          "emplacement": "pétale"
+        },
+        {
+          "etiquette": "Garantie des correspondances",
+          "emplacement": "pétale (10e : le cours en cite 10 avec les repas et les journaux séparés)"
+        },
+        {
+          "etiquette": "Sécurité des vols",
+          "emplacement": "cœur de la fleur (seul élément conservé)"
+        }
+      ],
+      "svg": null,
+      "brut": "titre : La fleur du billet classique\nimage : aucune dans le cours (à dessiner en SVG : un cœur et 9 pétales vides)\nconsigne : Complète les 9 pétales du billet classique, puis le cœur qui reste quand le low cost a tout retiré.\norigine : cours\n- Aéroports primaires et hub → pétale\n- Billets flexibles → pétale\n- Service client (au sol et en vol) → pétale\n- Repas à bord → pétale\n- Journaux à bord → pétale\n- Bagage en soute inclus → pétale\n- Confort en vol → pétale\n- Programme de fidélité → pétale\n- Fréquence des vols → pétale\n- Garantie des correspondances → pétale (10e : le cours en cite 10 avec les repas et les journaux séparés)\n- Sécurité des vols → cœur de la fleur (seul élément conservé)"
+    },
+    {
+      "id": "S1-17",
+      "type": "TROUS",
+      "titre": "Les formules de coûts",
+      "consigne": null,
+      "origine": "cours",
+      "hors_cours": false,
+      "section": "comprendre-les-couts",
+      "valide": true,
+      "textes": [
+        [
+          {
+            "texte": "Coût total = "
+          },
+          {
+            "trou": "coûts fixes"
+          },
+          {
+            "texte": " + "
+          },
+          {
+            "trou": "coûts variables"
+          },
+          {
+            "texte": ". Coût moyen = coût "
+          },
+          {
+            "trou": "unitaire"
+          },
+          {
+            "texte": " = (CF + CV) / "
+          },
+          {
+            "trou": "quantité"
+          },
+          {
+            "texte": "."
+          }
+        ],
+        [
+          {
+            "texte": "Dans l'aérien, CASK = coût total / "
+          },
+          {
+            "trou": "ASK"
+          },
+          {
+            "texte": ", avec ASK = "
+          },
+          {
+            "trou": "sièges offerts"
+          },
+          {
+            "texte": " × "
+          },
+          {
+            "trou": "kilomètres parcourus"
+          },
+          {
+            "texte": ". En français : "
+          },
+          {
+            "trou": "CSKO"
+          },
+          {
+            "texte": ", coût par siège-kilomètre offert."
+          }
+        ]
+      ],
+      "distracteurs": [
+        "RASK",
+        "passagers transportés",
+        "prix",
+        "marge"
+      ],
+      "brut": "titre : Les formules de coûts\norigine : cours\ntexte : Coût total = {coûts fixes} + {coûts variables}. Coût moyen = coût {unitaire} = (CF + CV) / {quantité}.\ntexte : Dans l'aérien, CASK = coût total / {ASK}, avec ASK = {sièges offerts} × {kilomètres parcourus}. En français : {CSKO}, coût par siège-kilomètre offert.\ndistracteurs : RASK, passagers transportés, prix, marge"
+    },
+    {
+      "id": "S1-18",
+      "type": "TRIER",
+      "titre": "Coût fixe ou variable ?",
+      "consigne": null,
+      "origine": "cours (classement IATA 2020)",
+      "hors_cours": false,
+      "section": "comprendre-les-couts",
+      "valide": true,
+      "categories": [
+        "Coût variable",
+        "Coût fixe (ou semi-fixe, équipage)"
+      ],
+      "cartes": [
+        {
+          "texte": "Le kérosène",
+          "categorie": "Coût variable"
+        },
+        {
+          "texte": "Les taxes et redevances aéroportuaires",
+          "categorie": "Coût variable"
+        },
+        {
+          "texte": "Les services aux passagers",
+          "categorie": "Coût variable"
+        },
+        {
+          "texte": "L'achat de l'avion (amortissement)",
+          "categorie": "Coût fixe (ou semi-fixe, équipage)"
+        },
+        {
+          "texte": "L'assurance et la location des avions",
+          "categorie": "Coût fixe (ou semi-fixe, équipage)"
+        },
+        {
+          "texte": "Le stationnement",
+          "categorie": "Coût fixe (ou semi-fixe, équipage)"
+        },
+        {
+          "texte": "La maintenance",
+          "categorie": "Coût fixe (ou semi-fixe, équipage)"
+        },
+        {
+          "texte": "La distribution",
+          "categorie": "Coût fixe (ou semi-fixe, équipage)"
+        },
+        {
+          "texte": "L'administration",
+          "categorie": "Coût fixe (ou semi-fixe, équipage)"
+        },
+        {
+          "texte": "L'équipage",
+          "categorie": "Coût fixe (ou semi-fixe, équipage)"
+        }
+      ],
+      "autres_champs": {
+        "bonus": "part des coûts variables ≈ 51 %, fixes + semi-fixes + équipage ≈ 49 %"
+      },
+      "brut": "titre : Coût fixe ou variable ?\ncatégories : Coût variable / Coût fixe (ou semi-fixe, équipage)\norigine : cours (classement IATA 2020)\n- Le kérosène → Coût variable\n- Les taxes et redevances aéroportuaires → Coût variable\n- Les services aux passagers → Coût variable\n- L'achat de l'avion (amortissement) → Coût fixe (ou semi-fixe, équipage)\n- L'assurance et la location des avions → Coût fixe (ou semi-fixe, équipage)\n- Le stationnement → Coût fixe (ou semi-fixe, équipage)\n- La maintenance → Coût fixe (ou semi-fixe, équipage)\n- La distribution → Coût fixe (ou semi-fixe, équipage)\n- L'administration → Coût fixe (ou semi-fixe, équipage)\n- L'équipage → Coût fixe (ou semi-fixe, équipage)\nbonus : part des coûts variables ≈ 51 %, fixes + semi-fixes + équipage ≈ 49 %"
+    },
+    {
+      "id": "S1-19",
+      "type": "CALCUL",
+      "titre": "Calculer un ASK et un CASK",
+      "consigne": null,
+      "origine": "ajouté (données inventées)",
+      "hors_cours": true,
+      "section": "comprendre-les-couts",
+      "valide": true,
+      "formule": "ASK = sièges × km ; CASK = coût total / ASK",
+      "exemple": "180 sièges, vol de 1 000 km, coût total 7 200 € → ASK = 180 000 ; CASK = 0,04 €",
+      "generateur": "sièges 150 à 220 ; distance 500 à 2 500 km ; CASK visé 0,04 à 0,16 € (coût total = CASK × ASK)",
+      "reponse": null,
+      "question_suite": "ce CASK ressemble-t-il à celui d'une low cost (≈ 0,04) ou d'une compagnie de réseau (≈ 0,13 à 0,16) ?",
+      "tolerance_texte": "1 %",
+      "tolerance": {
+        "valeur": 1.0,
+        "relative": true
+      },
+      "recette": false,
+      "brut": "titre : Calculer un ASK et un CASK\nformule : ASK = sièges × km ; CASK = coût total / ASK\nexemple : 180 sièges, vol de 1 000 km, coût total 7 200 € → ASK = 180 000 ; CASK = 0,04 €\ngénérateur : sièges 150 à 220 ; distance 500 à 2 500 km ; CASK visé 0,04 à 0,16 € (coût total = CASK × ASK)\nquestion bonus : ce CASK ressemble-t-il à celui d'une low cost (≈ 0,04) ou d'une compagnie de réseau (≈ 0,13 à 0,16) ?\ntolérance : 1 %\norigine : ajouté (données inventées)"
+    },
+    {
+      "id": "S1-20",
+      "type": "GRAPHIQUE",
+      "titre": "Les écarts de CASK en Europe (CAPA, 2023)",
+      "consigne": null,
+      "origine": "cours (valeurs lues sur le graphique)",
+      "hors_cours": false,
+      "section": "les-ecarts-de-cask-en-europe",
+      "valide": true,
+      "image": "image3.png",
+      "questions": [
+        {
+          "question": "Comment évolue le CASK quand la distance moyenne des vols augmente ?",
+          "reponse": "Il baisse, pour les deux types de compagnies"
+        },
+        {
+          "question": "Quelle courbe correspond aux low cost ?",
+          "reponse": "La courbe du bas (bleue)"
+        },
+        {
+          "question": "Quelle compagnie a le CASK le plus faible ?",
+          "reponse": "Wizz (≈ 4 centimes), juste devant Ryanair (≈ 4,5)"
+        },
+        {
+          "question": "Quelles compagnies ont le CASK le plus élevé ?",
+          "reponse": "Air France et KLM (≈ 10,7 à 10,9 centimes)"
+        },
+        {
+          "question": "Norse a un CASK proche de 5 centimes : est-ce plus efficace que Ryanair ?",
+          "reponse": "Non : Norse vole sur de très longues distances (≈ 6 500 km), il faut comparer à distance égale"
+        },
+        {
+          "question": "easyJet a un CASK d'environ 8 centimes : qu'en conclure ?",
+          "reponse": "Elle est bien au-dessus de Ryanair, près de compagnies de réseau : c'est une middle cost"
+        }
+      ],
+      "brut": "titre : Les écarts de CASK en Europe (CAPA, 2023)\nimage : image3\norigine : cours (valeurs lues sur le graphique)\n- Comment évolue le CASK quand la distance moyenne des vols augmente ? → Il baisse, pour les deux types de compagnies\n- Quelle courbe correspond aux low cost ? → La courbe du bas (bleue)\n- Quelle compagnie a le CASK le plus faible ? → Wizz (≈ 4 centimes), juste devant Ryanair (≈ 4,5)\n- Quelles compagnies ont le CASK le plus élevé ? → Air France et KLM (≈ 10,7 à 10,9 centimes)\n- Norse a un CASK proche de 5 centimes : est-ce plus efficace que Ryanair ? → Non : Norse vole sur de très longues distances (≈ 6 500 km), il faut comparer à distance égale\n- easyJet a un CASK d'environ 8 centimes : qu'en conclure ? → Elle est bien au-dessus de Ryanair, près de compagnies de réseau : c'est une middle cost"
+    },
+    {
+      "id": "S1-21",
+      "type": "CLASSER",
+      "titre": "D'où vient l'écart de coût legacy (100) → low cost (67) ?",
+      "consigne": null,
+      "origine": "cours (Roland Berger, 2022)",
+      "hors_cours": false,
+      "section": "pourquoi-de-tels-ecarts-legacy-100-vs-lo",
+      "valide": true,
+      "critere": "écart en points d'indice",
+      "sens": "du plus grand écart au plus petit",
+      "bonus": "total = −33",
+      "elements": [
+        {
+          "element": "Équipage technique et commercial",
+          "valeur": -8.0,
+          "valeur_texte": "−8",
+          "rang": 1
+        },
+        {
+          "element": "Flotte / MRO (maintenance)",
+          "valeur": -8.0,
+          "valeur_texte": "−8",
+          "rang": 1
+        },
+        {
+          "element": "Distribution",
+          "valeur": -5.0,
+          "valeur_texte": "−5",
+          "rang": 3
+        },
+        {
+          "element": "Fonctions support",
+          "valeur": -4.0,
+          "valeur_texte": "−4",
+          "rang": 4
+        },
+        {
+          "element": "Catering",
+          "valeur": -3.0,
+          "valeur_texte": "−3",
+          "rang": 5
+        },
+        {
+          "element": "Carburant",
+          "valeur": -3.0,
+          "valeur_texte": "−3",
+          "rang": 5
+        },
+        {
+          "element": "Assistance au sol",
+          "valeur": -2.0,
+          "valeur_texte": "−2",
+          "rang": 7
+        },
+        {
+          "element": "ATC / aéroports",
+          "valeur": -1.0,
+          "valeur_texte": "−1",
+          "rang": 8
+        }
+      ],
+      "brut": "titre : D'où vient l'écart de coût legacy (100) → low cost (67) ?\ncritère : écart en points d'indice\nsens : du plus grand écart au plus petit\norigine : cours (Roland Berger, 2022)\n- Équipage technique et commercial = −8\n- Flotte / MRO (maintenance) = −8\n- Distribution = −5\n- Fonctions support = −4\n- Catering = −3\n- Carburant = −3\n- Assistance au sol = −2\n- ATC / aéroports = −1\nbonus : total = −33"
+    },
+    {
+      "id": "S1-22",
+      "type": "CAS",
+      "titre": "Pourquoi Ryanair dépense moins en maintenance et en carburant",
+      "consigne": null,
+      "origine": "cours",
+      "hors_cours": false,
+      "section": "pourquoi-de-tels-ecarts-legacy-100-vs-lo",
+      "valide": true,
+      "enonce": "Ryanair achète des avions neufs, qui coûtent cher. Pourquoi est-ce cohérent avec un modèle low cost ?",
+      "choix": [
+        {
+          "lettre": "A",
+          "texte": "Des avions neufs demandent moins de maintenance et sont plus sobres en carburant"
+        },
+        {
+          "lettre": "B",
+          "texte": "Des avions neufs permettent de facturer les billets plus cher"
+        },
+        {
+          "lettre": "C",
+          "texte": "Les avions neufs sont subventionnés par les aéroports"
+        },
+        {
+          "lettre": "D",
+          "texte": "Des avions neufs réduisent le coût de l'équipage"
+        }
+      ],
+      "bonne": "A",
+      "explication": "Flotte/MRO est l'un des deux plus gros postes d'écart (−8), et le carburant pèse −3 : des avions récents réduisent ces deux postes.",
+      "brut": "titre : Pourquoi Ryanair dépense moins en maintenance et en carburant\nénoncé : Ryanair achète des avions neufs, qui coûtent cher. Pourquoi est-ce cohérent avec un modèle low cost ?\nchoix :\n- A) Des avions neufs demandent moins de maintenance et sont plus sobres en carburant\n- B) Des avions neufs permettent de facturer les billets plus cher\n- C) Les avions neufs sont subventionnés par les aéroports\n- D) Des avions neufs réduisent le coût de l'équipage\nbonne : A\nexplication : Flotte/MRO est l'un des deux plus gros postes d'écart (−8), et le carburant pèse −3 : des avions récents réduisent ces deux postes.\norigine : cours"
+    },
+    {
+      "id": "S1-23",
+      "type": "TRIER",
+      "titre": "Ultra low cost ou middle cost ?",
+      "consigne": null,
+      "origine": "cours (Chiambaretto & Combe, 2025) ; formulations en situations ajoutées",
+      "hors_cours": false,
+      "section": "c-un-ou-deux-modeles-low-cost",
+      "valide": true,
+      "origine_mixte": true,
+      "categories": [
+        "Ultra low cost",
+        "Middle cost"
+      ],
+      "cartes": [
+        {
+          "texte": "La compagnie opère depuis des aéroports secondaires et reçoit souvent des subventions aéroportuaires",
+          "categorie": "Ultra low cost"
+        },
+        {
+          "texte": "Sa clientèle : voyageurs d'affaires et visites à la famille ou aux amis (VFR)",
+          "categorie": "Middle cost"
+        },
+        {
+          "texte": "Plus de 30 % de ses ventes viennent des revenus annexes",
+          "categorie": "Ultra low cost"
+        },
+        {
+          "texte": "Son CASK était de 5 à 6 centimes en 2019",
+          "categorie": "Middle cost"
+        },
+        {
+          "texte": "Elle se bat directement contre les compagnies historiques dans les grands aéroports",
+          "categorie": "Middle cost"
+        },
+        {
+          "texte": "Elle a de nombreuses bases régionales",
+          "categorie": "Ultra low cost"
+        },
+        {
+          "texte": "Elle propose beaucoup de vols par jour sur une même ligne",
+          "categorie": "Middle cost"
+        },
+        {
+          "texte": "Ses équipages sont payés sous le marché, avec une forte part variable",
+          "categorie": "Ultra low cost"
+        },
+        {
+          "texte": "Son taux de syndicalisation est faible et sa rentabilité au-dessus du marché",
+          "categorie": "Ultra low cost"
+        },
+        {
+          "texte": "Ryanair, Wizz Air",
+          "categorie": "Ultra low cost"
+        },
+        {
+          "texte": "easyJet, Vueling",
+          "categorie": "Middle cost"
+        }
+      ],
+      "brut": "titre : Ultra low cost ou middle cost ?\ncatégories : Ultra low cost / Middle cost\norigine : cours (Chiambaretto & Combe, 2025) ; formulations en situations ajoutées\n- La compagnie opère depuis des aéroports secondaires et reçoit souvent des subventions aéroportuaires → Ultra low cost\n- Sa clientèle : voyageurs d'affaires et visites à la famille ou aux amis (VFR) → Middle cost\n- Plus de 30 % de ses ventes viennent des revenus annexes → Ultra low cost\n- Son CASK était de 5 à 6 centimes en 2019 → Middle cost\n- Elle se bat directement contre les compagnies historiques dans les grands aéroports → Middle cost\n- Elle a de nombreuses bases régionales → Ultra low cost\n- Elle propose beaucoup de vols par jour sur une même ligne → Middle cost\n- Ses équipages sont payés sous le marché, avec une forte part variable → Ultra low cost\n- Son taux de syndicalisation est faible et sa rentabilité au-dessus du marché → Ultra low cost\n- Ryanair, Wizz Air → Ultra low cost\n- easyJet, Vueling → Middle cost"
+    },
+    {
+      "id": "S1-24",
+      "type": "TROUS",
+      "titre": "Les formules de revenus",
+      "consigne": null,
+      "origine": "cours",
+      "hors_cours": false,
+      "section": "a-les-revenus-dans-laerien-rask",
+      "valide": true,
+      "textes": [
+        [
+          {
+            "texte": "Recettes totales = "
+          },
+          {
+            "trou": "prix"
+          },
+          {
+            "texte": " × "
+          },
+          {
+            "trou": "quantités"
+          },
+          {
+            "texte": ". Revenu moyen = revenu total / Q = "
+          },
+          {
+            "trou": "prix moyen"
+          },
+          {
+            "texte": "."
+          }
+        ],
+        [
+          {
+            "texte": "Dans l'aérien, RASK = revenu total / "
+          },
+          {
+            "trou": "ASK"
+          },
+          {
+            "texte": " ; en français : "
+          },
+          {
+            "trou": "RSKO"
+          },
+          {
+            "texte": ". Les revenus viennent surtout des "
+          },
+          {
+            "trou": "ventes de billets"
+          },
+          {
+            "texte": " et des "
+          },
+          {
+            "trou": "options payantes"
+          },
+          {
+            "texte": " (revenus annexes)."
+          }
+        ]
+      ],
+      "distracteurs": [
+        "CASK",
+        "coût total",
+        "subventions"
+      ],
+      "brut": "titre : Les formules de revenus\norigine : cours\ntexte : Recettes totales = {prix} × {quantités}. Revenu moyen = revenu total / Q = {prix moyen}.\ntexte : Dans l'aérien, RASK = revenu total / {ASK} ; en français : {RSKO}. Les revenus viennent surtout des {ventes de billets} et des {options payantes} (revenus annexes).\ndistracteurs : CASK, coût total, subventions"
+    },
+    {
+      "id": "S1-25",
+      "type": "TRIER",
+      "titre": "Quel type de revenu annexe ?",
+      "consigne": null,
+      "origine": "cours ; situations ajoutées",
+      "hors_cours": false,
+      "section": "les-revenus-annexes",
+      "valide": true,
+      "origine_mixte": true,
+      "categories": [
+        "Option dégroupée",
+        "Frais « punitif »",
+        "Revenu de tiers"
+      ],
+      "cartes": [
+        {
+          "texte": "Tu paies 15 € pour choisir ton siège près du hublot",
+          "categorie": "Option dégroupée"
+        },
+        {
+          "texte": "Tu paies pour embarquer en premier",
+          "categorie": "Option dégroupée"
+        },
+        {
+          "texte": "Tu paies pour bloquer le prix d'un billet pendant 48 h (gel du tarif)",
+          "categorie": "Option dégroupée"
+        },
+        {
+          "texte": "Tu paies 55 € parce que tu t'es enregistré à l'aéroport et non en ligne",
+          "categorie": "Frais « punitif »"
+        },
+        {
+          "texte": "Tu paies pour changer la date de ton vol",
+          "categorie": "Frais « punitif »"
+        },
+        {
+          "texte": "Tu ne te présentes pas à l'embarquement et la compagnie retient une pénalité",
+          "categorie": "Frais « punitif »"
+        },
+        {
+          "texte": "La compagnie touche une commission quand tu loues une voiture sur son site",
+          "categorie": "Revenu de tiers"
+        },
+        {
+          "texte": "Une banque paie pour afficher sa publicité sur les coffres à bagages",
+          "categorie": "Revenu de tiers"
+        },
+        {
+          "texte": "Un hôtel reverse une partie du prix de ta nuit réservée via la compagnie",
+          "categorie": "Revenu de tiers"
+        }
+      ],
+      "brut": "titre : Quel type de revenu annexe ?\ncatégories : Option dégroupée / Frais « punitif » / Revenu de tiers\norigine : cours ; situations ajoutées\n- Tu paies 15 € pour choisir ton siège près du hublot → Option dégroupée\n- Tu paies pour embarquer en premier → Option dégroupée\n- Tu paies pour bloquer le prix d'un billet pendant 48 h (gel du tarif) → Option dégroupée\n- Tu paies 55 € parce que tu t'es enregistré à l'aéroport et non en ligne → Frais « punitif »\n- Tu paies pour changer la date de ton vol → Frais « punitif »\n- Tu ne te présentes pas à l'embarquement et la compagnie retient une pénalité → Frais « punitif »\n- La compagnie touche une commission quand tu loues une voiture sur son site → Revenu de tiers\n- Une banque paie pour afficher sa publicité sur les coffres à bagages → Revenu de tiers\n- Un hôtel reverse une partie du prix de ta nuit réservée via la compagnie → Revenu de tiers"
+    },
+    {
+      "id": "S1-26",
+      "type": "CLASSER",
+      "titre": "Le poids des revenus annexes (2022)",
+      "consigne": null,
+      "origine": "cours (IdeaWorks, 2023)",
+      "hors_cours": false,
+      "section": "les-revenus-annexes",
+      "valide": true,
+      "critere": "revenus annexes en % du revenu total",
+      "sens": "décroissant",
+      "bonus": null,
+      "elements": [
+        {
+          "element": "Spirit",
+          "valeur": 51.5,
+          "valeur_texte": "51,5 %",
+          "rang": 1
+        },
+        {
+          "element": "Frontier",
+          "valeur": 50.8,
+          "valeur_texte": "50,8 %",
+          "rang": 2
+        },
+        {
+          "element": "Wizz Air",
+          "valeur": 48.0,
+          "valeur_texte": "48,0 %",
+          "rang": 3
+        },
+        {
+          "element": "Ryanair",
+          "valeur": 35.7,
+          "valeur_texte": "35,7 %",
+          "rang": 4
+        },
+        {
+          "element": "easyJet",
+          "valeur": 33.9,
+          "valeur_texte": "33,9 %",
+          "rang": 5
+        },
+        {
+          "element": "Southwest",
+          "valeur": 24.9,
+          "valeur_texte": "24,9 %",
+          "rang": 6
+        }
+      ],
+      "brut": "titre : Le poids des revenus annexes (2022)\ncritère : revenus annexes en % du revenu total\nsens : décroissant\norigine : cours (IdeaWorks, 2023)\n- Spirit = 51,5 %\n- Frontier = 50,8 %\n- Wizz Air = 48,0 %\n- Ryanair = 35,7 %\n- easyJet = 33,9 %\n- Southwest = 24,9 %"
+    },
+    {
+      "id": "S1-27",
+      "type": "TROUS",
+      "titre": "La marge unitaire",
+      "consigne": null,
+      "origine": "cours",
+      "hors_cours": false,
+      "section": "b-etape-4-une-marge-unitaire-positive",
+      "valide": true,
+      "textes": [
+        [
+          {
+            "texte": "Marge unitaire = "
+          },
+          {
+            "trou": "prix moyen"
+          },
+          {
+            "texte": " − "
+          },
+          {
+            "trou": "coût unitaire"
+          },
+          {
+            "texte": " ; dans l'aérien : "
+          },
+          {
+            "trou": "RASK"
+          },
+          {
+            "texte": " − "
+          },
+          {
+            "trou": "CASK"
+          },
+          {
+            "texte": "."
+          }
+        ],
+        [
+          {
+            "texte": "L'important n'est pas d'avoir un RASK "
+          },
+          {
+            "trou": "élevé"
+          },
+          {
+            "texte": ", mais un écart RASK − CASK "
+          },
+          {
+            "trou": "positif"
+          },
+          {
+            "texte": ". La baisse du prix est plus faible que celle du coût : ΔP "
+          },
+          {
+            "trou": "<"
+          },
+          {
+            "texte": " ΔC."
+          }
+        ]
+      ],
+      "distracteurs": [
+        ">",
+        "faible",
+        "négatif",
+        "volume"
+      ],
+      "brut": "titre : La marge unitaire\norigine : cours\ntexte : Marge unitaire = {prix moyen} − {coût unitaire} ; dans l'aérien : {RASK} − {CASK}.\ntexte : L'important n'est pas d'avoir un RASK {élevé}, mais un écart RASK − CASK {positif}. La baisse du prix est plus faible que celle du coût : ΔP {<} ΔC.\ndistracteurs : >, faible, négatif, volume"
+    },
+    {
+      "id": "S1-28",
+      "type": "CLASSER",
+      "titre": "Le CSKO des compagnies européennes (2024)",
+      "consigne": null,
+      "origine": "cours (valeurs approchées lues sur les graphiques)",
+      "hors_cours": false,
+      "section": "b-etape-4-une-marge-unitaire-positive",
+      "valide": true,
+      "critere": "CSKO intra-européen (€/ASK)",
+      "sens": "du plus cher au moins cher",
+      "bonus": null,
+      "elements": [
+        {
+          "element": "Air France",
+          "valeur": 0.16,
+          "valeur_texte": "0,16",
+          "rang": 1
+        },
+        {
+          "element": "Lufthansa",
+          "valeur": 0.14,
+          "valeur_texte": "0,14",
+          "rang": 2
+        },
+        {
+          "element": "KLM",
+          "valeur": 0.13,
+          "valeur_texte": "0,13",
+          "rang": 3
+        },
+        {
+          "element": "British Airways",
+          "valeur": 0.1,
+          "valeur_texte": "0,10",
+          "rang": 4
+        },
+        {
+          "element": "Iberia",
+          "valeur": 0.1,
+          "valeur_texte": "0,10",
+          "rang": 4
+        },
+        {
+          "element": "easyJet",
+          "valeur": 0.08,
+          "valeur_texte": "0,08",
+          "rang": 6
+        },
+        {
+          "element": "Vueling",
+          "valeur": 0.07,
+          "valeur_texte": "0,07",
+          "rang": 7
+        },
+        {
+          "element": "Transavia",
+          "valeur": 0.06,
+          "valeur_texte": "0,06",
+          "rang": 8
+        },
+        {
+          "element": "Ryanair",
+          "valeur": 0.04,
+          "valeur_texte": "0,04",
+          "rang": 9
+        },
+        {
+          "element": "Volotea",
+          "valeur": 0.04,
+          "valeur_texte": "0,04",
+          "rang": 9
+        },
+        {
+          "element": "Wizz Air",
+          "valeur": 0.04,
+          "valeur_texte": "0,04",
+          "rang": 9
+        }
+      ],
+      "brut": "titre : Le CSKO des compagnies européennes (2024)\ncritère : CSKO intra-européen (€/ASK)\nsens : du plus cher au moins cher\norigine : cours (valeurs approchées lues sur les graphiques)\n- Air France = 0,16\n- Lufthansa = 0,14\n- KLM = 0,13\n- British Airways = 0,10\n- Iberia = 0,10\n- easyJet = 0,08\n- Vueling = 0,07\n- Transavia = 0,06\n- Ryanair = 0,04\n- Volotea = 0,04\n- Wizz Air = 0,04"
+    },
+    {
+      "id": "S1-29",
+      "type": "CALCUL",
+      "titre": "Rentable ou pas ?",
+      "consigne": null,
+      "origine": "cours",
+      "hors_cours": false,
+      "section": "b-etape-4-une-marge-unitaire-positive",
+      "valide": true,
+      "formule": "marge unitaire = RSKO − CSKO",
+      "exemple": "Air France : RSKO 0,13 − CSKO 0,16 = −0,03 → déficitaire sur le moyen-courrier",
+      "generateur": "piocher une compagnie dans le tableau CSKO/RSKO 2024 du cours (section 2.B) ; demander la marge puis « rentable / à l'équilibre / déficitaire »",
+      "reponse": "valeur exacte du tableau",
+      "question_suite": null,
+      "tolerance_texte": "0",
+      "tolerance": {
+        "valeur": 0.0,
+        "relative": false
+      },
+      "recette": false,
+      "brut": "titre : Rentable ou pas ?\nformule : marge unitaire = RSKO − CSKO\nexemple : Air France : RSKO 0,13 − CSKO 0,16 = −0,03 → déficitaire sur le moyen-courrier\ngénérateur : piocher une compagnie dans le tableau CSKO/RSKO 2024 du cours (section 2.B) ; demander la marge puis « rentable / à l'équilibre / déficitaire »\nréponse : valeur exacte du tableau\ntolérance : 0\norigine : cours"
+    },
+    {
+      "id": "S1-30",
+      "type": "SCHEMA",
+      "titre": "Les 4 groupes de compagnies européennes (moyen-courrier, 2019)",
+      "consigne": null,
+      "origine": "cours (Chiambaretto & Combe, 2023)",
+      "hors_cours": false,
+      "section": "b-etape-4-une-marge-unitaire-positive",
+      "valide": true,
+      "image": "image4.png",
+      "conseil": "redessiner les deux axes et les 4 zones en SVG ; le joueur fait glisser les étiquettes d'axe puis les compagnies dans leur groupe.",
+      "etiquettes": [
+        {
+          "etiquette": "Marge unitaire (élevée en haut, faible en bas)",
+          "emplacement": "axe vertical"
+        },
+        {
+          "etiquette": "Taille de la compagnie (petite à gauche, grande à droite)",
+          "emplacement": "axe horizontal"
+        },
+        {
+          "etiquette": "Ryanair, easyJet",
+          "emplacement": "Groupe D (grande taille, marge élevée)"
+        },
+        {
+          "etiquette": "Wizz Air, Transavia, Jet2, Volotea, Vueling, Norwegian",
+          "emplacement": "Groupe C (petite taille, marge élevée)"
+        },
+        {
+          "etiquette": "Air France, Lufthansa",
+          "emplacement": "Groupe B (grande taille, marge faible)"
+        },
+        {
+          "etiquette": "TAP, Brussels Airlines, Austrian, Finnair, SAS, KLM, Iberia",
+          "emplacement": "Groupe A (petite taille, marge faible)"
+        }
+      ],
+      "svg": null,
+      "autres_champs": {
+        "question suite": "que montre la place d'Air France ? → la taille ne garantit pas la rentabilité ; c'est l'écart RASK − CASK qui compte"
+      },
+      "brut": "titre : Les 4 groupes de compagnies européennes (moyen-courrier, 2019)\nimage : image4\nconseil : redessiner les deux axes et les 4 zones en SVG ; le joueur fait glisser les étiquettes d'axe puis les compagnies dans leur groupe.\norigine : cours (Chiambaretto & Combe, 2023)\n- Marge unitaire (élevée en haut, faible en bas) → axe vertical\n- Taille de la compagnie (petite à gauche, grande à droite) → axe horizontal\n- Ryanair, easyJet → Groupe D (grande taille, marge élevée)\n- Wizz Air, Transavia, Jet2, Volotea, Vueling, Norwegian → Groupe C (petite taille, marge élevée)\n- Air France, Lufthansa → Groupe B (grande taille, marge faible)\n- TAP, Brussels Airlines, Austrian, Finnair, SAS, KLM, Iberia → Groupe A (petite taille, marge faible)\nquestion bonus : que montre la place d'Air France ? → la taille ne garantit pas la rentabilité ; c'est l'écart RASK − CASK qui compte"
+    },
+    {
+      "id": "S1-31",
+      "type": "TROUS",
+      "titre": "La fonction de demande",
+      "consigne": null,
+      "origine": "cours",
+      "hors_cours": false,
+      "section": "rappel-la-fonction-de-demande",
+      "valide": true,
+      "textes": [
+        [
+          {
+            "texte": "La demande relie la quantité demandée au prix : Pₓ = f(Qₓ). Forme linéaire : Prix = "
+          },
+          {
+            "trou": "a"
+          },
+          {
+            "texte": " − "
+          },
+          {
+            "trou": "b"
+          },
+          {
+            "texte": "Q, où a est l'"
+          },
+          {
+            "trou": "ordonnée à l'origine"
+          },
+          {
+            "texte": " et b la "
+          },
+          {
+            "trou": "pente"
+          },
+          {
+            "texte": "."
+          }
+        ],
+        [
+          {
+            "texte": "La demande est une fonction "
+          },
+          {
+            "trou": "décroissante"
+          },
+          {
+            "texte": " du prix : une baisse du prix entraîne une "
+          },
+          {
+            "trou": "hausse"
+          },
+          {
+            "texte": " de la quantité demandée, "
+          },
+          {
+            "trou": "toutes choses égales par ailleurs"
+          },
+          {
+            "texte": "."
+          }
+        ]
+      ],
+      "distracteurs": [
+        "croissante",
+        "baisse",
+        "abscisse"
+      ],
+      "brut": "titre : La fonction de demande\norigine : cours\ntexte : La demande relie la quantité demandée au prix : Pₓ = f(Qₓ). Forme linéaire : Prix = {a} − {b}Q, où a est l'{ordonnée à l'origine} et b la {pente}.\ntexte : La demande est une fonction {décroissante} du prix : une baisse du prix entraîne une {hausse} de la quantité demandée, {toutes choses égales par ailleurs}.\ndistracteurs : croissante, baisse, abscisse"
+    },
+    {
+      "id": "S1-32",
+      "type": "CALCUL",
+      "titre": "Calculer une élasticité-prix",
+      "consigne": null,
+      "origine": "cours (exemple) ; générateur ajouté",
+      "hors_cours": false,
+      "section": "lelasticite-prix-de-la-demande",
+      "valide": true,
+      "origine_mixte": true,
+      "formule": "e = variation en % de Q / variation en % de P",
+      "exemple": "P 200 → 180 (−10 %) ; Q 100 → 140 (+40 %) → e = −4 : demande élastique",
+      "generateur": "P de départ 50 à 500 ; baisse de 5 à 30 % ; hausse de Q de 0 à 60 %",
+      "reponse": null,
+      "question_suite": "la demande est-elle élastique (|e| > 1), peu élastique (|e| < 1) ou d'élasticité nulle (e = 0) ?",
+      "tolerance_texte": "0,1",
+      "tolerance": {
+        "valeur": 0.1,
+        "relative": false
+      },
+      "recette": false,
+      "brut": "titre : Calculer une élasticité-prix\nformule : e = variation en % de Q / variation en % de P\nexemple : P 200 → 180 (−10 %) ; Q 100 → 140 (+40 %) → e = −4 : demande élastique\ngénérateur : P de départ 50 à 500 ; baisse de 5 à 30 % ; hausse de Q de 0 à 60 %\nquestion suite : la demande est-elle élastique (|e| > 1), peu élastique (|e| < 1) ou d'élasticité nulle (e = 0) ?\ntolérance : 0,1\norigine : cours (exemple) ; générateur ajouté"
+    },
+    {
+      "id": "S1-33",
+      "type": "SCHEMA",
+      "titre": "Lire une baisse de prix sur la courbe de demande",
+      "consigne": null,
+      "origine": "cours",
+      "hors_cours": false,
+      "section": "lelasticite-prix-de-la-demande",
+      "valide": true,
+      "image": "image5.png",
+      "conseil": "masquer les nombres et les lettres ; le joueur place les étiquettes.",
+      "etiquettes": [
+        {
+          "etiquette": "a = 500",
+          "emplacement": "ordonnée à l'origine de la droite de demande"
+        },
+        {
+          "etiquette": "b",
+          "emplacement": "pente de la droite"
+        },
+        {
+          "etiquette": "200 puis 180",
+          "emplacement": "prix sur l'axe vertical (P)"
+        },
+        {
+          "etiquette": "100 puis 140",
+          "emplacement": "quantités sur l'axe horizontal (Q)"
+        }
+      ],
+      "svg": null,
+      "brut": "titre : Lire une baisse de prix sur la courbe de demande\nimage : image5\nconseil : masquer les nombres et les lettres ; le joueur place les étiquettes.\norigine : cours\n- a = 500 → ordonnée à l'origine de la droite de demande\n- b → pente de la droite\n- 200 puis 180 → prix sur l'axe vertical (P)\n- 100 puis 140 → quantités sur l'axe horizontal (Q)"
+    },
+    {
+      "id": "S1-34",
+      "type": "CAS",
+      "titre": "Une élasticité nulle",
+      "consigne": null,
+      "origine": "cours",
+      "hors_cours": false,
+      "section": "lelasticite-prix-de-la-demande",
+      "valide": true,
+      "enonce": "Un habitant de la campagne doit prendre sa voiture chaque jour pour aller travailler. Le prix de l'essence augmente de 10 %. Que devient sa consommation ?",
+      "choix": [
+        {
+          "lettre": "A",
+          "texte": "Elle ne change presque pas : élasticité nulle"
+        },
+        {
+          "lettre": "B",
+          "texte": "Elle baisse d'environ 10 % : élasticité de −1"
+        },
+        {
+          "lettre": "C",
+          "texte": "Elle baisse fortement : demande élastique"
+        },
+        {
+          "lettre": "D",
+          "texte": "Elle augmente"
+        }
+      ],
+      "bonne": "A",
+      "explication": "Sans alternative, il ne peut pas réduire sa consommation. L'élasticité dépend aussi du point de départ sur la courbe.",
+      "brut": "titre : Une élasticité nulle\nénoncé : Un habitant de la campagne doit prendre sa voiture chaque jour pour aller travailler. Le prix de l'essence augmente de 10 %. Que devient sa consommation ?\nchoix :\n- A) Elle ne change presque pas : élasticité nulle\n- B) Elle baisse d'environ 10 % : élasticité de −1\n- C) Elle baisse fortement : demande élastique\n- D) Elle augmente\nbonne : A\nexplication : Sans alternative, il ne peut pas réduire sa consommation. L'élasticité dépend aussi du point de départ sur la courbe.\norigine : cours"
+    },
+    {
+      "id": "S1-35",
+      "type": "TRIER",
+      "titre": "Client loisirs ou client affaires ?",
+      "consigne": null,
+      "origine": "cours (DGAC, 2016) ; situations ajoutées",
+      "hors_cours": false,
+      "section": "le-low-cost-un-modele-de-volume",
+      "valide": true,
+      "origine_mixte": true,
+      "categories": [
+        "Loisirs (demande élastique, ≈ −1,0 à −1,7)",
+        "Affaires (demande peu élastique, ≈ −0,2 à −0,7)"
+      ],
+      "cartes": [
+        {
+          "texte": "Un étudiant cherche un week-end au soleil, peu importe la destination",
+          "categorie": "Loisirs (demande élastique, ≈ −1,0 à −1,7)"
+        },
+        {
+          "texte": "Une consultante doit être à Milan lundi à 8 h pour un client",
+          "categorie": "Affaires (demande peu élastique, ≈ −0,2 à −0,7)"
+        },
+        {
+          "texte": "Une famille réserve ses vacances d'été six mois à l'avance en comparant les prix",
+          "categorie": "Loisirs (demande élastique, ≈ −1,0 à −1,7)"
+        },
+        {
+          "texte": "Un ingénieur doit se rendre en urgence sur un chantier à Madrid demain",
+          "categorie": "Affaires (demande peu élastique, ≈ −0,2 à −0,7)"
+        }
+      ],
+      "autres_champs": {
+        "bonus": "élasticité sur l'ensemble du réseau ≈ −0,67 ; loisirs court/moyen-courrier ≈ −1,5"
+      },
+      "brut": "titre : Client loisirs ou client affaires ?\ncatégories : Loisirs (demande élastique, ≈ −1,0 à −1,7) / Affaires (demande peu élastique, ≈ −0,2 à −0,7)\norigine : cours (DGAC, 2016) ; situations ajoutées\n- Un étudiant cherche un week-end au soleil, peu importe la destination → Loisirs (demande élastique, ≈ −1,0 à −1,7)\n- Une consultante doit être à Milan lundi à 8 h pour un client → Affaires (demande peu élastique, ≈ −0,2 à −0,7)\n- Une famille réserve ses vacances d'été six mois à l'avance en comparant les prix → Loisirs (demande élastique, ≈ −1,0 à −1,7)\n- Un ingénieur doit se rendre en urgence sur un chantier à Madrid demain → Affaires (demande peu élastique, ≈ −0,2 à −0,7)\nbonus : élasticité sur l'ensemble du réseau ≈ −0,67 ; loisirs court/moyen-courrier ≈ −1,5"
+    },
+    {
+      "id": "S1-36",
+      "type": "CAS",
+      "titre": "L'effet d'induction (Londres–Barcelone, 1986–2005)",
+      "consigne": null,
+      "origine": "cours",
+      "hors_cours": false,
+      "section": "le-low-cost-un-modele-de-volume",
+      "valide": true,
+      "enonce": "Sur Londres–Barcelone, les compagnies classiques transportent toujours ≈ 1 M de passagers, tandis que les low cost en transportent ≈ 1,5 M. Que montre ce cas ?",
+      "choix": [
+        {
+          "lettre": "A",
+          "texte": "Le low cost a surtout créé du trafic nouveau (effet d'induction)"
+        },
+        {
+          "lettre": "B",
+          "texte": "Le low cost a pris la moitié des clients des compagnies classiques"
+        },
+        {
+          "lettre": "C",
+          "texte": "Le trafic total n'a pas changé"
+        },
+        {
+          "lettre": "D",
+          "texte": "Les compagnies classiques ont pratiqué la prédation"
+        }
+      ],
+      "bonne": "A",
+      "explication": "La clientèle loisirs, très sensible au prix, voyage plus quand les prix baissent : le low cost est un modèle de volume. Rôle de l'effet de seuil et du « prix psychologique ».",
+      "brut": "titre : L'effet d'induction (Londres–Barcelone, 1986–2005)\nénoncé : Sur Londres–Barcelone, les compagnies classiques transportent toujours ≈ 1 M de passagers, tandis que les low cost en transportent ≈ 1,5 M. Que montre ce cas ?\nchoix :\n- A) Le low cost a surtout créé du trafic nouveau (effet d'induction)\n- B) Le low cost a pris la moitié des clients des compagnies classiques\n- C) Le trafic total n'a pas changé\n- D) Les compagnies classiques ont pratiqué la prédation\nbonne : A\nexplication : La clientèle loisirs, très sensible au prix, voyage plus quand les prix baissent : le low cost est un modèle de volume. Rôle de l'effet de seuil et du « prix psychologique ».\norigine : cours"
+    },
+    {
+      "id": "S1-37",
+      "type": "TROUS",
+      "titre": "De la marge au profit et à la valeur boursière",
+      "consigne": null,
+      "origine": "cours",
+      "hors_cours": false,
+      "section": "d-de-la-marge-au-profit-et-a-la-valeur-b",
+      "valide": true,
+      "textes": [
+        [
+          {
+            "texte": "Profit = "
+          },
+          {
+            "trou": "marge unitaire"
+          },
+          {
+            "texte": " × "
+          },
+          {
+            "trou": "volume"
+          },
+          {
+            "texte": ". La valeur boursière d'une entreprise = "
+          },
+          {
+            "trou": "somme actualisée"
+          },
+          {
+            "texte": " des "
+          },
+          {
+            "trou": "profits futurs anticipés"
+          },
+          {
+            "texte": "."
+          }
+        ]
+      ],
+      "distracteurs": [
+        "chiffre d'affaires",
+        "dividendes passés",
+        "prix moyen"
+      ],
+      "brut": "titre : De la marge au profit et à la valeur boursière\norigine : cours\ntexte : Profit = {marge unitaire} × {volume}. La valeur boursière d'une entreprise = {somme actualisée} des {profits futurs anticipés}.\ndistracteurs : chiffre d'affaires, dividendes passés, prix moyen"
+    },
+    {
+      "id": "S1-38",
+      "type": "CLASSER",
+      "titre": "La Bourse donne raison au low cost (2014–2024)",
+      "consigne": null,
+      "origine": "cours",
+      "hors_cours": false,
+      "section": "d-de-la-marge-au-profit-et-a-la-valeur-b",
+      "valide": true,
+      "critere": "évolution du cours de Bourse",
+      "sens": "de la meilleure à la pire",
+      "bonus": null,
+      "elements": [
+        {
+          "element": "Ryanair",
+          "valeur": 144.0,
+          "valeur_texte": "+144 %",
+          "rang": 1
+        },
+        {
+          "element": "easyJet",
+          "valeur": -67.0,
+          "valeur_texte": "−67 %",
+          "rang": 2
+        },
+        {
+          "element": "Air France-KLM",
+          "valeur": -81.0,
+          "valeur_texte": "−81 %",
+          "rang": 3
+        }
+      ],
+      "brut": "titre : La Bourse donne raison au low cost (2014–2024)\ncritère : évolution du cours de Bourse\nsens : de la meilleure à la pire\norigine : cours\n- Ryanair = +144 %\n- easyJet = −67 %\n- Air France-KLM = −81 %"
+    },
+    {
+      "id": "S1-39",
+      "type": "ANALYSE",
+      "titre": "Le succès du modèle low cost",
+      "consigne": "Remets chaque étiquette à sa place.",
+      "origine": "cours (synthèse des parties 1 et 2)",
+      "hors_cours": false,
+      "section": "d-de-la-marge-au-profit-et-a-la-valeur-b",
+      "valide": true,
+      "etapes": [
+        {
+          "case": "Problème",
+          "etiquette": "l'avion est cher et réservé à une clientèle qui paie pour des services qu'elle n'utilise pas toujours"
+        },
+        {
+          "case": "Cause",
+          "etiquette": "un billet classique chargé de services accessoires (repas, bagage, hub, flexibilité…) et un coût unitaire élevé"
+        },
+        {
+          "case": "Solution",
+          "etiquette": "redéfinir les besoins, simplifier l'offre, baisser le CASK, baisser le prix et vendre des options payantes"
+        },
+        {
+          "case": "Résultat",
+          "etiquette": "marge unitaire positive × gros volumes = profit ; ≈ 35 % des vols européens en 2025 ; Ryanair +144 % en Bourse (2014–2024)"
+        }
+      ],
+      "brut": "titre : Le succès du modèle low cost\nconsigne : Remets chaque étiquette à sa place.\norigine : cours (synthèse des parties 1 et 2)\n- Problème : l'avion est cher et réservé à une clientèle qui paie pour des services qu'elle n'utilise pas toujours\n- Cause : un billet classique chargé de services accessoires (repas, bagage, hub, flexibilité…) et un coût unitaire élevé\n- Solution : redéfinir les besoins, simplifier l'offre, baisser le CASK, baisser le prix et vendre des options payantes\n- Résultat : marge unitaire positive × gros volumes = profit ; ≈ 35 % des vols européens en 2025 ; Ryanair +144 % en Bourse (2014–2024)"
+    },
+    {
+      "id": "S1-40",
+      "type": "CALCUL",
+      "titre": "Le prix de Cournot",
+      "consigne": null,
+      "origine": "cours (formule) ; valeurs ajoutées",
+      "hors_cours": false,
+      "section": "baisser-les-prix-leffet-cournot",
+      "valide": true,
+      "origine_mixte": true,
+      "formule": "P = (a + N × c) / (N + 1)",
+      "exemple": "a = 200, c = 40 → N = 1 : P = 120 ; N = 3 : P = 80 ; N = 9 : P = 56",
+      "generateur": "a 100 à 500 ; c 10 à 30 % de a ; N 1 à 10",
+      "reponse": null,
+      "question_suite": "quand N augmente, vers quoi tend le prix ? → vers le coût marginal c",
+      "tolerance_texte": "1 %",
+      "tolerance": {
+        "valeur": 1.0,
+        "relative": true
+      },
+      "recette": false,
+      "brut": "titre : Le prix de Cournot\nformule : P = (a + N × c) / (N + 1)\nexemple : a = 200, c = 40 → N = 1 : P = 120 ; N = 3 : P = 80 ; N = 9 : P = 56\ngénérateur : a 100 à 500 ; c 10 à 30 % de a ; N 1 à 10\nquestion suite : quand N augmente, vers quoi tend le prix ? → vers le coût marginal c\ntolérance : 1 %\norigine : cours (formule) ; valeurs ajoutées"
+    },
+    {
+      "id": "S1-41",
+      "type": "CLASSER",
+      "titre": "L'effet Southwest",
+      "consigne": null,
+      "origine": "cours (Journal of Transport Economics and Policy, 2001)",
+      "hors_cours": false,
+      "section": "baisser-preventivement-les-prix-leffet-s",
+      "valide": true,
+      "critere": "baisse du prix des billets des compagnies installées",
+      "sens": "de la plus forte baisse à la plus faible",
+      "bonus": null,
+      "elements": [
+        {
+          "element": "Concurrence effective, même aéroport de départ et d'arrivée",
+          "valeur": -46.2,
+          "valeur_texte": "−46,2 %",
+          "rang": 1
+        },
+        {
+          "element": "Concurrence potentielle, même aéroport de départ et d'arrivée",
+          "valeur": -33.0,
+          "valeur_texte": "−33 %",
+          "rang": 2
+        },
+        {
+          "element": "Concurrence effective, un aéroport substituable",
+          "valeur": -26.4,
+          "valeur_texte": "−26,4 %",
+          "rang": 3
+        },
+        {
+          "element": "Concurrence effective, deux aéroports substituables",
+          "valeur": -15.4,
+          "valeur_texte": "−15,4 %",
+          "rang": 4
+        },
+        {
+          "element": "Concurrence potentielle, un aéroport substituable",
+          "valeur": -13.1,
+          "valeur_texte": "−13,1 %",
+          "rang": 5
+        }
+      ],
+      "brut": "titre : L'effet Southwest\ncritère : baisse du prix des billets des compagnies installées\nsens : de la plus forte baisse à la plus faible\norigine : cours (Journal of Transport Economics and Policy, 2001)\n- Concurrence effective, même aéroport de départ et d'arrivée = −46,2 %\n- Concurrence potentielle, même aéroport de départ et d'arrivée = −33 %\n- Concurrence effective, un aéroport substituable = −26,4 %\n- Concurrence effective, deux aéroports substituables = −15,4 %\n- Concurrence potentielle, un aéroport substituable = −13,1 %"
+    },
+    {
+      "id": "S1-42",
+      "type": "CAS",
+      "titre": "La simple menace d'entrée",
+      "consigne": null,
+      "origine": "ajouté (situation inventée) ; chiffres du cours",
+      "hors_cours": true,
+      "section": "baisser-preventivement-les-prix-leffet-s",
+      "valide": true,
+      "enonce": "Southwest ouvre une base dans une ville voisine mais ne dessert pas encore la ligne Dallas–Denver. Que font les compagnies déjà présentes sur cette ligne ?",
+      "choix": [
+        {
+          "lettre": "A",
+          "texte": "Elles baissent leurs prix dès maintenant"
+        },
+        {
+          "lettre": "B",
+          "texte": "Elles attendent l'arrivée de Southwest pour réagir"
+        },
+        {
+          "lettre": "C",
+          "texte": "Elles augmentent leurs prix pour profiter des derniers mois"
+        },
+        {
+          "lettre": "D",
+          "texte": "Elles quittent la ligne"
+        }
+      ],
+      "bonne": "A",
+      "explication": "La concurrence potentielle suffit à discipliner les prix (contestabilité du marché) : −33 % même sans entrée effective.",
+      "brut": "titre : La simple menace d'entrée\nénoncé : Southwest ouvre une base dans une ville voisine mais ne dessert pas encore la ligne Dallas–Denver. Que font les compagnies déjà présentes sur cette ligne ?\nchoix :\n- A) Elles baissent leurs prix dès maintenant\n- B) Elles attendent l'arrivée de Southwest pour réagir\n- C) Elles augmentent leurs prix pour profiter des derniers mois\n- D) Elles quittent la ligne\nbonne : A\nexplication : La concurrence potentielle suffit à discipliner les prix (contestabilité du marché) : −33 % même sans entrée effective.\norigine : ajouté (situation inventée) ; chiffres du cours"
+    },
+    {
+      "id": "S1-43",
+      "type": "CALCUL",
+      "titre": "S'aligner ou sortir de la ligne ?",
+      "consigne": null,
+      "origine": "cours (exemple) ; générateur ajouté",
+      "hors_cours": false,
+      "section": "cas-limite-la-sortie-du-marche",
+      "valide": true,
+      "origine_mixte": true,
+      "formule": "perte par km si la compagnie s'aligne = son CASK − prix de l'entrant",
+      "exemple": "CASK Ryanair 4 c ; CASK Air France 12 c ; Ryanair fixe son prix de monopole à 6 c → Air France perdrait 6 c par km → elle sort de la ligne",
+      "generateur": "CASK entrant 3 à 5 c ; CASK historique 8 à 14 c ; prix de l'entrant entre les deux",
+      "reponse": null,
+      "question_suite": "comment appelle-t-on une innovation dont le prix de monopole est inférieur au coût du rival ? → innovation « drastique » (Tirole)",
+      "tolerance_texte": null,
+      "tolerance": null,
+      "recette": false,
+      "brut": "titre : S'aligner ou sortir de la ligne ?\nformule : perte par km si la compagnie s'aligne = son CASK − prix de l'entrant\nexemple : CASK Ryanair 4 c ; CASK Air France 12 c ; Ryanair fixe son prix de monopole à 6 c → Air France perdrait 6 c par km → elle sort de la ligne\ngénérateur : CASK entrant 3 à 5 c ; CASK historique 8 à 14 c ; prix de l'entrant entre les deux\nquestion suite : comment appelle-t-on une innovation dont le prix de monopole est inférieur au coût du rival ? → innovation « drastique » (Tirole)\norigine : cours (exemple) ; générateur ajouté"
+    },
+    {
+      "id": "S1-44",
+      "type": "SCHEMA",
+      "titre": "La dynamique du prix prédateur",
+      "consigne": null,
+      "origine": "cours (Combe, 2019)",
+      "hors_cours": false,
+      "section": "b-strategie-2-la-predation",
+      "valide": true,
+      "image": "image6.png",
+      "conseil": "masquer les symboles et les mots « Pertes » et « Profits ».",
+      "etiquettes": [
+        {
+          "etiquette": "Πc (profit de concurrence)",
+          "emplacement": "niveau de référence, au milieu de l'axe vertical"
+        },
+        {
+          "etiquette": "Πp (profit de prédation)",
+          "emplacement": "niveau le plus bas, avant t*"
+        },
+        {
+          "etiquette": "ΠM (profit de monopole)",
+          "emplacement": "niveau le plus haut, après t*"
+        },
+        {
+          "etiquette": "t*",
+          "emplacement": "instant où le concurrent est évincé"
+        },
+        {
+          "etiquette": "Pertes",
+          "emplacement": "zone entre Πc et Πp, avant t*"
+        },
+        {
+          "etiquette": "Profits",
+          "emplacement": "zone entre Πc et ΠM, après t*"
+        }
+      ],
+      "svg": null,
+      "brut": "titre : La dynamique du prix prédateur\nimage : image6\nconseil : masquer les symboles et les mots « Pertes » et « Profits ».\norigine : cours (Combe, 2019)\n- Πc (profit de concurrence) → niveau de référence, au milieu de l'axe vertical\n- Πp (profit de prédation) → niveau le plus bas, avant t*\n- ΠM (profit de monopole) → niveau le plus haut, après t*\n- t* → instant où le concurrent est évincé\n- Pertes → zone entre Πc et Πp, avant t*\n- Profits → zone entre Πc et ΠM, après t*"
+    },
+    {
+      "id": "S1-45",
+      "type": "CAS",
+      "titre": "Prédation ?",
+      "consigne": null,
+      "origine": "ajouté (situation inventée)",
+      "hors_cours": true,
+      "section": "b-strategie-2-la-predation",
+      "valide": true,
+      "enonce": "Une compagnie dominante ajoute six vols par jour sur la ligne où vient d'arriver une low cost et les vend sous son coût. Comment qualifier cette pratique ?",
+      "choix": [
+        {
+          "lettre": "A",
+          "texte": "Une prédation par les capacités, interdite car la compagnie est dominante, mais difficile à prouver"
+        },
+        {
+          "lettre": "B",
+          "texte": "Une adaptation légale à la concurrence"
+        },
+        {
+          "lettre": "C",
+          "texte": "Une différenciation par la fréquence des vols"
+        },
+        {
+          "lettre": "D",
+          "texte": "Un dédoublement"
+        }
+      ],
+      "bonne": "A",
+      "explication": "Prix sous le coût pour évincer, puis récupération grâce au monopole ; interdit en cas de position dominante (abus de position dominante).",
+      "brut": "titre : Prédation ?\nénoncé : Une compagnie dominante ajoute six vols par jour sur la ligne où vient d'arriver une low cost et les vend sous son coût. Comment qualifier cette pratique ?\nchoix :\n- A) Une prédation par les capacités, interdite car la compagnie est dominante, mais difficile à prouver\n- B) Une adaptation légale à la concurrence\n- C) Une différenciation par la fréquence des vols\n- D) Un dédoublement\nbonne : A\nexplication : Prix sous le coût pour évincer, puis récupération grâce au monopole ; interdit en cas de position dominante (abus de position dominante).\norigine : ajouté (situation inventée)"
+    },
+    {
+      "id": "S1-46",
+      "type": "CITER",
+      "titre": "Les leviers de différenciation des compagnies historiques",
+      "consigne": null,
+      "origine": "cours",
+      "hors_cours": false,
+      "section": "c-strategie-3-la-differenciation-des-pro",
+      "valide": true,
+      "chrono": 90,
+      "ordre": false,
+      "reponses": [
+        {
+          "reponse": "Maîtrise d'un hub",
+          "variantes": [
+            "hub"
+          ]
+        },
+        {
+          "reponse": "Image de compagnie historique / pavillon national",
+          "variantes": [
+            "image",
+            "pavillon national"
+          ]
+        },
+        {
+          "reponse": "Fréquence et horaires des vols (slots)",
+          "variantes": [
+            "fréquence",
+            "horaires",
+            "slots"
+          ]
+        },
+        {
+          "reponse": "Service au sol et en vol",
+          "variantes": [
+            "service"
+          ]
+        },
+        {
+          "reponse": "Programme de fidélité",
+          "variantes": [
+            "fidélité"
+          ]
+        },
+        {
+          "reponse": "Alliances internationales",
+          "variantes": [
+            "alliances"
+          ]
+        }
+      ],
+      "brut": "titre : Les leviers de différenciation des compagnies historiques\nchrono : 90\nordre : non\norigine : cours\n- Maîtrise d'un hub || hub\n- Image de compagnie historique / pavillon national || image / pavillon national\n- Fréquence et horaires des vols (slots) || fréquence / horaires / slots\n- Service au sol et en vol || service\n- Programme de fidélité || fidélité\n- Alliances internationales || alliances"
+    },
+    {
+      "id": "S1-47",
+      "type": "RELIER",
+      "titre": "Les filiales low cost des historiques",
+      "consigne": null,
+      "origine": "cours (Fondapol / Roland Berger, 2020)",
+      "hors_cours": false,
+      "section": "d-strategie-4-le-dedoublement",
+      "valide": true,
+      "paires": [
+        {
+          "gauche": "Air France",
+          "droite": "Transavia (83 appareils, une petite partie du moyen-courrier)"
+        },
+        {
+          "gauche": "IAG",
+          "droite": "Vueling (123 appareils, tout le moyen-courrier)"
+        },
+        {
+          "gauche": "Lufthansa",
+          "droite": "Eurowings (160 appareils, moyen-courrier hors hubs de Francfort et Munich)"
+        }
+      ],
+      "brut": "titre : Les filiales low cost des historiques\norigine : cours (Fondapol / Roland Berger, 2020)\n- Air France ⇄ Transavia (83 appareils, une petite partie du moyen-courrier)\n- IAG ⇄ Vueling (123 appareils, tout le moyen-courrier)\n- Lufthansa ⇄ Eurowings (160 appareils, moyen-courrier hors hubs de Francfort et Munich)"
+    },
+    {
+      "id": "S1-48",
+      "type": "TROUS",
+      "titre": "Le dédoublement",
+      "consigne": null,
+      "origine": "cours",
+      "hors_cours": false,
+      "section": "d-strategie-4-le-dedoublement",
+      "valide": true,
+      "textes": [
+        [
+          {
+            "texte": "« On naît "
+          },
+          {
+            "trou": "low cost"
+          },
+          {
+            "texte": ", on ne le "
+          },
+          {
+            "trou": "devient"
+          },
+          {
+            "texte": " pas. » De nombreuses expériences de dédoublement, mais peu de "
+          },
+          {
+            "trou": "réussites"
+          },
+          {
+            "texte": "."
+          }
+        ],
+        [
+          {
+            "texte": "Deux obstacles : le risque de "
+          },
+          {
+            "trou": "cannibalisation"
+          },
+          {
+            "texte": " et la coexistence de deux "
+          },
+          {
+            "trou": "cultures d'entreprise"
+          },
+          {
+            "texte": "."
+          }
+        ]
+      ],
+      "distracteurs": [
+        "prédation",
+        "faillites",
+        "régulation"
+      ],
+      "brut": "titre : Le dédoublement\norigine : cours\ntexte : « On naît {low cost}, on ne le {devient} pas. » De nombreuses expériences de dédoublement, mais peu de {réussites}.\ntexte : Deux obstacles : le risque de {cannibalisation} et la coexistence de deux {cultures d'entreprise}.\ndistracteurs : prédation, faillites, régulation"
+    },
+    {
+      "id": "S1-49",
+      "type": "CARTE",
+      "titre": "Transavia et les hubs",
+      "consigne": null,
+      "origine": "cours",
+      "hors_cours": false,
+      "section": "d-strategie-4-le-dedoublement",
+      "valide": true,
+      "niveau": "ville",
+      "niveau_texte": "ville",
+      "lieux": [
+        {
+          "element": "Bases Transavia citées",
+          "groupe": null,
+          "reponses": [
+            "Orly",
+            "Nantes",
+            "Lyon",
+            "Montpellier"
+          ],
+          "reponse_texte": "Orly, Nantes, Lyon, Montpellier",
+          "indice": null
+        },
+        {
+          "element": "Hub de British Airways desservi aussi par Vueling",
+          "groupe": null,
+          "reponses": [
+            "Londres Heathrow"
+          ],
+          "reponse_texte": "Londres Heathrow",
+          "indice": null
+        },
+        {
+          "element": "Hubs de Lufthansa que n'alimente pas Eurowings",
+          "groupe": null,
+          "reponses": [
+            "Francfort",
+            "Munich"
+          ],
+          "reponse_texte": "Francfort, Munich",
+          "indice": null
+        },
+        {
+          "element": "Ligne de l'effet d'induction",
+          "groupe": null,
+          "reponses": [
+            "Londres–Barcelone"
+          ],
+          "reponse_texte": "Londres–Barcelone",
+          "indice": null
+        }
+      ],
+      "brut": "titre : Transavia et les hubs\nniveau : ville\norigine : cours\n- Bases Transavia citées → Orly, Nantes, Lyon, Montpellier\n- Hub de British Airways desservi aussi par Vueling → Londres Heathrow\n- Hubs de Lufthansa que n'alimente pas Eurowings → Francfort, Munich\n- Ligne de l'effet d'induction → Londres–Barcelone"
+    },
+    {
+      "id": "S1-50",
+      "type": "CITER",
+      "titre": "Les 4 stratégies des compagnies historiques face au low cost",
+      "consigne": null,
+      "origine": "cours",
+      "hors_cours": false,
+      "section": "d-strategie-4-le-dedoublement",
+      "valide": true,
+      "chrono": 60,
+      "ordre": false,
+      "reponses": [
+        {
+          "reponse": "Adaptation",
+          "variantes": [
+            "adaptation",
+            "s'adapter",
+            "baisser les prix"
+          ]
+        },
+        {
+          "reponse": "Prédation",
+          "variantes": [
+            "prédation",
+            "prix prédateur"
+          ]
+        },
+        {
+          "reponse": "Différenciation des produits",
+          "variantes": [
+            "différenciation"
+          ]
+        },
+        {
+          "reponse": "Dédoublement",
+          "variantes": [
+            "dédoublement",
+            "filiale low cost"
+          ]
+        }
+      ],
+      "brut": "titre : Les 4 stratégies des compagnies historiques face au low cost\nchrono : 60\nordre : non\norigine : cours\n- Adaptation || adaptation / s'adapter / baisser les prix\n- Prédation || prédation / prix prédateur\n- Différenciation des produits || différenciation\n- Dédoublement || dédoublement / filiale low cost"
+    },
+    {
+      "id": "S1-51",
+      "type": "TRIER",
+      "titre": "Quelle stratégie face au low cost ?",
+      "consigne": null,
+      "origine": "ajouté (situations inventées) ; exemple d'Orly tiré du cours",
+      "hors_cours": true,
+      "section": "d-strategie-4-le-dedoublement",
+      "valide": true,
+      "categories": [
+        "Adaptation",
+        "Prédation",
+        "Différenciation",
+        "Dédoublement"
+      ],
+      "cartes": [
+        {
+          "texte": "Air France laisse Orly à Transavia",
+          "categorie": "Dédoublement"
+        },
+        {
+          "texte": "Une compagnie met en avant son hub, ses alliances et son programme de fidélité",
+          "categorie": "Différenciation"
+        },
+        {
+          "texte": "Une compagnie dominante inonde la ligne de sièges sous son coût",
+          "categorie": "Prédation"
+        },
+        {
+          "texte": "Les compagnies installées baissent leurs prix dès l'annonce d'une arrivée de Southwest",
+          "categorie": "Adaptation"
+        },
+        {
+          "texte": "Face à une low cost dont le prix est sous son propre coût, la compagnie quitte la ligne",
+          "categorie": "Adaptation"
+        },
+        {
+          "texte": "Lufthansa confie son moyen-courrier hors hubs à Eurowings",
+          "categorie": "Dédoublement"
+        }
+      ],
+      "brut": "titre : Quelle stratégie face au low cost ?\ncatégories : Adaptation / Prédation / Différenciation / Dédoublement\norigine : ajouté (situations inventées) ; exemple d'Orly tiré du cours\n- Air France laisse Orly à Transavia → Dédoublement\n- Une compagnie met en avant son hub, ses alliances et son programme de fidélité → Différenciation\n- Une compagnie dominante inonde la ligne de sièges sous son coût → Prédation\n- Les compagnies installées baissent leurs prix dès l'annonce d'une arrivée de Southwest → Adaptation\n- Face à une low cost dont le prix est sous son propre coût, la compagnie quitte la ligne → Adaptation\n- Lufthansa confie son moyen-courrier hors hubs à Eurowings → Dédoublement"
+    },
+    {
+      "id": "S1-52",
+      "type": "CITER",
+      "titre": "Les 3 facteurs d'un prix",
+      "consigne": null,
+      "origine": "cours",
+      "hors_cours": false,
+      "section": "a-les-trois-principaux-facteurs-dun-prix",
+      "valide": true,
+      "chrono": 60,
+      "ordre": false,
+      "reponses": [
+        {
+          "reponse": "Coût unitaire de production",
+          "variantes": [
+            "coût",
+            "coût unitaire"
+          ]
+        },
+        {
+          "reponse": "Caractéristiques de la demande (niveau, sensibilité au prix, contre-pouvoir des clients)",
+          "variantes": [
+            "demande"
+          ]
+        },
+        {
+          "reponse": "Intensité de la concurrence (barrières à l'entrée, nombre de concurrents, différenciation)",
+          "variantes": [
+            "concurrence"
+          ]
+        }
+      ],
+      "brut": "titre : Les 3 facteurs d'un prix\nchrono : 60\nordre : non\norigine : cours\n- Coût unitaire de production || coût / coût unitaire\n- Caractéristiques de la demande (niveau, sensibilité au prix, contre-pouvoir des clients) || demande\n- Intensité de la concurrence (barrières à l'entrée, nombre de concurrents, différenciation) || concurrence"
+    },
+    {
+      "id": "S1-53",
+      "type": "TRIER",
+      "titre": "Quel niveau de prix ?",
+      "consigne": "À partir des deux matrices de Combe (2019), trouve le niveau de prix.",
+      "origine": "cours (matrices) ; situations ajoutées",
+      "hors_cours": false,
+      "section": "a-les-trois-principaux-facteurs-dun-prix",
+      "valide": true,
+      "origine_mixte": true,
+      "categories": [
+        "Prix très bas",
+        "Prix bas",
+        "Prix moyen",
+        "Prix élevé",
+        "Prix très élevé"
+      ],
+      "cartes": [
+        {
+          "texte": "Une low cost face à une forte concurrence",
+          "categorie": "Prix très bas"
+        },
+        {
+          "texte": "Une low cost sur une ligne où la demande est faible ou élastique",
+          "categorie": "Prix bas"
+        },
+        {
+          "texte": "Une compagnie historique face à une demande faible ou élastique",
+          "categorie": "Prix moyen"
+        },
+        {
+          "texte": "Une low cost seule sur une ligne très demandée",
+          "categorie": "Prix élevé"
+        },
+        {
+          "texte": "Une compagnie historique avec peu de concurrents",
+          "categorie": "Prix élevé"
+        },
+        {
+          "texte": "Une compagnie historique face à une demande forte et peu élastique",
+          "categorie": "Prix très élevé"
+        },
+        {
+          "texte": "Une compagnie historique face à une forte concurrence",
+          "categorie": "Prix bas"
+        }
+      ],
+      "brut": "titre : Quel niveau de prix ?\nconsigne : À partir des deux matrices de Combe (2019), trouve le niveau de prix.\ncatégories : Prix très bas / Prix bas / Prix moyen / Prix élevé / Prix très élevé\norigine : cours (matrices) ; situations ajoutées\n- Une low cost face à une forte concurrence → Prix très bas\n- Une low cost sur une ligne où la demande est faible ou élastique → Prix bas\n- Une compagnie historique face à une demande faible ou élastique → Prix moyen\n- Une low cost seule sur une ligne très demandée → Prix élevé\n- Une compagnie historique avec peu de concurrents → Prix élevé\n- Une compagnie historique face à une demande forte et peu élastique → Prix très élevé\n- Une compagnie historique face à une forte concurrence → Prix bas"
+    },
+    {
+      "id": "S1-54",
+      "type": "TROUS",
+      "titre": "Le yield management",
+      "consigne": null,
+      "origine": "cours",
+      "hors_cours": false,
+      "section": "etude-de-cas-la-tarification-de-ryanair",
+      "valide": true,
+      "textes": [
+        [
+          {
+            "texte": "La "
+          },
+          {
+            "trou": "disposition maximale à payer"
+          },
+          {
+            "texte": " (DAP) est le prix le plus élevé qu'un consommateur accepte ; elle se lit sur la "
+          },
+          {
+            "trou": "courbe de demande"
+          },
+          {
+            "texte": "."
+          }
+        ],
+        [
+          {
+            "texte": "Le "
+          },
+          {
+            "trou": "surplus des consommateurs"
+          },
+          {
+            "texte": " = DAP − "
+          },
+          {
+            "trou": "prix payé"
+          },
+          {
+            "texte": ". Pour en capter une partie, la compagnie pratique la "
+          },
+          {
+            "trou": "discrimination par les prix"
+          },
+          {
+            "texte": " selon la "
+          },
+          {
+            "trou": "date de réservation"
+          },
+          {
+            "texte": " : c'est le "
+          },
+          {
+            "trou": "yield management"
+          },
+          {
+            "texte": "."
+          }
+        ]
+      ],
+      "distracteurs": [
+        "coût marginal",
+        "prix d'appel",
+        "élasticité"
+      ],
+      "brut": "titre : Le yield management\norigine : cours\ntexte : La {disposition maximale à payer} (DAP) est le prix le plus élevé qu'un consommateur accepte ; elle se lit sur la {courbe de demande}.\ntexte : Le {surplus des consommateurs} = DAP − {prix payé}. Pour en capter une partie, la compagnie pratique la {discrimination par les prix} selon la {date de réservation} : c'est le {yield management}.\ndistracteurs : coût marginal, prix d'appel, élasticité"
+    },
+    {
+      "id": "S1-55",
+      "type": "CALCUL",
+      "titre": "Calculer le surplus des consommateurs",
+      "consigne": null,
+      "origine": "cours (exemple) ; générateur ajouté",
+      "hors_cours": false,
+      "section": "etude-de-cas-la-tarification-de-ryanair",
+      "valide": true,
+      "origine_mixte": true,
+      "formule": "surplus = (prix maximal a − prix payé) × quantité / 2",
+      "exemple": "a = 500, prix 200, Q = 100 → (500 − 200) × 100 / 2 = 15 000 €",
+      "generateur": "a 200 à 800 ; prix 20 à 60 % de a ; Q 50 à 300",
+      "reponse": null,
+      "question_suite": null,
+      "tolerance_texte": "0",
+      "tolerance": {
+        "valeur": 0.0,
+        "relative": false
+      },
+      "recette": false,
+      "brut": "titre : Calculer le surplus des consommateurs\nformule : surplus = (prix maximal a − prix payé) × quantité / 2\nexemple : a = 500, prix 200, Q = 100 → (500 − 200) × 100 / 2 = 15 000 €\ngénérateur : a 200 à 800 ; prix 20 à 60 % de a ; Q 50 à 300\ntolérance : 0\norigine : cours (exemple) ; générateur ajouté"
+    },
+    {
+      "id": "S1-56",
+      "type": "GRAPHIQUE",
+      "titre": "La tarification de Ryanair (Malighetti, Paleari & Redondi, 2009)",
+      "consigne": null,
+      "origine": "cours (valeurs lues sur le graphique)",
+      "hors_cours": false,
+      "section": "etude-de-cas-la-tarification-de-ryanair",
+      "valide": true,
+      "image": "image7.png",
+      "questions": [
+        {
+          "question": "Comment évoluent les tarifs à l'approche du départ ?",
+          "reponse": "Ils montent, avec un bond dans les ≈ 10 derniers jours"
+        },
+        {
+          "question": "Quel horaire est le moins cher ?",
+          "reponse": "Le vol de 6 h–7 h"
+        },
+        {
+          "question": "Quel horaire est le plus cher ?",
+          "reponse": "Le vol de 16 h–18 h"
+        },
+        {
+          "question": "À 90 jours du départ, combien coûte le vol de 16 h–18 h ?",
+          "reponse": "≈ 45 €, contre ≈ 15 € pour celui de 6 h–7 h"
+        },
+        {
+          "question": "Pourquoi les prix montent-ils à la fin ?",
+          "reponse": "Les clients qui réservent tard sont peu sensibles au prix : la compagnie capte leur surplus"
+        },
+        {
+          "question": "Deux passagers assis côte à côte dans la même classe ont-ils payé le même prix ?",
+          "reponse": "Probablement pas"
+        }
+      ],
+      "brut": "titre : La tarification de Ryanair (Malighetti, Paleari & Redondi, 2009)\nimage : image7\norigine : cours (valeurs lues sur le graphique)\n- Comment évoluent les tarifs à l'approche du départ ? → Ils montent, avec un bond dans les ≈ 10 derniers jours\n- Quel horaire est le moins cher ? → Le vol de 6 h–7 h\n- Quel horaire est le plus cher ? → Le vol de 16 h–18 h\n- À 90 jours du départ, combien coûte le vol de 16 h–18 h ? → ≈ 45 €, contre ≈ 15 € pour celui de 6 h–7 h\n- Pourquoi les prix montent-ils à la fin ? → Les clients qui réservent tard sont peu sensibles au prix : la compagnie capte leur surplus\n- Deux passagers assis côte à côte dans la même classe ont-ils payé le même prix ? → Probablement pas"
+    },
+    {
+      "id": "S1-57",
+      "type": "RELIER",
+      "titre": "Auteurs et concepts",
+      "consigne": null,
+      "origine": "cours",
+      "hors_cours": false,
+      "section": "etude-de-cas-la-tarification-de-ryanair",
+      "valide": true,
+      "paires": [
+        {
+          "gauche": "Christensen (1995)",
+          "droite": "innovation disruptive au sens strict"
+        },
+        {
+          "gauche": "Rogers (1995)",
+          "droite": "courbe de diffusion en S"
+        },
+        {
+          "gauche": "Combe (2019)",
+          "droite": "modèle low cost en 5 étapes"
+        },
+        {
+          "gauche": "Chiambaretto & Combe (2025)",
+          "droite": "ultra low cost vs middle cost"
+        },
+        {
+          "gauche": "Cournot",
+          "droite": "prix d'équilibre avec N firmes"
+        },
+        {
+          "gauche": "Tirole",
+          "droite": "innovation « drastique »"
+        },
+        {
+          "gauche": "Malighetti, Paleari & Redondi (2009)",
+          "droite": "tarification de Ryanair"
+        }
+      ],
+      "brut": "titre : Auteurs et concepts\norigine : cours\n- Christensen (1995) ⇄ innovation disruptive au sens strict\n- Rogers (1995) ⇄ courbe de diffusion en S\n- Combe (2019) ⇄ modèle low cost en 5 étapes\n- Chiambaretto & Combe (2025) ⇄ ultra low cost vs middle cost\n- Cournot ⇄ prix d'équilibre avec N firmes\n- Tirole ⇄ innovation « drastique »\n- Malighetti, Paleari & Redondi (2009) ⇄ tarification de Ryanair"
+    },
+    {
+      "id": "S1-58",
+      "type": "RELIER",
+      "titre": "Notions clés et définitions",
+      "consigne": null,
+      "origine": "cours",
+      "hors_cours": false,
+      "section": "etude-de-cas-la-tarification-de-ryanair",
+      "valide": true,
+      "paires": [
+        {
+          "gauche": "CASK (CSKO)",
+          "droite": "coût total / sièges-kilomètres offerts"
+        },
+        {
+          "gauche": "RASK (RSKO)",
+          "droite": "revenu total / sièges-kilomètres offerts"
+        },
+        {
+          "gauche": "ASK",
+          "droite": "sièges offerts × kilomètres parcourus"
+        },
+        {
+          "gauche": "« Good enough »",
+          "droite": "produit moins performant mais suffisant pour une partie des clients"
+        },
+        {
+          "gauche": "« No frills »",
+          "droite": "offre simplifiée, sans services accessoires"
+        },
+        {
+          "gauche": "Effet de remplacement",
+          "droite": "l'insider hésite car il cannibaliserait ses propres ventes"
+        },
+        {
+          "gauche": "Effet d'induction",
+          "droite": "la baisse du prix crée du trafic nouveau"
+        },
+        {
+          "gauche": "Contestabilité",
+          "droite": "la simple menace d'entrée discipline les prix"
+        },
+        {
+          "gauche": "Innovation drastique",
+          "droite": "le prix de monopole de l'entrant est inférieur au coût du rival"
+        },
+        {
+          "gauche": "Prix prédateur",
+          "droite": "prix inférieur au coût pour évincer un concurrent"
+        },
+        {
+          "gauche": "DAP",
+          "droite": "prix le plus élevé qu'un consommateur accepte de payer"
+        },
+        {
+          "gauche": "Yield management",
+          "droite": "prix différents selon la date de réservation pour capter le surplus"
+        }
+      ],
+      "brut": "titre : Notions clés et définitions\norigine : cours\n- CASK (CSKO) ⇄ coût total / sièges-kilomètres offerts\n- RASK (RSKO) ⇄ revenu total / sièges-kilomètres offerts\n- ASK ⇄ sièges offerts × kilomètres parcourus\n- « Good enough » ⇄ produit moins performant mais suffisant pour une partie des clients\n- « No frills » ⇄ offre simplifiée, sans services accessoires\n- Effet de remplacement ⇄ l'insider hésite car il cannibaliserait ses propres ventes\n- Effet d'induction ⇄ la baisse du prix crée du trafic nouveau\n- Contestabilité ⇄ la simple menace d'entrée discipline les prix\n- Innovation drastique ⇄ le prix de monopole de l'entrant est inférieur au coût du rival\n- Prix prédateur ⇄ prix inférieur au coût pour évincer un concurrent\n- DAP ⇄ prix le plus élevé qu'un consommateur accepte de payer\n- Yield management ⇄ prix différents selon la date de réservation pour capter le surplus"
+    }
+  ],
+  "alertes": {
+    "erreurs": [
+      {
+        "jeu": "S1-14",
+        "message": "passage fautif introuvable tel quel dans le texte : « rentable dès que le RSKO est élevé »"
+      },
+      {
+        "jeu": "S1-16",
+        "message": "image « aucune dans le cours (à dessiner en SVG : un cœur et 9 pétales vides) » introuvable dans word/media/"
+      }
+    ],
+    "avertissements": [
+      {
+        "jeu": "S1-04",
+        "message": "schéma SVG à dessiner : schemas/S1-04.svg"
+      },
+      {
+        "jeu": "S1-07",
+        "message": "schéma SVG à dessiner : schemas/S1-07.svg"
+      },
+      {
+        "jeu": "S1-16",
+        "message": "pas de champ conseil"
+      },
+      {
+        "jeu": "S1-16",
+        "message": "schéma SVG à dessiner : schemas/S1-16.svg"
+      },
+      {
+        "jeu": "S1-18",
+        "message": "champ(s) non prévu(s) pour TRIER : bonus (gardés tels quels)"
+      },
+      {
+        "jeu": "S1-19",
+        "message": "recette de calcul à écrire dans recettes/S1.ts"
+      },
+      {
+        "jeu": "S1-29",
+        "message": "recette de calcul à écrire dans recettes/S1.ts"
+      },
+      {
+        "jeu": "S1-30",
+        "message": "schéma SVG à dessiner : schemas/S1-30.svg"
+      },
+      {
+        "jeu": "S1-30",
+        "message": "champ(s) non prévu(s) pour SCHEMA : question suite (gardés tels quels)"
+      },
+      {
+        "jeu": "S1-32",
+        "message": "recette de calcul à écrire dans recettes/S1.ts"
+      },
+      {
+        "jeu": "S1-33",
+        "message": "schéma SVG à dessiner : schemas/S1-33.svg"
+      },
+      {
+        "jeu": "S1-35",
+        "message": "champ(s) non prévu(s) pour TRIER : bonus (gardés tels quels)"
+      },
+      {
+        "jeu": "S1-40",
+        "message": "recette de calcul à écrire dans recettes/S1.ts"
+      },
+      {
+        "jeu": "S1-43",
+        "message": "recette de calcul à écrire dans recettes/S1.ts"
+      },
+      {
+        "jeu": "S1-44",
+        "message": "schéma SVG à dessiner : schemas/S1-44.svg"
+      },
+      {
+        "jeu": "S1-55",
+        "message": "recette de calcul à écrire dans recettes/S1.ts"
+      }
+    ]
+  }
+}

@@ -1,0 +1,424 @@
+{
+  "matieres": [
+    {
+      "id": "economie",
+      "nom": "Économie",
+      "seances": [
+        {
+          "id": "S1",
+          "titre": "Séance 1 – Une innovation ancienne et disruptive : le low cost",
+          "titre_cours": "L’économie à l’heure de l’innovation disruptive",
+          "chemin": "data/economie/S1/seance.json",
+          "jeux": [
+            {
+              "id": "S1-01",
+              "type": "TROUS",
+              "titre": "Définir l'innovation disruptive",
+              "hors_cours": false,
+              "valide": true
+            },
+            {
+              "id": "S1-02",
+              "type": "CITER",
+              "titre": "Les 5 critères de Christensen",
+              "hors_cours": false,
+              "valide": true
+            },
+            {
+              "id": "S1-03",
+              "type": "TRIER",
+              "titre": "Quel critère de Christensen ?",
+              "hors_cours": true,
+              "valide": true
+            },
+            {
+              "id": "S1-04",
+              "type": "SCHEMA",
+              "titre": "Innovations continues vs disruptives",
+              "hors_cours": false,
+              "valide": true
+            },
+            {
+              "id": "S1-05",
+              "type": "CAS",
+              "titre": "Pourquoi une offre « good enough » trouve des clients",
+              "hors_cours": false,
+              "valide": true
+            },
+            {
+              "id": "S1-06",
+              "type": "CITER",
+              "titre": "Les 5 catégories d'adoptants de Rogers (1995)",
+              "hors_cours": false,
+              "valide": true
+            },
+            {
+              "id": "S1-07",
+              "type": "SCHEMA",
+              "titre": "La courbe de diffusion de Rogers",
+              "hors_cours": false,
+              "valide": true
+            },
+            {
+              "id": "S1-08",
+              "type": "CAS",
+              "titre": "Le dilemme de l'insider",
+              "hors_cours": true,
+              "valide": true
+            },
+            {
+              "id": "S1-09",
+              "type": "CLASSER",
+              "titre": "Les pionniers du low cost",
+              "hors_cours": false,
+              "valide": true
+            },
+            {
+              "id": "S1-10",
+              "type": "CARTE",
+              "titre": "Où sont nées les compagnies du cours ?",
+              "hors_cours": true,
+              "valide": true
+            },
+            {
+              "id": "S1-11",
+              "type": "TRIER",
+              "titre": "Low cost ou simple prix bas ?",
+              "hors_cours": true,
+              "valide": true
+            },
+            {
+              "id": "S1-12",
+              "type": "TROUS",
+              "titre": "Low cost et bas prix",
+              "hors_cours": false,
+              "valide": true
+            },
+            {
+              "id": "S1-13",
+              "type": "CITER",
+              "titre": "Le modèle low cost en 5 étapes (Combe, 2019)",
+              "hors_cours": false,
+              "valide": true
+            },
+            {
+              "id": "S1-14",
+              "type": "ERREUR",
+              "titre": "Le modèle low cost mal compris",
+              "hors_cours": true,
+              "valide": false
+            },
+            {
+              "id": "S1-15",
+              "type": "TROUS",
+              "titre": "Redéfinir les besoins",
+              "hors_cours": false,
+              "valide": true
+            },
+            {
+              "id": "S1-16",
+              "type": "SCHEMA",
+              "titre": "La fleur du billet classique",
+              "hors_cours": false,
+              "valide": false
+            },
+            {
+              "id": "S1-17",
+              "type": "TROUS",
+              "titre": "Les formules de coûts",
+              "hors_cours": false,
+              "valide": true
+            },
+            {
+              "id": "S1-18",
+              "type": "TRIER",
+              "titre": "Coût fixe ou variable ?",
+              "hors_cours": false,
+              "valide": true
+            },
+            {
+              "id": "S1-19",
+              "type": "CALCUL",
+              "titre": "Calculer un ASK et un CASK",
+              "hors_cours": true,
+              "valide": true
+            },
+            {
+              "id": "S1-20",
+              "type": "GRAPHIQUE",
+              "titre": "Les écarts de CASK en Europe (CAPA, 2023)",
+              "hors_cours": false,
+              "valide": true
+            },
+            {
+              "id": "S1-21",
+              "type": "CLASSER",
+              "titre": "D'où vient l'écart de coût legacy (100) → low cost (67) ?",
+              "hors_cours": false,
+              "valide": true
+            },
+            {
+              "id": "S1-22",
+              "type": "CAS",
+              "titre": "Pourquoi Ryanair dépense moins en maintenance et en carburant",
+              "hors_cours": false,
+              "valide": true
+            },
+            {
+              "id": "S1-23",
+              "type": "TRIER",
+              "titre": "Ultra low cost ou middle cost ?",
+              "hors_cours": false,
+              "valide": true
+            },
+            {
+              "id": "S1-24",
+              "type": "TROUS",
+              "titre": "Les formules de revenus",
+              "hors_cours": false,
+              "valide": true
+            },
+            {
+              "id": "S1-25",
+              "type": "TRIER",
+              "titre": "Quel type de revenu annexe ?",
+              "hors_cours": false,
+              "valide": true
+            },
+            {
+              "id": "S1-26",
+              "type": "CLASSER",
+              "titre": "Le poids des revenus annexes (2022)",
+              "hors_cours": false,
+              "valide": true
+            },
+            {
+              "id": "S1-27",
+              "type": "TROUS",
+              "titre": "La marge unitaire",
+              "hors_cours": false,
+              "valide": true
+            },
+            {
+              "id": "S1-28",
+              "type": "CLASSER",
+              "titre": "Le CSKO des compagnies européennes (2024)",
+              "hors_cours": false,
+              "valide": true
+            },
+            {
+              "id": "S1-29",
+              "type": "CALCUL",
+              "titre": "Rentable ou pas ?",
+              "hors_cours": false,
+              "valide": true
+            },
+            {
+              "id": "S1-30",
+              "type": "SCHEMA",
+              "titre": "Les 4 groupes de compagnies européennes (moyen-courrier, 2019)",
+              "hors_cours": false,
+              "valide": true
+            },
+            {
+              "id": "S1-31",
+              "type": "TROUS",
+              "titre": "La fonction de demande",
+              "hors_cours": false,
+              "valide": true
+            },
+            {
+              "id": "S1-32",
+              "type": "CALCUL",
+              "titre": "Calculer une élasticité-prix",
+              "hors_cours": false,
+              "valide": true
+            },
+            {
+              "id": "S1-33",
+              "type": "SCHEMA",
+              "titre": "Lire une baisse de prix sur la courbe de demande",
+              "hors_cours": false,
+              "valide": true
+            },
+            {
+              "id": "S1-34",
+              "type": "CAS",
+              "titre": "Une élasticité nulle",
+              "hors_cours": false,
+              "valide": true
+            },
+            {
+              "id": "S1-35",
+              "type": "TRIER",
+              "titre": "Client loisirs ou client affaires ?",
+              "hors_cours": false,
+              "valide": true
+            },
+            {
+              "id": "S1-36",
+              "type": "CAS",
+              "titre": "L'effet d'induction (Londres–Barcelone, 1986–2005)",
+              "hors_cours": false,
+              "valide": true
+            },
+            {
+              "id": "S1-37",
+              "type": "TROUS",
+              "titre": "De la marge au profit et à la valeur boursière",
+              "hors_cours": false,
+              "valide": true
+            },
+            {
+              "id": "S1-38",
+              "type": "CLASSER",
+              "titre": "La Bourse donne raison au low cost (2014–2024)",
+              "hors_cours": false,
+              "valide": true
+            },
+            {
+              "id": "S1-39",
+              "type": "ANALYSE",
+              "titre": "Le succès du modèle low cost",
+              "hors_cours": false,
+              "valide": true
+            },
+            {
+              "id": "S1-40",
+              "type": "CALCUL",
+              "titre": "Le prix de Cournot",
+              "hors_cours": false,
+              "valide": true
+            },
+            {
+              "id": "S1-41",
+              "type": "CLASSER",
+              "titre": "L'effet Southwest",
+              "hors_cours": false,
+              "valide": true
+            },
+            {
+              "id": "S1-42",
+              "type": "CAS",
+              "titre": "La simple menace d'entrée",
+              "hors_cours": true,
+              "valide": true
+            },
+            {
+              "id": "S1-43",
+              "type": "CALCUL",
+              "titre": "S'aligner ou sortir de la ligne ?",
+              "hors_cours": false,
+              "valide": true
+            },
+            {
+              "id": "S1-44",
+              "type": "SCHEMA",
+              "titre": "La dynamique du prix prédateur",
+              "hors_cours": false,
+              "valide": true
+            },
+            {
+              "id": "S1-45",
+              "type": "CAS",
+              "titre": "Prédation ?",
+              "hors_cours": true,
+              "valide": true
+            },
+            {
+              "id": "S1-46",
+              "type": "CITER",
+              "titre": "Les leviers de différenciation des compagnies historiques",
+              "hors_cours": false,
+              "valide": true
+            },
+            {
+              "id": "S1-47",
+              "type": "RELIER",
+              "titre": "Les filiales low cost des historiques",
+              "hors_cours": false,
+              "valide": true
+            },
+            {
+              "id": "S1-48",
+              "type": "TROUS",
+              "titre": "Le dédoublement",
+              "hors_cours": false,
+              "valide": true
+            },
+            {
+              "id": "S1-49",
+              "type": "CARTE",
+              "titre": "Transavia et les hubs",
+              "hors_cours": false,
+              "valide": true
+            },
+            {
+              "id": "S1-50",
+              "type": "CITER",
+              "titre": "Les 4 stratégies des compagnies historiques face au low cost",
+              "hors_cours": false,
+              "valide": true
+            },
+            {
+              "id": "S1-51",
+              "type": "TRIER",
+              "titre": "Quelle stratégie face au low cost ?",
+              "hors_cours": true,
+              "valide": true
+            },
+            {
+              "id": "S1-52",
+              "type": "CITER",
+              "titre": "Les 3 facteurs d'un prix",
+              "hors_cours": false,
+              "valide": true
+            },
+            {
+              "id": "S1-53",
+              "type": "TRIER",
+              "titre": "Quel niveau de prix ?",
+              "hors_cours": false,
+              "valide": true
+            },
+            {
+              "id": "S1-54",
+              "type": "TROUS",
+              "titre": "Le yield management",
+              "hors_cours": false,
+              "valide": true
+            },
+            {
+              "id": "S1-55",
+              "type": "CALCUL",
+              "titre": "Calculer le surplus des consommateurs",
+              "hors_cours": false,
+              "valide": true
+            },
+            {
+              "id": "S1-56",
+              "type": "GRAPHIQUE",
+              "titre": "La tarification de Ryanair (Malighetti, Paleari & Redondi, 2009)",
+              "hors_cours": false,
+              "valide": true
+            },
+            {
+              "id": "S1-57",
+              "type": "RELIER",
+              "titre": "Auteurs et concepts",
+              "hors_cours": false,
+              "valide": true
+            },
+            {
+              "id": "S1-58",
+              "type": "RELIER",
+              "titre": "Notions clés et définitions",
+              "hors_cours": false,
+              "valide": true
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

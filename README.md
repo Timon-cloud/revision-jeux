@@ -35,3 +35,16 @@ Sorties : `public/data/index.json` et `public/data/<matiere>/<séance>/seance.js
 
 - `schemas/<id>.svg` : chaque jeu SCHEMA est redessiné à la main en SVG.
 - `recettes/<séance>.ts` : chaque jeu CALCUL a une petite recette qui traduit son « générateur ».
+
+## Mise en ligne (Vercel)
+
+Le site est publié par Vercel, gratuitement, depuis ce dépôt GitHub (qui reste privé).
+`vercel.json` dit à Vercel comment le construire : `npm ci`, puis `npm run build`, et publier le dossier `dist`.
+
+- **Chaque envoi sur la branche `main`** (`git push`) reconstruit et republie le site en une minute environ.
+- **Ajouter une séance en ligne** : lancer `npm run extract` sur son ordinateur, puis envoyer
+  (`git add`, `git commit`, `git push`). Vercel ne lance pas l'extraction : il publie les fichiers
+  de `public/data/` tels qu'ils sont dans le dépôt.
+- **Le dépôt est privé, mais le site ne l'est pas** : toute personne qui connaît l'adresse peut l'ouvrir.
+  Il demande aux moteurs de recherche de ne pas le référencer (`public/robots.txt` et la balise
+  `noindex` de `index.html`).

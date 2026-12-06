@@ -1,0 +1,2030 @@
+{
+  "matiere": "Comptabilité",
+  "matiere_id": "comptabilite",
+  "seance": "CM2",
+  "fichier": "Management_financier_CM1-CM3_annote.docx",
+  "titre_cours": "Corporate Financial Management",
+  "titre_seance": "CM2 – Les différentes catégories d’actifs",
+  "legende": {
+    "texte": [
+      "Ce document est un cours annoté pour générer des jeux de révision (type JetPunk). Il regroupe les cours CM1 à CM3 de Management financier de l'entreprise ; chaque cours commence par son Titre et son Sous-titre.",
+      "Tout ce qui est entre [[JEU id | TYPE]] et [[/JEU]] est une annotation de jeu ; tout le reste est le cours. Chaque jeu porte sur la partie du cours juste au-dessus de lui.",
+      "Identifiants : FIN-CMn-xx (FIN = management financier, n = numéro du cours).",
+      "Langue : français ; les termes anglais du cours (current ratio, goodwill, FVTOCI…) sont gardés et acceptés comme variantes. Les définitions officielles restent en anglais, mot pour mot.",
+      "Champs communs : titre, consigne, origine (cours = tiré du cours ; ajouté = situation, donnée ou fait qui ne vient pas du cours, à vérifier).",
+      "Listes : une ligne par élément, qui commence par « - ». Images : « image » donne le nom du fichier dans word/media/ de ce .docx (ex. image5.png).",
+      "CITER = tout citer avec chrono, réservé aux listes à savoir mot pour mot. Champs : chrono (secondes), ordre (oui/non). Réponses : « - réponse || variantes acceptées séparées par / ». Correction tolérante (casse, accents, petites fautes).",
+      "TROUS = texte à trous. Les mots entre {accolades} disparaissent ; le joueur les tape ou les choisit parmi les mots retirés + distracteurs.",
+      "RELIER = deux colonnes. « - gauche ⇄ droite ».",
+      "TRIER = ranger des situations concrètes dans des catégories. « catégories : A / B » puis « - situation → catégorie ».",
+      "CLASSER = ordonner des chiffres ou des dates. Champs : critère, sens. « - élément = valeur ». Les ex aequo sont acceptés dans les deux ordres.",
+      "CAS = cas pratique à choix. Champs : énoncé, choix (« - A) … »), bonne, explication.",
+      "ANALYSE = reconstituer problème → cause → solution → résultat à partir d'étiquettes mélangées.",
+      "CALCUL = calcul express. Champs : formule, exemple, générateur (plages pour créer de nouvelles données), tolérance. Le générateur doit produire des données cohérentes (ex. bilan équilibré) ; recalculer la réponse à partir de la formule, ne jamais l'écrire en dur.",
+      "ERREUR = trouver l'erreur. Champs : texte, puis « - passage fautif → correction ».",
+      "CARTE = placer sur une carte. Champs : niveau (pays / zone / ville / point). « - élément → lieu ». Peut avoir plusieurs étapes (champ consigne).",
+      "SCHEMA = compléter un schéma. Champs : image (ou « à dessiner »), conseil, puis « - étiquette → emplacement ».",
+      "GRAPHIQUE = lire un graphique comme un cas pratique. Champs : image (ou « à tracer »), puis « - question → réponse ».",
+      "Champ facultatif « question bonus : question → réponse » : une question posée à la fin du jeu."
+    ],
+    "types": [
+      "CITER",
+      "TROUS",
+      "RELIER",
+      "TRIER",
+      "CLASSER",
+      "CAS",
+      "ANALYSE",
+      "CALCUL",
+      "ERREUR",
+      "CARTE",
+      "SCHEMA",
+      "GRAPHIQUE"
+    ],
+    "langue": "fr"
+  },
+  "sections": [
+    {
+      "id": "sommaire",
+      "titre": "Sommaire",
+      "niveau": 1,
+      "chemin": [
+        "Sommaire"
+      ],
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "1. Les stocks (inventories)"
+        },
+        {
+          "type": "paragraphe",
+          "texte": "A. Définition et classification"
+        },
+        {
+          "type": "paragraphe",
+          "texte": "B. Enregistrement et impact sur les états financiers"
+        },
+        {
+          "type": "paragraphe",
+          "texte": "C. L’inventaire permanent"
+        },
+        {
+          "type": "paragraphe",
+          "texte": "2. Les immobilisations corporelles (tangible assets)"
+        },
+        {
+          "type": "paragraphe",
+          "texte": "A. Typologie des actifs non courants"
+        },
+        {
+          "type": "paragraphe",
+          "texte": "B. Définition et notions clés de l’amortissement"
+        },
+        {
+          "type": "paragraphe",
+          "texte": "C. Les méthodes d’amortissement"
+        },
+        {
+          "type": "paragraphe",
+          "texte": "D. Comptabilisation, dépréciation et cession"
+        },
+        {
+          "type": "paragraphe",
+          "texte": "E. Les actifs loués (IFRS 16)"
+        },
+        {
+          "type": "paragraphe",
+          "texte": "3. Les immobilisations incorporelles (intangible assets)"
+        },
+        {
+          "type": "paragraphe",
+          "texte": "A. Définition et catégories"
+        },
+        {
+          "type": "paragraphe",
+          "texte": "B. Le goodwill"
+        },
+        {
+          "type": "paragraphe",
+          "texte": "C. Reconnaissance et évolution de la valeur"
+        },
+        {
+          "type": "paragraphe",
+          "texte": "D. La recherche et développement (R&D)"
+        },
+        {
+          "type": "paragraphe",
+          "texte": "E. Les logiciels"
+        },
+        {
+          "type": "paragraphe",
+          "texte": "4. Analyse financière : Starbucks"
+        },
+        {
+          "type": "paragraphe",
+          "texte": "A. Rentabilité"
+        },
+        {
+          "type": "paragraphe",
+          "texte": "B. Liquidité et solvabilité"
+        },
+        {
+          "type": "paragraphe",
+          "texte": "C. Flux de trésorerie"
+        }
+      ]
+    },
+    {
+      "id": "1-les-stocks-inventories",
+      "titre": "1. Les stocks (inventories)",
+      "niveau": 1,
+      "chemin": [
+        "1. Les stocks (inventories)"
+      ],
+      "contenu": []
+    },
+    {
+      "id": "a-definition-et-classification",
+      "titre": "A. Définition et classification",
+      "niveau": 2,
+      "chemin": [
+        "1. Les stocks (inventories)",
+        "A. Définition et classification"
+      ],
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "Rôle central dans le cycle d’exploitation de nombreuses entreprises."
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Tant qu’un produit n’est pas vendu (consommé), tous ses coûts restent au bilan (stocks) et hors du compte de résultat."
+        },
+        {
+          "type": "citation",
+          "texte": "“Inventories are assets: held for sale in the ordinary course of business; in the process of production for such sale; or in the form of materials or supplies to be consumed in the production process or in the rendering of services.”"
+        },
+        {
+          "type": "citation",
+          "texte": "— IAS 2 (révisée 2016), § 6"
+        },
+        {
+          "type": "tableau",
+          "lignes": [
+            [
+              "Type d’entreprise",
+              "Activité",
+              "Stocks"
+            ],
+            [
+              "Commerciale (merchandising)",
+              "Revend les biens sans transformation",
+              "Marchandises"
+            ],
+            [
+              "Industrielle (manufacturing)",
+              "Transforme des matières premières en produits finis",
+              "Matières premières (et composants), en-cours (work in process), produits semi-finis, produits finis"
+            ],
+            [
+              "Toutes",
+              "Fonctionnement courant",
+              "Fournitures (supplies)"
+            ]
+          ]
+        },
+        {
+          "type": "paragraphe",
+          "texte": "En-cours : aussi les contrats en cours non facturés et les services en cours (activité de services)."
+        }
+      ]
+    },
+    {
+      "id": "b-enregistrement-et-impact-sur-les-etats",
+      "titre": "B. Enregistrement et impact sur les états financiers",
+      "niveau": 2,
+      "chemin": [
+        "1. Les stocks (inventories)",
+        "B. Enregistrement et impact sur les états financiers"
+      ],
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "Achat : augmentation du compte Stocks (actif)."
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Sorties (consommation, ventes aux clients) : enregistrées au fur et à mesure → coût des ventes (COGS) au compte de résultat."
+        }
+      ]
+    },
+    {
+      "id": "exemple-sur-deux-exercices-matieres-prem",
+      "titre": "Exemple sur deux exercices (matières premières)",
+      "niveau": 3,
+      "chemin": [
+        "1. Les stocks (inventories)",
+        "B. Enregistrement et impact sur les états financiers",
+        "Exemple sur deux exercices (matières premières)"
+      ],
+      "contenu": [
+        {
+          "type": "tableau",
+          "lignes": [
+            [
+              "Exercice",
+              "Stock initial",
+              "Achats (payés)",
+              "Consommation = COGS",
+              "Stock final"
+            ],
+            [
+              "X1",
+              "0",
+              "100",
+              "80",
+              "20"
+            ],
+            [
+              "X2",
+              "20",
+              "200",
+              "211",
+              "9"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "c-linventaire-permanent",
+      "titre": "C. L’inventaire permanent",
+      "niveau": 2,
+      "chemin": [
+        "1. Les stocks (inventories)",
+        "C. L’inventaire permanent"
+      ],
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "Suivi continu des entrées et sorties dans le compte Stocks."
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Augmentations : stock initial + achats (ou production) ; diminutions : sorties (coût des ventes ou consommation) ; solde = stock final."
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Stock initial + Achats – Sorties = Stock final"
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Le stock final calculé peut être validé par un inventaire physique (comptage réel)."
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Illustration (marchandises) : stock initial 200, achats 900, ventes 1 200 (prix de vente), coût des ventes 800 (prix d’achat) → stock final = 200 + 900 – 800 = 300."
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Attention : on retire le coût des ventes (800), pas le chiffre d’affaires (1 200)."
+        }
+      ]
+    },
+    {
+      "id": "2-les-immobilisations-corporelles-tangib",
+      "titre": "2. Les immobilisations corporelles (tangible assets)",
+      "niveau": 1,
+      "chemin": [
+        "2. Les immobilisations corporelles (tangible assets)"
+      ],
+      "contenu": []
+    },
+    {
+      "id": "a-typologie-des-actifs-non-courants",
+      "titre": "A. Typologie des actifs non courants",
+      "niveau": 2,
+      "chemin": [
+        "2. Les immobilisations corporelles (tangible assets)",
+        "A. Typologie des actifs non courants"
+      ],
+      "contenu": [
+        {
+          "type": "tableau",
+          "lignes": [
+            [
+              "",
+              "Corporels / incorporels",
+              "Financiers"
+            ],
+            [
+              "Usage",
+              "Utilisés pour l’activité (production, vente, distribution), pas acquis pour être revendus",
+              "Idem"
+            ],
+            [
+              "Durée",
+              "Long terme, consommés → amortissement, épuisement ou dépréciation",
+              "Long terme, en général non amortissables"
+            ],
+            [
+              "Substance physique",
+              "Oui (corporels) / non (incorporels)",
+              "Non"
+            ]
+          ]
+        },
+        {
+          "type": "tableau",
+          "lignes": [
+            [
+              "Catégorie",
+              "Exemples",
+              "Répartition systématique",
+              "Répartition non systématique"
+            ],
+            [
+              "Corporels",
+              "Bâtiments, machines, équipements, mobilier",
+              "Amortissement (depreciation)",
+              "Dépréciation (rare)"
+            ],
+            [
+              "Corporels",
+              "Terrains",
+              "Aucune",
+              "Dépréciation (rare)"
+            ],
+            [
+              "Corporels",
+              "Ressources naturelles (pétrole, gaz, mines, carrières)",
+              "Épuisement (depletion)",
+              "Dépréciation (rare)"
+            ],
+            [
+              "Incorporels",
+              "À durée de vie finie : brevets, droits d’auteur, franchises, baux, logiciels",
+              "Amortissement (amortization)",
+              "Dépréciation (possible)"
+            ],
+            [
+              "Incorporels",
+              "À durée de vie indéfinie : marques, goodwill",
+              "Aucune",
+              "Dépréciation (fréquente)"
+            ],
+            [
+              "Financiers",
+              "Participations",
+              "Aucune",
+              "Dépréciation (fréquente)"
+            ]
+          ]
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Bien distinguer la terminologie : depreciation, amortization, depletion, impairment."
+        }
+      ]
+    },
+    {
+      "id": "b-definition-et-notions-cles-de-lamortis",
+      "titre": "B. Définition et notions clés de l’amortissement",
+      "niveau": 2,
+      "chemin": [
+        "2. Les immobilisations corporelles (tangible assets)",
+        "B. Définition et notions clés de l’amortissement"
+      ],
+      "contenu": []
+    },
+    {
+      "id": "immobilisations-corporelles",
+      "titre": "Immobilisations corporelles",
+      "niveau": 3,
+      "chemin": [
+        "2. Les immobilisations corporelles (tangible assets)",
+        "B. Définition et notions clés de l’amortissement",
+        "Immobilisations corporelles"
+      ],
+      "contenu": [
+        {
+          "type": "citation",
+          "texte": "“Property, plant and equipment are tangible items that: are held by an entity for use in the production or supply of goods or services, for rental to others, or for administrative purposes; and are expected to be used during more than one period.”"
+        },
+        {
+          "type": "citation",
+          "texte": "— IAS 16 (révisée 2020), § 6"
+        }
+      ]
+    },
+    {
+      "id": "amortissement-depreciation",
+      "titre": "Amortissement (depreciation)",
+      "niveau": 3,
+      "chemin": [
+        "2. Les immobilisations corporelles (tangible assets)",
+        "B. Définition et notions clés de l’amortissement",
+        "Amortissement (depreciation)"
+      ],
+      "contenu": [
+        {
+          "type": "citation",
+          "texte": "“Systematic allocation of the depreciable amount of an asset over its useful life.”"
+        },
+        {
+          "type": "citation",
+          "texte": "— IAS 16 (2020), § 6"
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Répartition rationnelle et systématique pour rattacher les charges aux produits (matching)."
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Rationnelle : la charge est liée aux avantages attendus de l’actif."
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Systématique : calculée selon une formule fixée dès l’acquisition."
+        }
+      ]
+    },
+    {
+      "id": "approche-par-composants",
+      "titre": "Approche par composants",
+      "niveau": 3,
+      "chemin": [
+        "2. Les immobilisations corporelles (tangible assets)",
+        "B. Définition et notions clés de l’amortissement",
+        "Approche par composants"
+      ],
+      "contenu": [
+        {
+          "type": "citation",
+          "texte": "“Each part of an item of property, plant and equipment with a cost that is significant in relation to the total cost of the item shall be depreciated separately.”"
+        },
+        {
+          "type": "citation",
+          "texte": "— IAS 16 (2020), § 43"
+        },
+        {
+          "type": "paragraphe",
+          "texte": "→ Charge d’amortissement calculée séparément pour chaque composant significatif."
+        }
+      ]
+    },
+    {
+      "id": "valeur-residuelle",
+      "titre": "Valeur résiduelle",
+      "niveau": 3,
+      "chemin": [
+        "2. Les immobilisations corporelles (tangible assets)",
+        "B. Définition et notions clés de l’amortissement",
+        "Valeur résiduelle"
+      ],
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "Aussi appelée salvage value, terminal value, scrap value."
+        },
+        {
+          "type": "citation",
+          "texte": "“Estimated amount that an entity would currently obtain from disposal of the asset, after deducting the estimated costs of disposal, if the asset were already of the age and in the condition expected at the end of its useful life.”"
+        },
+        {
+          "type": "citation",
+          "texte": "— IAS 16 (2020), § 6"
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Difficile à estimer ; peut être révisée (changement d’estimation, IAS 8)."
+        }
+      ]
+    },
+    {
+      "id": "base-amortissable",
+      "titre": "Base amortissable",
+      "niveau": 3,
+      "chemin": [
+        "2. Les immobilisations corporelles (tangible assets)",
+        "B. Définition et notions clés de l’amortissement",
+        "Base amortissable"
+      ],
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "Base amortissable = Coût d’acquisition – Valeur résiduelle estimée"
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Base amortissable élevée → charge d’amortissement élevée → baisse du résultat imposable (lien avec la trésorerie)."
+        }
+      ]
+    },
+    {
+      "id": "duree-dutilite-useful-life",
+      "titre": "Durée d’utilité (useful life)",
+      "niveau": 3,
+      "chemin": [
+        "2. Les immobilisations corporelles (tangible assets)",
+        "B. Définition et notions clés de l’amortissement",
+        "Durée d’utilité (useful life)"
+      ],
+      "contenu": [
+        {
+          "type": "citation",
+          "texte": "“The period over which an asset is expected to be available for use by an entity; or the number of production or similar units expected to be obtained from the asset by an entity.”"
+        },
+        {
+          "type": "citation",
+          "texte": "— IAS 16 (2020), § 6"
+        }
+      ]
+    },
+    {
+      "id": "c-les-methodes-damortissement",
+      "titre": "C. Les méthodes d’amortissement",
+      "niveau": 2,
+      "chemin": [
+        "2. Les immobilisations corporelles (tangible assets)",
+        "C. Les méthodes d’amortissement"
+      ],
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "Objectif : refléter au mieux le rythme de consommation du potentiel de service de l’actif."
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Choix propre à chaque catégorie d’immobilisation ; deux familles : méthodes fondées sur le temps et méthodes fondées sur l’activité."
+        }
+      ]
+    },
+    {
+      "id": "methode-lineaire-straight-line",
+      "titre": "Méthode linéaire (straight-line)",
+      "niveau": 3,
+      "chemin": [
+        "2. Les immobilisations corporelles (tangible assets)",
+        "C. Les méthodes d’amortissement",
+        "Méthode linéaire (straight-line)"
+      ],
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "Dotation annuelle = Base amortissable / Durée d’utilité = Base amortissable × Taux (1 / durée)"
+        },
+        {
+          "type": "paragraphe",
+          "texte": "La plus utilisée car simple."
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Pertinente si la perte de valeur dépend surtout du temps (et non de l’activité) et si l’actif est aussi productif chaque année."
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Exemple : coût 6 000, valeur résiduelle 0, durée 5 ans → taux 20 %, dotation 1 200/an."
+        },
+        {
+          "type": "tableau",
+          "lignes": [
+            [
+              "Année",
+              "Base amortissable",
+              "Dotation",
+              "Amort. cumulés",
+              "Valeur nette"
+            ],
+            [
+              "Acquisition",
+              "",
+              "",
+              "",
+              "6 000"
+            ],
+            [
+              "1",
+              "6 000",
+              "1 200",
+              "1 200",
+              "4 800"
+            ],
+            [
+              "2",
+              "6 000",
+              "1 200",
+              "2 400",
+              "3 600"
+            ],
+            [
+              "3",
+              "6 000",
+              "1 200",
+              "3 600",
+              "2 400"
+            ],
+            [
+              "4",
+              "6 000",
+              "1 200",
+              "4 800",
+              "1 200"
+            ],
+            [
+              "5",
+              "6 000",
+              "1 200",
+              "6 000",
+              "0"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "methode-degressive-double-declining-bala",
+      "titre": "Méthode dégressive (double declining balance)",
+      "niveau": 3,
+      "chemin": [
+        "2. Les immobilisations corporelles (tangible assets)",
+        "C. Les méthodes d’amortissement",
+        "Méthode dégressive (double declining balance)"
+      ],
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "Méthode accélérée : dotations plus fortes les premières années, plus faibles ensuite."
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Taux = 2 × taux linéaire (ici 40 %), appliqué à la valeur nette de début d’année."
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Problème : la valeur nette n’atteint jamais la valeur résiduelle → en pratique, passage au linéaire à mi-vie sur la durée restante."
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Exemple (6 000, 5 ans) : mi-vie = 2,5 ans → passage au linéaire en année 3 ; base restante 2 160 / 3 = 720/an."
+        },
+        {
+          "type": "tableau",
+          "lignes": [
+            [
+              "Année",
+              "Valeur nette début",
+              "Dotation",
+              "Amort. cumulés",
+              "Valeur nette fin"
+            ],
+            [
+              "1",
+              "6 000",
+              "2 400",
+              "2 400",
+              "3 600"
+            ],
+            [
+              "2",
+              "3 600",
+              "1 440",
+              "3 840",
+              "2 160"
+            ],
+            [
+              "3",
+              "2 160",
+              "720",
+              "4 560",
+              "1 440"
+            ],
+            [
+              "4",
+              "2 160",
+              "720",
+              "5 280",
+              "720"
+            ],
+            [
+              "5",
+              "2 160",
+              "720",
+              "6 000",
+              "0"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "d-comptabilisation-depreciation-et-cessi",
+      "titre": "D. Comptabilisation, dépréciation et cession",
+      "niveau": 2,
+      "chemin": [
+        "2. Les immobilisations corporelles (tangible assets)",
+        "D. Comptabilisation, dépréciation et cession"
+      ],
+      "contenu": []
+    },
+    {
+      "id": "enregistrement-de-lamortissement",
+      "titre": "Enregistrement de l’amortissement",
+      "niveau": 3,
+      "chemin": [
+        "2. Les immobilisations corporelles (tangible assets)",
+        "D. Comptabilisation, dépréciation et cession",
+        "Enregistrement de l’amortissement"
+      ],
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "Charge d’amortissement au compte de résultat (ex. 1 200)."
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Contrepartie : amortissements cumulés, compte soustractif d’actif (contra asset) ; l’équipement reste à son coût brut (6 000)."
+        }
+      ]
+    },
+    {
+      "id": "depreciation-impairment",
+      "titre": "Dépréciation (impairment)",
+      "niveau": 3,
+      "chemin": [
+        "2. Les immobilisations corporelles (tangible assets)",
+        "D. Comptabilisation, dépréciation et cession",
+        "Dépréciation (impairment)"
+      ],
+      "contenu": [
+        {
+          "type": "citation",
+          "texte": "“Impairment loss: the amount by which the carrying amount of an asset exceeds its recoverable amount.”"
+        },
+        {
+          "type": "citation",
+          "texte": "— IAS 16 (IASB 2020), § 6"
+        }
+      ]
+    },
+    {
+      "id": "cession-dun-actif-non-courant",
+      "titre": "Cession d’un actif non courant",
+      "niveau": 3,
+      "chemin": [
+        "2. Les immobilisations corporelles (tangible assets)",
+        "D. Comptabilisation, dépréciation et cession",
+        "Cession d’un actif non courant"
+      ],
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "On sort le coût brut et les amortissements cumulés, on enregistre le prix de cession ; la différence avec la valeur nette = plus ou moins-value, présentée au compte de résultat."
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Exemple : coût 6 000, amortissements cumulés 4 800 → valeur nette 1 200 ; vendu 2 500 → plus-value de 1 300."
+        }
+      ]
+    },
+    {
+      "id": "e-les-actifs-loues-ifrs-16",
+      "titre": "E. Les actifs loués (IFRS 16)",
+      "niveau": 2,
+      "chemin": [
+        "2. Les immobilisations corporelles (tangible assets)",
+        "E. Les actifs loués (IFRS 16)"
+      ],
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "IFRS 16 adoptée en janvier 2016, applicable aux exercices ouverts à partir du 1er janvier 2019 ; remplace IAS 17."
+        },
+        {
+          "type": "tableau",
+          "lignes": [
+            [
+              "Norme",
+              "Traitement chez le preneur"
+            ],
+            [
+              "IAS 17",
+              "Distinction location-financement (au bilan) / location simple (hors bilan, loyers en charges)"
+            ],
+            [
+              "IFRS 16",
+              "Modèle unique : tous les contrats traités comme des locations-financement (actif + dette au bilan)"
+            ]
+          ]
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Deux exceptions : contrats de courte durée et actifs de faible valeur."
+        },
+        {
+          "type": "citation",
+          "texte": "“A lease that, at the commencement date, has a lease term of 12 months or less. A lease that contains a purchase option is not a short-term lease.”"
+        },
+        {
+          "type": "citation",
+          "texte": "— IFRS 16 (définition du short-term lease)"
+        },
+        {
+          "type": "citation",
+          "texte": "“An underlying asset can be of low value only if: (a) the lessee can benefit from use of the underlying asset on its own or together with other resources that are readily available to the lessee; and (b) the underlying asset is not highly dependent on, or highly interrelated with, other assets.”"
+        },
+        {
+          "type": "citation",
+          "texte": "— IFRS 16, § B5"
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Exemples de faible valeur : tablettes, ordinateurs, petit mobilier de bureau, téléphones (§ B8)."
+        }
+      ]
+    },
+    {
+      "id": "exemple-capitalisation-dun-equipement-lo",
+      "titre": "Exemple : capitalisation d’un équipement loué",
+      "niveau": 3,
+      "chemin": [
+        "2. Les immobilisations corporelles (tangible assets)",
+        "E. Les actifs loués (IFRS 16)",
+        "Exemple : capitalisation d’un équipement loué"
+      ],
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "Équipement d’une valeur de 600 ; 5 loyers de 150 + option d’achat de 10 (total 760) → taux implicite i = 8,357 %."
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Au bilan : actif et dette financière de 600."
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Chaque loyer (150) est scindé en charge d’intérêts (année 1 : 600 × 8,357 % = 50,14) et remboursement de la dette (99,86)."
+        },
+        {
+          "type": "paragraphe",
+          "texte": "L’actif est amorti sur sa durée d’utilité (8 ans → 75/an)."
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Le détail du calcul actuariel n’est pas exigé."
+        }
+      ]
+    },
+    {
+      "id": "3-les-immobilisations-incorporelles-inta",
+      "titre": "3. Les immobilisations incorporelles (intangible assets)",
+      "niveau": 1,
+      "chemin": [
+        "3. Les immobilisations incorporelles (intangible assets)"
+      ],
+      "contenu": []
+    },
+    {
+      "id": "a-definition-et-categories",
+      "titre": "A. Définition et catégories",
+      "niveau": 2,
+      "chemin": [
+        "3. Les immobilisations incorporelles (intangible assets)",
+        "A. Définition et catégories"
+      ],
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "Sujet controversé : comment déterminer une valeur « objective » (ex. une marque) ? Débats sur la définition, la reconnaissance au bilan et le traitement des variations de valeur."
+        },
+        {
+          "type": "citation",
+          "texte": "“Intangible asset: identifiable non-monetary asset without physical substance.”"
+        },
+        {
+          "type": "citation",
+          "texte": "— IAS 38 (révisée 2020), § 8"
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Catégories : R&D, goodwill, autres : brevets, marques, droits d’auteur, franchises, licences, logiciels, indemnités de transfert de footballeurs."
+        }
+      ]
+    },
+    {
+      "id": "b-le-goodwill",
+      "titre": "B. Le goodwill",
+      "niveau": 2,
+      "chemin": [
+        "3. Les immobilisations incorporelles (intangible assets)",
+        "B. Le goodwill"
+      ],
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "Lors d’une acquisition : écart de première consolidation = coût d’acquisition des titres – quote-part de la valeur comptable de la filiale."
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Cet écart se décompose en :"
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Écarts d’évaluation = juste valeur – valeur comptable des actifs et passifs identifiables acquis."
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Goodwill = prix d’acquisition – juste valeur des actifs et passifs identifiables acquis (le reste)."
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Traitement (IFRS 3, adoptée 2004, révisée 2020) : pas d’amortissement, test de dépréciation annuel (IAS 36), aucune reprise de dépréciation (reprise possible pour les autres incorporels)."
+        }
+      ]
+    },
+    {
+      "id": "c-reconnaissance-et-evolution-de-la-vale",
+      "titre": "C. Reconnaissance et évolution de la valeur",
+      "niveau": 2,
+      "chemin": [
+        "3. Les immobilisations incorporelles (intangible assets)",
+        "C. Reconnaissance et évolution de la valeur"
+      ],
+      "contenu": [
+        {
+          "type": "tableau",
+          "lignes": [
+            [
+              "Pour la reconnaissance à l’actif",
+              "Contre"
+            ],
+            [
+              "Principe de rattachement (matching) : amortir l’actif sur la période où il génère des avantages",
+              "Principe de prudence : avantages incertains → passer le coût en charges immédiatement"
+            ]
+          ]
+        },
+        {
+          "type": "tableau",
+          "lignes": [
+            [
+              "Origine (R&D, goodwill, autres)",
+              "Traitement possible"
+            ],
+            [
+              "Acquis",
+              "Enregistré à l’actif (reconnu) ou imputé immédiatement sur une provision, les réserves ou le résultat (non reconnu)"
+            ],
+            [
+              "Généré en interne",
+              "Capitalisé (reconnu) ou non capitalisé (non reconnu)"
+            ]
+          ]
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Répartition du coût d’un incorporel sur sa durée d’utilité = amortization (et non depreciation)."
+        },
+        {
+          "type": "paragraphe",
+          "texte": "3 possibilités théoriques pour les variations de valeur : amortissement du coût ; pas d’amortissement mais dépréciation ; réévaluation."
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Test de dépréciation : IAS 38 renvoie à IAS 36 ; la perte peut être reprise (sauf pour le goodwill)."
+        }
+      ]
+    },
+    {
+      "id": "listes-de-clients-et-marques",
+      "titre": "Listes de clients et marques",
+      "niveau": 3,
+      "chemin": [
+        "3. Les immobilisations incorporelles (intangible assets)",
+        "C. Reconnaissance et évolution de la valeur",
+        "Listes de clients et marques"
+      ],
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "Listes de clients acquises séparément : reconnues et amorties."
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Marques, titres, listes de clients générés en interne : jamais reconnus (IAS 38, § 63), car indissociables du coût de développement de l’activité (§ 64)."
+        },
+        {
+          "type": "paragraphe",
+          "texte": "En cas d’acquisition, l’acquéreur reconnaît les incorporels identifiables de la cible (marque, brevet, relation client) même si la cible ne les avait pas reconnus (IFRS 3, § 13)."
+        }
+      ]
+    },
+    {
+      "id": "d-la-recherche-et-developpement-r-d",
+      "titre": "D. La recherche et développement (R&D)",
+      "niveau": 2,
+      "chemin": [
+        "3. Les immobilisations incorporelles (intangible assets)",
+        "D. La recherche et développement (R&D)"
+      ],
+      "contenu": []
+    },
+    {
+      "id": "definitions",
+      "titre": "Définitions",
+      "niveau": 3,
+      "chemin": [
+        "3. Les immobilisations incorporelles (intangible assets)",
+        "D. La recherche et développement (R&D)",
+        "Définitions"
+      ],
+      "contenu": [
+        {
+          "type": "citation",
+          "texte": "“Research: original and planned investigation undertaken with the prospect of gaining new scientific or technical knowledge and understanding.”"
+        },
+        {
+          "type": "citation",
+          "texte": "— IAS 38 (révisée 2020), § 8"
+        },
+        {
+          "type": "citation",
+          "texte": "“Development: application of research findings or other knowledge to a plan or design for the production of new or substantially improved materials, devices, products, processes, systems or services before the start of commercial production.”"
+        },
+        {
+          "type": "citation",
+          "texte": "— IAS 38 (révisée 2020), § 8"
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Certains pays distinguent recherche fondamentale (connaissance pour elle-même, sans application visée) et recherche appliquée (orientée vers un objectif pratique)."
+        }
+      ]
+    },
+    {
+      "id": "traitement-comptable",
+      "titre": "Traitement comptable",
+      "niveau": 3,
+      "chemin": [
+        "3. Les immobilisations incorporelles (intangible assets)",
+        "D. La recherche et développement (R&D)",
+        "Traitement comptable"
+      ],
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "Par défaut (prudence) : R&D passée en charges dès qu’elle est engagée."
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Si des critères précis sont remplis : certains frais de développement (et de recherche appliquée, si distinguée) sont capitalisés en immobilisation incorporelle."
+        },
+        {
+          "type": "tableau",
+          "lignes": [
+            [
+              "Arguments pour la capitalisation",
+              "Arguments contre"
+            ],
+            [
+              "En cas de succès, la R&D doit être rattachée aux périodes futures qui en bénéficient (matching)",
+              "Avantages futurs pas assez objectivement définis au moment de la dépense"
+            ],
+            [
+              "La R&D doit être capitalisée selon les principes de la comptabilité d’engagement",
+              "Le principe de prudence plaide pour la passer en charges"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "les-6-conditions-de-capitalisation-du-de",
+      "titre": "Les 6 conditions de capitalisation du développement (IAS 38, § 57)",
+      "niveau": 3,
+      "chemin": [
+        "3. Les immobilisations incorporelles (intangible assets)",
+        "D. La recherche et développement (R&D)",
+        "Les 6 conditions de capitalisation du développement (IAS 38, § 57)"
+      ],
+      "contenu": [
+        {
+          "type": "citation",
+          "texte": "“An intangible asset arising from development (…) shall be recognized if, and only if, an entity can demonstrate all of the following (…)”"
+        },
+        {
+          "type": "citation",
+          "texte": "— IAS 38 (révisée 2020), § 57"
+        },
+        {
+          "type": "paragraphe",
+          "texte": "(a) Faisabilité technique de l’achèvement de l’actif en vue de son utilisation ou de sa vente."
+        },
+        {
+          "type": "paragraphe",
+          "texte": "(b) Intention d’achever l’actif et de l’utiliser ou de le vendre."
+        },
+        {
+          "type": "paragraphe",
+          "texte": "(c) Capacité à utiliser ou à vendre l’actif."
+        },
+        {
+          "type": "paragraphe",
+          "texte": "(d) Façon dont l’actif générera des avantages économiques futurs probables (existence d’un marché ou utilité en interne)."
+        },
+        {
+          "type": "paragraphe",
+          "texte": "(e) Disponibilité de ressources techniques, financières et autres suffisantes pour achever le développement."
+        },
+        {
+          "type": "paragraphe",
+          "texte": "(f) Capacité à mesurer de façon fiable les dépenses attribuables pendant le développement."
+        },
+        {
+          "type": "paragraphe",
+          "texte": "En théorie, capitalisation obligatoire si les conditions sont remplies ; en pratique, plusieurs conditions sont très subjectives."
+        }
+      ]
+    },
+    {
+      "id": "impact-sur-le-resultat-depense-de-r-d-de",
+      "titre": "Impact sur le résultat (dépense de R&D de 150, amortie sur 5 ans)",
+      "niveau": 3,
+      "chemin": [
+        "3. Les immobilisations incorporelles (intangible assets)",
+        "D. La recherche et développement (R&D)",
+        "Impact sur le résultat (dépense de R&D de 150, amortie sur 5 ans)"
+      ],
+      "contenu": [
+        {
+          "type": "tableau",
+          "lignes": [
+            [
+              "",
+              "Année 1",
+              "Année 2",
+              "Année 3",
+              "Année 4",
+              "Année 5",
+              "Total"
+            ],
+            [
+              "(1) R&D en charges",
+              "–150",
+              "",
+              "",
+              "",
+              "",
+              "–150"
+            ],
+            [
+              "(2) Capitalisation (annulation de la charge)",
+              "+150",
+              "",
+              "",
+              "",
+              "",
+              "+150"
+            ],
+            [
+              "(3) Amortissement sur 5 ans",
+              "–30",
+              "–30",
+              "–30",
+              "–30",
+              "–30",
+              "–150"
+            ],
+            [
+              "Impact (2) + (3) vs charges",
+              "+120",
+              "–30",
+              "–30",
+              "–30",
+              "–30",
+              "0"
+            ]
+          ]
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Même impact total sur la période : seul le calendrier du résultat change."
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Réalité plus complexe (nouveaux projets chaque année) → cercle vicieux : les amortissements de R&D deviennent si lourds qu’il faut continuer à capitaliser pour les compenser."
+        }
+      ]
+    },
+    {
+      "id": "presentation-de-la-r-d-compte-de-resulta",
+      "titre": "Présentation de la R&D (compte de résultat par fonction)",
+      "niveau": 3,
+      "chemin": [
+        "3. Les immobilisations incorporelles (intangible assets)",
+        "D. La recherche et développement (R&D)",
+        "Présentation de la R&D (compte de résultat par fonction)"
+      ],
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "Ligne « frais de R&D » distincte ; ou incluse dans une autre fonction (ex. SG&A) ; ou intégrée au coût des ventes."
+        }
+      ]
+    },
+    {
+      "id": "e-les-logiciels",
+      "titre": "E. Les logiciels",
+      "niveau": 2,
+      "chemin": [
+        "3. Les immobilisations incorporelles (intangible assets)",
+        "E. Les logiciels"
+      ],
+      "contenu": [
+        {
+          "type": "tableau",
+          "lignes": [
+            [
+              "Origine",
+              "Usage",
+              "Traitement"
+            ],
+            [
+              "Acheté",
+              "Logiciel standard destiné à la revente",
+              "Charge : achats de marchandises ou coût des ventes"
+            ],
+            [
+              "Acheté",
+              "Pour usage interne",
+              "Immobilisation incorporelle si le montant est significatif"
+            ],
+            [
+              "Créé en interne",
+              "Usage interne ou externe (code source)",
+              "Coûts de conception, codage, tests, documentation… capitalisés"
+            ],
+            [
+              "Créé en interne",
+              "Pour une commande client spécifique",
+              "Charges (mais capitalisées en en-cours jusqu’à facturation ou transfert)"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "4-analyse-financiere-starbucks",
+      "titre": "4. Analyse financière : Starbucks",
+      "niveau": 1,
+      "chemin": [
+        "4. Analyse financière : Starbucks"
+      ],
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "Exercices clos fin septembre ; montants en M$."
+        }
+      ]
+    },
+    {
+      "id": "a-rentabilite",
+      "titre": "A. Rentabilité",
+      "niveau": 2,
+      "chemin": [
+        "4. Analyse financière : Starbucks",
+        "A. Rentabilité"
+      ],
+      "contenu": [
+        {
+          "type": "tableau",
+          "lignes": [
+            [
+              "",
+              "2023",
+              "2024",
+              "2025"
+            ],
+            [
+              "Chiffre d’affaires net",
+              "35 976",
+              "36 176",
+              "37 184"
+            ],
+            [
+              "Total charges d’exploitation",
+              "30 495",
+              "31 069",
+              "34 496"
+            ],
+            [
+              "Résultat d’exploitation",
+              "5 871",
+              "5 409",
+              "2 937"
+            ],
+            [
+              "Résultat net (Starbucks)",
+              "4 125",
+              "3 761",
+              "1 856"
+            ]
+          ]
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Chiffre d’affaires stable mais charges en hausse (frais de magasins, restructuration et dépréciations de 892 en 2025) → rentabilité en net recul."
+        }
+      ]
+    },
+    {
+      "id": "b-liquidite-et-solvabilite",
+      "titre": "B. Liquidité et solvabilité",
+      "niveau": 2,
+      "chemin": [
+        "4. Analyse financière : Starbucks",
+        "B. Liquidité et solvabilité"
+      ],
+      "contenu": [
+        {
+          "type": "tableau",
+          "lignes": [
+            [
+              "",
+              "2024",
+              "2025"
+            ],
+            [
+              "Actifs courants",
+              "6 847",
+              "7 382"
+            ],
+            [
+              "Passifs courants",
+              "9 070",
+              "10 210"
+            ],
+            [
+              "Current ratio",
+              "0,75",
+              "0,72"
+            ],
+            [
+              "Dette financière (CT + LT)",
+              "15 568",
+              "16 075"
+            ],
+            [
+              "Capitaux propres",
+              "–7 442",
+              "–8 089"
+            ]
+          ]
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Current ratio < 1 : pas forcément un problème de liquidité."
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Capitaux propres négatifs : pas une situation de détresse financière (déficit cumulé lié aux dividendes et rachats d’actions)."
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Produits constatés d’avance importants (cartes prépayées, programme de fidélité : 1 841 à CT, 5 773 à LT) : encaissés avant la prestation."
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Endettement élevé (≈ 16 Md$ de dette financière, plus ≈ 10,5 Md$ de dettes locatives)."
+        }
+      ]
+    },
+    {
+      "id": "c-flux-de-tresorerie",
+      "titre": "C. Flux de trésorerie",
+      "niveau": 2,
+      "chemin": [
+        "4. Analyse financière : Starbucks",
+        "C. Flux de trésorerie"
+      ],
+      "contenu": [
+        {
+          "type": "tableau",
+          "lignes": [
+            [
+              "",
+              "2023",
+              "2024",
+              "2025"
+            ],
+            [
+              "Flux d’exploitation",
+              "6 009",
+              "6 096",
+              "4 748"
+            ],
+            [
+              "Flux d’investissement",
+              "–2 271",
+              "–2 699",
+              "–2 485"
+            ],
+            [
+              "dont investissements corporels",
+              "–2 334",
+              "–2 778",
+              "–2 306"
+            ],
+            [
+              "Flux de financement",
+              "–2 991",
+              "–3 718",
+              "–2 298"
+            ],
+            [
+              "dont dividendes",
+              "–2 432",
+              "–2 585",
+              "–2 771"
+            ],
+            [
+              "dont rachats d’actions",
+              "–984",
+              "–1 267",
+              "0"
+            ],
+            [
+              "Variation de trésorerie",
+              "+733",
+              "–265",
+              "–66"
+            ]
+          ]
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Flux d’exploitation très solides : c’est ce qui permet de fonctionner avec un current ratio < 1 et des capitaux propres négatifs ; mais ils baissent en 2025."
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Investissement : surtout l’ouverture et la rénovation de magasins (≈ 2,3 Md$/an)."
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Financement : flux négatifs, dominés par les dividendes (en hausse) et les rachats d’actions (arrêtés en 2025) ; nouvelles dettes ≈ remboursements."
+        }
+      ]
+    }
+  ],
+  "jeux": [
+    {
+      "id": "FIN-CM2-01",
+      "type": "TRIER",
+      "titre": "Quel type de stock ?",
+      "consigne": null,
+      "origine": "cours (catégories) ; exemples ajoutés",
+      "hors_cours": true,
+      "section": "a-definition-et-classification",
+      "valide": true,
+      "bonus": null,
+      "question_suite": null,
+      "rappel": null,
+      "categories": [
+        "Marchandises",
+        "Matières premières",
+        "En-cours",
+        "Produits finis",
+        "Fournitures"
+      ],
+      "cartes": [
+        {
+          "texte": "Des jeans achetés par un magasin pour être revendus tels quels",
+          "categorie": "Marchandises"
+        },
+        {
+          "texte": "De la farine achetée par une boulangerie industrielle",
+          "categorie": "Matières premières"
+        },
+        {
+          "texte": "Des voitures à moitié assemblées sur la chaîne au 31 décembre",
+          "categorie": "En-cours"
+        },
+        {
+          "texte": "Une mission de conseil commencée mais pas encore facturée",
+          "categorie": "En-cours"
+        },
+        {
+          "texte": "Des smartphones terminés en attente d'expédition",
+          "categorie": "Produits finis"
+        },
+        {
+          "texte": "Du papier et des cartouches d'encre pour les bureaux",
+          "categorie": "Fournitures"
+        }
+      ],
+      "brut": "titre : Quel type de stock ?\ncatégories : Marchandises / Matières premières / En-cours / Produits finis / Fournitures\norigine : cours (catégories) ; exemples ajoutés\n- Des jeans achetés par un magasin pour être revendus tels quels → Marchandises\n- De la farine achetée par une boulangerie industrielle → Matières premières\n- Des voitures à moitié assemblées sur la chaîne au 31 décembre → En-cours\n- Une mission de conseil commencée mais pas encore facturée → En-cours\n- Des smartphones terminés en attente d'expédition → Produits finis\n- Du papier et des cartouches d'encre pour les bureaux → Fournitures"
+    },
+    {
+      "id": "FIN-CM2-02",
+      "type": "CALCUL",
+      "titre": "L'inventaire permanent",
+      "consigne": null,
+      "origine": "cours (exemple) ; générateur ajouté",
+      "hors_cours": true,
+      "section": "c-linventaire-permanent",
+      "valide": true,
+      "bonus": null,
+      "question_suite": null,
+      "rappel": null,
+      "formule": "stock final = stock initial + achats − sorties (au coût, jamais au prix de vente)",
+      "exemple": "SI 200 + achats 900 − coût des ventes 800 = 300 (le CA de 1 200 ne sert pas)",
+      "generateur": "SI 0 à 500 ; achats 100 à 2 000 ; coût des ventes inférieur à SI + achats ; CA = coût des ventes × (1,2 à 1,8) affiché comme piège",
+      "reponse": null,
+      "paires": [],
+      "tolerance_texte": "0",
+      "tolerance": {
+        "valeur": 0.0,
+        "relative": false
+      },
+      "recette": true,
+      "brut": "titre : L'inventaire permanent\nformule : stock final = stock initial + achats − sorties (au coût, jamais au prix de vente)\nexemple : SI 200 + achats 900 − coût des ventes 800 = 300 (le CA de 1 200 ne sert pas)\ngénérateur : SI 0 à 500 ; achats 100 à 2 000 ; coût des ventes inférieur à SI + achats ; CA = coût des ventes × (1,2 à 1,8) affiché comme piège\ntolérance : 0\norigine : cours (exemple) ; générateur ajouté"
+    },
+    {
+      "id": "FIN-CM2-03",
+      "type": "TRIER",
+      "titre": "Depreciation, amortization, depletion ou rien ?",
+      "consigne": "Comment répartit-on systématiquement le coût de chaque actif ?",
+      "origine": "cours",
+      "hors_cours": false,
+      "section": "a-typologie-des-actifs-non-courants",
+      "valide": true,
+      "bonus": null,
+      "question_suite": null,
+      "rappel": "impairment (dépréciation) = perte de valeur non systématique, possible pour tous ; rare pour les corporels, fréquente pour goodwill, marques et participations",
+      "categories": [
+        "Amortissement (depreciation)",
+        "Amortissement (amortization)",
+        "Épuisement (depletion)",
+        "Aucune répartition systématique"
+      ],
+      "cartes": [
+        {
+          "texte": "Un bâtiment industriel",
+          "categorie": "Amortissement (depreciation)"
+        },
+        {
+          "texte": "Une machine-outil",
+          "categorie": "Amortissement (depreciation)"
+        },
+        {
+          "texte": "Un brevet valable 20 ans",
+          "categorie": "Amortissement (amortization)"
+        },
+        {
+          "texte": "Un logiciel acheté",
+          "categorie": "Amortissement (amortization)"
+        },
+        {
+          "texte": "Un gisement de pétrole",
+          "categorie": "Épuisement (depletion)"
+        },
+        {
+          "texte": "Une carrière",
+          "categorie": "Épuisement (depletion)"
+        },
+        {
+          "texte": "Un terrain",
+          "categorie": "Aucune répartition systématique"
+        },
+        {
+          "texte": "Une marque (durée de vie indéfinie)",
+          "categorie": "Aucune répartition systématique"
+        },
+        {
+          "texte": "Le goodwill",
+          "categorie": "Aucune répartition systématique"
+        },
+        {
+          "texte": "Une participation dans une autre société",
+          "categorie": "Aucune répartition systématique"
+        }
+      ],
+      "brut": "titre : Depreciation, amortization, depletion ou rien ?\nconsigne : Comment répartit-on systématiquement le coût de chaque actif ?\ncatégories : Amortissement (depreciation) / Amortissement (amortization) / Épuisement (depletion) / Aucune répartition systématique\norigine : cours\n- Un bâtiment industriel → Amortissement (depreciation)\n- Une machine-outil → Amortissement (depreciation)\n- Un brevet valable 20 ans → Amortissement (amortization)\n- Un logiciel acheté → Amortissement (amortization)\n- Un gisement de pétrole → Épuisement (depletion)\n- Une carrière → Épuisement (depletion)\n- Un terrain → Aucune répartition systématique\n- Une marque (durée de vie indéfinie) → Aucune répartition systématique\n- Le goodwill → Aucune répartition systématique\n- Une participation dans une autre société → Aucune répartition systématique\nrappel : impairment (dépréciation) = perte de valeur non systématique, possible pour tous ; rare pour les corporels, fréquente pour goodwill, marques et participations"
+    },
+    {
+      "id": "FIN-CM2-04",
+      "type": "CALCUL",
+      "titre": "Amortissement linéaire et dégressif",
+      "consigne": null,
+      "origine": "cours (exemple) ; générateur ajouté",
+      "hors_cours": true,
+      "section": "methode-degressive-double-declining-bala",
+      "valide": true,
+      "bonus": null,
+      "question_suite": "quelle méthode réduit le plus le résultat imposable au début ? → la dégressive",
+      "rappel": null,
+      "formule": "base amortissable = coût − valeur résiduelle ; linéaire : dotation = base / durée ; dégressif : taux = 2 × taux linéaire, appliqué à la valeur nette de début d'année, puis passage au linéaire à mi-vie sur la durée restante",
+      "exemple": "coût 6 000, VR 0, 5 ans → linéaire 1 200/an ; dégressif 40 % : 2 400, 1 440, puis 2 160 / 3 = 720/an (années 3 à 5)",
+      "generateur": "coût 1 000 à 50 000 ; VR 0 ou 5 à 15 % du coût ; durée 4 à 10 ans ; demander la dotation d'une année tirée au hasard, la valeur nette et les amortissements cumulés",
+      "reponse": null,
+      "paires": [],
+      "tolerance_texte": "1 unité",
+      "tolerance": {
+        "valeur": 1.0,
+        "relative": false
+      },
+      "recette": true,
+      "brut": "titre : Amortissement linéaire et dégressif\nformule : base amortissable = coût − valeur résiduelle ; linéaire : dotation = base / durée ; dégressif : taux = 2 × taux linéaire, appliqué à la valeur nette de début d'année, puis passage au linéaire à mi-vie sur la durée restante\nexemple : coût 6 000, VR 0, 5 ans → linéaire 1 200/an ; dégressif 40 % : 2 400, 1 440, puis 2 160 / 3 = 720/an (années 3 à 5)\ngénérateur : coût 1 000 à 50 000 ; VR 0 ou 5 à 15 % du coût ; durée 4 à 10 ans ; demander la dotation d'une année tirée au hasard, la valeur nette et les amortissements cumulés\nquestion suite : quelle méthode réduit le plus le résultat imposable au début ? → la dégressive\ntolérance : 1 unité\norigine : cours (exemple) ; générateur ajouté"
+    },
+    {
+      "id": "FIN-CM2-05",
+      "type": "CALCUL",
+      "titre": "Céder une immobilisation",
+      "consigne": null,
+      "origine": "cours (exemple) ; générateur ajouté",
+      "hors_cours": true,
+      "section": "cession-dun-actif-non-courant",
+      "valide": true,
+      "bonus": null,
+      "question_suite": null,
+      "rappel": null,
+      "formule": "valeur nette = coût brut − amortissements cumulés ; plus- ou moins-value = prix de cession − valeur nette",
+      "exemple": "coût 6 000, amortissements cumulés 4 800 → valeur nette 1 200 ; vendu 2 500 → plus-value de 1 300",
+      "generateur": "coût 1 000 à 50 000 ; amortissements cumulés 10 à 95 % du coût ; prix de cession 0 à 60 % du coût",
+      "reponse": null,
+      "paires": [],
+      "tolerance_texte": "0",
+      "tolerance": {
+        "valeur": 0.0,
+        "relative": false
+      },
+      "recette": true,
+      "brut": "titre : Céder une immobilisation\nformule : valeur nette = coût brut − amortissements cumulés ; plus- ou moins-value = prix de cession − valeur nette\nexemple : coût 6 000, amortissements cumulés 4 800 → valeur nette 1 200 ; vendu 2 500 → plus-value de 1 300\ngénérateur : coût 1 000 à 50 000 ; amortissements cumulés 10 à 95 % du coût ; prix de cession 0 à 60 % du coût\ntolérance : 0\norigine : cours (exemple) ; générateur ajouté"
+    },
+    {
+      "id": "FIN-CM2-06",
+      "type": "TROUS",
+      "titre": "Les définitions des normes IAS (stocks, immobilisations)",
+      "consigne": null,
+      "origine": "cours",
+      "hors_cours": false,
+      "section": "cession-dun-actif-non-courant",
+      "valide": true,
+      "bonus": null,
+      "question_suite": null,
+      "rappel": null,
+      "textes": [
+        [
+          {
+            "texte": "Inventories are assets: held for "
+          },
+          {
+            "trou": "sale"
+          },
+          {
+            "texte": " in the ordinary course of business; in the process of "
+          },
+          {
+            "trou": "production"
+          },
+          {
+            "texte": " for such sale; or in the form of materials or "
+          },
+          {
+            "trou": "supplies"
+          },
+          {
+            "texte": " to be consumed in the production process or in the rendering of services. — IAS 2"
+          }
+        ],
+        [
+          {
+            "texte": "Property, plant and equipment are "
+          },
+          {
+            "trou": "tangible"
+          },
+          {
+            "texte": " items that are held by an entity for use in the production or supply of goods or services, for rental to others, or for "
+          },
+          {
+            "trou": "administrative purposes"
+          },
+          {
+            "texte": "; and are expected to be used during more than "
+          },
+          {
+            "trou": "one period"
+          },
+          {
+            "texte": ". — IAS 16"
+          }
+        ],
+        [
+          {
+            "texte": "Depreciation: "
+          },
+          {
+            "trou": "systematic allocation"
+          },
+          {
+            "texte": " of the "
+          },
+          {
+            "trou": "depreciable amount"
+          },
+          {
+            "texte": " of an asset over its "
+          },
+          {
+            "trou": "useful life"
+          },
+          {
+            "texte": ". — IAS 16"
+          }
+        ],
+        [
+          {
+            "texte": "Impairment loss: the amount by which the "
+          },
+          {
+            "trou": "carrying amount"
+          },
+          {
+            "texte": " of an asset exceeds its "
+          },
+          {
+            "trou": "recoverable amount"
+          },
+          {
+            "texte": ". — IAS 16"
+          }
+        ]
+      ],
+      "distracteurs": [
+        "intangible",
+        "market value",
+        "fair value",
+        "one year"
+      ],
+      "brut": "titre : Les définitions des normes IAS (stocks, immobilisations)\norigine : cours\ntexte : Inventories are assets: held for {sale} in the ordinary course of business; in the process of {production} for such sale; or in the form of materials or {supplies} to be consumed in the production process or in the rendering of services. — IAS 2\ntexte : Property, plant and equipment are {tangible} items that are held by an entity for use in the production or supply of goods or services, for rental to others, or for {administrative purposes}; and are expected to be used during more than {one period}. — IAS 16\ntexte : Depreciation: {systematic allocation} of the {depreciable amount} of an asset over its {useful life}. — IAS 16\ntexte : Impairment loss: the amount by which the {carrying amount} of an asset exceeds its {recoverable amount}. — IAS 16\ndistracteurs : intangible, market value, fair value, one year"
+    },
+    {
+      "id": "FIN-CM2-07",
+      "type": "TRIER",
+      "titre": "Au bilan ou pas ? (IFRS 16)",
+      "consigne": "Chez le preneur, le contrat est-il inscrit au bilan (actif + dette) ?",
+      "origine": "cours (règles et exemples de faible valeur) ; situations ajoutées",
+      "hors_cours": true,
+      "section": "exemple-capitalisation-dun-equipement-lo",
+      "valide": true,
+      "bonus": null,
+      "question_suite": null,
+      "rappel": "IFRS 16 (applicable en 2019) remplace IAS 17, qui laissait les locations simples hors bilan ; courte durée = 12 mois ou moins, sans option d'achat",
+      "categories": [
+        "Au bilan (actif + dette)",
+        "Exception : courte durée",
+        "Exception : faible valeur"
+      ],
+      "cartes": [
+        {
+          "texte": "Un bail de 9 ans pour un local commercial",
+          "categorie": "Au bilan (actif + dette)"
+        },
+        {
+          "texte": "La location d'un avion sur 6 ans",
+          "categorie": "Au bilan (actif + dette)"
+        },
+        {
+          "texte": "La location d'une voiture pendant 8 mois, sans option d'achat",
+          "categorie": "Exception : courte durée"
+        },
+        {
+          "texte": "La location d'une voiture pendant 8 mois, avec une option d'achat",
+          "categorie": "Au bilan (actif + dette)"
+        },
+        {
+          "texte": "La location de 30 tablettes pour les commerciaux",
+          "categorie": "Exception : faible valeur"
+        },
+        {
+          "texte": "La location de téléphones et de petit mobilier de bureau",
+          "categorie": "Exception : faible valeur"
+        },
+        {
+          "texte": "Un composant fortement intégré à une chaîne de production",
+          "categorie": "Au bilan (actif + dette)"
+        }
+      ],
+      "brut": "titre : Au bilan ou pas ? (IFRS 16)\nconsigne : Chez le preneur, le contrat est-il inscrit au bilan (actif + dette) ?\ncatégories : Au bilan (actif + dette) / Exception : courte durée / Exception : faible valeur\norigine : cours (règles et exemples de faible valeur) ; situations ajoutées\n- Un bail de 9 ans pour un local commercial → Au bilan (actif + dette)\n- La location d'un avion sur 6 ans → Au bilan (actif + dette)\n- La location d'une voiture pendant 8 mois, sans option d'achat → Exception : courte durée\n- La location d'une voiture pendant 8 mois, avec une option d'achat → Au bilan (actif + dette)\n- La location de 30 tablettes pour les commerciaux → Exception : faible valeur\n- La location de téléphones et de petit mobilier de bureau → Exception : faible valeur\n- Un composant fortement intégré à une chaîne de production → Au bilan (actif + dette)\nrappel : IFRS 16 (applicable en 2019) remplace IAS 17, qui laissait les locations simples hors bilan ; courte durée = 12 mois ou moins, sans option d'achat"
+    },
+    {
+      "id": "FIN-CM2-08",
+      "type": "CALCUL",
+      "titre": "Écarts d'évaluation et goodwill",
+      "consigne": null,
+      "origine": "formules du cours ; exemple et générateur ajoutés",
+      "hors_cours": true,
+      "section": "b-le-goodwill",
+      "valide": true,
+      "bonus": null,
+      "question_suite": "comment traite-t-on le goodwill ? → pas d'amortissement, test de dépréciation annuel (IAS 36), aucune reprise",
+      "rappel": null,
+      "formule": "écart de première consolidation = coût des titres − quote-part de la valeur comptable ; écarts d'évaluation = juste valeur − valeur comptable des actifs et passifs identifiables ; goodwill = prix d'acquisition − juste valeur des actifs et passifs identifiables acquis",
+      "exemple": "prix 500 pour 100 % ; valeur comptable 300 ; juste valeur 380 → écart de 1re consolidation 200 = écarts d'évaluation 80 + goodwill 120",
+      "generateur": "prix 100 à 2 000 ; valeur comptable 30 à 80 % du prix ; juste valeur entre la valeur comptable et le prix",
+      "reponse": null,
+      "paires": [],
+      "tolerance_texte": "0",
+      "tolerance": {
+        "valeur": 0.0,
+        "relative": false
+      },
+      "recette": true,
+      "brut": "titre : Écarts d'évaluation et goodwill\nformule : écart de première consolidation = coût des titres − quote-part de la valeur comptable ; écarts d'évaluation = juste valeur − valeur comptable des actifs et passifs identifiables ; goodwill = prix d'acquisition − juste valeur des actifs et passifs identifiables acquis\nexemple : prix 500 pour 100 % ; valeur comptable 300 ; juste valeur 380 → écart de 1re consolidation 200 = écarts d'évaluation 80 + goodwill 120\ngénérateur : prix 100 à 2 000 ; valeur comptable 30 à 80 % du prix ; juste valeur entre la valeur comptable et le prix\nquestion suite : comment traite-t-on le goodwill ? → pas d'amortissement, test de dépréciation annuel (IAS 36), aucune reprise\ntolérance : 0\norigine : formules du cours ; exemple et générateur ajoutés"
+    },
+    {
+      "id": "FIN-CM2-09",
+      "type": "CITER",
+      "titre": "Les 6 conditions de capitalisation du développement (IAS 38, § 57)",
+      "consigne": null,
+      "origine": "cours",
+      "hors_cours": false,
+      "section": "impact-sur-le-resultat-depense-de-r-d-de",
+      "valide": true,
+      "bonus": null,
+      "question_suite": null,
+      "rappel": null,
+      "chrono": 90,
+      "ordre": false,
+      "reponses": [
+        {
+          "reponse": "Faisabilité technique de l'achèvement",
+          "variantes": [
+            "faisabilité",
+            "faisabilité technique"
+          ]
+        },
+        {
+          "reponse": "Intention d'achever l'actif et de l'utiliser ou de le vendre",
+          "variantes": [
+            "intention",
+            "intention d'achever"
+          ]
+        },
+        {
+          "reponse": "Capacité à utiliser ou à vendre l'actif",
+          "variantes": [
+            "capacité à utiliser",
+            "capacité à vendre"
+          ]
+        },
+        {
+          "reponse": "Avantages économiques futurs probables (marché ou utilité interne)",
+          "variantes": [
+            "avantages économiques futurs",
+            "marché",
+            "avantages futurs"
+          ]
+        },
+        {
+          "reponse": "Disponibilité des ressources techniques, financières et autres",
+          "variantes": [
+            "ressources",
+            "disponibilité des ressources"
+          ]
+        },
+        {
+          "reponse": "Capacité à mesurer de façon fiable les dépenses",
+          "variantes": [
+            "mesure fiable",
+            "mesurer",
+            "évaluation fiable"
+          ]
+        }
+      ],
+      "brut": "titre : Les 6 conditions de capitalisation du développement (IAS 38, § 57)\nchrono : 90\nordre : non\norigine : cours\n- Faisabilité technique de l'achèvement || faisabilité / faisabilité technique\n- Intention d'achever l'actif et de l'utiliser ou de le vendre || intention / intention d'achever\n- Capacité à utiliser ou à vendre l'actif || capacité à utiliser / capacité à vendre\n- Avantages économiques futurs probables (marché ou utilité interne) || avantages économiques futurs / marché / avantages futurs\n- Disponibilité des ressources techniques, financières et autres || ressources / disponibilité des ressources\n- Capacité à mesurer de façon fiable les dépenses || mesure fiable / mesurer / évaluation fiable"
+    },
+    {
+      "id": "FIN-CM2-10",
+      "type": "CALCUL",
+      "titre": "Capitaliser la R&D : l'effet sur le résultat",
+      "consigne": null,
+      "origine": "cours (exemple) ; générateur ajouté",
+      "hors_cours": true,
+      "section": "impact-sur-le-resultat-depense-de-r-d-de",
+      "valide": true,
+      "bonus": null,
+      "question_suite": "pourquoi parle-t-on de cercle vicieux ? → les amortissements des projets passés deviennent si lourds qu'il faut continuer à capitaliser pour les compenser",
+      "rappel": null,
+      "formule": "année 1 : impact = dépense − dépense / durée ; années suivantes : − dépense / durée ; total sur la période = 0",
+      "exemple": "150 amortis sur 5 ans → +120 en année 1, puis −30 par an ; total 0",
+      "generateur": "dépense 50 à 5 000 ; durée 3 à 8 ans ; demander l'impact d'une année tirée au hasard",
+      "reponse": null,
+      "paires": [],
+      "tolerance_texte": "0,5",
+      "tolerance": {
+        "valeur": 0.5,
+        "relative": false
+      },
+      "recette": true,
+      "brut": "titre : Capitaliser la R&D : l'effet sur le résultat\nformule : année 1 : impact = dépense − dépense / durée ; années suivantes : − dépense / durée ; total sur la période = 0\nexemple : 150 amortis sur 5 ans → +120 en année 1, puis −30 par an ; total 0\ngénérateur : dépense 50 à 5 000 ; durée 3 à 8 ans ; demander l'impact d'une année tirée au hasard\nquestion suite : pourquoi parle-t-on de cercle vicieux ? → les amortissements des projets passés deviennent si lourds qu'il faut continuer à capitaliser pour les compenser\ntolérance : 0,5\norigine : cours (exemple) ; générateur ajouté"
+    },
+    {
+      "id": "FIN-CM2-11",
+      "type": "TRIER",
+      "titre": "Reconnu à l'actif ou non ?",
+      "consigne": null,
+      "origine": "cours",
+      "hors_cours": false,
+      "section": "e-les-logiciels",
+      "valide": true,
+      "bonus": null,
+      "question_suite": null,
+      "rappel": null,
+      "categories": [
+        "Reconnu à l'actif",
+        "En charges",
+        "Jamais reconnu"
+      ],
+      "cartes": [
+        {
+          "texte": "Une liste de clients achetée séparément",
+          "categorie": "Reconnu à l'actif"
+        },
+        {
+          "texte": "La marque d'une société rachetée, que celle-ci n'avait pas inscrite à son bilan",
+          "categorie": "Reconnu à l'actif"
+        },
+        {
+          "texte": "Une marque créée et développée en interne",
+          "categorie": "Jamais reconnu"
+        },
+        {
+          "texte": "Une liste de clients constituée en interne",
+          "categorie": "Jamais reconnu"
+        },
+        {
+          "texte": "Les dépenses de recherche",
+          "categorie": "En charges"
+        },
+        {
+          "texte": "Des frais de développement qui remplissent les 6 conditions d'IAS 38",
+          "categorie": "Reconnu à l'actif"
+        },
+        {
+          "texte": "Un logiciel standard acheté pour être revendu",
+          "categorie": "En charges"
+        },
+        {
+          "texte": "Un logiciel acheté pour un usage interne, d'un montant significatif",
+          "categorie": "Reconnu à l'actif"
+        },
+        {
+          "texte": "Un logiciel développé en interne pour l'usage de l'entreprise",
+          "categorie": "Reconnu à l'actif"
+        }
+      ],
+      "brut": "titre : Reconnu à l'actif ou non ?\ncatégories : Reconnu à l'actif / En charges / Jamais reconnu\norigine : cours\n- Une liste de clients achetée séparément → Reconnu à l'actif\n- La marque d'une société rachetée, que celle-ci n'avait pas inscrite à son bilan → Reconnu à l'actif\n- Une marque créée et développée en interne → Jamais reconnu\n- Une liste de clients constituée en interne → Jamais reconnu\n- Les dépenses de recherche → En charges\n- Des frais de développement qui remplissent les 6 conditions d'IAS 38 → Reconnu à l'actif\n- Un logiciel standard acheté pour être revendu → En charges\n- Un logiciel acheté pour un usage interne, d'un montant significatif → Reconnu à l'actif\n- Un logiciel développé en interne pour l'usage de l'entreprise → Reconnu à l'actif"
+    },
+    {
+      "id": "FIN-CM2-12",
+      "type": "CAS",
+      "titre": "Starbucks est-il en danger ?",
+      "consigne": null,
+      "origine": "cours",
+      "hors_cours": false,
+      "section": "c-flux-de-tresorerie",
+      "valide": true,
+      "bonus": null,
+      "question_suite": null,
+      "rappel": null,
+      "enonce": "En 2025, Starbucks a un current ratio de 0,72 et des capitaux propres de −8 089 M$. Que faut-il en conclure ?",
+      "choix": [
+        {
+          "lettre": "A",
+          "texte": "Pas de détresse : les capitaux propres négatifs viennent des dividendes et rachats d'actions, et de solides flux d'exploitation couvrent le court terme"
+        },
+        {
+          "lettre": "B",
+          "texte": "Starbucks est en quasi-faillite, comme Norwegian en 2020"
+        },
+        {
+          "lettre": "C",
+          "texte": "Starbucks ne peut plus payer ses fournisseurs"
+        },
+        {
+          "lettre": "D",
+          "texte": "Starbucks a perdu de l'argent chaque année"
+        }
+      ],
+      "bonne": "A",
+      "explication": "flux d'exploitation de 4,7 à 6,1 Md$ par an ; produits constatés d'avance (cartes prépayées, fidélité) encaissés avant la prestation. Point de vigilance : la rentabilité recule (résultat net de 4 125 à 1 856 M$) et l'endettement est élevé.",
+      "brut": "titre : Starbucks est-il en danger ?\nénoncé : En 2025, Starbucks a un current ratio de 0,72 et des capitaux propres de −8 089 M$. Que faut-il en conclure ?\nchoix :\n- A) Pas de détresse : les capitaux propres négatifs viennent des dividendes et rachats d'actions, et de solides flux d'exploitation couvrent le court terme\n- B) Starbucks est en quasi-faillite, comme Norwegian en 2020\n- C) Starbucks ne peut plus payer ses fournisseurs\n- D) Starbucks a perdu de l'argent chaque année\nbonne : A\nexplication : flux d'exploitation de 4,7 à 6,1 Md$ par an ; produits constatés d'avance (cartes prépayées, fidélité) encaissés avant la prestation. Point de vigilance : la rentabilité recule (résultat net de 4 125 à 1 856 M$) et l'endettement est élevé.\norigine : cours"
+    }
+  ],
+  "alertes": {
+    "erreurs": [],
+    "avertissements": []
+  }
+}

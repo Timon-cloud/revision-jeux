@@ -1,0 +1,1725 @@
+{
+  "matiere": "Comptabilité",
+  "matiere_id": "comptabilite",
+  "seance": "CM3",
+  "fichier": "Management_financier_CM1-CM3_annote.docx",
+  "titre_cours": "Corporate Financial Management",
+  "titre_seance": "CM3 – Actifs financiers et regroupements d’entreprises",
+  "legende": {
+    "texte": [
+      "Ce document est un cours annoté pour générer des jeux de révision (type JetPunk). Il regroupe les cours CM1 à CM3 de Management financier de l'entreprise ; chaque cours commence par son Titre et son Sous-titre.",
+      "Tout ce qui est entre [[JEU id | TYPE]] et [[/JEU]] est une annotation de jeu ; tout le reste est le cours. Chaque jeu porte sur la partie du cours juste au-dessus de lui.",
+      "Identifiants : FIN-CMn-xx (FIN = management financier, n = numéro du cours).",
+      "Langue : français ; les termes anglais du cours (current ratio, goodwill, FVTOCI…) sont gardés et acceptés comme variantes. Les définitions officielles restent en anglais, mot pour mot.",
+      "Champs communs : titre, consigne, origine (cours = tiré du cours ; ajouté = situation, donnée ou fait qui ne vient pas du cours, à vérifier).",
+      "Listes : une ligne par élément, qui commence par « - ». Images : « image » donne le nom du fichier dans word/media/ de ce .docx (ex. image5.png).",
+      "CITER = tout citer avec chrono, réservé aux listes à savoir mot pour mot. Champs : chrono (secondes), ordre (oui/non). Réponses : « - réponse || variantes acceptées séparées par / ». Correction tolérante (casse, accents, petites fautes).",
+      "TROUS = texte à trous. Les mots entre {accolades} disparaissent ; le joueur les tape ou les choisit parmi les mots retirés + distracteurs.",
+      "RELIER = deux colonnes. « - gauche ⇄ droite ».",
+      "TRIER = ranger des situations concrètes dans des catégories. « catégories : A / B » puis « - situation → catégorie ».",
+      "CLASSER = ordonner des chiffres ou des dates. Champs : critère, sens. « - élément = valeur ». Les ex aequo sont acceptés dans les deux ordres.",
+      "CAS = cas pratique à choix. Champs : énoncé, choix (« - A) … »), bonne, explication.",
+      "ANALYSE = reconstituer problème → cause → solution → résultat à partir d'étiquettes mélangées.",
+      "CALCUL = calcul express. Champs : formule, exemple, générateur (plages pour créer de nouvelles données), tolérance. Le générateur doit produire des données cohérentes (ex. bilan équilibré) ; recalculer la réponse à partir de la formule, ne jamais l'écrire en dur.",
+      "ERREUR = trouver l'erreur. Champs : texte, puis « - passage fautif → correction ».",
+      "CARTE = placer sur une carte. Champs : niveau (pays / zone / ville / point). « - élément → lieu ». Peut avoir plusieurs étapes (champ consigne).",
+      "SCHEMA = compléter un schéma. Champs : image (ou « à dessiner »), conseil, puis « - étiquette → emplacement ».",
+      "GRAPHIQUE = lire un graphique comme un cas pratique. Champs : image (ou « à tracer »), puis « - question → réponse ».",
+      "Champ facultatif « question bonus : question → réponse » : une question posée à la fin du jeu."
+    ],
+    "types": [
+      "CITER",
+      "TROUS",
+      "RELIER",
+      "TRIER",
+      "CLASSER",
+      "CAS",
+      "ANALYSE",
+      "CALCUL",
+      "ERREUR",
+      "CARTE",
+      "SCHEMA",
+      "GRAPHIQUE"
+    ],
+    "langue": "fr"
+  },
+  "sections": [
+    {
+      "id": "sommaire",
+      "titre": "Sommaire",
+      "niveau": 1,
+      "chemin": [
+        "Sommaire"
+      ],
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "1. Les actifs financiers : le modèle du contrôle"
+        },
+        {
+          "type": "paragraphe",
+          "texte": "A. Pourcentage de contrôle et pourcentage d’intérêt"
+        },
+        {
+          "type": "paragraphe",
+          "texte": "B. Minorité passive (< 20 %)"
+        },
+        {
+          "type": "paragraphe",
+          "texte": "C. Influence notable (20-50 %) : mise en équivalence"
+        },
+        {
+          "type": "paragraphe",
+          "texte": "2. La consolidation et les regroupements d’entreprises"
+        },
+        {
+          "type": "paragraphe",
+          "texte": "A. Principe et périmètre de consolidation"
+        },
+        {
+          "type": "paragraphe",
+          "texte": "B. Exemple 1 : consolidation simple"
+        },
+        {
+          "type": "paragraphe",
+          "texte": "C. Exemple 2 : acquisition et goodwill"
+        },
+        {
+          "type": "paragraphe",
+          "texte": "D. Les intérêts minoritaires (NCI)"
+        },
+        {
+          "type": "paragraphe",
+          "texte": "E. Illustration : TotalEnergies 2025"
+        },
+        {
+          "type": "paragraphe",
+          "texte": "3. L’état du résultat global (OCI)"
+        },
+        {
+          "type": "paragraphe",
+          "texte": "A. Définitions"
+        },
+        {
+          "type": "paragraphe",
+          "texte": "B. Composantes et illustration"
+        },
+        {
+          "type": "paragraphe",
+          "texte": "4. L’information sectorielle (IFRS 8)"
+        },
+        {
+          "type": "paragraphe",
+          "texte": "A. Principes"
+        },
+        {
+          "type": "paragraphe",
+          "texte": "B. Informations à publier"
+        },
+        {
+          "type": "paragraphe",
+          "texte": "C. Illustration : LVMH 2025 et intérêt pour l’analyste"
+        },
+        {
+          "type": "paragraphe",
+          "texte": "5. Passifs, provisions et passifs éventuels"
+        },
+        {
+          "type": "paragraphe",
+          "texte": "A. Classification des passifs"
+        },
+        {
+          "type": "paragraphe",
+          "texte": "B. Les provisions"
+        },
+        {
+          "type": "paragraphe",
+          "texte": "C. Provisions vs passifs éventuels"
+        }
+      ]
+    },
+    {
+      "id": "1-les-actifs-financiers-le-modele-du-con",
+      "titre": "1. Les actifs financiers : le modèle du contrôle",
+      "niveau": 1,
+      "chemin": [
+        "1. Les actifs financiers : le modèle du contrôle"
+      ],
+      "contenu": [
+        {
+          "type": "tableau",
+          "lignes": [
+            [
+              "Niveau de contrôle",
+              "Seuil indicatif",
+              "Norme",
+              "Traitement comptable"
+            ],
+            [
+              "Minorité passive",
+              "< 20 %",
+              "IFRS 9",
+              "Juste valeur"
+            ],
+            [
+              "Minorité active (influence notable)",
+              "20 % à 50 %",
+              "IAS 28",
+              "Mise en équivalence"
+            ],
+            [
+              "Majorité (contrôle)",
+              "> 50 %",
+              "IFRS 10",
+              "Consolidation"
+            ]
+          ]
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Les pourcentages ne sont qu’un point de départ : le contrôle repose sur des critères qualitatifs (IFRS 10), à réunir tous les trois :"
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Pouvoir sur l’entité détenue ;"
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Exposition ou droits à des rendements variables du fait de ce lien ;"
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Capacité d’utiliser ce pouvoir pour influer sur le montant de ces rendements."
+        }
+      ]
+    },
+    {
+      "id": "a-pourcentage-de-controle-et-pourcentage",
+      "titre": "A. Pourcentage de contrôle et pourcentage d’intérêt",
+      "niveau": 2,
+      "chemin": [
+        "1. Les actifs financiers : le modèle du contrôle",
+        "A. Pourcentage de contrôle et pourcentage d’intérêt"
+      ],
+      "contenu": [
+        {
+          "type": "tableau",
+          "lignes": [
+            [
+              "",
+              "Pourcentage de contrôle",
+              "Pourcentage d’intérêt"
+            ],
+            [
+              "Définition",
+              "% des droits de vote détenus, directement ou indirectement",
+              "% du capital détenu, directement ou indirectement"
+            ],
+            [
+              "Sert à",
+              "Déterminer le type de relation (contrôle, influence, minorité)",
+              "Déterminer la quote-part du résultat revenant à l’investisseur"
+            ],
+            [
+              "Calcul indirect",
+              "On additionne les % des sociétés contrôlées (une chaîne s’arrête dès qu’il n’y a plus contrôle)",
+              "On multiplie les % le long de chaque chaîne, puis on additionne"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "exemple",
+      "titre": "Exemple",
+      "niveau": 3,
+      "chemin": [
+        "1. Les actifs financiers : le modèle du contrôle",
+        "A. Pourcentage de contrôle et pourcentage d’intérêt",
+        "Exemple"
+      ],
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "M détient 70 % de F1, 25 % de F2, 51 % de F3 et 15 % de F5 ; F1 détient 30 % de F2 ; F3 détient 30 % de F4 ; F4 détient 60 % de F5."
+        },
+        {
+          "type": "tableau",
+          "lignes": [
+            [
+              "Société",
+              "% de contrôle",
+              "Relation",
+              "% d’intérêt"
+            ],
+            [
+              "F1",
+              "70 %",
+              "Contrôle",
+              "70 %"
+            ],
+            [
+              "F2",
+              "30 + 25 = 55 %",
+              "Contrôle",
+              "70 × 30 + 25 = 46 %"
+            ],
+            [
+              "F3",
+              "51 %",
+              "Contrôle",
+              "51 %"
+            ],
+            [
+              "F4",
+              "30 %",
+              "Influence notable",
+              "51 × 30 = 15,3 %"
+            ],
+            [
+              "F5",
+              "15 %",
+              "Minorité passive",
+              "15 + 60 × 15,3 = 24,18 %"
+            ]
+          ]
+        },
+        {
+          "type": "paragraphe",
+          "texte": "F5 : les 60 % détenus par F4 ne comptent pas dans le contrôle de M (F4 n’est pas contrôlée), mais comptent dans l’intérêt."
+        }
+      ]
+    },
+    {
+      "id": "b-minorite-passive-20",
+      "titre": "B. Minorité passive (< 20 %)",
+      "niveau": 2,
+      "chemin": [
+        "1. Les actifs financiers : le modèle du contrôle",
+        "B. Minorité passive (< 20 %)"
+      ],
+      "contenu": [
+        {
+          "type": "tableau",
+          "lignes": [
+            [
+              "Catégorie IFRS",
+              "Condition",
+              "Variations de juste valeur"
+            ],
+            [
+              "FVTPL (juste valeur par résultat)",
+              "Instrument de capitaux propres détenu à des fins de transaction (≈ trading securities en US GAAP)",
+              "Gain ou perte au compte de résultat"
+            ],
+            [
+              "FVTOCI (juste valeur par OCI)",
+              "Non détenu à des fins de transaction + option exercée à l’acquisition, irrévocable (≈ available-for-sale en US GAAP)",
+              "En autres éléments du résultat global (OCI), pas au compte de résultat"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "c-influence-notable-20-50-mise-en-equiva",
+      "titre": "C. Influence notable (20-50 %) : mise en équivalence",
+      "niveau": 2,
+      "chemin": [
+        "1. Les actifs financiers : le modèle du contrôle",
+        "C. Influence notable (20-50 %) : mise en équivalence"
+      ],
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "IAS 28 : participation de « minorité active » = influence notable sans contrôle."
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Capacité à influencer les décisions de financement, d’exploitation et de distribution de dividendes ; relation de long terme."
+        }
+      ]
+    },
+    {
+      "id": "methode-de-la-mise-en-equivalence-chez-l",
+      "titre": "Méthode de la mise en équivalence (chez l’investisseur)",
+      "niveau": 3,
+      "chemin": [
+        "1. Les actifs financiers : le modèle du contrôle",
+        "C. Influence notable (20-50 %) : mise en équivalence",
+        "Méthode de la mise en équivalence (chez l’investisseur)"
+      ],
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "À l’achat : titres enregistrés au coût."
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Quand l’entité publie son résultat : la valeur des titres augmente (diminue) de la quote-part de bénéfice (perte)."
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Contrepartie : « quote-part de résultat des sociétés mises en équivalence » au compte de résultat."
+        }
+      ]
+    },
+    {
+      "id": "2-la-consolidation-et-les-regroupements",
+      "titre": "2. La consolidation et les regroupements d’entreprises",
+      "niveau": 1,
+      "chemin": [
+        "2. La consolidation et les regroupements d’entreprises"
+      ],
+      "contenu": []
+    },
+    {
+      "id": "a-principe-et-perimetre-de-consolidation",
+      "titre": "A. Principe et périmètre de consolidation",
+      "niveau": 2,
+      "chemin": [
+        "2. La consolidation et les regroupements d’entreprises",
+        "A. Principe et périmètre de consolidation"
+      ],
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "Un seul jeu d’états financiers pour toutes les sociétés du groupe, représentant leur situation comme un tout."
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Périmètre = société mère + sociétés qu’elle contrôle (filiales)."
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Groupe (IFRS 10) = mère et filiales : chaque société garde son existence juridique mais elles sont liées par des participations."
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Définition économique, pas juridique : un groupe n’est pas une personne morale ; pas d’impôt sur les sociétés sur les comptes consolidés."
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Les sociétés cotées publient la liste de leurs filiales (ex. Microsoft, annexe 21 du 10-K)."
+        }
+      ]
+    },
+    {
+      "id": "exceptions-a-lobligation-de-consolider",
+      "titre": "Exceptions à l’obligation de consolider",
+      "niveau": 3,
+      "chemin": [
+        "2. La consolidation et les regroupements d’entreprises",
+        "A. Principe et périmètre de consolidation",
+        "Exceptions à l’obligation de consolider"
+      ],
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "Mère = entité d’investissement (ex. fonds de private equity) → filiales en FVTPL."
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Mère elle-même filiale d’une autre entité (en général non cotée) → c’est sa propre mère qui consolide."
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Filiale détenue en vue de la vente → au plus bas de la valeur comptable et de la juste valeur diminuée des coûts de vente."
+        }
+      ]
+    },
+    {
+      "id": "b-exemple-1-consolidation-simple",
+      "titre": "B. Exemple 1 : consolidation simple",
+      "niveau": 2,
+      "chemin": [
+        "2. La consolidation et les regroupements d’entreprises",
+        "B. Exemple 1 : consolidation simple"
+      ],
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "M détient 60 % de F (titres : 400) ; M a une créance de 10 sur F."
+        },
+        {
+          "type": "tableau",
+          "lignes": [
+            [
+              "Actif",
+              "M",
+              "F",
+              "Conso",
+              "Passif",
+              "M",
+              "F",
+              "Conso"
+            ],
+            [
+              "Immobilisations corporelles",
+              "0",
+              "200",
+              "200",
+              "Capitaux propres",
+              "775",
+              "185",
+              "560"
+            ],
+            [
+              "Titres de F",
+              "400",
+              "0",
+              "0",
+              "Résultat net",
+              "50",
+              "100",
+              "150"
+            ],
+            [
+              "Stocks",
+              "100",
+              "150",
+              "250",
+              "Dettes financières",
+              "75",
+              "15",
+              "90"
+            ],
+            [
+              "Créances clients",
+              "125",
+              "175",
+              "290",
+              "Dettes fournisseurs",
+              "100",
+              "150",
+              "240"
+            ],
+            [
+              "Trésorerie",
+              "500",
+              "150",
+              "650",
+              "Autres dettes courantes",
+              "125",
+              "225",
+              "350"
+            ],
+            [
+              "Total",
+              "1 125",
+              "675",
+              "1 390",
+              "Total",
+              "1 125",
+              "675",
+              "1 390"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "mecanismes-cles",
+      "titre": "Mécanismes clés",
+      "niveau": 3,
+      "chemin": [
+        "2. La consolidation et les regroupements d’entreprises",
+        "B. Exemple 1 : consolidation simple",
+        "Mécanismes clés"
+      ],
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "On additionne les postes, puis on élimine les opérations intragroupe."
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Titres de la filiale éliminés contre ses capitaux propres :"
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Capitaux propres consolidés = CP de M + CP de F – titres de F (775 + 185 – 400 = 560)"
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Créances / dettes réciproques annulées : créances clients 300 – 10 = 290 ; fournisseurs 250 – 10 = 240 (idem pour toute position intragroupe)."
+        }
+      ]
+    },
+    {
+      "id": "c-exemple-2-acquisition-et-goodwill",
+      "titre": "C. Exemple 2 : acquisition et goodwill",
+      "niveau": 2,
+      "chemin": [
+        "2. La consolidation et les regroupements d’entreprises",
+        "C. Exemple 2 : acquisition et goodwill"
+      ],
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "M acquiert 60 % de F le 31 décembre pour 400 (mêmes bilans, créance de 10)."
+        },
+        {
+          "type": "paragraphe",
+          "texte": "F possède une marque non reconnue dans son bilan (générée en interne), de juste valeur 25."
+        }
+      ]
+    },
+    {
+      "id": "etapes-a-la-date-dacquisition",
+      "titre": "Étapes à la date d’acquisition",
+      "niveau": 3,
+      "chemin": [
+        "2. La consolidation et les regroupements d’entreprises",
+        "C. Exemple 2 : acquisition et goodwill",
+        "Étapes à la date d’acquisition"
+      ],
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "Réévaluer F à la juste valeur : marque +25 → capitaux propres de F à la JV = 185 + 25 = 210 (+ résultat 100 = 310)."
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Calculer le goodwill : prix payé – quote-part de l’actif net à la JV :"
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Goodwill = 400 – 60 % × (210 + 100) = 400 – 186 = 214"
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Capitaux propres consolidés :"
+        },
+        {
+          "type": "paragraphe",
+          "texte": "825 (M) + 310 (F à la JV) – 400 (prix payé) + 214 (goodwill) = 949"
+        },
+        {
+          "type": "tableau",
+          "lignes": [
+            [
+              "Actif consolidé",
+              "Montant",
+              "Passif consolidé",
+              "Montant"
+            ],
+            [
+              "Immobilisations corporelles",
+              "200",
+              "Capitaux propres",
+              "899"
+            ],
+            [
+              "Marque",
+              "25",
+              "Résultat net",
+              "50"
+            ],
+            [
+              "Goodwill",
+              "214",
+              "Dettes financières",
+              "90"
+            ],
+            [
+              "Stocks",
+              "250",
+              "Dettes fournisseurs",
+              "240"
+            ],
+            [
+              "Créances clients",
+              "290",
+              "Autres dettes courantes",
+              "350"
+            ],
+            [
+              "Trésorerie",
+              "650",
+              "",
+              ""
+            ],
+            [
+              "Total",
+              "1 629",
+              "Total",
+              "1 629"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "a-retenir",
+      "titre": "À retenir",
+      "niveau": 3,
+      "chemin": [
+        "2. La consolidation et les regroupements d’entreprises",
+        "C. Exemple 2 : acquisition et goodwill",
+        "À retenir"
+      ],
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "Une acquisition n’a pas d’impact immédiat sur le résultat du groupe."
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Les résultats accumulés avant l’acquisition (y compris ceux de l’exercice en cours) ne sont pas un revenu de l’acquéreur : seul le résultat de M (50) apparaît."
+        }
+      ]
+    },
+    {
+      "id": "d-les-interets-minoritaires-nci",
+      "titre": "D. Les intérêts minoritaires (NCI)",
+      "niveau": 2,
+      "chemin": [
+        "2. La consolidation et les regroupements d’entreprises",
+        "D. Les intérêts minoritaires (NCI)"
+      ],
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "Les comptes consolidés intègrent 100 % de F alors que M n’en possède que 60 % → la part non détenue = intérêts minoritaires (non-controlling interests, NCI)."
+        },
+        {
+          "type": "paragraphe",
+          "texte": "NCI = part des actifs et passifs de F contrôlée par M mais non détenue par M."
+        },
+        {
+          "type": "paragraphe",
+          "texte": "NCI = % d’intérêt des minoritaires × capitaux propres de F"
+        },
+        {
+          "type": "tableau",
+          "lignes": [
+            [
+              "",
+              "Exemple 1 (consolidation)",
+              "Exemple 2 (acquisition au 31/12)"
+            ],
+            [
+              "NCI dans le résultat",
+              "40 % × 100 = 40",
+              "0 (acquisition le dernier jour de l’exercice)"
+            ],
+            [
+              "NCI dans les capitaux propres",
+              "40 % × 185 = 74 (hors résultat)",
+              "40 % × 310 = 124"
+            ],
+            [
+              "Part du groupe dans le résultat",
+              "150 – 40 = 110",
+              "Résultat de M = 50"
+            ],
+            [
+              "Part du groupe dans les capitaux propres",
+              "560 – 74 = 486",
+              "825 + 186 – 400 + 214 = 825"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "e-illustration-totalenergies-2025",
+      "titre": "E. Illustration : TotalEnergies 2025",
+      "niveau": 2,
+      "chemin": [
+        "2. La consolidation et les regroupements d’entreprises",
+        "E. Illustration : TotalEnergies 2025"
+      ],
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "Bilan : capitaux propres totaux 117 523 M$, dont part du groupe 114 883 et intérêts minoritaires 2 640, présentés dans les capitaux propres."
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Compte de résultat : résultat net consolidé 13 357 M$, dont part du groupe 13 127 et minoritaires 230."
+        }
+      ]
+    },
+    {
+      "id": "3-letat-du-resultat-global-oci",
+      "titre": "3. L’état du résultat global (OCI)",
+      "niveau": 1,
+      "chemin": [
+        "3. L’état du résultat global (OCI)"
+      ],
+      "contenu": []
+    },
+    {
+      "id": "a-definitions",
+      "titre": "A. Définitions",
+      "niveau": 2,
+      "chemin": [
+        "3. L’état du résultat global (OCI)",
+        "A. Définitions"
+      ],
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "Pas de définition du « comprehensive income » en tant que tel par l’IASB."
+        },
+        {
+          "type": "citation",
+          "texte": "“Total comprehensive income: change in equity during a period resulting from transactions and other events, other than those changes resulting from transactions with owners in their capacity as owners.”"
+        },
+        {
+          "type": "citation",
+          "texte": "— IAS 1 (2022), § 7"
+        },
+        {
+          "type": "citation",
+          "texte": "“Other comprehensive income: items of income and expense (including reclassification adjustments) that are not recognized in profit or loss as required or permitted by other IFRSs.”"
+        },
+        {
+          "type": "citation",
+          "texte": "— IAS 1 (2022), § 7"
+        }
+      ]
+    },
+    {
+      "id": "b-composantes-et-illustration",
+      "titre": "B. Composantes et illustration",
+      "niveau": 2,
+      "chemin": [
+        "3. L’état du résultat global (OCI)",
+        "B. Composantes et illustration"
+      ],
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "Résultat global total = Résultat net + Autres éléments du résultat global (OCI)"
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Composantes de l’OCI : certains écarts de change (conversion), gains et pertes de réévaluation des actifs en FVTOCI, écarts actuariels sur régimes de retraite à prestations définies."
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Distinction : éléments non recyclables en résultat vs éléments potentiellement recyclables en résultat."
+        },
+        {
+          "type": "tableau",
+          "lignes": [
+            [
+              "TotalEnergies 2025 (M$)",
+              "Montant"
+            ],
+            [
+              "Résultat net consolidé",
+              "13 357"
+            ],
+            [
+              "OCI non recyclables en résultat",
+              "+8 637"
+            ],
+            [
+              "OCI potentiellement recyclables en résultat",
+              "–8 331"
+            ],
+            [
+              "Total OCI (net)",
+              "+306"
+            ],
+            [
+              "Résultat global",
+              "13 663"
+            ],
+            [
+              "dont part du groupe / minoritaires",
+              "13 356 / 307"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "4-linformation-sectorielle-ifrs-8",
+      "titre": "4. L’information sectorielle (IFRS 8)",
+      "niveau": 1,
+      "chemin": [
+        "4. L’information sectorielle (IFRS 8)"
+      ],
+      "contenu": []
+    },
+    {
+      "id": "a-principes",
+      "titre": "A. Principes",
+      "niveau": 2,
+      "chemin": [
+        "4. L’information sectorielle (IFRS 8)",
+        "A. Principes"
+      ],
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "Les états financiers principaux agrègent toutes les activités et zones : insuffisants pour analyser la performance en détail."
+        },
+        {
+          "type": "paragraphe",
+          "texte": "IFRS 8 impose une information par secteur, reflétant la façon dont la direction pilote l’entreprise."
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Approche managériale : secteurs définis à partir du reporting interne, pas de catégories comptables prédéfinies."
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Aucun impact comptable : les données sectorielles doivent se réconcilier avec les comptes consolidés."
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Regroupement de secteurs strictement limité."
+        }
+      ]
+    },
+    {
+      "id": "b-informations-a-publier",
+      "titre": "B. Informations à publier",
+      "niveau": 2,
+      "chemin": [
+        "4. L’information sectorielle (IFRS 8)",
+        "B. Informations à publier"
+      ],
+      "contenu": []
+    },
+    {
+      "id": "informations-generales",
+      "titre": "Informations générales",
+      "niveau": 3,
+      "chemin": [
+        "4. L’information sectorielle (IFRS 8)",
+        "B. Informations à publier",
+        "Informations générales"
+      ],
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "Critères d’identification des secteurs (produits et services, zones géographiques, environnement réglementaire…) et secteurs regroupés."
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Types de produits et services générant le chiffre d’affaires de chaque secteur."
+        }
+      ]
+    },
+    {
+      "id": "resultat-actifs-et-passifs-par-secteur",
+      "titre": "Résultat, actifs et passifs par secteur",
+      "niveau": 3,
+      "chemin": [
+        "4. L’information sectorielle (IFRS 8)",
+        "B. Informations à publier",
+        "Résultat, actifs et passifs par secteur"
+      ],
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "Chiffre d’affaires externe et intersecteurs ; produits et charges d’intérêts ; amortissements."
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Résultat ; total actifs / passifs ; quote-part des sociétés mises en équivalence."
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Impôt ; éléments non monétaires significatifs ; investissements (capex)."
+        }
+      ]
+    },
+    {
+      "id": "informations-a-lechelle-de-lentite",
+      "titre": "Informations à l’échelle de l’entité",
+      "niveau": 3,
+      "chemin": [
+        "4. L’information sectorielle (IFRS 8)",
+        "B. Informations à publier",
+        "Informations à l’échelle de l’entité"
+      ],
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "Chiffre d’affaires et actifs non courants par zone géographique ; chiffre d’affaires réalisé avec les clients majeurs (≥ 10 %)."
+        }
+      ]
+    },
+    {
+      "id": "c-illustration-lvmh-2025-et-interet-pour",
+      "titre": "C. Illustration : LVMH 2025 et intérêt pour l’analyste",
+      "niveau": 2,
+      "chemin": [
+        "4. L’information sectorielle (IFRS 8)",
+        "C. Illustration : LVMH 2025 et intérêt pour l’analyste"
+      ],
+      "contenu": [
+        {
+          "type": "tableau",
+          "lignes": [
+            [
+              "Secteur (M€)",
+              "Ventes",
+              "Résultat op. courant",
+              "Marge",
+              "Part des ventes"
+            ],
+            [
+              "Mode et maroquinerie",
+              "37 770",
+              "13 209",
+              "35 %",
+              "47 %"
+            ],
+            [
+              "Distribution sélective",
+              "18 348",
+              "1 780",
+              "10 %",
+              "23 %"
+            ],
+            [
+              "Montres et joaillerie",
+              "10 486",
+              "1 514",
+              "14 %",
+              "13 %"
+            ],
+            [
+              "Parfums et cosmétiques",
+              "8 174",
+              "727",
+              "9 %",
+              "10 %"
+            ],
+            [
+              "Vins et spiritueux",
+              "5 358",
+              "1 016",
+              "19 %",
+              "7 %"
+            ],
+            [
+              "Total groupe",
+              "80 807",
+              "17 755",
+              "22 %",
+              "100 %"
+            ]
+          ]
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Marges et parts calculées à partir du tableau ; ventes après éliminations intragroupe (–1 438) ; « autres et holdings » (perte de 477) non détaillé."
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Lecture : la mode et maroquinerie fait près de la moitié des ventes mais environ trois quarts du résultat opérationnel → forte concentration de la rentabilité."
+        }
+      ]
+    },
+    {
+      "id": "pourquoi-cest-utile",
+      "titre": "Pourquoi c’est utile",
+      "niveau": 3,
+      "chemin": [
+        "4. L’information sectorielle (IFRS 8)",
+        "C. Illustration : LVMH 2025 et intérêt pour l’analyste",
+        "Pourquoi c’est utile"
+      ],
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "Montre la structure économique réelle et confirme la compréhension du business model."
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Révèle la rentabilité par activité et les sources de croissance."
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Met en évidence la concentration des risques (zones, clients, secteurs)."
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Repère les secteurs sous-performants masqués dans les chiffres consolidés."
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Impose une réconciliation avec l’EBIT / EBITDA consolidé, utile pour comparer les entreprises."
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Indispensable pour valoriser les conglomérats ou groupes multi-activités (somme des parties)."
+        }
+      ]
+    },
+    {
+      "id": "5-passifs-provisions-et-passifs-eventuel",
+      "titre": "5. Passifs, provisions et passifs éventuels",
+      "niveau": 1,
+      "chemin": [
+        "5. Passifs, provisions et passifs éventuels"
+      ],
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "Trois notions : passifs, provisions (accruals), passifs éventuels."
+        }
+      ]
+    },
+    {
+      "id": "a-classification-des-passifs",
+      "titre": "A. Classification des passifs",
+      "niveau": 2,
+      "chemin": [
+        "5. Passifs, provisions et passifs éventuels",
+        "A. Classification des passifs"
+      ],
+      "contenu": [
+        {
+          "type": "tableau",
+          "lignes": [
+            [
+              "Critère",
+              "Catégories",
+              "Objectif d’analyse"
+            ],
+            [
+              "Par fonction",
+              "D’exploitation (courants) vs financiers (courants ou non)",
+              "Cycle d’exploitation"
+            ],
+            [
+              "Par échéance",
+              "Court terme (courants) vs long terme (non courants)",
+              "Solvabilité"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "b-les-provisions",
+      "titre": "B. Les provisions",
+      "niveau": 2,
+      "chemin": [
+        "5. Passifs, provisions et passifs éventuels",
+        "B. Les provisions"
+      ],
+      "contenu": [
+        {
+          "type": "citation",
+          "texte": "“Provision: liability of uncertain timing or amount.”"
+        },
+        {
+          "type": "citation",
+          "texte": "— IASB (2020), IAS 37, § 10"
+        },
+        {
+          "type": "citation",
+          "texte": "“A provision shall be recognized when: (a) an entity has a present obligation (legal or constructive) as a result of a past event; (b) it is probable that an outflow of resources embodying economic benefits will be required to settle the obligation; and (c) a reliable estimate can be made of the amount of the obligation.”"
+        },
+        {
+          "type": "citation",
+          "texte": "— IAS 37"
+        },
+        {
+          "type": "paragraphe",
+          "texte": "3 conditions cumulatives : obligation actuelle issue d’un événement passé, sortie de ressources probable, estimation fiable ; sinon pas de provision."
+        }
+      ]
+    },
+    {
+      "id": "c-provisions-vs-passifs-eventuels",
+      "titre": "C. Provisions vs passifs éventuels",
+      "niveau": 2,
+      "chemin": [
+        "5. Passifs, provisions et passifs éventuels",
+        "C. Provisions vs passifs éventuels"
+      ],
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "Frontière pas toujours nette."
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Obligation implicite (constructive) : pas légale ni contractuelle, mais née des pratiques passées ou d’engagements publics ayant créé une attente légitime chez les tiers."
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Exemple : remise habituelle mais non contractuelle accordée aux clients en cas de retard de livraison."
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Passifs éventuels : non comptabilisés au passif (simple information en annexe), car ce sont :"
+        },
+        {
+          "type": "paragraphe",
+          "texte": "des obligations possibles (l’existence d’une obligation actuelle reste à confirmer) ; ou"
+        },
+        {
+          "type": "paragraphe",
+          "texte": "des obligations actuelles qui ne remplissent pas les critères : sortie non probable (pas « plus probable qu’improbable ») ou non mesurable de façon fiable."
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Exemple typique : les litiges."
+        }
+      ]
+    }
+  ],
+  "jeux": [
+    {
+      "id": "FIN-CM3-01",
+      "type": "TRIER",
+      "titre": "Quel traitement pour la participation ?",
+      "consigne": null,
+      "origine": "cours (seuils et critères) ; situations ajoutées",
+      "hors_cours": true,
+      "section": "1-les-actifs-financiers-le-modele-du-con",
+      "valide": true,
+      "bonus": null,
+      "question_suite": null,
+      "rappel": "les seuils (20 %, 50 %) ne sont qu'un point de départ : c'est le contrôle qui compte",
+      "categories": [
+        "Juste valeur (IFRS 9)",
+        "Mise en équivalence (IAS 28)",
+        "Consolidation (IFRS 10)"
+      ],
+      "cartes": [
+        {
+          "texte": "Une entreprise détient 5 % d'une société cotée",
+          "categorie": "Juste valeur (IFRS 9)"
+        },
+        {
+          "texte": "Une entreprise détient 15 % du capital, sans siège au conseil",
+          "categorie": "Juste valeur (IFRS 9)"
+        },
+        {
+          "texte": "Une entreprise détient 30 % et participe aux décisions de financement et de dividendes",
+          "categorie": "Mise en équivalence (IAS 28)"
+        },
+        {
+          "texte": "Une entreprise détient 45 % d'une coentreprise, sans la contrôler",
+          "categorie": "Mise en équivalence (IAS 28)"
+        },
+        {
+          "texte": "Une entreprise détient 70 % des droits de vote",
+          "categorie": "Consolidation (IFRS 10)"
+        },
+        {
+          "texte": "Une entreprise détient 40 %, mais nomme la majorité du conseil et décide seule de la stratégie",
+          "categorie": "Consolidation (IFRS 10)"
+        }
+      ],
+      "brut": "titre : Quel traitement pour la participation ?\ncatégories : Juste valeur (IFRS 9) / Mise en équivalence (IAS 28) / Consolidation (IFRS 10)\norigine : cours (seuils et critères) ; situations ajoutées\n- Une entreprise détient 5 % d'une société cotée → Juste valeur (IFRS 9)\n- Une entreprise détient 15 % du capital, sans siège au conseil → Juste valeur (IFRS 9)\n- Une entreprise détient 30 % et participe aux décisions de financement et de dividendes → Mise en équivalence (IAS 28)\n- Une entreprise détient 45 % d'une coentreprise, sans la contrôler → Mise en équivalence (IAS 28)\n- Une entreprise détient 70 % des droits de vote → Consolidation (IFRS 10)\n- Une entreprise détient 40 %, mais nomme la majorité du conseil et décide seule de la stratégie → Consolidation (IFRS 10)\nrappel : les seuils (20 %, 50 %) ne sont qu'un point de départ : c'est le contrôle qui compte"
+    },
+    {
+      "id": "FIN-CM3-02",
+      "type": "CITER",
+      "titre": "Les 3 critères du contrôle (IFRS 10)",
+      "consigne": null,
+      "origine": "cours",
+      "hors_cours": false,
+      "section": "1-les-actifs-financiers-le-modele-du-con",
+      "valide": true,
+      "bonus": null,
+      "question_suite": null,
+      "rappel": null,
+      "chrono": 45,
+      "ordre": false,
+      "reponses": [
+        {
+          "reponse": "Le pouvoir sur l'entité détenue",
+          "variantes": [
+            "pouvoir"
+          ]
+        },
+        {
+          "reponse": "L'exposition ou les droits à des rendements variables",
+          "variantes": [
+            "rendements variables",
+            "exposition",
+            "rendements"
+          ]
+        },
+        {
+          "reponse": "La capacité d'utiliser ce pouvoir pour influer sur les rendements",
+          "variantes": [
+            "capacité d'utiliser",
+            "capacité",
+            "influer"
+          ]
+        }
+      ],
+      "brut": "titre : Les 3 critères du contrôle (IFRS 10)\nchrono : 45\nordre : non\norigine : cours\n- Le pouvoir sur l'entité détenue || pouvoir\n- L'exposition ou les droits à des rendements variables || rendements variables / exposition / rendements\n- La capacité d'utiliser ce pouvoir pour influer sur les rendements || capacité d'utiliser / capacité / influer"
+    },
+    {
+      "id": "FIN-CM3-03",
+      "type": "CALCUL",
+      "titre": "Pourcentage de contrôle et pourcentage d'intérêt",
+      "consigne": null,
+      "origine": "cours (exemple) ; générateur ajouté",
+      "hors_cours": true,
+      "section": "exemple",
+      "valide": true,
+      "bonus": null,
+      "question_suite": null,
+      "rappel": null,
+      "formule": "contrôle : on additionne les droits de vote détenus via des sociétés contrôlées (la chaîne s'arrête sans contrôle) ; intérêt : on multiplie le long de chaque chaîne, puis on additionne",
+      "exemple": "M → F1 70 %, F1 → F2 30 %, M → F2 25 % : contrôle F2 = 55 %, intérêt = 70 × 30 + 25 = 46 % ; M → F3 51 %, F3 → F4 30 % : contrôle 30 % (influence notable), intérêt 15,3 % ; F4 → F5 60 % et M → F5 15 % : contrôle 15 % (F4 n'est pas contrôlée), intérêt 15 + 60 × 15,3 = 24,18 %",
+      "generateur": "organigramme de 4 à 6 sociétés, détentions de 10 à 80 % ; demander le % de contrôle, le type de relation et le % d'intérêt d'une société tirée au hasard",
+      "reponse": null,
+      "paires": [],
+      "tolerance_texte": "0,01 point",
+      "tolerance": {
+        "valeur": 0.01,
+        "relative": false
+      },
+      "recette": true,
+      "brut": "titre : Pourcentage de contrôle et pourcentage d'intérêt\nformule : contrôle : on additionne les droits de vote détenus via des sociétés contrôlées (la chaîne s'arrête sans contrôle) ; intérêt : on multiplie le long de chaque chaîne, puis on additionne\nexemple : M → F1 70 %, F1 → F2 30 %, M → F2 25 % : contrôle F2 = 55 %, intérêt = 70 × 30 + 25 = 46 % ; M → F3 51 %, F3 → F4 30 % : contrôle 30 % (influence notable), intérêt 15,3 % ; F4 → F5 60 % et M → F5 15 % : contrôle 15 % (F4 n'est pas contrôlée), intérêt 15 + 60 × 15,3 = 24,18 %\ngénérateur : organigramme de 4 à 6 sociétés, détentions de 10 à 80 % ; demander le % de contrôle, le type de relation et le % d'intérêt d'une société tirée au hasard\ntolérance : 0,01 point\norigine : cours (exemple) ; générateur ajouté"
+    },
+    {
+      "id": "FIN-CM3-04",
+      "type": "TRIER",
+      "titre": "FVTPL ou FVTOCI ?",
+      "consigne": null,
+      "origine": "cours (règles) ; situations ajoutées",
+      "hors_cours": true,
+      "section": "b-minorite-passive-20",
+      "valide": true,
+      "bonus": null,
+      "question_suite": null,
+      "rappel": "l'option FVTOCI se choisit à l'acquisition et elle est irrévocable ; équivalents US GAAP : trading securities / available-for-sale",
+      "categories": [
+        "FVTPL (variations au compte de résultat)",
+        "FVTOCI (variations en OCI)"
+      ],
+      "cartes": [
+        {
+          "texte": "Des actions achetées pour être revendues rapidement avec un gain",
+          "categorie": "FVTPL (variations au compte de résultat)"
+        },
+        {
+          "texte": "Un portefeuille de titres détenus à des fins de transaction",
+          "categorie": "FVTPL (variations au compte de résultat)"
+        },
+        {
+          "texte": "8 % d'un fournisseur stratégique gardés à long terme, option FVTOCI choisie à l'achat",
+          "categorie": "FVTOCI (variations en OCI)"
+        },
+        {
+          "texte": "Une participation non détenue à des fins de transaction, sans option exercée à l'acquisition",
+          "categorie": "FVTPL (variations au compte de résultat)"
+        }
+      ],
+      "brut": "titre : FVTPL ou FVTOCI ?\ncatégories : FVTPL (variations au compte de résultat) / FVTOCI (variations en OCI)\norigine : cours (règles) ; situations ajoutées\n- Des actions achetées pour être revendues rapidement avec un gain → FVTPL (variations au compte de résultat)\n- Un portefeuille de titres détenus à des fins de transaction → FVTPL (variations au compte de résultat)\n- 8 % d'un fournisseur stratégique gardés à long terme, option FVTOCI choisie à l'achat → FVTOCI (variations en OCI)\n- Une participation non détenue à des fins de transaction, sans option exercée à l'acquisition → FVTPL (variations au compte de résultat)\nrappel : l'option FVTOCI se choisit à l'acquisition et elle est irrévocable ; équivalents US GAAP : trading securities / available-for-sale"
+    },
+    {
+      "id": "FIN-CM3-05",
+      "type": "CALCUL",
+      "titre": "La mise en équivalence",
+      "consigne": null,
+      "origine": "cours (méthode) ; exemple et générateur ajoutés",
+      "hors_cours": true,
+      "section": "methode-de-la-mise-en-equivalence-chez-l",
+      "valide": true,
+      "bonus": null,
+      "question_suite": null,
+      "rappel": null,
+      "formule": "valeur des titres = coût d'achat + quote-part des résultats (− quote-part des pertes) ; contrepartie au compte de résultat : « quote-part de résultat des sociétés mises en équivalence »",
+      "exemple": "30 % achetés 600 ; la société publie un bénéfice de 200 → titres = 600 + 60 = 660 ; +60 au compte de résultat",
+      "generateur": "% 20 à 50 ; coût 100 à 5 000 ; résultat de la société −500 à 1 500",
+      "reponse": null,
+      "paires": [],
+      "tolerance_texte": "0",
+      "tolerance": {
+        "valeur": 0.0,
+        "relative": false
+      },
+      "recette": true,
+      "brut": "titre : La mise en équivalence\nformule : valeur des titres = coût d'achat + quote-part des résultats (− quote-part des pertes) ; contrepartie au compte de résultat : « quote-part de résultat des sociétés mises en équivalence »\nexemple : 30 % achetés 600 ; la société publie un bénéfice de 200 → titres = 600 + 60 = 660 ; +60 au compte de résultat\ngénérateur : % 20 à 50 ; coût 100 à 5 000 ; résultat de la société −500 à 1 500\ntolérance : 0\norigine : cours (méthode) ; exemple et générateur ajoutés"
+    },
+    {
+      "id": "FIN-CM3-06",
+      "type": "TRIER",
+      "titre": "Consolider ou pas ?",
+      "consigne": null,
+      "origine": "cours (exceptions) ; situations ajoutées",
+      "hors_cours": true,
+      "section": "exceptions-a-lobligation-de-consolider",
+      "valide": true,
+      "bonus": null,
+      "question_suite": null,
+      "rappel": "filiale en vue de la vente → au plus bas de la valeur comptable et de la juste valeur diminuée des coûts de vente ; un groupe n'est pas une personne morale et ne paie pas d'IS sur ses comptes consolidés",
+      "categories": [
+        "Consolidation par la mère",
+        "Pas de consolidation : filiales en FVTPL",
+        "Pas de consolidation : c'est la mère de la mère qui consolide",
+        "Filiale détenue en vue de la vente"
+      ],
+      "cartes": [
+        {
+          "texte": "Un groupe industriel coté détient 80 % de trois usines",
+          "categorie": "Consolidation par la mère"
+        },
+        {
+          "texte": "Un fonds de private equity détient 90 % de 12 PME",
+          "categorie": "Pas de consolidation : filiales en FVTPL"
+        },
+        {
+          "texte": "Une société non cotée contrôle deux filiales mais est elle-même détenue à 100 % par un groupe",
+          "categorie": "Pas de consolidation : c'est la mère de la mère qui consolide"
+        },
+        {
+          "texte": "Un groupe a annoncé la vente de sa filiale logistique, détenue à 100 %",
+          "categorie": "Filiale détenue en vue de la vente"
+        }
+      ],
+      "brut": "titre : Consolider ou pas ?\ncatégories : Consolidation par la mère / Pas de consolidation : filiales en FVTPL / Pas de consolidation : c'est la mère de la mère qui consolide / Filiale détenue en vue de la vente\norigine : cours (exceptions) ; situations ajoutées\n- Un groupe industriel coté détient 80 % de trois usines → Consolidation par la mère\n- Un fonds de private equity détient 90 % de 12 PME → Pas de consolidation : filiales en FVTPL\n- Une société non cotée contrôle deux filiales mais est elle-même détenue à 100 % par un groupe → Pas de consolidation : c'est la mère de la mère qui consolide\n- Un groupe a annoncé la vente de sa filiale logistique, détenue à 100 % → Filiale détenue en vue de la vente\nrappel : filiale en vue de la vente → au plus bas de la valeur comptable et de la juste valeur diminuée des coûts de vente ; un groupe n'est pas une personne morale et ne paie pas d'IS sur ses comptes consolidés"
+    },
+    {
+      "id": "FIN-CM3-07",
+      "type": "CALCUL",
+      "titre": "Consolider un bilan et calculer le goodwill",
+      "consigne": null,
+      "origine": "cours (exemples) ; générateur ajouté",
+      "hors_cours": true,
+      "section": "a-retenir",
+      "valide": true,
+      "bonus": null,
+      "question_suite": "quel est l'effet d'une acquisition sur le résultat du groupe ? → aucun effet immédiat : les résultats de F antérieurs à l'acquisition ne sont pas un revenu du groupe",
+      "rappel": null,
+      "formule": "CP consolidés = CP de M + CP de F − titres de F ; créances et dettes réciproques éliminées ; goodwill = prix payé − % × actif net de F à la juste valeur",
+      "exemple": "M détient 60 % de F (titres 400), créance de 10 : CP conso = 775 + 185 − 400 = 560 ; créances 300 − 10 = 290 ; fournisseurs 250 − 10 = 240 — acquisition au 31/12 avec une marque de juste valeur 25 : goodwill = 400 − 60 % × (210 + 100) = 214",
+      "generateur": "bilans équilibrés de M et F ; % 51 à 100 ; prix des titres 1 à 2 fois la quote-part ; créance intragroupe 0 à 50 ; actif non reconnu 0 à 100",
+      "reponse": null,
+      "paires": [],
+      "tolerance_texte": "0",
+      "tolerance": {
+        "valeur": 0.0,
+        "relative": false
+      },
+      "recette": true,
+      "brut": "titre : Consolider un bilan et calculer le goodwill\nformule : CP consolidés = CP de M + CP de F − titres de F ; créances et dettes réciproques éliminées ; goodwill = prix payé − % × actif net de F à la juste valeur\nexemple : M détient 60 % de F (titres 400), créance de 10 : CP conso = 775 + 185 − 400 = 560 ; créances 300 − 10 = 290 ; fournisseurs 250 − 10 = 240 — acquisition au 31/12 avec une marque de juste valeur 25 : goodwill = 400 − 60 % × (210 + 100) = 214\ngénérateur : bilans équilibrés de M et F ; % 51 à 100 ; prix des titres 1 à 2 fois la quote-part ; créance intragroupe 0 à 50 ; actif non reconnu 0 à 100\nquestion suite : quel est l'effet d'une acquisition sur le résultat du groupe ? → aucun effet immédiat : les résultats de F antérieurs à l'acquisition ne sont pas un revenu du groupe\ntolérance : 0\norigine : cours (exemples) ; générateur ajouté"
+    },
+    {
+      "id": "FIN-CM3-08",
+      "type": "CALCUL",
+      "titre": "Les intérêts minoritaires (NCI)",
+      "consigne": null,
+      "origine": "cours (exemple) ; générateur ajouté",
+      "hors_cours": true,
+      "section": "d-les-interets-minoritaires-nci",
+      "valide": true,
+      "bonus": null,
+      "question_suite": "où TotalEnergies présente-t-il ses minoritaires ? → dans les capitaux propres (2 640 M$ sur 117 523 M$ en 2025)",
+      "rappel": null,
+      "formule": "NCI = % d'intérêt des minoritaires × capitaux propres de F ; part du groupe = total − NCI",
+      "exemple": "M détient 60 % de F ; résultat de F 100 → NCI dans le résultat 40, part du groupe 150 − 40 = 110 ; CP de F hors résultat 185 → NCI 74, part du groupe 560 − 74 = 486",
+      "generateur": "% de M 51 à 95 ; résultat et capitaux propres de F aléatoires ; résultat de M aléatoire",
+      "reponse": null,
+      "paires": [],
+      "tolerance_texte": "0",
+      "tolerance": {
+        "valeur": 0.0,
+        "relative": false
+      },
+      "recette": true,
+      "brut": "titre : Les intérêts minoritaires (NCI)\nformule : NCI = % d'intérêt des minoritaires × capitaux propres de F ; part du groupe = total − NCI\nexemple : M détient 60 % de F ; résultat de F 100 → NCI dans le résultat 40, part du groupe 150 − 40 = 110 ; CP de F hors résultat 185 → NCI 74, part du groupe 560 − 74 = 486\ngénérateur : % de M 51 à 95 ; résultat et capitaux propres de F aléatoires ; résultat de M aléatoire\nquestion suite : où TotalEnergies présente-t-il ses minoritaires ? → dans les capitaux propres (2 640 M$ sur 117 523 M$ en 2025)\ntolérance : 0\norigine : cours (exemple) ; générateur ajouté"
+    },
+    {
+      "id": "FIN-CM3-09",
+      "type": "TRIER",
+      "titre": "Compte de résultat ou OCI ?",
+      "consigne": null,
+      "origine": "cours (règles) ; situations ajoutées",
+      "hors_cours": true,
+      "section": "b-composantes-et-illustration",
+      "valide": true,
+      "bonus": null,
+      "question_suite": "TotalEnergies 2025 → résultat net 13 357 + OCI 306 (+8 637 non recyclables, −8 331 recyclables) = résultat global 13 663 M$",
+      "rappel": null,
+      "categories": [
+        "Compte de résultat",
+        "Autres éléments du résultat global (OCI)",
+        "Ni l'un ni l'autre (transaction avec les actionnaires)"
+      ],
+      "cartes": [
+        {
+          "texte": "La hausse de valeur d'actions classées en FVTPL",
+          "categorie": "Compte de résultat"
+        },
+        {
+          "texte": "La quote-part du bénéfice d'une société mise en équivalence",
+          "categorie": "Compte de résultat"
+        },
+        {
+          "texte": "La hausse de valeur d'une participation classée en FVTOCI",
+          "categorie": "Autres éléments du résultat global (OCI)"
+        },
+        {
+          "texte": "Un écart de conversion sur une filiale étrangère",
+          "categorie": "Autres éléments du résultat global (OCI)"
+        },
+        {
+          "texte": "Un écart actuariel sur un régime de retraite à prestations définies",
+          "categorie": "Autres éléments du résultat global (OCI)"
+        },
+        {
+          "texte": "Un dividende versé aux actionnaires",
+          "categorie": "Ni l'un ni l'autre (transaction avec les actionnaires)"
+        },
+        {
+          "texte": "Une augmentation de capital",
+          "categorie": "Ni l'un ni l'autre (transaction avec les actionnaires)"
+        }
+      ],
+      "brut": "titre : Compte de résultat ou OCI ?\ncatégories : Compte de résultat / Autres éléments du résultat global (OCI) / Ni l'un ni l'autre (transaction avec les actionnaires)\norigine : cours (règles) ; situations ajoutées\n- La hausse de valeur d'actions classées en FVTPL → Compte de résultat\n- La quote-part du bénéfice d'une société mise en équivalence → Compte de résultat\n- La hausse de valeur d'une participation classée en FVTOCI → Autres éléments du résultat global (OCI)\n- Un écart de conversion sur une filiale étrangère → Autres éléments du résultat global (OCI)\n- Un écart actuariel sur un régime de retraite à prestations définies → Autres éléments du résultat global (OCI)\n- Un dividende versé aux actionnaires → Ni l'un ni l'autre (transaction avec les actionnaires)\n- Une augmentation de capital → Ni l'un ni l'autre (transaction avec les actionnaires)\nquestion bonus : TotalEnergies 2025 → résultat net 13 357 + OCI 306 (+8 637 non recyclables, −8 331 recyclables) = résultat global 13 663 M$"
+    },
+    {
+      "id": "FIN-CM3-10",
+      "type": "CLASSER",
+      "titre": "LVMH 2025 : la rentabilité par secteur (IFRS 8)",
+      "consigne": null,
+      "origine": "cours",
+      "hors_cours": false,
+      "section": "pourquoi-cest-utile",
+      "valide": true,
+      "bonus": null,
+      "question_suite": "que révèle l'information sectorielle ? → la mode et maroquinerie fait 47 % des ventes mais ≈ 3/4 du résultat opérationnel : forte concentration de la rentabilité\nquand un client doit-il être signalé ? → s'il pèse au moins 10 % du chiffre d'affaires",
+      "rappel": null,
+      "critere": "marge opérationnelle courante",
+      "sens": "décroissant",
+      "elements": [
+        {
+          "element": "Mode et maroquinerie",
+          "valeur": 35.0,
+          "valeur_texte": "35 %",
+          "rang": 1
+        },
+        {
+          "element": "Vins et spiritueux",
+          "valeur": 19.0,
+          "valeur_texte": "19 %",
+          "rang": 2
+        },
+        {
+          "element": "Montres et joaillerie",
+          "valeur": 14.0,
+          "valeur_texte": "14 %",
+          "rang": 3
+        },
+        {
+          "element": "Distribution sélective",
+          "valeur": 10.0,
+          "valeur_texte": "10 %",
+          "rang": 4
+        },
+        {
+          "element": "Parfums et cosmétiques",
+          "valeur": 9.0,
+          "valeur_texte": "9 %",
+          "rang": 5
+        }
+      ],
+      "brut": "titre : LVMH 2025 : la rentabilité par secteur (IFRS 8)\ncritère : marge opérationnelle courante\nsens : décroissant\norigine : cours\n- Mode et maroquinerie = 35 %\n- Vins et spiritueux = 19 %\n- Montres et joaillerie = 14 %\n- Distribution sélective = 10 %\n- Parfums et cosmétiques = 9 %\nquestion bonus : que révèle l'information sectorielle ? → la mode et maroquinerie fait 47 % des ventes mais ≈ 3/4 du résultat opérationnel : forte concentration de la rentabilité\nquestion bonus : quand un client doit-il être signalé ? → s'il pèse au moins 10 % du chiffre d'affaires"
+    },
+    {
+      "id": "FIN-CM3-11",
+      "type": "TROUS",
+      "titre": "Les provisions (IAS 37)",
+      "consigne": null,
+      "origine": "cours",
+      "hors_cours": false,
+      "section": "c-provisions-vs-passifs-eventuels",
+      "valide": true,
+      "bonus": null,
+      "question_suite": null,
+      "rappel": null,
+      "textes": [
+        [
+          {
+            "texte": "\"Provision: liability of uncertain "
+          },
+          {
+            "trou": "timing"
+          },
+          {
+            "texte": " or "
+          },
+          {
+            "trou": "amount"
+          },
+          {
+            "texte": ".\""
+          }
+        ],
+        [
+          {
+            "texte": "\"A provision shall be recognized when: (a) an entity has a "
+          },
+          {
+            "trou": "present obligation"
+          },
+          {
+            "texte": " (legal or "
+          },
+          {
+            "trou": "constructive"
+          },
+          {
+            "texte": ") as a result of a "
+          },
+          {
+            "trou": "past event"
+          },
+          {
+            "texte": "; (b) it is "
+          },
+          {
+            "trou": "probable"
+          },
+          {
+            "texte": " that an outflow of resources embodying economic benefits will be required to settle the obligation; and (c) a "
+          },
+          {
+            "trou": "reliable estimate"
+          },
+          {
+            "texte": " can be made of the amount of the obligation.\""
+          }
+        ]
+      ],
+      "distracteurs": [
+        "future",
+        "possible",
+        "fair value",
+        "legal only"
+      ],
+      "brut": "titre : Les provisions (IAS 37)\norigine : cours\ntexte : \"Provision: liability of uncertain {timing} or {amount}.\"\ntexte : \"A provision shall be recognized when: (a) an entity has a {present obligation} (legal or {constructive}) as a result of a {past event}; (b) it is {probable} that an outflow of resources embodying economic benefits will be required to settle the obligation; and (c) a {reliable estimate} can be made of the amount of the obligation.\"\ndistracteurs : future, possible, fair value, legal only"
+    },
+    {
+      "id": "FIN-CM3-12",
+      "type": "TRIER",
+      "titre": "Provision, passif éventuel ou rien ?",
+      "consigne": null,
+      "origine": "cours (règles et exemples) ; situations ajoutées",
+      "hors_cours": true,
+      "section": "c-provisions-vs-passifs-eventuels",
+      "valide": true,
+      "bonus": null,
+      "question_suite": null,
+      "rappel": "les 3 conditions de la provision sont cumulatives ; une obligation implicite (constructive) naît des pratiques passées ou d'engagements publics",
+      "categories": [
+        "Provision au passif",
+        "Passif éventuel (annexe seulement)",
+        "Rien"
+      ],
+      "cartes": [
+        {
+          "texte": "Un procès que l'entreprise va très probablement perdre, avec une indemnité estimée à 2 M€",
+          "categorie": "Provision au passif"
+        },
+        {
+          "texte": "Une remise habituelle, non prévue au contrat, accordée aux clients en cas de retard de livraison",
+          "categorie": "Provision au passif"
+        },
+        {
+          "texte": "Un procès dont l'issue est incertaine et peu probable",
+          "categorie": "Passif éventuel (annexe seulement)"
+        },
+        {
+          "texte": "Une perte probable dont on ne peut pas estimer le montant de façon fiable",
+          "categorie": "Passif éventuel (annexe seulement)"
+        },
+        {
+          "texte": "Une obligation possible, dont l'existence reste à confirmer",
+          "categorie": "Passif éventuel (annexe seulement)"
+        },
+        {
+          "texte": "Des pertes d'exploitation attendues l'an prochain, sans aucune obligation",
+          "categorie": "Rien"
+        }
+      ],
+      "brut": "titre : Provision, passif éventuel ou rien ?\ncatégories : Provision au passif / Passif éventuel (annexe seulement) / Rien\norigine : cours (règles et exemples) ; situations ajoutées\n- Un procès que l'entreprise va très probablement perdre, avec une indemnité estimée à 2 M€ → Provision au passif\n- Une remise habituelle, non prévue au contrat, accordée aux clients en cas de retard de livraison → Provision au passif\n- Un procès dont l'issue est incertaine et peu probable → Passif éventuel (annexe seulement)\n- Une perte probable dont on ne peut pas estimer le montant de façon fiable → Passif éventuel (annexe seulement)\n- Une obligation possible, dont l'existence reste à confirmer → Passif éventuel (annexe seulement)\n- Des pertes d'exploitation attendues l'an prochain, sans aucune obligation → Rien\nrappel : les 3 conditions de la provision sont cumulatives ; une obligation implicite (constructive) naît des pratiques passées ou d'engagements publics"
+    },
+    {
+      "id": "FIN-CM3-13",
+      "type": "RELIER",
+      "titre": "Quelle norme pour quel sujet ?",
+      "consigne": null,
+      "origine": "cours",
+      "hors_cours": false,
+      "section": "c-provisions-vs-passifs-eventuels",
+      "valide": true,
+      "bonus": null,
+      "question_suite": null,
+      "rappel": null,
+      "paires": [
+        {
+          "gauche": "IAS 2",
+          "droite": "les stocks"
+        },
+        {
+          "gauche": "IAS 16",
+          "droite": "les immobilisations corporelles"
+        },
+        {
+          "gauche": "IAS 38",
+          "droite": "les immobilisations incorporelles et la R&D"
+        },
+        {
+          "gauche": "IAS 36",
+          "droite": "les tests de dépréciation"
+        },
+        {
+          "gauche": "IFRS 16",
+          "droite": "les contrats de location (depuis 2019)"
+        },
+        {
+          "gauche": "IAS 17",
+          "droite": "l'ancienne norme sur les locations"
+        },
+        {
+          "gauche": "IFRS 3",
+          "droite": "les regroupements d'entreprises et le goodwill"
+        },
+        {
+          "gauche": "IFRS 9",
+          "droite": "les participations minoritaires à la juste valeur"
+        },
+        {
+          "gauche": "IAS 28",
+          "droite": "la mise en équivalence"
+        },
+        {
+          "gauche": "IFRS 10",
+          "droite": "le contrôle et la consolidation"
+        },
+        {
+          "gauche": "IAS 1",
+          "droite": "le résultat global et l'OCI"
+        },
+        {
+          "gauche": "IFRS 8",
+          "droite": "l'information sectorielle"
+        },
+        {
+          "gauche": "IAS 37",
+          "droite": "les provisions et les passifs éventuels"
+        }
+      ],
+      "brut": "titre : Quelle norme pour quel sujet ?\norigine : cours\n- IAS 2 ⇄ les stocks\n- IAS 16 ⇄ les immobilisations corporelles\n- IAS 38 ⇄ les immobilisations incorporelles et la R&D\n- IAS 36 ⇄ les tests de dépréciation\n- IFRS 16 ⇄ les contrats de location (depuis 2019)\n- IAS 17 ⇄ l'ancienne norme sur les locations\n- IFRS 3 ⇄ les regroupements d'entreprises et le goodwill\n- IFRS 9 ⇄ les participations minoritaires à la juste valeur\n- IAS 28 ⇄ la mise en équivalence\n- IFRS 10 ⇄ le contrôle et la consolidation\n- IAS 1 ⇄ le résultat global et l'OCI\n- IFRS 8 ⇄ l'information sectorielle\n- IAS 37 ⇄ les provisions et les passifs éventuels"
+    }
+  ],
+  "alertes": {
+    "erreurs": [],
+    "avertissements": []
+  }
+}

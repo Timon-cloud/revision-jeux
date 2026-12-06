@@ -284,4 +284,62 @@ for k, (nom, vals, coul, tirets, etiq) in enumerate(SERIES):
     c += f'<text x="{lx + 50}" y="{ly + 5}" font-size="15" fill="#333">{nom}</text>\n'
 graphique = TETE.format(l=960, h=560) + c + "</svg>\n"
 (DOSSIER.parent / "graphiques" / "GEO-C2-05.svg").write_text(graphique, encoding="utf-8")
+
+# FIN-CM1-08 : le lien entre les états financiers. Deux bilans (début et fin d'exercice) ;
+# le tableau des flux relie la trésorerie, le compte de résultat relie les réserves.
+# Les postes entourés du bilan d'ouverture sont masqués (« … »), ceux de clôture sont les cases.
+ACTIF = ["*Cash", "Account receivable", "Inventories", "Other current assets", "=Current assets", "",
+         "Intangible assets", "Tangible assets", "Financial assets", "=Non current assets", "", "", "=Total assets"]
+PASSIF = ["Accounts payable", "Notes payable", "Other payable", "Short term financial debt", "=Current liabilities", "",
+          "Long term financial debt", "", "", "=Non current liabilities", "Share capital", "*Retained earnings",
+          "=Equity", "=Total liabilities and equity"]
+ROUGE, BLEU = "#e8231a", "#1a5f86"
+
+
+def colonne(x, lignes, titre, cases, numero, couleur):
+    """Une colonne de bilan ; renvoie (svg, centre de la case entourée)."""
+    c = f'<text x="{x + 90}" y="96" text-anchor="middle" font-size="14" font-weight="700" fill="#222">{titre}</text>'
+    c += f'<path d="M{x} 102 H{x + 180}" stroke="#222"/>\n'
+    y, centre = 122, None
+    for l in lignes:
+        if l.startswith("*"):
+            if cases:
+                c += zone(numero, x - 4, y - 18, 186, 40)
+            else:
+                c += f'<rect x="{x - 4}" y="{y - 18}" width="186" height="40" rx="18" fill="#f3f3f3" stroke="{couleur}" stroke-width="2.5"/>'
+                c += f'<text x="{x + 89}" y="{y + 7}" text-anchor="middle" font-size="18" fill="#888">…</text>\n'
+            centre = (x + 89, y + 2)
+            y += 46
+            continue
+        if l.startswith("="):
+            gras = ' font-weight="700"' if l.startswith("=Total") else ""
+            c += f'<path d="M{x} {y - 15} H{x + 180}" stroke="#222"/><text x="{x + 3}" y="{y}" font-size="13"{gras} fill="#222">{l[1:]}</text>'
+            c += f'<path d="M{x} {y + 6} H{x + 180}" stroke="#222"/>\n'
+            y += 30
+        else:
+            c += f'<text x="{x + 3}" y="{y}" font-size="13" fill="#222">{l}</text>\n'
+            y += 21
+    return c, centre
+
+
+def bilan(x, titre, cases):
+    c = f'<path d="M{x} 50 H{x + 380}" stroke="#222"/><text x="{x + 190}" y="70" text-anchor="middle" font-size="14.5" font-weight="700" fill="#222">{titre}</text>'
+    c += f'<path d="M{x} 78 H{x + 380}" stroke="#222" stroke-width="2"/>\n'
+    a, cash = colonne(x, ACTIF, "Assets", cases, 2, ROUGE)
+    p, reserves = colonne(x + 200, PASSIF, "Liabilities", cases, 3, BLEU)
+    return c + a + p, cash, reserves
+
+
+c = '<rect x="0" y="0" width="1000" height="470" fill="#fff"/>\n'
+g, cash1, res1 = bilan(10, "Balance sheet at the beginning of the period", False)
+d, cash2, res2 = bilan(610, "Balance sheet at the end of the period", True)
+c += g + d
+c += f'<path d="M{cash1[0] - 70} {cash1[1] - 20} V28 H420" fill="none" stroke="{ROUGE}" stroke-width="2.5"/>\n'
+c += f'<path d="M580 28 H{cash2[0] - 60} V{cash2[1] - 22}" fill="none" stroke="{ROUGE}" stroke-width="2.5" marker-end="url(#fl)"/>\n'
+c += f'<path d="M{res1[0] + 93} {res1[1]} H420" fill="none" stroke="{BLEU}" stroke-width="2.5"/>\n'
+c += f'<path d="M580 {res1[1]} H{res2[0] - 95}" fill="none" stroke="{BLEU}" stroke-width="2.5" marker-end="url(#fl)"/>\n'
+c += f'<rect x="420" y="8" width="160" height="90" fill="none" stroke="{ROUGE}" stroke-width="4"/>' + zone(0, 424, 12, 152, 82)
+c += f'<rect x="420" y="{res1[1] - 45}" width="160" height="90" fill="none" stroke="{BLEU}" stroke-width="4"/>' + zone(1, 424, res1[1] - 41, 152, 82)
+ecrire("FIN-CM1-08", 1000, 470, c)
+
 print("Schémas écrits dans", DOSSIER)

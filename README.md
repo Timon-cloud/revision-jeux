@@ -35,6 +35,8 @@ Sorties : `public/data/index.json` et `public/data/<matiere>/<séance>/seance.js
 
 - `schemas/<id>.svg` : chaque jeu SCHEMA est redessiné à la main en SVG.
 - `recettes/<séance>.ts` : chaque jeu CALCUL a une petite recette qui traduit son « générateur ».
+  Le nom du fichier est libre (tous les fichiers sont réunis) : quand deux matières ont des séances
+  de même nom (CM1…), on préfixe, ex. `recettes/FIN-CM1.ts` pour la comptabilité.
 - `graphiques/<séance>.ts` : les mauvaises réponses des QCM des jeux GRAPHIQUE.
 - `cartes/<séance>.ts` : la zone affichée (et les villes) de chaque jeu CARTE ; pour les niveaux
   « zone » ou « point », ce qu'il faut toucher pour chaque élément (`cibles`).

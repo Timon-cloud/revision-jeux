@@ -21,7 +21,7 @@ async function taper(page, txt) { await page.fill('.saisie', ''); await page.typ
   await page.goto(URL);
   await page.waitForSelector('.carte-seance');
   await page.screenshot({ path: SHOTS + '1-accueil.png' });
-  await page.click('.carte-seance');
+  await page.click('.carte-seance[href="#/s/economie/S1"]');
   await page.waitForSelector('.liste-jeux li');
   ok(await page.locator('.liste-jeux li').count() === 58, '58 jeux listés');
   await page.click('.puce-filtre:has-text("Citer")');

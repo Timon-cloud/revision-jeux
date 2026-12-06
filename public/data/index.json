@@ -1,6 +1,291 @@
 {
   "matieres": [
     {
+      "id": "comptabilite",
+      "nom": "Comptabilité",
+      "seances": [
+        {
+          "id": "CM1",
+          "titre": "CM1 – Introduction à la comptabilité financière et à l’analyse des états financiers",
+          "titre_cours": "Corporate Financial Management",
+          "langue": "fr",
+          "chemin": "data/comptabilite/CM1/seance.json",
+          "jeux": [
+            {
+              "id": "FIN-CM1-01",
+              "type": "CITER",
+              "titre": "Les états financiers",
+              "hors_cours": false,
+              "valide": true
+            },
+            {
+              "id": "FIN-CM1-02",
+              "type": "TROUS",
+              "titre": "Actif, passif, capitaux propres : les définitions (IASB)",
+              "hors_cours": false,
+              "valide": true
+            },
+            {
+              "id": "FIN-CM1-03",
+              "type": "TRIER",
+              "titre": "Actif, passif ou capitaux propres ?",
+              "hors_cours": true,
+              "valide": true
+            },
+            {
+              "id": "FIN-CM1-04",
+              "type": "TRIER",
+              "titre": "Où va la dépense ?",
+              "hors_cours": true,
+              "valide": true
+            },
+            {
+              "id": "FIN-CM1-05",
+              "type": "CALCUL",
+              "titre": "Construire un bilan d'ouverture (Costas, étapes 1 et 2)",
+              "hors_cours": true,
+              "valide": true
+            },
+            {
+              "id": "FIN-CM1-06",
+              "type": "CAS",
+              "titre": "Costas vend 50 % de ses parts",
+              "hors_cours": false,
+              "valide": true
+            },
+            {
+              "id": "FIN-CM1-07",
+              "type": "CALCUL",
+              "titre": "Du compte de résultat aux capitaux propres (Costas)",
+              "hors_cours": true,
+              "valide": true
+            },
+            {
+              "id": "FIN-CM1-08",
+              "type": "SCHEMA",
+              "titre": "Le lien entre les états financiers",
+              "hors_cours": false,
+              "valide": true
+            },
+            {
+              "id": "FIN-CM1-09",
+              "type": "CALCUL",
+              "titre": "Les ratios de liquidité et de solvabilité",
+              "hors_cours": true,
+              "valide": true
+            },
+            {
+              "id": "FIN-CM1-10",
+              "type": "ANALYSE",
+              "titre": "Norwegian 2017-2018 : l'expansion transatlantique",
+              "hors_cours": false,
+              "valide": true
+            },
+            {
+              "id": "FIN-CM1-11",
+              "type": "CAS",
+              "titre": "Sortir de la quasi-faillite",
+              "hors_cours": false,
+              "valide": true
+            }
+          ]
+        },
+        {
+          "id": "CM2",
+          "titre": "CM2 – Les différentes catégories d’actifs",
+          "titre_cours": "Corporate Financial Management",
+          "langue": "fr",
+          "chemin": "data/comptabilite/CM2/seance.json",
+          "jeux": [
+            {
+              "id": "FIN-CM2-01",
+              "type": "TRIER",
+              "titre": "Quel type de stock ?",
+              "hors_cours": true,
+              "valide": true
+            },
+            {
+              "id": "FIN-CM2-02",
+              "type": "CALCUL",
+              "titre": "L'inventaire permanent",
+              "hors_cours": true,
+              "valide": true
+            },
+            {
+              "id": "FIN-CM2-03",
+              "type": "TRIER",
+              "titre": "Depreciation, amortization, depletion ou rien ?",
+              "hors_cours": false,
+              "valide": true
+            },
+            {
+              "id": "FIN-CM2-04",
+              "type": "CALCUL",
+              "titre": "Amortissement linéaire et dégressif",
+              "hors_cours": true,
+              "valide": true
+            },
+            {
+              "id": "FIN-CM2-05",
+              "type": "CALCUL",
+              "titre": "Céder une immobilisation",
+              "hors_cours": true,
+              "valide": true
+            },
+            {
+              "id": "FIN-CM2-06",
+              "type": "TROUS",
+              "titre": "Les définitions des normes IAS (stocks, immobilisations)",
+              "hors_cours": false,
+              "valide": true
+            },
+            {
+              "id": "FIN-CM2-07",
+              "type": "TRIER",
+              "titre": "Au bilan ou pas ? (IFRS 16)",
+              "hors_cours": true,
+              "valide": true
+            },
+            {
+              "id": "FIN-CM2-08",
+              "type": "CALCUL",
+              "titre": "Écarts d'évaluation et goodwill",
+              "hors_cours": true,
+              "valide": true
+            },
+            {
+              "id": "FIN-CM2-09",
+              "type": "CITER",
+              "titre": "Les 6 conditions de capitalisation du développement (IAS 38, § 57)",
+              "hors_cours": false,
+              "valide": true
+            },
+            {
+              "id": "FIN-CM2-10",
+              "type": "CALCUL",
+              "titre": "Capitaliser la R&D : l'effet sur le résultat",
+              "hors_cours": true,
+              "valide": true
+            },
+            {
+              "id": "FIN-CM2-11",
+              "type": "TRIER",
+              "titre": "Reconnu à l'actif ou non ?",
+              "hors_cours": false,
+              "valide": true
+            },
+            {
+              "id": "FIN-CM2-12",
+              "type": "CAS",
+              "titre": "Starbucks est-il en danger ?",
+              "hors_cours": false,
+              "valide": true
+            }
+          ]
+        },
+        {
+          "id": "CM3",
+          "titre": "CM3 – Actifs financiers et regroupements d’entreprises",
+          "titre_cours": "Corporate Financial Management",
+          "langue": "fr",
+          "chemin": "data/comptabilite/CM3/seance.json",
+          "jeux": [
+            {
+              "id": "FIN-CM3-01",
+              "type": "TRIER",
+              "titre": "Quel traitement pour la participation ?",
+              "hors_cours": true,
+              "valide": true
+            },
+            {
+              "id": "FIN-CM3-02",
+              "type": "CITER",
+              "titre": "Les 3 critères du contrôle (IFRS 10)",
+              "hors_cours": false,
+              "valide": true
+            },
+            {
+              "id": "FIN-CM3-03",
+              "type": "CALCUL",
+              "titre": "Pourcentage de contrôle et pourcentage d'intérêt",
+              "hors_cours": true,
+              "valide": true
+            },
+            {
+              "id": "FIN-CM3-04",
+              "type": "TRIER",
+              "titre": "FVTPL ou FVTOCI ?",
+              "hors_cours": true,
+              "valide": true
+            },
+            {
+              "id": "FIN-CM3-05",
+              "type": "CALCUL",
+              "titre": "La mise en équivalence",
+              "hors_cours": true,
+              "valide": true
+            },
+            {
+              "id": "FIN-CM3-06",
+              "type": "TRIER",
+              "titre": "Consolider ou pas ?",
+              "hors_cours": true,
+              "valide": true
+            },
+            {
+              "id": "FIN-CM3-07",
+              "type": "CALCUL",
+              "titre": "Consolider un bilan et calculer le goodwill",
+              "hors_cours": true,
+              "valide": true
+            },
+            {
+              "id": "FIN-CM3-08",
+              "type": "CALCUL",
+              "titre": "Les intérêts minoritaires (NCI)",
+              "hors_cours": true,
+              "valide": true
+            },
+            {
+              "id": "FIN-CM3-09",
+              "type": "TRIER",
+              "titre": "Compte de résultat ou OCI ?",
+              "hors_cours": true,
+              "valide": true
+            },
+            {
+              "id": "FIN-CM3-10",
+              "type": "CLASSER",
+              "titre": "LVMH 2025 : la rentabilité par secteur (IFRS 8)",
+              "hors_cours": false,
+              "valide": true
+            },
+            {
+              "id": "FIN-CM3-11",
+              "type": "TROUS",
+              "titre": "Les provisions (IAS 37)",
+              "hors_cours": false,
+              "valide": true
+            },
+            {
+              "id": "FIN-CM3-12",
+              "type": "TRIER",
+              "titre": "Provision, passif éventuel ou rien ?",
+              "hors_cours": true,
+              "valide": true
+            },
+            {
+              "id": "FIN-CM3-13",
+              "type": "RELIER",
+              "titre": "Quelle norme pour quel sujet ?",
+              "hors_cours": false,
+              "valide": true
+            }
+          ]
+        }
+      ]
+    },
+    {
       "id": "economie",
       "nom": "Économie",
       "seances": [

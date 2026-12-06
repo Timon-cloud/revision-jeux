@@ -1,0 +1,1623 @@
+{
+  "matiere": "Comptabilité",
+  "matiere_id": "comptabilite",
+  "seance": "CM1",
+  "fichier": "Management_financier_CM1-CM3_annote.docx",
+  "titre_cours": "Corporate Financial Management",
+  "titre_seance": "CM1 – Introduction à la comptabilité financière et à l’analyse des états financiers",
+  "legende": {
+    "texte": [
+      "Ce document est un cours annoté pour générer des jeux de révision (type JetPunk). Il regroupe les cours CM1 à CM3 de Management financier de l'entreprise ; chaque cours commence par son Titre et son Sous-titre.",
+      "Tout ce qui est entre [[JEU id | TYPE]] et [[/JEU]] est une annotation de jeu ; tout le reste est le cours. Chaque jeu porte sur la partie du cours juste au-dessus de lui.",
+      "Identifiants : FIN-CMn-xx (FIN = management financier, n = numéro du cours).",
+      "Langue : français ; les termes anglais du cours (current ratio, goodwill, FVTOCI…) sont gardés et acceptés comme variantes. Les définitions officielles restent en anglais, mot pour mot.",
+      "Champs communs : titre, consigne, origine (cours = tiré du cours ; ajouté = situation, donnée ou fait qui ne vient pas du cours, à vérifier).",
+      "Listes : une ligne par élément, qui commence par « - ». Images : « image » donne le nom du fichier dans word/media/ de ce .docx (ex. image5.png).",
+      "CITER = tout citer avec chrono, réservé aux listes à savoir mot pour mot. Champs : chrono (secondes), ordre (oui/non). Réponses : « - réponse || variantes acceptées séparées par / ». Correction tolérante (casse, accents, petites fautes).",
+      "TROUS = texte à trous. Les mots entre {accolades} disparaissent ; le joueur les tape ou les choisit parmi les mots retirés + distracteurs.",
+      "RELIER = deux colonnes. « - gauche ⇄ droite ».",
+      "TRIER = ranger des situations concrètes dans des catégories. « catégories : A / B » puis « - situation → catégorie ».",
+      "CLASSER = ordonner des chiffres ou des dates. Champs : critère, sens. « - élément = valeur ». Les ex aequo sont acceptés dans les deux ordres.",
+      "CAS = cas pratique à choix. Champs : énoncé, choix (« - A) … »), bonne, explication.",
+      "ANALYSE = reconstituer problème → cause → solution → résultat à partir d'étiquettes mélangées.",
+      "CALCUL = calcul express. Champs : formule, exemple, générateur (plages pour créer de nouvelles données), tolérance. Le générateur doit produire des données cohérentes (ex. bilan équilibré) ; recalculer la réponse à partir de la formule, ne jamais l'écrire en dur.",
+      "ERREUR = trouver l'erreur. Champs : texte, puis « - passage fautif → correction ».",
+      "CARTE = placer sur une carte. Champs : niveau (pays / zone / ville / point). « - élément → lieu ». Peut avoir plusieurs étapes (champ consigne).",
+      "SCHEMA = compléter un schéma. Champs : image (ou « à dessiner »), conseil, puis « - étiquette → emplacement ».",
+      "GRAPHIQUE = lire un graphique comme un cas pratique. Champs : image (ou « à tracer »), puis « - question → réponse ».",
+      "Champ facultatif « question bonus : question → réponse » : une question posée à la fin du jeu."
+    ],
+    "types": [
+      "CITER",
+      "TROUS",
+      "RELIER",
+      "TRIER",
+      "CLASSER",
+      "CAS",
+      "ANALYSE",
+      "CALCUL",
+      "ERREUR",
+      "CARTE",
+      "SCHEMA",
+      "GRAPHIQUE"
+    ],
+    "langue": "fr"
+  },
+  "sections": [
+    {
+      "id": "sommaire",
+      "titre": "Sommaire",
+      "niveau": 1,
+      "chemin": [
+        "Sommaire"
+      ],
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "1. Introduction à la comptabilité financière"
+        },
+        {
+          "type": "paragraphe",
+          "texte": "A. Définition et objectif"
+        },
+        {
+          "type": "paragraphe",
+          "texte": "B. Les états financiers"
+        },
+        {
+          "type": "paragraphe",
+          "texte": "C. Autres sources d’information (sociétés cotées)"
+        },
+        {
+          "type": "paragraphe",
+          "texte": "2. Le bilan (statement of financial position)"
+        },
+        {
+          "type": "paragraphe",
+          "texte": "A. Ce que révèle un bilan"
+        },
+        {
+          "type": "paragraphe",
+          "texte": "B. Les actifs"
+        },
+        {
+          "type": "paragraphe",
+          "texte": "C. Les passifs"
+        },
+        {
+          "type": "paragraphe",
+          "texte": "D. Les capitaux propres"
+        },
+        {
+          "type": "paragraphe",
+          "texte": "3. Le compte de résultat (income statement)"
+        },
+        {
+          "type": "paragraphe",
+          "texte": "A. Ce que révèle un compte de résultat"
+        },
+        {
+          "type": "paragraphe",
+          "texte": "B. Postes typiques"
+        },
+        {
+          "type": "paragraphe",
+          "texte": "C. Rattachement des produits et des charges"
+        },
+        {
+          "type": "paragraphe",
+          "texte": "4. Le processus comptable : l’histoire de Costas"
+        },
+        {
+          "type": "paragraphe",
+          "texte": "A. Création de la société et départ de l’expédition"
+        },
+        {
+          "type": "paragraphe",
+          "texte": "B. Cession de 50 % des parts"
+        },
+        {
+          "type": "paragraphe",
+          "texte": "C. Retour de l’expédition : compte de résultat"
+        },
+        {
+          "type": "paragraphe",
+          "texte": "D. Bilan final, flux de trésorerie et capitaux propres"
+        },
+        {
+          "type": "paragraphe",
+          "texte": "E. Lien entre les états financiers"
+        },
+        {
+          "type": "paragraphe",
+          "texte": "5. Analyse financière : Ryanair vs Norwegian Air Shuttle"
+        },
+        {
+          "type": "paragraphe",
+          "texte": "A. Les ratios de liquidité et de solvabilité"
+        },
+        {
+          "type": "paragraphe",
+          "texte": "B. Norwegian 2017-2018 : l’expansion transatlantique"
+        },
+        {
+          "type": "paragraphe",
+          "texte": "C. Le choc de la pandémie et la restructuration"
+        }
+      ]
+    },
+    {
+      "id": "1-introduction-a-la-comptabilite-financi",
+      "titre": "1. Introduction à la comptabilité financière",
+      "niveau": 1,
+      "chemin": [
+        "1. Introduction à la comptabilité financière"
+      ],
+      "contenu": []
+    },
+    {
+      "id": "a-definition-et-objectif",
+      "titre": "A. Définition et objectif",
+      "niveau": 2,
+      "chemin": [
+        "1. Introduction à la comptabilité financière",
+        "A. Définition et objectif"
+      ],
+      "contenu": [
+        {
+          "type": "citation",
+          "texte": "“Financial accounting is the process of recording, summarizing, and reporting an entity business transactions through financial statements.”"
+        },
+        {
+          "type": "citation",
+          "texte": "— Support de cours CM1"
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Objectif : suivre régulièrement la santé financière et la performance d’une entité."
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Toute entreprise qui fait des affaires produit régulièrement des rapports financiers, analysés avec différents outils."
+        }
+      ]
+    },
+    {
+      "id": "b-les-etats-financiers",
+      "titre": "B. Les états financiers",
+      "niveau": 2,
+      "chemin": [
+        "1. Introduction à la comptabilité financière",
+        "B. Les états financiers"
+      ],
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "Bilan (balance sheet) : deux colonnes, actifs d’un côté, passifs + capitaux propres de l’autre."
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Compte de résultat (income statement)."
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Tableau des flux de trésorerie (statement of cash flow)."
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Tableau de variation des réserves / capitaux propres (statement of change in retained earnings)."
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Annexes (notes) : détails quantitatifs et qualitatifs."
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Toujours établis selon un référentiel comptable (normes), qui peut différer d’une entité à l’autre."
+        }
+      ]
+    },
+    {
+      "id": "c-autres-sources-dinformation-societes-c",
+      "titre": "C. Autres sources d’information (sociétés cotées)",
+      "niveau": 2,
+      "chemin": [
+        "1. Introduction à la comptabilité financière",
+        "C. Autres sources d’information (sociétés cotées)"
+      ],
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "Document d’enregistrement universel (URD) en Europe / 10-K aux États-Unis."
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Management’s Discussion and Analysis (MD&A)."
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Présentations aux investisseurs."
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Utilité : comprendre le business model et la stratégie, les risques, et la façon dont la direction pilote l’activité."
+        }
+      ]
+    },
+    {
+      "id": "2-le-bilan-statement-of-financial-positi",
+      "titre": "2. Le bilan (statement of financial position)",
+      "niveau": 1,
+      "chemin": [
+        "2. Le bilan (statement of financial position)"
+      ],
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "Photographie à une date : ce que l’on possède (actifs) et ce que l’on doit (passifs) ; actifs – passifs = capitaux propres (ce qui reste)."
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Exemple personnel : actifs = voiture, appartement, épargne, placements, fonds de retraite ; passifs = crédit immobilier, dette de carte bancaire, prêt personnel, frais médicaux."
+        }
+      ]
+    },
+    {
+      "id": "a-ce-que-revele-un-bilan",
+      "titre": "A. Ce que révèle un bilan",
+      "niveau": 2,
+      "chemin": [
+        "2. Le bilan (statement of financial position)",
+        "A. Ce que révèle un bilan"
+      ],
+      "contenu": [
+        {
+          "type": "tableau",
+          "lignes": [
+            [
+              "Notion",
+              "Question posée"
+            ],
+            [
+              "Liquidité à court terme",
+              "Puis-je payer mes factures à court terme ?"
+            ],
+            [
+              "Solvabilité à long terme",
+              "Ai-je trop de dettes ?"
+            ],
+            [
+              "Valeur nette",
+              "Quelle est ma « valeur comptable » (book value) ?"
+            ],
+            [
+              "Structure de la dette",
+              "Ai-je plus de dettes à long terme ou à court terme ?"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "b-les-actifs",
+      "titre": "B. Les actifs",
+      "niveau": 2,
+      "chemin": [
+        "2. Le bilan (statement of financial position)",
+        "B. Les actifs"
+      ],
+      "contenu": [
+        {
+          "type": "citation",
+          "texte": "“An asset is a resource: controlled by an entity as a result of past events; identifiable (material or immaterial); from which future economic benefits are expected to flow to the entity.”"
+        },
+        {
+          "type": "citation",
+          "texte": "— Support de cours CM1, d’après l’IASB"
+        },
+        {
+          "type": "paragraphe",
+          "texte": "3 conditions : contrôle issu d’événements passés, identifiable (corporel ou incorporel, ex. brevet), avantages économiques futurs attendus."
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Catégories typiques : trésorerie et équivalents, placements à court terme, créances clients (trade receivables), stocks, immobilisations corporelles (PP&E), immobilisations incorporelles, contrats."
+        }
+      ]
+    },
+    {
+      "id": "c-les-passifs",
+      "titre": "C. Les passifs",
+      "niveau": 2,
+      "chemin": [
+        "2. Le bilan (statement of financial position)",
+        "C. Les passifs"
+      ],
+      "contenu": [
+        {
+          "type": "citation",
+          "texte": "“A liability is a present obligation of the entity, to transfer an economic resource (to a third party), as a result of past events.”"
+        },
+        {
+          "type": "citation",
+          "texte": "— Support de cours CM1, d’après le Cadre conceptuel de l’IASB"
+        },
+        {
+          "type": "paragraphe",
+          "texte": "3 conditions : obligation actuelle, transfert d’une ressource économique à un tiers, issue d’événements passés."
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Catégories typiques : dettes financières à court et long terme, dettes fournisseurs (trade payables), impôts, salaires."
+        }
+      ]
+    },
+    {
+      "id": "d-les-capitaux-propres",
+      "titre": "D. Les capitaux propres",
+      "niveau": 2,
+      "chemin": [
+        "2. Le bilan (statement of financial position)",
+        "D. Les capitaux propres"
+      ],
+      "contenu": [
+        {
+          "type": "citation",
+          "texte": "“Equity is the residual interest in the assets of the entity after deducting all its liabilities.”"
+        },
+        {
+          "type": "citation",
+          "texte": "— Support de cours CM1, d’après le Cadre conceptuel de l’IASB"
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Actifs = Passifs + Capitaux propres"
+        },
+        {
+          "type": "tableau",
+          "lignes": [
+            [
+              "Actifs",
+              "Passifs",
+              "Capitaux propres"
+            ],
+            [
+              "Possédés par l’entité",
+              "Obligations envers des tiers",
+              "Droits des actionnaires"
+            ]
+          ]
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Capital social (share capital) : apports des actionnaires."
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Réserves / résultats accumulés (retained earnings) : bénéfices ou pertes cumulés depuis la création, moins les dividendes versés."
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Les capitaux propres représentent la valeur comptable, à la date du bilan, de l’investissement des actionnaires dans l’entité."
+        }
+      ]
+    },
+    {
+      "id": "3-le-compte-de-resultat-income-statement",
+      "titre": "3. Le compte de résultat (income statement)",
+      "niveau": 1,
+      "chemin": [
+        "3. Le compte de résultat (income statement)"
+      ],
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "Mesure la performance sur une période : produits (revenus) – charges (dépenses)."
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Exemple personnel : produits = salaire, revenus de placements ; charges = logement, courses, transport, assurance, impôts, cotisations sociales, factures."
+        }
+      ]
+    },
+    {
+      "id": "a-ce-que-revele-un-compte-de-resultat",
+      "titre": "A. Ce que révèle un compte de résultat",
+      "niveau": 2,
+      "chemin": [
+        "3. Le compte de résultat (income statement)",
+        "A. Ce que révèle un compte de résultat"
+      ],
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "Rentabilité : quelle est ma marge bénéficiaire ?"
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Rentabilité opérationnelle : résultat d’exploitation vs éléments exceptionnels ?"
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Croissance du chiffre d’affaires : mes revenus augmentent-ils ?"
+        }
+      ]
+    },
+    {
+      "id": "b-postes-typiques",
+      "titre": "B. Postes typiques",
+      "niveau": 2,
+      "chemin": [
+        "3. Le compte de résultat (income statement)",
+        "B. Postes typiques"
+      ],
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "Chiffre d’affaires (revenue)."
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Coût des ventes (COGS) / coût des services."
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Frais commerciaux, généraux et administratifs (SG&A)."
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Frais de R&D, charges d’intérêts, impôt sur les bénéfices."
+        }
+      ]
+    },
+    {
+      "id": "c-rattachement-des-produits-et-des-charg",
+      "titre": "C. Rattachement des produits et des charges",
+      "niveau": 2,
+      "chemin": [
+        "3. Le compte de résultat (income statement)",
+        "C. Rattachement des produits et des charges"
+      ],
+      "contenu": []
+    },
+    {
+      "id": "comptabilisation-des-produits",
+      "titre": "Comptabilisation des produits",
+      "niveau": 3,
+      "chemin": [
+        "3. Le compte de résultat (income statement)",
+        "C. Rattachement des produits et des charges",
+        "Comptabilisation des produits"
+      ],
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "Produits reconnus à la livraison des biens et services, pas à l’encaissement."
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Décalage produit / encaissement = créance client (accounts receivable, au bilan)."
+        }
+      ]
+    },
+    {
+      "id": "comptabilisation-des-charges",
+      "titre": "Comptabilisation des charges",
+      "niveau": 3,
+      "chemin": [
+        "3. Le compte de résultat (income statement)",
+        "C. Rattachement des produits et des charges",
+        "Comptabilisation des charges"
+      ],
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "Charges reconnues lors de la consommation des biens et services, pas au décaissement."
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Décalage charge / décaissement = dette au bilan (fournisseurs, salariés, organismes sociaux…)."
+        }
+      ]
+    },
+    {
+      "id": "decalage-entre-achat-et-consommation",
+      "titre": "Décalage entre achat et consommation",
+      "niveau": 3,
+      "chemin": [
+        "3. Le compte de résultat (income statement)",
+        "C. Rattachement des produits et des charges",
+        "Décalage entre achat et consommation"
+      ],
+      "contenu": [
+        {
+          "type": "tableau",
+          "lignes": [
+            [
+              "Type de consommation",
+              "Traitement comptable"
+            ],
+            [
+              "Immédiate",
+              "Charge directement au compte de résultat"
+            ],
+            [
+              "Différée",
+              "Stock au bilan jusqu’à la consommation, puis coût des ventes (COGS) au compte de résultat"
+            ],
+            [
+              "Étalée sur une longue période",
+              "Immobilisation au bilan, puis amortissement (depreciation) au compte de résultat"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "4-le-processus-comptable-lhistoire-de-co",
+      "titre": "4. Le processus comptable : l’histoire de Costas",
+      "niveau": 1,
+      "chemin": [
+        "4. Le processus comptable : l’histoire de Costas"
+      ],
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "Cas adapté de Stolowy, Ding et Paugam, Financial Accounting and Reporting: A Global Perspective, 7e éd."
+        }
+      ]
+    },
+    {
+      "id": "a-creation-de-la-societe-et-depart-de-le",
+      "titre": "A. Création de la société et départ de l’expédition",
+      "niveau": 2,
+      "chemin": [
+        "4. Le processus comptable : l’histoire de Costas",
+        "A. Création de la société et départ de l’expédition"
+      ],
+      "contenu": []
+    },
+    {
+      "id": "etape-1-financement",
+      "titre": "Étape 1 : financement",
+      "niveau": 3,
+      "chemin": [
+        "4. Le processus comptable : l’histoire de Costas",
+        "A. Création de la société et départ de l’expédition",
+        "Étape 1 : financement"
+      ],
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "Costas, jeune marchand vénitien, reçoit 120 ducats de sa famille ; il en apporte 100 à Costas Venture Ltd."
+        },
+        {
+          "type": "paragraphe",
+          "texte": "La société emprunte 900 ducats à un banquier."
+        },
+        {
+          "type": "tableau",
+          "lignes": [
+            [
+              "Ce que la société possède",
+              "Ducats",
+              "Ce que la société doit",
+              "Ducats"
+            ],
+            [
+              "Trésorerie (100 + 900)",
+              "1 000",
+              "Dette envers le banquier",
+              "900"
+            ],
+            [
+              "",
+              "",
+              "« Valeur nette » (capitaux propres)",
+              "100"
+            ],
+            [
+              "Total",
+              "1 000",
+              "Total",
+              "1 000"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "etape-2-utilisation-des-1-000-ducats",
+      "titre": "Étape 2 : utilisation des 1 000 ducats",
+      "niveau": 3,
+      "chemin": [
+        "4. Le processus comptable : l’histoire de Costas",
+        "A. Création de la société et départ de l’expédition",
+        "Étape 2 : utilisation des 1 000 ducats"
+      ],
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "200 : navire ; 350 : marchandises à vendre ; 330 : nourriture ; 120 : trésorerie confiée au capitaine."
+        },
+        {
+          "type": "tableau",
+          "lignes": [
+            [
+              "Actifs",
+              "Ducats",
+              "Passifs et capitaux propres",
+              "Ducats"
+            ],
+            [
+              "Trésorerie",
+              "120",
+              "Dette envers le banquier",
+              "900"
+            ],
+            [
+              "Stock de nourriture et fournitures",
+              "330",
+              "",
+              ""
+            ],
+            [
+              "Stock de marchandises à vendre",
+              "350",
+              "",
+              ""
+            ],
+            [
+              "Navire et équipement",
+              "200",
+              "Capitaux propres",
+              "100"
+            ],
+            [
+              "Total actifs",
+              "1 000",
+              "Total",
+              "1 000"
+            ]
+          ]
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Les achats transforment la trésorerie en d’autres actifs : le total du bilan ne change pas."
+        }
+      ]
+    },
+    {
+      "id": "b-cession-de-50-des-parts",
+      "titre": "B. Cession de 50 % des parts",
+      "niveau": 2,
+      "chemin": [
+        "4. Le processus comptable : l’histoire de Costas",
+        "B. Cession de 50 % des parts"
+      ],
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "Costas vend la moitié de ses parts à un ami pour 600 ducats → diversification du risque et réduction du rendement potentiel."
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Ce qu’il sacrifie : la moitié des bénéfices futurs (et du contrôle)."
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Prix : 600 pour 50 % → la société est valorisée 1 200, contre 100 de capitaux propres comptables : le prix reflète les profits futurs attendus, pas la valeur comptable."
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Effet sur le bilan de la société : aucun (transaction entre actionnaires) ; capitaux propres toujours 100, détenus à 50 % / 50 %."
+        }
+      ]
+    },
+    {
+      "id": "c-retour-de-lexpedition-compte-de-result",
+      "titre": "C. Retour de l’expédition : compte de résultat",
+      "niveau": 2,
+      "chemin": [
+        "4. Le processus comptable : l’histoire de Costas",
+        "C. Retour de l’expédition : compte de résultat"
+      ],
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "4 ans plus tard : ventes de marchandises 10 008, prime à l’équipage 1 000, salaire 150, intérêts au banquier 418, dépréciation du navire 60, navire revendu 150."
+        },
+        {
+          "type": "tableau",
+          "lignes": [
+            [
+              "Compte de résultat sur 4 ans",
+              "Ducats"
+            ],
+            [
+              "Chiffre d’affaires (vente des marchandises)",
+              "10 008"
+            ],
+            [
+              "Salaires et frais (prévus)",
+              "–150"
+            ],
+            [
+              "Prime versée au capitaine et à l’équipage",
+              "–1 000"
+            ],
+            [
+              "Consommation du stock de nourriture et fournitures",
+              "–330"
+            ],
+            [
+              "Consommation du stock de marchandises",
+              "–350"
+            ],
+            [
+              "Amortissement du navire",
+              "–60"
+            ],
+            [
+              "Total des charges d’exploitation",
+              "–1 890"
+            ],
+            [
+              "Charges d’intérêts versées à la banque",
+              "–418"
+            ],
+            [
+              "Plus-value de cession du navire (150 – (200 – 60))",
+              "10"
+            ],
+            [
+              "Résultat net",
+              "7 710"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "d-bilan-final-flux-de-tresorerie-et-capi",
+      "titre": "D. Bilan final, flux de trésorerie et capitaux propres",
+      "niveau": 2,
+      "chemin": [
+        "4. Le processus comptable : l’histoire de Costas",
+        "D. Bilan final, flux de trésorerie et capitaux propres"
+      ],
+      "contenu": [
+        {
+          "type": "tableau",
+          "lignes": [
+            [
+              "Actifs",
+              "Ducats",
+              "Passifs et capitaux propres",
+              "Ducats"
+            ],
+            [
+              "Trésorerie",
+              "8 710",
+              "Dette envers le banquier",
+              "900"
+            ],
+            [
+              "",
+              "",
+              "Capitaux propres (8 710 – 900)",
+              "7 810"
+            ],
+            [
+              "",
+              "",
+              "dont Costas / l’ami",
+              "50 % / 50 %"
+            ],
+            [
+              "Total actifs",
+              "8 710",
+              "Total",
+              "8 710"
+            ]
+          ]
+        },
+        {
+          "type": "tableau",
+          "lignes": [
+            [
+              "Trésorerie finale = flux de trésorerie",
+              "Ducats",
+              "Variation des capitaux propres"
+            ],
+            [
+              "Trésorerie au départ",
+              "120",
+              "Capitaux propres au départ : 100"
+            ],
+            [
+              "Chiffre d’affaires",
+              "+10 008",
+              "Résultat net sur 4 ans : +7 710"
+            ],
+            [
+              "Salaire",
+              "–150",
+              "Capitaux propres finaux : 7 810"
+            ],
+            [
+              "Primes",
+              "–1 000",
+              ""
+            ],
+            [
+              "Intérêts payés",
+              "–418",
+              ""
+            ],
+            [
+              "Produit de cession du navire",
+              "+150",
+              ""
+            ],
+            [
+              "Trésorerie finale",
+              "8 710",
+              ""
+            ]
+          ]
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Explication de la trésorerie finale = tableau des flux de trésorerie ; explication des capitaux propres finaux = tableau de variation des capitaux propres."
+        }
+      ]
+    },
+    {
+      "id": "e-lien-entre-les-etats-financiers",
+      "titre": "E. Lien entre les états financiers",
+      "niveau": 2,
+      "chemin": [
+        "4. Le processus comptable : l’histoire de Costas",
+        "E. Lien entre les états financiers"
+      ],
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "Le tableau des flux de trésorerie explique le passage de la trésorerie du bilan d’ouverture à celle du bilan de clôture."
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Le compte de résultat explique la variation des réserves (retained earnings) entre les deux bilans."
+        },
+        {
+          "type": "image",
+          "fichier": "c20758bca9153190bf53a856c34e00de795e34c1.png"
+        }
+      ]
+    },
+    {
+      "id": "5-analyse-financiere-ryanair-vs-norwegia",
+      "titre": "5. Analyse financière : Ryanair vs Norwegian Air Shuttle",
+      "niveau": 1,
+      "chemin": [
+        "5. Analyse financière : Ryanair vs Norwegian Air Shuttle"
+      ],
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "Objectifs : analyser liquidité, solvabilité, flux de trésorerie et l’effet d’un choc sectoriel."
+        }
+      ]
+    },
+    {
+      "id": "a-les-ratios-de-liquidite-et-de-solvabil",
+      "titre": "A. Les ratios de liquidité et de solvabilité",
+      "niveau": 2,
+      "chemin": [
+        "5. Analyse financière : Ryanair vs Norwegian Air Shuttle",
+        "A. Les ratios de liquidité et de solvabilité"
+      ],
+      "contenu": [
+        {
+          "type": "tableau",
+          "lignes": [
+            [
+              "Ratio",
+              "Formule",
+              "Mesure"
+            ],
+            [
+              "Ratio de liquidité générale (current ratio)",
+              "Actifs courants / Passifs courants",
+              "Liquidité à court terme (< 1 : risque)"
+            ],
+            [
+              "Dette / capitaux propres (debt to equity)",
+              "(Dette CT + Dette LT) / Capitaux propres",
+              "Solvabilité à long terme"
+            ],
+            [
+              "Structure de la dette",
+              "Dette CT / Dette LT",
+              "Part de la dette à rembourser rapidement"
+            ]
+          ]
+        },
+        {
+          "type": "tableau",
+          "lignes": [
+            [
+              "Ratio",
+              "Ryanair (mars 2019)",
+              "Norwegian 2017",
+              "Norwegian 2018"
+            ],
+            [
+              "Current ratio",
+              "3 804 / 4 097 = 0,93",
+              "9 195 / 16 398 = 0,56",
+              "11 776 / 27 619 = 0,43"
+            ],
+            [
+              "Dette / capitaux propres",
+              "(309 + 3 335) / 5 215 = 0,7",
+              "(4 245 + 22 060) / 2 086 = 12,6",
+              "(11 309 + 22 530) / 1 687 = 20"
+            ],
+            [
+              "Structure de la dette",
+              "309 / 3 335 ≈ 9 % (1:11)",
+              "4 245 / 22 060 ≈ 1:5",
+              "11 309 / 22 530 ≈ 1:2"
+            ]
+          ]
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Ryanair en M€, Norwegian en M NOK."
+        }
+      ]
+    },
+    {
+      "id": "b-norwegian-2017-2018-lexpansion-transat",
+      "titre": "B. Norwegian 2017-2018 : l’expansion transatlantique",
+      "niveau": 2,
+      "chemin": [
+        "5. Analyse financière : Ryanair vs Norwegian Air Shuttle",
+        "B. Norwegian 2017-2018 : l’expansion transatlantique"
+      ],
+      "contenu": []
+    },
+    {
+      "id": "faits-cles-m-nok",
+      "titre": "Faits clés (M NOK)",
+      "niveau": 3,
+      "chemin": [
+        "5. Analyse financière : Ryanair vs Norwegian Air Shuttle",
+        "B. Norwegian 2017-2018 : l’expansion transatlantique",
+        "Faits clés (M NOK)"
+      ],
+      "contenu": [
+        {
+          "type": "tableau",
+          "lignes": [
+            [
+              "Indicateur",
+              "2017",
+              "2018"
+            ],
+            [
+              "Chiffre d’affaires",
+              "30 948",
+              "40 266"
+            ],
+            [
+              "Résultat d’exploitation",
+              "–2 002",
+              "–3 851"
+            ],
+            [
+              "Résultat net",
+              "–1 794",
+              "–1 454"
+            ],
+            [
+              "Flux de trésorerie d’exploitation",
+              "+2 901",
+              "+463"
+            ],
+            [
+              "Flux d’investissement",
+              "–3 428",
+              "–8 563"
+            ],
+            [
+              "Flux de financement",
+              "+2 291",
+              "+5 984"
+            ],
+            [
+              "Trésorerie au 31/12",
+              "4 040",
+              "1 922"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "analyse",
+      "titre": "Analyse",
+      "niveau": 3,
+      "chemin": [
+        "5. Analyse financière : Ryanair vs Norwegian Air Shuttle",
+        "B. Norwegian 2017-2018 : l’expansion transatlantique",
+        "Analyse"
+      ],
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "Problème : dès 2017, situation déjà fragile : liquidité faible (0,56), endettement très élevé (12,6×), perte d’exploitation."
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Flux d’exploitation 2017 positifs surtout grâce aux billets vendus d’avance (air traffic settlement liabilities, +1 827), pas à la rentabilité."
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Décision : malgré cela, investissement massif en 2018 (expansion low-cost transatlantique, avions) financé par la dette (+12 547 d’emprunts) et une augmentation de capital (1 456)."
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Résultat 2018 : perte d’exploitation creusée, flux d’exploitation quasi nuls, trésorerie divisée par 2, liquidité 0,43, endettement 20×, dette davantage à court terme (1:2) → erreur stratégique."
+        }
+      ]
+    },
+    {
+      "id": "c-le-choc-de-la-pandemie-et-la-restructu",
+      "titre": "C. Le choc de la pandémie et la restructuration",
+      "niveau": 2,
+      "chemin": [
+        "5. Analyse financière : Ryanair vs Norwegian Air Shuttle",
+        "C. Le choc de la pandémie et la restructuration"
+      ],
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "Les deux compagnies abordent la crise avec des situations financières opposées : l’impact est donc très différent."
+        }
+      ]
+    },
+    {
+      "id": "ryanair-resiste",
+      "titre": "Ryanair : résiste",
+      "niveau": 3,
+      "chemin": [
+        "5. Analyse financière : Ryanair vs Norwegian Air Shuttle",
+        "C. Le choc de la pandémie et la restructuration",
+        "Ryanair : résiste"
+      ],
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "Bilan 2021 encore solide : capitaux propres 4 647 M€, trésorerie 2 651 M€."
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Cours de bourse retombé en 2020 puis revenu vers 100 $ mi-2021."
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Contexte : Warren Buffett (Berkshire Hathaway) vend toutes ses actions de compagnies aériennes (mai 2020) ; Ryanair conteste en justice les aides d’État reçues par ses concurrents (KLM, Lufthansa, SAS…)."
+        }
+      ]
+    },
+    {
+      "id": "norwegian-quasi-faillite-puis-restructur",
+      "titre": "Norwegian : quasi-faillite puis restructuration",
+      "niveau": 3,
+      "chemin": [
+        "5. Analyse financière : Ryanair vs Norwegian Air Shuttle",
+        "C. Le choc de la pandémie et la restructuration",
+        "Norwegian : quasi-faillite puis restructuration"
+      ],
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "Fin 2020 : capitaux propres négatifs (–6 624 M NOK) ; cours de bourse effondré (≈ 1,30 € en 2022)."
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Restructuration financière (mai 2021) : conversion de dettes en capitaux propres, réduction de flotte."
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Effet : total bilan 49 554 → 18 825 M NOK, passifs 56 178 → 15 556, capitaux propres redevenus positifs (+3 270)."
+        },
+        {
+          "type": "paragraphe",
+          "texte": "2022 : retour à un résultat d’exploitation positif (+1 502 M NOK), confirmé en 2024."
+        }
+      ]
+    }
+  ],
+  "jeux": [
+    {
+      "id": "FIN-CM1-01",
+      "type": "CITER",
+      "titre": "Les états financiers",
+      "consigne": null,
+      "origine": "cours",
+      "hors_cours": false,
+      "section": "c-autres-sources-dinformation-societes-c",
+      "valide": true,
+      "bonus": null,
+      "question_suite": null,
+      "rappel": null,
+      "chrono": 45,
+      "ordre": false,
+      "reponses": [
+        {
+          "reponse": "Bilan",
+          "variantes": [
+            "bilan",
+            "balance sheet",
+            "statement of financial position"
+          ]
+        },
+        {
+          "reponse": "Compte de résultat",
+          "variantes": [
+            "compte de résultat",
+            "income statement"
+          ]
+        },
+        {
+          "reponse": "Tableau des flux de trésorerie",
+          "variantes": [
+            "flux de trésorerie",
+            "cash flow",
+            "statement of cash flow"
+          ]
+        },
+        {
+          "reponse": "Tableau de variation des capitaux propres",
+          "variantes": [
+            "variation des capitaux propres",
+            "variation des réserves",
+            "retained earnings"
+          ]
+        },
+        {
+          "reponse": "Annexes",
+          "variantes": [
+            "annexes",
+            "notes"
+          ]
+        }
+      ],
+      "brut": "titre : Les états financiers\nchrono : 45\nordre : non\norigine : cours\n- Bilan || bilan / balance sheet / statement of financial position\n- Compte de résultat || compte de résultat / income statement\n- Tableau des flux de trésorerie || flux de trésorerie / cash flow / statement of cash flow\n- Tableau de variation des capitaux propres || variation des capitaux propres / variation des réserves / retained earnings\n- Annexes || annexes / notes"
+    },
+    {
+      "id": "FIN-CM1-02",
+      "type": "TROUS",
+      "titre": "Actif, passif, capitaux propres : les définitions (IASB)",
+      "consigne": null,
+      "origine": "cours",
+      "hors_cours": false,
+      "section": "d-les-capitaux-propres",
+      "valide": true,
+      "bonus": null,
+      "question_suite": null,
+      "rappel": null,
+      "textes": [
+        [
+          {
+            "texte": "\"An asset is a resource: "
+          },
+          {
+            "trou": "controlled"
+          },
+          {
+            "texte": " by an entity as a result of "
+          },
+          {
+            "trou": "past events"
+          },
+          {
+            "texte": "; "
+          },
+          {
+            "trou": "identifiable"
+          },
+          {
+            "texte": " (material or immaterial); from which "
+          },
+          {
+            "trou": "future economic benefits"
+          },
+          {
+            "texte": " are expected to flow to the entity.\""
+          }
+        ],
+        [
+          {
+            "texte": "\"A liability is a "
+          },
+          {
+            "trou": "present obligation"
+          },
+          {
+            "texte": " of the entity, to "
+          },
+          {
+            "trou": "transfer"
+          },
+          {
+            "texte": " an economic resource (to a third party), as a result of past events.\""
+          }
+        ],
+        [
+          {
+            "texte": "\"Equity is the "
+          },
+          {
+            "trou": "residual interest"
+          },
+          {
+            "texte": " in the assets of the entity after deducting all its "
+          },
+          {
+            "trou": "liabilities"
+          },
+          {
+            "texte": ".\""
+          }
+        ],
+        [
+          {
+            "texte": "Actifs = "
+          },
+          {
+            "trou": "Passifs"
+          },
+          {
+            "texte": " + "
+          },
+          {
+            "trou": "Capitaux propres"
+          }
+        ]
+      ],
+      "distracteurs": [
+        "owned",
+        "future events",
+        "revenue",
+        "profits"
+      ],
+      "brut": "titre : Actif, passif, capitaux propres : les définitions (IASB)\norigine : cours\ntexte : \"An asset is a resource: {controlled} by an entity as a result of {past events}; {identifiable} (material or immaterial); from which {future economic benefits} are expected to flow to the entity.\"\ntexte : \"A liability is a {present obligation} of the entity, to {transfer} an economic resource (to a third party), as a result of past events.\"\ntexte : \"Equity is the {residual interest} in the assets of the entity after deducting all its {liabilities}.\"\ntexte : Actifs = {Passifs} + {Capitaux propres}\ndistracteurs : owned, future events, revenue, profits"
+    },
+    {
+      "id": "FIN-CM1-03",
+      "type": "TRIER",
+      "titre": "Actif, passif ou capitaux propres ?",
+      "consigne": null,
+      "origine": "cours ; quelques exemples ajoutés",
+      "hors_cours": true,
+      "section": "d-les-capitaux-propres",
+      "valide": true,
+      "bonus": null,
+      "question_suite": null,
+      "rappel": null,
+      "categories": [
+        "Actif",
+        "Passif",
+        "Capitaux propres",
+        "Ni l'un ni l'autre (compte de résultat)"
+      ],
+      "cartes": [
+        {
+          "texte": "Un brevet acheté par l'entreprise",
+          "categorie": "Actif"
+        },
+        {
+          "texte": "Des factures que les clients n'ont pas encore payées",
+          "categorie": "Actif"
+        },
+        {
+          "texte": "Un stock de marchandises",
+          "categorie": "Actif"
+        },
+        {
+          "texte": "Un emprunt bancaire sur 5 ans",
+          "categorie": "Passif"
+        },
+        {
+          "texte": "Des factures fournisseurs non réglées",
+          "categorie": "Passif"
+        },
+        {
+          "texte": "Des salaires dus au personnel",
+          "categorie": "Passif"
+        },
+        {
+          "texte": "Les apports des actionnaires à la création",
+          "categorie": "Capitaux propres"
+        },
+        {
+          "texte": "Les bénéfices cumulés non distribués",
+          "categorie": "Capitaux propres"
+        },
+        {
+          "texte": "Le chiffre d'affaires de l'année",
+          "categorie": "Ni l'un ni l'autre (compte de résultat)"
+        },
+        {
+          "texte": "Les charges d'intérêts de l'année",
+          "categorie": "Ni l'un ni l'autre (compte de résultat)"
+        }
+      ],
+      "brut": "titre : Actif, passif ou capitaux propres ?\ncatégories : Actif / Passif / Capitaux propres / Ni l'un ni l'autre (compte de résultat)\norigine : cours ; quelques exemples ajoutés\n- Un brevet acheté par l'entreprise → Actif\n- Des factures que les clients n'ont pas encore payées → Actif\n- Un stock de marchandises → Actif\n- Un emprunt bancaire sur 5 ans → Passif\n- Des factures fournisseurs non réglées → Passif\n- Des salaires dus au personnel → Passif\n- Les apports des actionnaires à la création → Capitaux propres\n- Les bénéfices cumulés non distribués → Capitaux propres\n- Le chiffre d'affaires de l'année → Ni l'un ni l'autre (compte de résultat)\n- Les charges d'intérêts de l'année → Ni l'un ni l'autre (compte de résultat)"
+    },
+    {
+      "id": "FIN-CM1-04",
+      "type": "TRIER",
+      "titre": "Où va la dépense ?",
+      "consigne": "Selon le moment de la consommation ou de l'encaissement, où l'opération apparaît-elle d'abord ?",
+      "origine": "cours (règles) ; situations ajoutées",
+      "hors_cours": true,
+      "section": "decalage-entre-achat-et-consommation",
+      "valide": true,
+      "bonus": null,
+      "question_suite": null,
+      "rappel": "produits reconnus à la livraison (pas à l'encaissement) ; charges reconnues à la consommation (pas au décaissement)",
+      "categories": [
+        "Charge immédiate",
+        "Stock, puis coût des ventes",
+        "Immobilisation, puis amortissement",
+        "Créance client",
+        "Dette au bilan"
+      ],
+      "cartes": [
+        {
+          "texte": "L'électricité consommée ce mois-ci et payée",
+          "categorie": "Charge immédiate"
+        },
+        {
+          "texte": "Des tissus achetés qui seront transformés en vêtements l'an prochain",
+          "categorie": "Stock, puis coût des ventes"
+        },
+        {
+          "texte": "Une machine qui servira 8 ans",
+          "categorie": "Immobilisation, puis amortissement"
+        },
+        {
+          "texte": "Une marchandise livrée au client, payable dans 60 jours",
+          "categorie": "Créance client"
+        },
+        {
+          "texte": "Les salaires de décembre versés en janvier",
+          "categorie": "Dette au bilan"
+        }
+      ],
+      "brut": "titre : Où va la dépense ?\nconsigne : Selon le moment de la consommation ou de l'encaissement, où l'opération apparaît-elle d'abord ?\ncatégories : Charge immédiate / Stock, puis coût des ventes / Immobilisation, puis amortissement / Créance client / Dette au bilan\norigine : cours (règles) ; situations ajoutées\n- L'électricité consommée ce mois-ci et payée → Charge immédiate\n- Des tissus achetés qui seront transformés en vêtements l'an prochain → Stock, puis coût des ventes\n- Une machine qui servira 8 ans → Immobilisation, puis amortissement\n- Une marchandise livrée au client, payable dans 60 jours → Créance client\n- Les salaires de décembre versés en janvier → Dette au bilan\nrappel : produits reconnus à la livraison (pas à l'encaissement) ; charges reconnues à la consommation (pas au décaissement)"
+    },
+    {
+      "id": "FIN-CM1-05",
+      "type": "CALCUL",
+      "titre": "Construire un bilan d'ouverture (Costas, étapes 1 et 2)",
+      "consigne": null,
+      "origine": "cours (exemple) ; générateur ajouté",
+      "hors_cours": true,
+      "section": "etape-2-utilisation-des-1-000-ducats",
+      "valide": true,
+      "bonus": null,
+      "question_suite": null,
+      "rappel": null,
+      "formule": "total actif = total passif ; capitaux propres = apport des associés ; un achat transforme la trésorerie en un autre actif sans changer le total",
+      "exemple": "apport 100 + emprunt 900 → trésorerie 1 000 = dette 900 + capitaux propres 100 ; puis navire 200, marchandises 350, nourriture 330 → trésorerie restante 120",
+      "generateur": "apport 50 à 500 ; emprunt 200 à 2 000 ; 2 ou 3 achats qui ne dépassent pas la trésorerie ; demander la trésorerie restante et le total du bilan",
+      "reponse": null,
+      "paires": [],
+      "tolerance_texte": "0",
+      "tolerance": {
+        "valeur": 0.0,
+        "relative": false
+      },
+      "recette": true,
+      "brut": "titre : Construire un bilan d'ouverture (Costas, étapes 1 et 2)\nformule : total actif = total passif ; capitaux propres = apport des associés ; un achat transforme la trésorerie en un autre actif sans changer le total\nexemple : apport 100 + emprunt 900 → trésorerie 1 000 = dette 900 + capitaux propres 100 ; puis navire 200, marchandises 350, nourriture 330 → trésorerie restante 120\ngénérateur : apport 50 à 500 ; emprunt 200 à 2 000 ; 2 ou 3 achats qui ne dépassent pas la trésorerie ; demander la trésorerie restante et le total du bilan\ntolérance : 0\norigine : cours (exemple) ; générateur ajouté"
+    },
+    {
+      "id": "FIN-CM1-06",
+      "type": "CAS",
+      "titre": "Costas vend 50 % de ses parts",
+      "consigne": null,
+      "origine": "cours",
+      "hors_cours": false,
+      "section": "b-cession-de-50-des-parts",
+      "valide": true,
+      "bonus": null,
+      "question_suite": null,
+      "rappel": null,
+      "enonce": "Costas vend la moitié de ses parts à un ami pour 600 ducats. Les capitaux propres de Costas Venture Ltd valent 100. Quel est l'effet sur le bilan de la société ?",
+      "choix": [
+        {
+          "lettre": "A",
+          "texte": "Aucun : c'est une transaction entre actionnaires"
+        },
+        {
+          "lettre": "B",
+          "texte": "La trésorerie de la société augmente de 600"
+        },
+        {
+          "lettre": "C",
+          "texte": "Les capitaux propres passent à 1 200"
+        },
+        {
+          "lettre": "D",
+          "texte": "La société enregistre une plus-value de 500"
+        }
+      ],
+      "bonne": "A",
+      "explication": "l'argent va à Costas, pas à la société ; capitaux propres toujours 100, détenus à 50/50. Le prix (société valorisée 1 200) reflète les profits futurs attendus, pas la valeur comptable. Costas diversifie son risque et sacrifie la moitié des bénéfices futurs.",
+      "brut": "titre : Costas vend 50 % de ses parts\nénoncé : Costas vend la moitié de ses parts à un ami pour 600 ducats. Les capitaux propres de Costas Venture Ltd valent 100. Quel est l'effet sur le bilan de la société ?\nchoix :\n- A) Aucun : c'est une transaction entre actionnaires\n- B) La trésorerie de la société augmente de 600\n- C) Les capitaux propres passent à 1 200\n- D) La société enregistre une plus-value de 500\nbonne : A\nexplication : l'argent va à Costas, pas à la société ; capitaux propres toujours 100, détenus à 50/50. Le prix (société valorisée 1 200) reflète les profits futurs attendus, pas la valeur comptable. Costas diversifie son risque et sacrifie la moitié des bénéfices futurs.\norigine : cours"
+    },
+    {
+      "id": "FIN-CM1-07",
+      "type": "CALCUL",
+      "titre": "Du compte de résultat aux capitaux propres (Costas)",
+      "consigne": null,
+      "origine": "cours (exemple) ; générateur ajouté",
+      "hors_cours": true,
+      "section": "d-bilan-final-flux-de-tresorerie-et-capi",
+      "valide": true,
+      "bonus": null,
+      "question_suite": "quel état explique la variation des réserves ? → le compte de résultat ; et celle de la trésorerie ? → le tableau des flux de trésorerie",
+      "rappel": null,
+      "formule": "résultat net = CA − charges d'exploitation − intérêts + plus-value de cession ; plus-value = prix de cession − (coût − amortissements) ; CP finaux = CP initiaux + résultat net",
+      "exemple": "10 008 − 1 890 − 418 + 10 (150 − (200 − 60)) = 7 710 ; CP = 100 + 7 710 = 7 810",
+      "generateur": "CA 2 000 à 20 000 ; 4 à 5 charges d'exploitation ; intérêts 50 à 800 ; navire coût 100 à 400, amortissement 10 à 40 %, prix de cession aléatoire (plus- ou moins-value)",
+      "reponse": null,
+      "paires": [],
+      "tolerance_texte": "0",
+      "tolerance": {
+        "valeur": 0.0,
+        "relative": false
+      },
+      "recette": true,
+      "brut": "titre : Du compte de résultat aux capitaux propres (Costas)\nformule : résultat net = CA − charges d'exploitation − intérêts + plus-value de cession ; plus-value = prix de cession − (coût − amortissements) ; CP finaux = CP initiaux + résultat net\nexemple : 10 008 − 1 890 − 418 + 10 (150 − (200 − 60)) = 7 710 ; CP = 100 + 7 710 = 7 810\ngénérateur : CA 2 000 à 20 000 ; 4 à 5 charges d'exploitation ; intérêts 50 à 800 ; navire coût 100 à 400, amortissement 10 à 40 %, prix de cession aléatoire (plus- ou moins-value)\nquestion suite : quel état explique la variation des réserves ? → le compte de résultat ; et celle de la trésorerie ? → le tableau des flux de trésorerie\ntolérance : 0\norigine : cours (exemple) ; générateur ajouté"
+    },
+    {
+      "id": "FIN-CM1-08",
+      "type": "SCHEMA",
+      "titre": "Le lien entre les états financiers",
+      "consigne": null,
+      "origine": "cours",
+      "hors_cours": false,
+      "section": "e-lien-entre-les-etats-financiers",
+      "valide": true,
+      "bonus": null,
+      "question_suite": null,
+      "rappel": null,
+      "image": "c20758bca9153190bf53a856c34e00de795e34c1.png",
+      "conseil": "masquer les deux cases centrales et les deux postes entourés ; le joueur place 4 étiquettes.",
+      "etiquettes": [
+        {
+          "etiquette": "Cash Flow Statement (tableau des flux de trésorerie)",
+          "emplacement": "case du haut, entre les deux bilans"
+        },
+        {
+          "etiquette": "Income Statement (compte de résultat)",
+          "emplacement": "case du bas, entre les deux bilans"
+        },
+        {
+          "etiquette": "Cash (trésorerie)",
+          "emplacement": "poste entouré en rouge, relié par le tableau des flux"
+        },
+        {
+          "etiquette": "Retained earnings (réserves)",
+          "emplacement": "poste entouré en bleu, relié par le compte de résultat"
+        }
+      ],
+      "svg": "schemas/FIN-CM1-08.svg",
+      "brut": "titre : Le lien entre les états financiers\nimage : c20758bca9153190bf53a856c34e00de795e34c1.png\nconseil : masquer les deux cases centrales et les deux postes entourés ; le joueur place 4 étiquettes.\norigine : cours\n- Cash Flow Statement (tableau des flux de trésorerie) → case du haut, entre les deux bilans\n- Income Statement (compte de résultat) → case du bas, entre les deux bilans\n- Cash (trésorerie) → poste entouré en rouge, relié par le tableau des flux\n- Retained earnings (réserves) → poste entouré en bleu, relié par le compte de résultat"
+    },
+    {
+      "id": "FIN-CM1-09",
+      "type": "CALCUL",
+      "titre": "Les ratios de liquidité et de solvabilité",
+      "consigne": null,
+      "origine": "cours (exemple) ; générateur ajouté",
+      "hors_cours": true,
+      "section": "a-les-ratios-de-liquidite-et-de-solvabil",
+      "valide": true,
+      "bonus": null,
+      "question_suite": "current ratio < 1 → risque de liquidité à court terme ; D/E élevé → solvabilité fragile ; structure proche de 1:1 → beaucoup de dette à rembourser vite",
+      "rappel": null,
+      "formule": "current ratio = actifs courants / passifs courants ; dette / capitaux propres = (dette CT + dette LT) / capitaux propres ; structure de la dette = dette CT / dette LT",
+      "exemple": "Ryanair (mars 2019) : 3 804 / 4 097 = 0,93 ; (309 + 3 335) / 5 215 = 0,7 ; 309 / 3 335 ≈ 1:11 — Norwegian 2018 : 0,43 ; 20 ; 1:2",
+      "generateur": "actifs courants 1 000 à 30 000 ; passifs courants 1 000 à 30 000 ; dette CT et LT 0 à 25 000 ; capitaux propres 500 à 10 000",
+      "reponse": null,
+      "paires": [],
+      "tolerance_texte": "0,01",
+      "tolerance": {
+        "valeur": 0.01,
+        "relative": false
+      },
+      "recette": true,
+      "brut": "titre : Les ratios de liquidité et de solvabilité\nformule : current ratio = actifs courants / passifs courants ; dette / capitaux propres = (dette CT + dette LT) / capitaux propres ; structure de la dette = dette CT / dette LT\nexemple : Ryanair (mars 2019) : 3 804 / 4 097 = 0,93 ; (309 + 3 335) / 5 215 = 0,7 ; 309 / 3 335 ≈ 1:11 — Norwegian 2018 : 0,43 ; 20 ; 1:2\ngénérateur : actifs courants 1 000 à 30 000 ; passifs courants 1 000 à 30 000 ; dette CT et LT 0 à 25 000 ; capitaux propres 500 à 10 000\nquestion suite : current ratio < 1 → risque de liquidité à court terme ; D/E élevé → solvabilité fragile ; structure proche de 1:1 → beaucoup de dette à rembourser vite\ntolérance : 0,01\norigine : cours (exemple) ; générateur ajouté"
+    },
+    {
+      "id": "FIN-CM1-10",
+      "type": "ANALYSE",
+      "titre": "Norwegian 2017-2018 : l'expansion transatlantique",
+      "consigne": null,
+      "origine": "cours",
+      "hors_cours": false,
+      "section": "analyse",
+      "valide": true,
+      "bonus": null,
+      "question_suite": null,
+      "rappel": null,
+      "etapes": [
+        {
+          "case": "Problème",
+          "etiquette": "dès 2017, liquidité faible (0,56), endettement de 12,6× et perte d'exploitation"
+        },
+        {
+          "case": "Cause",
+          "etiquette": "des flux d'exploitation positifs grâce aux billets vendus d'avance, pas à la rentabilité"
+        },
+        {
+          "case": "Solution",
+          "etiquette": "investissement massif en 2018 (avions, long-courrier low cost) financé par 12 547 M NOK d'emprunts et une augmentation de capital"
+        },
+        {
+          "case": "Résultat",
+          "etiquette": "perte creusée, trésorerie divisée par 2, liquidité 0,43, endettement 20×, dette plus à court terme (1:2) → erreur stratégique"
+        }
+      ],
+      "brut": "titre : Norwegian 2017-2018 : l'expansion transatlantique\norigine : cours\n- Problème : dès 2017, liquidité faible (0,56), endettement de 12,6× et perte d'exploitation\n- Cause : des flux d'exploitation positifs grâce aux billets vendus d'avance, pas à la rentabilité\n- Solution : investissement massif en 2018 (avions, long-courrier low cost) financé par 12 547 M NOK d'emprunts et une augmentation de capital\n- Résultat : perte creusée, trésorerie divisée par 2, liquidité 0,43, endettement 20×, dette plus à court terme (1:2) → erreur stratégique"
+    },
+    {
+      "id": "FIN-CM1-11",
+      "type": "CAS",
+      "titre": "Sortir de la quasi-faillite",
+      "consigne": null,
+      "origine": "cours",
+      "hors_cours": false,
+      "section": "norwegian-quasi-faillite-puis-restructur",
+      "valide": true,
+      "bonus": null,
+      "question_suite": null,
+      "rappel": null,
+      "enonce": "Fin 2020, Norwegian a des capitaux propres de −6 624 M NOK. Quelle opération de mai 2021 les rend de nouveau positifs (+3 270) ?",
+      "choix": [
+        {
+          "lettre": "A",
+          "texte": "La conversion de dettes en capitaux propres, avec une réduction de la flotte"
+        },
+        {
+          "lettre": "B",
+          "texte": "Un nouvel emprunt bancaire à long terme"
+        },
+        {
+          "lettre": "C",
+          "texte": "La vente de billets à l'avance"
+        },
+        {
+          "lettre": "D",
+          "texte": "Une hausse des prix des billets"
+        }
+      ],
+      "bonne": "A",
+      "explication": "convertir des dettes en capital fait baisser les passifs (56 178 → 15 556) et remonte les capitaux propres. Ryanair, elle, abordait la crise avec un bilan solide (capitaux propres 4 647 M€, trésorerie 2 651 M€).",
+      "brut": "titre : Sortir de la quasi-faillite\nénoncé : Fin 2020, Norwegian a des capitaux propres de −6 624 M NOK. Quelle opération de mai 2021 les rend de nouveau positifs (+3 270) ?\nchoix :\n- A) La conversion de dettes en capitaux propres, avec une réduction de la flotte\n- B) Un nouvel emprunt bancaire à long terme\n- C) La vente de billets à l'avance\n- D) Une hausse des prix des billets\nbonne : A\nexplication : convertir des dettes en capital fait baisser les passifs (56 178 → 15 556) et remonte les capitaux propres. Ryanair, elle, abordait la crise avec un bilan solide (capitaux propres 4 647 M€, trésorerie 2 651 M€).\norigine : cours"
+    }
+  ],
+  "alertes": {
+    "erreurs": [],
+    "avertissements": []
+  }
+}

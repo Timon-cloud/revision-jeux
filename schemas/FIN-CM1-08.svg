@@ -1,0 +1,73 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 470" font-family="system-ui, sans-serif">
+<defs>
+  <marker id="fl" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" fill="context-stroke"/></marker>
+  <pattern id="hachures" width="8" height="8" patternUnits="userSpaceOnUse"><path d="M4 0 V8" stroke="#555" stroke-width="1.2"/></pattern>
+</defs>
+<rect x="0" y="0" width="1000" height="470" fill="#fff"/>
+<path d="M10 50 H390" stroke="#222"/><text x="200" y="70" text-anchor="middle" font-size="14.5" font-weight="700" fill="#222">Balance sheet at the beginning of the period</text><path d="M10 78 H390" stroke="#222" stroke-width="2"/>
+<text x="100" y="96" text-anchor="middle" font-size="14" font-weight="700" fill="#222">Assets</text><path d="M10 102 H190" stroke="#222"/>
+<rect x="6" y="104" width="186" height="40" rx="18" fill="#f3f3f3" stroke="#e8231a" stroke-width="2.5"/><text x="99" y="129" text-anchor="middle" font-size="18" fill="#888">…</text>
+<text x="13" y="168" font-size="13" fill="#222">Account receivable</text>
+<text x="13" y="189" font-size="13" fill="#222">Inventories</text>
+<text x="13" y="210" font-size="13" fill="#222">Other current assets</text>
+<path d="M10 216 H190" stroke="#222"/><text x="13" y="231" font-size="13" fill="#222">Current assets</text><path d="M10 237 H190" stroke="#222"/>
+<text x="13" y="261" font-size="13" fill="#222"></text>
+<text x="13" y="282" font-size="13" fill="#222">Intangible assets</text>
+<text x="13" y="303" font-size="13" fill="#222">Tangible assets</text>
+<text x="13" y="324" font-size="13" fill="#222">Financial assets</text>
+<path d="M10 330 H190" stroke="#222"/><text x="13" y="345" font-size="13" fill="#222">Non current assets</text><path d="M10 351 H190" stroke="#222"/>
+<text x="13" y="375" font-size="13" fill="#222"></text>
+<text x="13" y="396" font-size="13" fill="#222"></text>
+<path d="M10 402 H190" stroke="#222"/><text x="13" y="417" font-size="13" font-weight="700" fill="#222">Total assets</text><path d="M10 423 H190" stroke="#222"/>
+<text x="300" y="96" text-anchor="middle" font-size="14" font-weight="700" fill="#222">Liabilities</text><path d="M210 102 H390" stroke="#222"/>
+<text x="213" y="122" font-size="13" fill="#222">Accounts payable</text>
+<text x="213" y="143" font-size="13" fill="#222">Notes payable</text>
+<text x="213" y="164" font-size="13" fill="#222">Other payable</text>
+<text x="213" y="185" font-size="13" fill="#222">Short term financial debt</text>
+<path d="M210 191 H390" stroke="#222"/><text x="213" y="206" font-size="13" fill="#222">Current liabilities</text><path d="M210 212 H390" stroke="#222"/>
+<text x="213" y="236" font-size="13" fill="#222"></text>
+<text x="213" y="257" font-size="13" fill="#222">Long term financial debt</text>
+<text x="213" y="278" font-size="13" fill="#222"></text>
+<text x="213" y="299" font-size="13" fill="#222"></text>
+<path d="M210 305 H390" stroke="#222"/><text x="213" y="320" font-size="13" fill="#222">Non current liabilities</text><path d="M210 326 H390" stroke="#222"/>
+<text x="213" y="350" font-size="13" fill="#222">Share capital</text>
+<rect x="206" y="353" width="186" height="40" rx="18" fill="#f3f3f3" stroke="#1a5f86" stroke-width="2.5"/><text x="299" y="378" text-anchor="middle" font-size="18" fill="#888">…</text>
+<path d="M210 402 H390" stroke="#222"/><text x="213" y="417" font-size="13" fill="#222">Equity</text><path d="M210 423 H390" stroke="#222"/>
+<path d="M210 432 H390" stroke="#222"/><text x="213" y="447" font-size="13" font-weight="700" fill="#222">Total liabilities and equity</text><path d="M210 453 H390" stroke="#222"/>
+<path d="M610 50 H990" stroke="#222"/><text x="800" y="70" text-anchor="middle" font-size="14.5" font-weight="700" fill="#222">Balance sheet at the end of the period</text><path d="M610 78 H990" stroke="#222" stroke-width="2"/>
+<text x="700" y="96" text-anchor="middle" font-size="14" font-weight="700" fill="#222">Assets</text><path d="M610 102 H790" stroke="#222"/>
+<rect class="zone" data-etiquettes="2" x="606" y="104" width="186" height="40"/>
+<text x="613" y="168" font-size="13" fill="#222">Account receivable</text>
+<text x="613" y="189" font-size="13" fill="#222">Inventories</text>
+<text x="613" y="210" font-size="13" fill="#222">Other current assets</text>
+<path d="M610 216 H790" stroke="#222"/><text x="613" y="231" font-size="13" fill="#222">Current assets</text><path d="M610 237 H790" stroke="#222"/>
+<text x="613" y="261" font-size="13" fill="#222"></text>
+<text x="613" y="282" font-size="13" fill="#222">Intangible assets</text>
+<text x="613" y="303" font-size="13" fill="#222">Tangible assets</text>
+<text x="613" y="324" font-size="13" fill="#222">Financial assets</text>
+<path d="M610 330 H790" stroke="#222"/><text x="613" y="345" font-size="13" fill="#222">Non current assets</text><path d="M610 351 H790" stroke="#222"/>
+<text x="613" y="375" font-size="13" fill="#222"></text>
+<text x="613" y="396" font-size="13" fill="#222"></text>
+<path d="M610 402 H790" stroke="#222"/><text x="613" y="417" font-size="13" font-weight="700" fill="#222">Total assets</text><path d="M610 423 H790" stroke="#222"/>
+<text x="900" y="96" text-anchor="middle" font-size="14" font-weight="700" fill="#222">Liabilities</text><path d="M810 102 H990" stroke="#222"/>
+<text x="813" y="122" font-size="13" fill="#222">Accounts payable</text>
+<text x="813" y="143" font-size="13" fill="#222">Notes payable</text>
+<text x="813" y="164" font-size="13" fill="#222">Other payable</text>
+<text x="813" y="185" font-size="13" fill="#222">Short term financial debt</text>
+<path d="M810 191 H990" stroke="#222"/><text x="813" y="206" font-size="13" fill="#222">Current liabilities</text><path d="M810 212 H990" stroke="#222"/>
+<text x="813" y="236" font-size="13" fill="#222"></text>
+<text x="813" y="257" font-size="13" fill="#222">Long term financial debt</text>
+<text x="813" y="278" font-size="13" fill="#222"></text>
+<text x="813" y="299" font-size="13" fill="#222"></text>
+<path d="M810 305 H990" stroke="#222"/><text x="813" y="320" font-size="13" fill="#222">Non current liabilities</text><path d="M810 326 H990" stroke="#222"/>
+<text x="813" y="350" font-size="13" fill="#222">Share capital</text>
+<rect class="zone" data-etiquettes="3" x="806" y="353" width="186" height="40"/>
+<path d="M810 402 H990" stroke="#222"/><text x="813" y="417" font-size="13" fill="#222">Equity</text><path d="M810 423 H990" stroke="#222"/>
+<path d="M810 432 H990" stroke="#222"/><text x="813" y="447" font-size="13" font-weight="700" fill="#222">Total liabilities and equity</text><path d="M810 453 H990" stroke="#222"/>
+<path d="M29 104 V28 H420" fill="none" stroke="#e8231a" stroke-width="2.5"/>
+<path d="M580 28 H639 V102" fill="none" stroke="#e8231a" stroke-width="2.5" marker-end="url(#fl)"/>
+<path d="M392 373 H420" fill="none" stroke="#1a5f86" stroke-width="2.5"/>
+<path d="M580 373 H804" fill="none" stroke="#1a5f86" stroke-width="2.5" marker-end="url(#fl)"/>
+<rect x="420" y="8" width="160" height="90" fill="none" stroke="#e8231a" stroke-width="4"/><rect class="zone" data-etiquettes="0" x="424" y="12" width="152" height="82"/>
+<rect x="420" y="328" width="160" height="90" fill="none" stroke="#1a5f86" stroke-width="4"/><rect class="zone" data-etiquettes="1" x="424" y="332" width="152" height="82"/>
+</svg>

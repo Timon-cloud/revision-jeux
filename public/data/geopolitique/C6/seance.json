@@ -1,0 +1,2221 @@
+{
+  "matiere": "Géopolitique",
+  "matiere_id": "geopolitique",
+  "seance": "C6",
+  "fichier": "Geopolitique_C1-C6_annote.docx",
+  "titre_cours": "Grands enjeux de géopolitique",
+  "titre_seance": "Cours 6 – Où en sommes-nous ? Un panorama géopolitique du monde actuel",
+  "legende": {
+    "texte": [
+      "Ce document est un cours annoté pour générer des jeux de révision (type JetPunk). Il regroupe plusieurs cours de Grands enjeux de géopolitique ; chaque cours commence par son Titre et son Sous-titre.",
+      "Tout ce qui est entre [[JEU id | TYPE]] et [[/JEU]] est une annotation de jeu ; tout le reste est le cours. Chaque jeu porte sur la partie du cours juste au-dessus de lui.",
+      "Identifiants : GEO-Cn-xx (GEO = géopolitique, n = numéro du cours).",
+      "Champs communs : titre, consigne, origine (cours = tiré du cours ; ajouté = situation, donnée ou fait qui ne vient pas du cours, à vérifier).",
+      "Listes : une ligne par élément, qui commence par « - ». Images : « image » donne le nom du fichier dans word/media/ de ce .docx (ex. image5.png).",
+      "CITER = tout citer avec chrono, réservé aux listes à savoir mot pour mot. Champs : chrono (secondes), ordre (oui/non). Réponses : « - réponse || variantes acceptées séparées par / ». Correction tolérante (casse, accents, petites fautes).",
+      "TROUS = texte à trous. Les mots entre {accolades} disparaissent ; le joueur les tape ou les choisit parmi les mots retirés + distracteurs.",
+      "RELIER = deux colonnes. « - gauche ⇄ droite ».",
+      "TRIER = ranger des situations concrètes dans des catégories. « catégories : A / B » puis « - situation → catégorie ».",
+      "CLASSER = ordonner des chiffres ou des dates. Champs : critère, sens. « - élément = valeur ». Les ex aequo sont acceptés dans les deux ordres.",
+      "CAS = cas pratique à choix. Champs : énoncé, choix (« - A) … »), bonne, explication.",
+      "ANALYSE = reconstituer problème → cause → solution → résultat à partir d'étiquettes mélangées.",
+      "CALCUL = calcul express. Champs : formule, exemple, générateur (plages pour créer de nouvelles données), tolérance. Peut commencer par une étape « relier » (lignes « ⇄ »).",
+      "ERREUR = trouver l'erreur. Champs : texte, puis « - passage fautif → correction ».",
+      "CARTE = placer sur une carte. Champs : niveau (pays / zone / ville / point). « - élément → lieu ». Peut avoir plusieurs étapes (champ consigne).",
+      "SCHEMA = compléter un schéma. Champs : image (ou « à dessiner »), conseil, puis « - étiquette → emplacement ».",
+      "GRAPHIQUE = lire un graphique comme un cas pratique. Champs : image (ou « à tracer »), puis « - question → réponse ».",
+      "Champ facultatif « question bonus : question → réponse » : une question posée à la fin du jeu."
+    ],
+    "types": [
+      "CITER",
+      "TROUS",
+      "RELIER",
+      "TRIER",
+      "CLASSER",
+      "CAS",
+      "ANALYSE",
+      "CALCUL",
+      "ERREUR",
+      "CARTE",
+      "SCHEMA",
+      "GRAPHIQUE"
+    ],
+    "langue": "fr"
+  },
+  "sections": [
+    {
+      "id": "sommaire",
+      "titre": "Sommaire",
+      "niveau": 1,
+      "chemin": [
+        "Sommaire"
+      ],
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "Introduction – Du nouvel ordre au nouveau désordre mondial"
+        },
+        {
+          "type": "paragraphe",
+          "texte": "1. Un monde transformé par la…"
+        },
+        {
+          "type": "paragraphe",
+          "texte": "A. … décolonisation : du Tiers Monde au Sud global"
+        },
+        {
+          "type": "paragraphe",
+          "texte": "B. … dépolarisation : de l’ordre bipolaire à… ?"
+        },
+        {
+          "type": "paragraphe",
+          "texte": "C. … (dé)mondialisation (?) : six faces, six lectures"
+        },
+        {
+          "type": "paragraphe",
+          "texte": "2. « The Return of Geopolitics » autour…"
+        },
+        {
+          "type": "paragraphe",
+          "texte": "A. … de l’essor du révisionnisme : la remise en cause de l’ordre international libéral"
+        },
+        {
+          "type": "paragraphe",
+          "texte": "B. … de la « Self-Destruction of American Power » (F. Zakaria) : l’hubris de l’unipolarité"
+        },
+        {
+          "type": "paragraphe",
+          "texte": "C. … d’un piège (mais lequel ?) : celui de Thucydide ou celui de Kindleberger ?"
+        },
+        {
+          "type": "paragraphe",
+          "texte": "3. From Geopolitics to Geoeconomics ?"
+        },
+        {
+          "type": "paragraphe",
+          "texte": "A. Qu’est-ce que la géoéconomie ?"
+        },
+        {
+          "type": "paragraphe",
+          "texte": "B. Une grille de lecture géopolitique et géoéconomique"
+        },
+        {
+          "type": "paragraphe",
+          "texte": "C. Les États-Unis, fer de lance de la guerre économique"
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Conclusion – Le retour de la force et l’âge des déséquilibres"
+        }
+      ]
+    },
+    {
+      "id": "introduction-du-nouvel-ordre-au-nouveau",
+      "titre": "Introduction – Du nouvel ordre au nouveau désordre mondial",
+      "niveau": 1,
+      "chemin": [
+        "Introduction – Du nouvel ordre au nouveau désordre mondial"
+      ],
+      "contenu": []
+    },
+    {
+      "id": "a-la-promesse-dun-nouvel-ordre-mondial",
+      "titre": "A. La promesse d’un « nouvel ordre mondial »",
+      "niveau": 2,
+      "chemin": [
+        "Introduction – Du nouvel ordre au nouveau désordre mondial",
+        "A. La promesse d’un « nouvel ordre mondial »"
+      ],
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "George H. W. Bush, discours au Congrès, 11 septembre 1990 (crise du Golfe) : annonce d’un « new world order », une ère de coopération Est-Ouest et Nord-Sud où « le règne du droit remplace la loi de la jungle » et où « les forts respectent les droits des faibles »."
+        }
+      ]
+    },
+    {
+      "id": "b-quest-ce-quun-ordre-mondial",
+      "titre": "B. Qu’est-ce qu’un ordre mondial ?",
+      "niveau": 2,
+      "chemin": [
+        "Introduction – Du nouvel ordre au nouveau désordre mondial",
+        "B. Qu’est-ce qu’un ordre mondial ?"
+      ],
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "Henry Kissinger, World Order (2014), d’après sa thèse A World Restored (1957) : tout ordre repose sur deux piliers :"
+        },
+        {
+          "type": "paragraphe",
+          "texte": "La légitimité : des règles communément acceptées qui fixent les limites de l’action permise ;"
+        },
+        {
+          "type": "paragraphe",
+          "texte": "L’équilibre des puissances : il impose la retenue quand les règles cèdent."
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Trois échelles :"
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Ordre mondial : conception qu’une région ou une civilisation se fait des arrangements justes et de la distribution de la puissance pour le monde entier ;"
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Ordre international : application pratique de ces conceptions à une partie substantielle du globe ;"
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Ordre régional : application des mêmes principes à une aire géographique définie."
+        }
+      ]
+    },
+    {
+      "id": "c-un-ordre-under-destruction",
+      "titre": "C. Un ordre « under destruction »",
+      "niveau": 2,
+      "chemin": [
+        "Introduction – Du nouvel ordre au nouveau désordre mondial",
+        "C. Un ordre « under destruction »"
+      ],
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "62e Conférence de Munich sur la sécurité (13-15 février 2026, ≈ 115 pays, sans la Russie ni l’Iran) : rapport Under Destruction → l’ordre bâti par les États-Unis après 1945 est en démolition ; la méthode Trump."
+        },
+        {
+          "type": "paragraphe",
+          "texte": "RAMSES de l’Ifri (septembre 2026), Au cœur des tempêtes : Thierry de Montbrial décrit le passage de l’optimisme à l’angoisse (Covid-19, réchauffement climatique, révolution de l’IA, politisation de l’économie) et place la géoéconomie au centre."
+        }
+      ]
+    },
+    {
+      "id": "1-un-monde-transforme-par-la",
+      "titre": "1. Un monde transformé par la…",
+      "niveau": 1,
+      "chemin": [
+        "1. Un monde transformé par la…"
+      ],
+      "contenu": []
+    },
+    {
+      "id": "a-decolonisation-du-tiers-monde-au-sud-g",
+      "titre": "A. … décolonisation : du Tiers Monde au Sud global",
+      "niveau": 2,
+      "chemin": [
+        "1. Un monde transformé par la…",
+        "A. … décolonisation : du Tiers Monde au Sud global"
+      ],
+      "contenu": []
+    },
+    {
+      "id": "des-empires-coloniaux-aux-nouveaux-etats",
+      "titre": "Des empires coloniaux aux nouveaux États",
+      "niveau": 3,
+      "chemin": [
+        "1. Un monde transformé par la…",
+        "A. … décolonisation : du Tiers Monde au Sud global",
+        "Des empires coloniaux aux nouveaux États"
+      ],
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "1939 : apogée des empires coloniaux (mandats SDN sur les anciennes colonies allemandes et provinces ottomanes ; Éthiopie occupée par l’Italie en 1936 ; Exposition coloniale de 1931 : 8 millions de visiteurs)."
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Contestation croissante : participation des colonisés aux guerres, droit des peuples à disposer d’eux-mêmes (Wilson), mythe de l’invincibilité européenne brisé."
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Membres de l’ONU : ≈ 50 en 1945 → 193 aujourd’hui (× 4), mais des acteurs de second plan."
+        }
+      ]
+    },
+    {
+      "id": "le-non-alignement-une-ambition-contrarie",
+      "titre": "Le non-alignement : une ambition contrariée",
+      "niveau": 3,
+      "chemin": [
+        "1. Un monde transformé par la…",
+        "A. … décolonisation : du Tiers Monde au Sud global",
+        "Le non-alignement : une ambition contrariée"
+      ],
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "Bandung (avril 1955) : 29 pays d’Asie et d’Afrique sans les deux Grands ; Mouvement des non-alignés (Belgrade, 1961 : Tito, Nehru, Nasser, Sukarno)."
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Dans les faits, la plupart choisissent un protecteur : Pakistan (OTASE, CENTO), ex-colonies françaises (accords de défense), Cuba, Viêtnam, Éthiopie (Moscou), Inde (traité avec l’URSS, 1971) ; sommet de La Havane présidé par Castro (1979)."
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Égypte : Nasser nationalise Suez (1956) et se tourne vers l’URSS (barrage d’Assouan) ; Sadate expulse les Soviétiques (1972), puis Camp David (1978) et paix avec Israël (1979) → aide américaine."
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Héritage durable : Groupe des 77 (1964, 1re CNUCED), « nouvel ordre économique international » (1974) ; 134 membres, ≈ le Sud global actuel."
+        }
+      ]
+    },
+    {
+      "id": "le-sud-global-dun-tas-un-tout",
+      "titre": "Le Sud global : « d’un tas, un tout » ?",
+      "niveau": 3,
+      "chemin": [
+        "1. Un monde transformé par la…",
+        "A. … décolonisation : du Tiers Monde au Sud global",
+        "Le Sud global : « d’un tas, un tout » ?"
+      ],
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "Ligne Nord-Sud : rapport Brandt (1980), le long du 30e parallèle, intégrant l’Australie et la Nouvelle-Zélande ; classement par niveau de développement, non par géographie."
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Expression « Sud global » forgée en 1969 par Carl Oglesby (guerre du Vietnam) ; remplace « Tiers Monde » après 1991."
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Définition statistique de la CNUCED (Nord : Amérique du Nord, Europe Russie comprise, Israël, Japon, Corée du Sud, Australie, Nouvelle-Zélande) : simple « commodité statistique » ; le FMI, lui, range Singapour au Nord et la Russie au Sud."
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Un Sud de plus en plus riche (FMI, 2025) :"
+        },
+        {
+          "type": "tableau",
+          "lignes": [
+            [
+              "Part du PIB mondial (2025)",
+              "Taux de change courants",
+              "Parité de pouvoir d’achat"
+            ],
+            [
+              "Nord (FMI)",
+              "58,7 %",
+              "39,5 %"
+            ],
+            [
+              "dont G7",
+              "44,5 %",
+              "28,4 %"
+            ],
+            [
+              "Sud (FMI)",
+              "41,3 %",
+              "60,5 %"
+            ],
+            [
+              "BRICS+ avec Russie",
+              "27,9 %",
+              "40,5 %"
+            ],
+            [
+              "dont Chine",
+              "16,6 %",
+              "19,6 %"
+            ]
+          ]
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Un Sud qui a les moyens et l’ambition de contester l’ordre de 1945 : résolution de l’AG de l’ONU contre l’agression russe : 141 voix pour (2 mars 2022) → seulement 93 (24 février 2025)."
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Limites de la notion"
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Hétérogénéité : la Chine (≈ 40 % du PIB du Sud), des monarchies pétrolières riches et les PMA africains ; écarts plus forts qu’entre Nord et Sud."
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Divisions politiques : rivalité Chine-Inde, Inde dans le Quad ; démocraties et autocraties ; multi-alignement au cas par cas (abstentions de la Chine, de l’Inde, de l’Afrique du Sud en 2022)."
+        }
+      ]
+    },
+    {
+      "id": "b-depolarisation-de-lordre-bipolaire-a",
+      "titre": "B. … dépolarisation : de l’ordre bipolaire à… ?",
+      "niveau": 2,
+      "chemin": [
+        "1. Un monde transformé par la…",
+        "B. … dépolarisation : de l’ordre bipolaire à… ?"
+      ],
+      "contenu": []
+    },
+    {
+      "id": "la-polarite-selon-raymond-aron",
+      "titre": "La polarité selon Raymond Aron",
+      "niveau": 3,
+      "chemin": [
+        "1. Un monde transformé par la…",
+        "B. … dépolarisation : de l’ordre bipolaire à… ?",
+        "La polarité selon Raymond Aron"
+      ],
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "Raymond Aron, Paix et guerre entre les nations (1962) : le système international = ensemble d’unités politiques en relations régulières, susceptibles d’être entraînées dans une guerre générale."
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Deux variables : la configuration du rapport des forces (nombre et poids des pôles) et l’homogénéité / hétérogénéité (même type de régime et de valeurs ou non ; un système hétérogène radicalise les conflits)."
+        },
+        {
+          "type": "tableau",
+          "lignes": [
+            [
+              "",
+              "Système multipolaire",
+              "Système bipolaire"
+            ],
+            [
+              "Configuration",
+              "Plusieurs grandes puissances comparables (concert européen du XIXe s.).",
+              "Deux puissances et leurs coalitions (Athènes / Sparte ; États-Unis / URSS)."
+            ],
+            [
+              "Règle",
+              "Équilibre : empêcher une hégémonie.",
+              "Empêcher l’autre d’acquérir une supériorité décisive ; tout gain de l’un = perte de l’autre."
+            ],
+            [
+              "Alliances",
+              "Souples et réversibles ; buts de guerre limités.",
+              "Figées en blocs ; petits États moins autonomes ; non-alignés = enjeu."
+            ],
+            [
+              "Stabilité",
+              "Forte marge de manœuvre diplomatique.",
+              "Non stable par nature (Aron), mais le nucléaire impose d’éviter la guerre totale ; plus stable selon Kenneth Waltz (1964)."
+            ]
+          ]
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Types de paix : d’équilibre, d’hégémonie (≈ unipolarité), d’empire ; et paix de puissance, d’impuissance (terreur nucléaire), de satisfaction."
+        }
+      ]
+    },
+    {
+      "id": "de-la-bipolarite-a-la-non-polarite",
+      "titre": "De la bipolarité à la non-polarité",
+      "niveau": 3,
+      "chemin": [
+        "1. Un monde transformé par la…",
+        "B. … dépolarisation : de l’ordre bipolaire à… ?",
+        "De la bipolarité à la non-polarité"
+      ],
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "Guerre froide : ère bipolaire = paix d’impuissance."
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Années 1990-2000 : hyperpuissance américaine = paix d’hégémonie."
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Aujourd’hui : monde multipolaire revendiqué par Pékin et les BRICS (sommet de 2023, Li Qiang en 2025), ou nouvelle guerre froide bipolaire vue de Washington; mais peut-on parler d’ordre ?"
+        },
+        {
+          "type": "paragraphe",
+          "texte": "« G-Zero » (Ian Bremmer, 2012) puis « G-Minus » (Danny Quah) : chaque prétendant au leadership manque d’un élément essentiel :"
+        },
+        {
+          "type": "paragraphe",
+          "texte": "États-Unis : dépendants de chaînes de production qu’ils ne maîtrisent pas ;"
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Chine : domine l’industrie mais manque d’alliés et de confiance financière ;"
+        },
+        {
+          "type": "paragraphe",
+          "texte": "UE : fixe des normes sans pouvoir assurer sa sécurité."
+        },
+        {
+          "type": "paragraphe",
+          "texte": "→ hyper-multipolarité (puissance répartie entre États et entre domaines) ; Quah propose des accords souples par domaine. Déséquilibres mondiaux en « circuit à quatre pôles » (zone euro, Chine, États-Unis, Sud global)."
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Richard Haass, « The Age of Nonpolarity » (Foreign Affairs, 2008) : un monde dominé par des dizaines d’acteurs exerçant divers types de puissance → non-polarité."
+        }
+      ]
+    },
+    {
+      "id": "c-de-mondialisation-six-faces-six-lectur",
+      "titre": "C. … (dé)mondialisation (?) : six faces, six lectures",
+      "niveau": 2,
+      "chemin": [
+        "1. Un monde transformé par la…",
+        "C. … (dé)mondialisation (?) : six faces, six lectures"
+      ],
+      "contenu": []
+    },
+    {
+      "id": "le-cube-de-roberts-et-lamp",
+      "titre": "Le cube de Roberts et Lamp",
+      "niveau": 3,
+      "chemin": [
+        "1. Un monde transformé par la…",
+        "C. … (dé)mondialisation (?) : six faces, six lectures",
+        "Le cube de Roberts et Lamp"
+      ],
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "Anthea Roberts & Nicolas Lamp, Six Faces of Globalization (2021) : six récits (comme les faces d’un Rubik’s Cube) selon qui gagne et qui perd (gains absolus vs gains relatifs)."
+        },
+        {
+          "type": "tableau",
+          "lignes": [
+            [
+              "Récit",
+              "Logique",
+              "Qui gagne, qui perd ?"
+            ],
+            [
+              "Établissement",
+              "Gagnant-gagnant",
+              "Riches et pauvres du Nord comme du Sud gagnent (croissance, recul de la pauvreté)."
+            ],
+            [
+              "Populiste de gauche",
+              "Gagnant-perdant",
+              "Les élites gagnent aux dépens des classes moyennes et populaires partout (courbe des inégalités)."
+            ],
+            [
+              "Populiste de droite",
+              "Gagnant-perdant",
+              "Les travailleurs du Sud gagnent aux dépens de ceux du Nord (courbe de l’éléphant)."
+            ],
+            [
+              "Pouvoir des entreprises",
+              "Gagnant-perdant",
+              "Les multinationales gagnent aux dépens des travailleurs, des États et des citoyens."
+            ],
+            [
+              "Géoéconomique",
+              "Gagnant-perdant",
+              "Certains pays du Sud (Chine) gagnent aux dépens de pays du Nord (États-Unis)."
+            ],
+            [
+              "Menaces globales",
+              "Perdant-perdant",
+              "Tout le monde perd (climat, pandémies), surtout les pauvres et les pays du Sud."
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "fin-de-la-mondialisation-pas-si-sur",
+      "titre": "Fin de la mondialisation ? Pas si sûr",
+      "niveau": 3,
+      "chemin": [
+        "1. Un monde transformé par la…",
+        "C. … (dé)mondialisation (?) : six faces, six lectures",
+        "Fin de la mondialisation ? Pas si sûr"
+      ],
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "Brad Setser, « The Dangerous Myth of Deglobalization » (Foreign Affairs, 2024) : malgré les politiques de résilience, l’économie mondiale est plus mondialisée et plus dépendante de la Chine."
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Slowbalization (FMI) : ralentissement du commerce depuis la crise de 2008."
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Richard Baldwin : « Slowbalisation is mostly China » ; hors Chine, le ratio commerce manufacturier/production de 2022 est revenu à son niveau de départ ; emplois liés au commerce : record de 470 millions."
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Recâblage de la mondialisation (Atlantic Council) : reconfiguration des chaînes d’approvisionnement selon les priorités géopolitiques (friendshoring, essor des services et du commerce Sud-Sud)."
+        }
+      ]
+    },
+    {
+      "id": "un-capitalisme-de-la-finitude-arnaud-ora",
+      "titre": "Un capitalisme de la finitude (Arnaud Orain, Le monde confisqué, 2025)",
+      "niveau": 3,
+      "chemin": [
+        "1. Un monde transformé par la…",
+        "C. … (dé)mondialisation (?) : six faces, six lectures",
+        "Un capitalisme de la finitude (Arnaud Orain, Le monde confisqué, 2025)"
+      ],
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "Alternance entre capitalisme libéral (promesse d’enrichissement général) et capitalisme de la finitude (monde perçu comme borné, qu’il faut s’accaparer)."
+        },
+        {
+          "type": "tableau",
+          "lignes": [
+            [
+              "Âge",
+              "Période",
+              "Traits dominants"
+            ],
+            [
+              "1er âge de la finitude",
+              "XVIe s.-1815",
+              "Mercantilisme, mers militarisées (« commerce armé »), compagnies à charte, monopoles, plantations"
+            ],
+            [
+              "1er âge libéral",
+              "1815-1880",
+              "Pax Britannica, libre-échange (Cobden), vapeur, télégraphe"
+            ],
+            [
+              "2e âge de la finitude",
+              "1880-1945",
+              "Retour du protectionnisme, course aux empires, compagnies concessionnaires, Mahan"
+            ],
+            [
+              "2e âge libéral",
+              "1945-2010",
+              "Hégémonie navale américaine, libre-échange multilatéral (GATT, OMC), hypermondialisation"
+            ],
+            [
+              "3e âge de la finitude",
+              "Depuis 2010",
+              "Montée navale chinoise, compagnies-États, ressources rares, guerre commerciale"
+            ]
+          ]
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Trois traits de la finitude : privatisation et militarisation des mers ; refus de la concurrence (monopole, rente) ; empires territoriaux constitués par des compagnies aux prérogatives souveraines."
+        }
+      ]
+    },
+    {
+      "id": "2-the-return-of-geopolitics-autour",
+      "titre": "2. « The Return of Geopolitics » autour…",
+      "niveau": 1,
+      "chemin": [
+        "2. « The Return of Geopolitics » autour…"
+      ],
+      "contenu": []
+    },
+    {
+      "id": "a-de-lessor-du-revisionnisme-la-remise-e",
+      "titre": "A. … de l’essor du révisionnisme : la remise en cause de l’ordre international libéral",
+      "niveau": 2,
+      "chemin": [
+        "2. « The Return of Geopolitics » autour…",
+        "A. … de l’essor du révisionnisme : la remise en cause de l’ordre international libéral"
+      ],
+      "contenu": []
+    },
+    {
+      "id": "definition-et-chronologie",
+      "titre": "Définition et chronologie",
+      "niveau": 3,
+      "chemin": [
+        "2. « The Return of Geopolitics » autour…",
+        "A. … de l’essor du révisionnisme : la remise en cause de l’ordre international libéral",
+        "Définition et chronologie"
+      ],
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "Walter Russell Mead, « The Return of Geopolitics » (Foreign Affairs, 2014) : Chine, Iran et Russie cherchent à réviser le statu quo ; l’Occident a cru à tort à la fin de la géopolitique après 1991."
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Révisionnisme : politique d’un État insatisfait de la répartition de la puissance, des territoires, du prestige ou des règles, qui cherche à la modifier à son profit (négociation, contestation normative ou force) ; contraire : le statu quo. Degré limité (ajuster) ou illimité (renverser)."
+        },
+        {
+          "type": "tableau",
+          "lignes": [
+            [
+              "Période",
+              "Phase",
+              "Jalons"
+            ],
+            [
+              "2013-2014",
+              "Moment fondateur",
+              "« Document n° 9 » contre les valeurs universelles ; Nouvelles routes de la soie ; annexion de la Crimée (mars 2014) ; « l’Asie aux Asiatiques » (Xi)"
+            ],
+            [
+              "2014-2019",
+              "Contre-institutions",
+              "BRICS (NBD), BAII, paiements hors SWIFT ; rejet de l’arbitrage de La Haye (2016) ; Washington qualifie Chine et Russie de « révisionnistes » (2017) ; l’« idée libérale » obsolète (Poutine, 2019)"
+            ],
+            [
+              "2020-2022",
+              "Rupture ouverte",
+              "Lavrov contre l’« ordre fondé sur des règles » (2021) ; amitié sino-russe « sans limites » (4 févr. 2022) ; invasion de l’Ukraine (24 févr. 2022)"
+            ],
+            [
+              "2022-2024",
+              "Mobiliser le Sud",
+              "Initiatives chinoises (sécurité, civilisation) ; la Russie « État-civilisation » (2023) ; élargissement des BRICS, sommet de Kazan"
+            ],
+            [
+              "2025-2026",
+              "L’ère Trump II",
+              "Pékin défenseur du libre-échange et de l’ONU ; Initiative pour la gouvernance mondiale, défilé Xi-Poutine-Kim (sept. 2025) ; déclaration sur un « monde multipolaire » (mai 2026)"
+            ]
+          ]
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Asymétrie : révisionnisme armé et territorial (Russie) vs normatif (Chine) ; cible : discours anti-hégémonique adressé au Sud ; brouillage : depuis 2025, Washington aussi devient révisionniste."
+        }
+      ]
+    },
+    {
+      "id": "deux-revisionnismes-contre-l-occident",
+      "titre": "Deux révisionnismes contre l’« Occident »",
+      "niveau": 3,
+      "chemin": [
+        "2. « The Return of Geopolitics » autour…",
+        "A. … de l’essor du révisionnisme : la remise en cause de l’ordre international libéral",
+        "Deux révisionnismes contre l’« Occident »"
+      ],
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "Chine de Xi Jinping : récuse la primauté américaine (monde multipolaire), l’universalité des valeurs libérales (souveraineté, droit au développement) et le récit occidental (« siècle d’humiliation », renaissance de la nation chinoise en 2049)."
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Révisionnisme radical dans ses buts mais indirect dans sa forme (à la Sun Tzu) : investit l’ONU, crée des structures concurrentes (Routes de la soie, OCS, BRICS élargis, quatre « initiatives globales ») ;"
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Objectif : vider le système de son contenu libéral et de son centre américain ; le Sud global comme levier (financements sans conditionnalité, dénonciation du « deux poids, deux mesures »)."
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Russie de Vladimir Poutine : contestation de l’ordre de 1991 (frontières et hiérarchie post-URSS), vécu comme une humiliation ; dissolution de l’URSS = « la plus grande catastrophe géopolitique du XXe siècle » (2005) ; accuse l’Occident d’avoir étendu l’OTAN vers l’Est."
+        }
+      ]
+    },
+    {
+      "id": "les-clubs-revisionnistes",
+      "titre": "Les clubs révisionnistes",
+      "niveau": 3,
+      "chemin": [
+        "2. « The Return of Geopolitics » autour…",
+        "A. … de l’essor du révisionnisme : la remise en cause de l’ordre international libéral",
+        "Les clubs révisionnistes"
+      ],
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "BRIC : premier sommet à Iekaterinbourg (16 juin 2009 : Lula, Medvedev, Hu Jintao, Singh) ; « le G7 est mort » (Celso Amorim) ; aujourd’hui BRICS+."
+        },
+        {
+          "type": "tableau",
+          "lignes": [
+            [
+              "Poids dans le monde (≈ 2026)",
+              "BRICS (10 membres)",
+              "G7"
+            ],
+            [
+              "PIB (taux de change courants)",
+              "28 %",
+              "43 %"
+            ],
+            [
+              "PIB (parité de pouvoir d’achat)",
+              "39 %",
+              "28 %"
+            ],
+            [
+              "Population",
+              "49 %",
+              "9,5 %"
+            ],
+            [
+              "Commerce de marchandises",
+              "21 %",
+              "31 %"
+            ]
+          ]
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Organisation de coopération de Shanghai (OCS, 2001, issue des « Cinq de Shanghai » de 1996) : une contre-OTAN eurasiatique ; Inde et Pakistan (2017), Iran (2023) ; 23 % du PIB et 42 % de la population mondiale (2026)."
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Toile de fond : réémergence économique de la Chine et de l’Inde, qui dominaient le PIB mondial avant le XIXe siècle."
+        }
+      ]
+    },
+    {
+      "id": "b-de-la-self-destruction-of-american-pow",
+      "titre": "B. … de la « Self-Destruction of American Power » : l’hubris de l’unipolarité",
+      "niveau": 2,
+      "chemin": [
+        "2. « The Return of Geopolitics » autour…",
+        "B. … de la « Self-Destruction of American Power » : l’hubris de l’unipolarité"
+      ],
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "Fareed Zakaria, « The Self-Destruction of American Power » (Foreign Affairs, 2019) : Washington a gâché son moment unipolaire, né en 1989 (chute du Mur) et miné à partir de 2003 (Irak)."
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Stabilité hégémonique : un ordre ouvert repose sur une puissance dominante qui fournit les biens publics et respecte les règles ; autodestruction : l’hégémon érode lui-même son ordre, par l’hubris (2003) puis le retrait (2017-2026)."
+        },
+        {
+          "type": "tableau",
+          "lignes": [
+            [
+              "Période",
+              "Phase",
+              "Jalons"
+            ],
+            [
+              "2003-2008",
+              "L’hubris unipolaire",
+              "Invasion de l’Irak sans mandat (mars 2003) ; Abou Ghraib, Guantánamo ; crise financière de Wall Street (2008)"
+            ],
+            [
+              "2009-2016",
+              "Un modèle contesté",
+              "Libye : résolution 1973 détournée (2011) ; ligne rouge syrienne non tenue, affaire Snowden (2013) ; élection de Trump (2016)"
+            ],
+            [
+              "2017-2020",
+              "Trump 1 : le retrait",
+              "Sortie du TPP, de l’Unesco, de l’accord de Paris ; accord nucléaire iranien (2018) ; Organe d’appel de l’OMC paralysé, fin du traité FNI (2019)"
+            ],
+            [
+              "2021-2024",
+              "Restauration inachevée",
+              "Retrait chaotique d’Afghanistan (2021) ; Biden garde les tarifs ; vetos sur Gaza, « deux poids, deux mesures »"
+            ],
+            [
+              "2025-2026",
+              "Trump 2 : la démolition",
+              "Sorties (OMS, Paris, CDH), guerre tarifaire ; capture de Maduro, crise du Groenland, retrait de 66 organisations (janv. 2026) ; guerre contre l’Iran sans mandat (févr. 2026)"
+            ]
+          ]
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Paradoxe : l’architecte de l’ordre devient révisionniste."
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Bertrand Badie (2019) : l’hégémonie suppose une adhésion consentie (ligue de Délos) ; elle aveugle les puissances sur le rejet qu’elles suscitent ; la banalisation de la contestation (Erdogan, Poutine) révèle son inconsistance."
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Inquiétude croissante dans les milieux de politique étrangère (couvertures de Foreign Affairs 2021-2026 : « Decline and Fall », « The Self-Doubting Superpower », « The End of the Alliance? »)."
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Affaiblissement économique réel : Ray Dalio, Principles for Dealing with the Changing World Order (2021) : les empires suivent un cycle ascension-sommet-déclin (dettes, création monétaire, conflits internes) ; les États-Unis déclinent face à la Chine."
+        }
+      ]
+    },
+    {
+      "id": "c-dun-piege-mais-lequel-thucydide-ou-kin",
+      "titre": "C. … d’un piège (mais lequel ?) : Thucydide ou Kindleberger ?",
+      "niveau": 2,
+      "chemin": [
+        "2. « The Return of Geopolitics » autour…",
+        "C. … d’un piège (mais lequel ?) : Thucydide ou Kindleberger ?"
+      ],
+      "contenu": []
+    },
+    {
+      "id": "le-piege-de-thucydide-graham-allison",
+      "titre": "Le piège de Thucydide (Graham Allison)",
+      "niveau": 3,
+      "chemin": [
+        "2. « The Return of Geopolitics » autour…",
+        "C. … d’un piège (mais lequel ?) : Thucydide ou Kindleberger ?",
+        "Le piège de Thucydide (Graham Allison)"
+      ],
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "Graham Allison, Destined for War (2017) : risque de guerre quand une puissance montante menace de supplanter une puissance établie (montée d’Athènes et crainte de Sparte)."
+        },
+        {
+          "type": "paragraphe",
+          "texte": "16 cas en cinq siècles, dont 12 ont débouché sur une guerre ; appliqué à la rivalité sino-américaine."
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Critiques : échantillon construit après coup, déterminisme, oubli de la dissuasion nucléaire ; Xi Jinping affirme dès 2015 que ce piège n’existe pas."
+        }
+      ]
+    },
+    {
+      "id": "la-stabilite-hegemonique-charles-kindleb",
+      "titre": "La stabilité hégémonique (Charles Kindleberger)",
+      "niveau": 3,
+      "chemin": [
+        "2. « The Return of Geopolitics » autour…",
+        "C. … d’un piège (mais lequel ?) : Thucydide ou Kindleberger ?",
+        "La stabilité hégémonique (Charles Kindleberger)"
+      ],
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "Charles Kindleberger, The World in Depression, 1929-1939 (1973) : la crise fut longue car les États-Unis ont hésité à prendre le relais du Royaume-Uni → « pour que se stabilise l’économie mondiale, il faut un stabilisateur, et un seul »."
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Cinq responsabilités de l’hégémon :"
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Maintenir un marché ouvert (acheteur de dernier ressort) ;"
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Accorder des prêts contracycliques ou stables à long terme ;"
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Assurer des taux de change relativement stables ;"
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Coordonner les politiques macroéconomiques ;"
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Servir de prêteur en dernier ressort."
+        }
+      ]
+    },
+    {
+      "id": "le-piege-de-kindleberger-joseph-nye-2017",
+      "titre": "Le piège de Kindleberger (Joseph Nye, 2017)",
+      "niveau": 3,
+      "chemin": [
+        "2. « The Return of Geopolitics » autour…",
+        "C. … d’un piège (mais lequel ?) : Thucydide ou Kindleberger ?",
+        "Le piège de Kindleberger (Joseph Nye, 2017)"
+      ],
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "L’ancien hégémon ne peut ou ne veut plus fournir les biens publics mondiaux (climat, stabilité financière, liberté des mers) et la puissance montante (Chine) ne prend pas le relais."
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Deux écueils pour Washington : une Chine trop faible (piège de Kindleberger) ou trop forte (piège de Thucydide)."
+        }
+      ]
+    },
+    {
+      "id": "3-from-geopolitics-to-geoeconomics",
+      "titre": "3. From Geopolitics to Geoeconomics ?",
+      "niveau": 1,
+      "chemin": [
+        "3. From Geopolitics to Geoeconomics ?"
+      ],
+      "contenu": []
+    },
+    {
+      "id": "a-quest-ce-que-la-geoeconomie",
+      "titre": "A. Qu’est-ce que la géoéconomie ?",
+      "niveau": 2,
+      "chemin": [
+        "3. From Geopolitics to Geoeconomics ?",
+        "A. Qu’est-ce que la géoéconomie ?"
+      ],
+      "contenu": []
+    },
+    {
+      "id": "trois-sens-de-la-guerre-economique",
+      "titre": "Trois sens de la « guerre économique »",
+      "niveau": 3,
+      "chemin": [
+        "3. From Geopolitics to Geoeconomics ?",
+        "A. Qu’est-ce que la géoéconomie ?",
+        "Trois sens de la « guerre économique »"
+      ],
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "Concurrence exacerbée entre entreprises : abus de langage, voire contresens (concurrence ≠ guerre)."
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Lutte économique entre nations pour s’enrichir aux dépens des autres : néomercantilisme ; sens strict, expression propre à la France."
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Modalité de la conflictualité par le pouvoir économique (sanctions, embargos, blocus) : forme de hard power → vision plus large = géoéconomie."
+        }
+      ]
+    },
+    {
+      "id": "la-guerre-economique-selon-bernard-esamb",
+      "titre": "La guerre économique selon Bernard Esambert",
+      "niveau": 3,
+      "chemin": [
+        "3. From Geopolitics to Geoeconomics ?",
+        "A. Qu’est-ce que la géoéconomie ?",
+        "La guerre économique selon Bernard Esambert"
+      ],
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "Introduit le terme en 1971 (article), puis ouvrages de 1977 et 1991 ; conseiller de Georges Pompidou."
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Organisation : État = général en chef, entreprises = officiers, cadres et salariés = troupes ; but : conquête des marchés étrangers et création de richesse nationale."
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Armes (flux sortants) : innovation, productivité, taux d’épargne, consensus social, éducation ; défenses (flux entrants) : droits de douane, protections monétaires, entraves au commerce."
+        }
+      ]
+    },
+    {
+      "id": "la-geoeconomie-selon-edward-luttwak-1990",
+      "titre": "La géoéconomie selon Edward Luttwak (1990)",
+      "niveau": 3,
+      "chemin": [
+        "3. From Geopolitics to Geoeconomics ?",
+        "A. Qu’est-ce que la géoéconomie ?",
+        "La géoéconomie selon Edward Luttwak (1990)"
+      ],
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "Edward Luttwak, « From Geopolitics to Geoeconomics. Logic of Conflict, Grammar of Commerce » (The National Interest, 1990) : après la guerre froide, l’économie devient le principal terrain de rivalité ; la logique du conflit adopte la grammaire du commerce."
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Instruments : subventions, investissements ciblés (ports, télécoms), barrières commerciales, R&D publique, pénétration des marchés."
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Analogies : capitaux investis = puissance de feu ; subventions = progrès de l’armement ; parts de marché = territoires occupés."
+        },
+        {
+          "type": "paragraphe",
+          "texte": "La géoéconomie englobe la guerre économique et y ajoute une dimension géopolitique : les moyens économiques deviennent un substitut aux moyens politiques."
+        }
+      ]
+    },
+    {
+      "id": "blackwill-et-harris-la-geoeconomie-outil",
+      "titre": "Blackwill et Harris : la géoéconomie, outil officiel de puissance",
+      "niveau": 3,
+      "chemin": [
+        "3. From Geopolitics to Geoeconomics ?",
+        "A. Qu’est-ce que la géoéconomie ?",
+        "Blackwill et Harris : la géoéconomie, outil officiel de puissance"
+      ],
+      "contenu": [
+        {
+          "type": "citation",
+          "texte": "« L’utilisation des instruments économiques pour promouvoir et défendre les intérêts nationaux, produire des résultats géopolitiques bénéfiques et contrer les actions économiques d’autres nations qui menacent ces objectifs » — Robert Blackwill & Jennifer Harris, War by Other Means, 2016"
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Leviers : sanctions (embargo, gel d’avoirs), investissements stratégiques, aide et prêts conditionnels, contrôle des ressources clés (énergie, terres rares, technologies), cyberattaques et guerre monétaire, normes et institutions rivales."
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Les États-Unis l’ont négligée depuis 1991, alors que la Chine (prêts, BAII, Routes de la soie, sanctions) et la Russie (énergie) en ont fait une arme systématique."
+        }
+      ]
+    },
+    {
+      "id": "un-precurseur-albert-o-hirschman-1945",
+      "titre": "Un précurseur : Albert O. Hirschman (1945)",
+      "niveau": 3,
+      "chemin": [
+        "3. From Geopolitics to Geoeconomics ?",
+        "A. Qu’est-ce que la géoéconomie ?",
+        "Un précurseur : Albert O. Hirschman (1945)"
+      ],
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "Albert Hirschman, National Power and the Structure of Foreign Trade (1945) : le commerce crée des dépendances asymétriques, ressource de puissance."
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Effet d’approvisionnement (supply effect : ressources et potentiel militaire) vs effet d’influence (influence effect : levier de coercition sur le partenaire dépendant)."
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Asymétrie construite : une grande puissance oriente ses échanges vers des partenaires petits, pauvres, peu diversifiés → coût de rupture inégal (Allemagne nazie et Europe centrale et balkanique dans les années 1930)."
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Le commerce, instrument de domination et non de paix → idée reprise par Farrell et Newman (weaponized interdependence)."
+        }
+      ]
+    },
+    {
+      "id": "le-continuum-de-la-puissance-joseph-nye",
+      "titre": "Le continuum de la puissance (Joseph Nye)",
+      "niveau": 3,
+      "chemin": [
+        "3. From Geopolitics to Geoeconomics ?",
+        "A. Qu’est-ce que la géoéconomie ?",
+        "Le continuum de la puissance (Joseph Nye)"
+      ],
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "Géoéconomie = puissance par des moyens économiques pour des objectifs politiques ou économiques ; postulat néomercantiliste : le commerce est un jeu à somme nulle."
+        },
+        {
+          "type": "tableau",
+          "lignes": [
+            [
+              "",
+              "Coercition",
+              "Incitation",
+              "Agenda",
+              "Attraction"
+            ],
+            [
+              "Type de puissance",
+              "Hard",
+              "Hard",
+              "Soft",
+              "Soft"
+            ],
+            [
+              "Ressources économiques",
+              "Sanctions, embargo, guerre monétaire",
+              "Tarifs, taux de change, subventions",
+              "Institutions, accords commerciaux, normes",
+              "Aides"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "b-une-grille-de-lecture-geopolitique-et",
+      "titre": "B. Une grille de lecture géopolitique et géoéconomique",
+      "niveau": 2,
+      "chemin": [
+        "3. From Geopolitics to Geoeconomics ?",
+        "B. Une grille de lecture géopolitique et géoéconomique"
+      ],
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "Cadre inspiré de l’économie politique internationale (EPI) : croiser les ressources mobilisées et les buts poursuivis."
+        },
+        {
+          "type": "tableau",
+          "lignes": [
+            [
+              "Buts \\ Ressources",
+              "Ressources politiques (armée, diplomatie, sanctions politiques)",
+              "Ressources économiques (sanctions, tarifs, change, subventions, normes, monnaie, aide)"
+            ],
+            [
+              "Buts politiques (sécurité)",
+              "Géopolitique réaliste : Première Guerre mondiale",
+              "Guerre par l’économie : sanctions européennes contre la Russie depuis 2022"
+            ],
+            [
+              "Buts économiques (bien-être)",
+              "Géopolitique néo-marxiste : guerres de l’opium",
+              "Guerre économique : Routes de la soie, « second choc chinois »"
+            ],
+            [
+              "",
+              "→ Géopolitique",
+              "→ Géoéconomie"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "exemples",
+      "titre": "Exemples",
+      "niveau": 3,
+      "chemin": [
+        "3. From Geopolitics to Geoeconomics ?",
+        "B. Une grille de lecture géopolitique et géoéconomique",
+        "Exemples"
+      ],
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "Géopolitique néo-marxiste : guerres de l’opium ; la Chine détruit l’opium britannique à Canton (1839) → 1re guerre (1839-1842), traité de Nankin (1842 : indemnité, cession de Hong Kong, 5 ports ouverts) ; 2e guerre (1856-1860)."
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Guerre par l’économie : sanctions de l’UE contre la Russie : gel d’avoirs et interdictions de voyager, exclusion de banques de SWIFT, embargos énergétiques, restrictions sur les transports et les médias ; 21e paquet en juillet 2026."
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Guerre économique : Belt & Road Initiative (liaisons ferroviaires, routières, maritimes de la Chine vers l’Europe et l’Afrique)."
+        },
+        {
+          "type": "paragraphe",
+          "texte": "« Second choc chinois » (Richard Baldwin) : surcapacités subventionnées dans des secteurs à haute valeur ajoutée :"
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Hausse annuelle de la production chinoise = 4,1 % de la production manufacturière du G7 lors du choc 1.0 (2001-2007), 6,1 % lors du choc 2.0 (2021-2024) ;"
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Part de la production manufacturière mondiale (2001-2021) : Chine 9 % → 36 %, G7 52 % → 28 % ; hausse dans 15 des 19 branches (automobile : de 47 à 108 Md$ ajoutés par an)."
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Géoéconomie : CHIPS Act (août 2022) : 53 Md$ d’incitations fédérales (dont 39 Md$ d’aides à la production) pour relocaliser les semi-conducteurs ; les États-Unis sont passés de ≈ 40 % de la production mondiale (1990) à 12 %, Taïwan > 60 %."
+        }
+      ]
+    },
+    {
+      "id": "c-les-etats-unis-fer-de-lance-de-la-guer",
+      "titre": "C. Les États-Unis, fer de lance de la guerre économique",
+      "niveau": 2,
+      "chemin": [
+        "3. From Geopolitics to Geoeconomics ?",
+        "C. Les États-Unis, fer de lance de la guerre économique"
+      ],
+      "contenu": []
+    },
+    {
+      "id": "larsenalisation-des-interdependances",
+      "titre": "L’arsenalisation des interdépendances",
+      "niveau": 3,
+      "chemin": [
+        "3. From Geopolitics to Geoeconomics ?",
+        "C. Les États-Unis, fer de lance de la guerre économique",
+        "L’arsenalisation des interdépendances"
+      ],
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "Henry Farrell & Abraham Newman, Underground Empire (2023), d’après « Weaponized Interdependence » (International Security, 2019) : la mondialisation a créé des réseaux asymétriques (messagerie financière, dollar, câbles, semi-conducteurs) dont les nœuds relèvent de la juridiction américaine."
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Effet panoptique : capter l’information des nœuds (NSA, accès du Trésor à SWIFT après 2001)."
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Effet d’étranglement (chokepoint) : exclure un acteur (banques iraniennes de SWIFT en 2012, Huawei privé de puces en 2019-2020)."
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Usage étendu par tâtonnements : antiterrorisme → non-prolifération → rivalité avec la Chine → alliés européens ; Trump a radicalisé une pratique qu’il n’a pas inventée."
+        }
+      ]
+    },
+    {
+      "id": "trump-2-les-droits-de-douane-comme-arme",
+      "titre": "Trump 2 : les droits de douane comme arme géoéconomique",
+      "niveau": 3,
+      "chemin": [
+        "3. From Geopolitics to Geoeconomics ?",
+        "C. Les États-Unis, fer de lance de la guerre économique",
+        "Trump 2 : les droits de douane comme arme géoéconomique"
+      ],
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "Visée politique (contreparties) ou économique (déficit, réindustrialisation, accès au marché) :"
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Liberation Day (2 avril 2025) : 10 % universels + taux « réciproques » ; escalade avec la Chine (jusqu’à 145 %) puis trêve de Genève ;"
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Accords asymétriques (2025) : Japon, UE (Turnberry), Corée du Sud à 15 % contre des investissements ;"
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Usages coercitifs : Colombie (expulsés), Brésil (affaire Bolsonaro), Inde (pétrole russe), Groenland ;"
+        },
+        {
+          "type": "paragraphe",
+          "texte": "20 février 2026 : la Cour suprême invalide les droits fondés sur l’IEEPA → relais par les sections 122, 301 et 338."
+        },
+        {
+          "type": "image",
+          "fichier": "image16.png"
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Taux effectif moyen des droits de douane américains, 2025-2026 (Budget Lab at Yale)"
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Droits passés de 2,4 % (janvier 2025) à un pic de ≈ 28 % (plus haut depuis 1903), projection ≈ 11,8 % fin 2026."
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Résultats ambigus : le déficit commercial américain atteint son plus haut niveau depuis mars 2025."
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Causes : le sentiment d’une partie des Américains d’avoir perdu à la mondialisation face à la Chine (Adam Tooze, 2024 : « pour la grande majorité des Américains, la mondialisation n’a pas été une réussite »)."
+        }
+      ]
+    },
+    {
+      "id": "conclusion-le-retour-de-la-force-et-lage",
+      "titre": "Conclusion – Le retour de la force et l’âge des déséquilibres",
+      "niveau": 1,
+      "chemin": [
+        "Conclusion – Le retour de la force et l’âge des déséquilibres"
+      ],
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "Richard Baldwin, modèle des « 3P » des chocs géopolitiques, nouveau cadre de l’économie politique internationale :"
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Profit : efficacité, économie, finance ;"
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Power : politique, mandats ;"
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Passion : émotions, identité, griefs."
+        }
+      ]
+    }
+  ],
+  "jeux": [
+    {
+      "id": "GEO-C6-01",
+      "type": "TROUS",
+      "titre": "Qu'est-ce qu'un ordre mondial ? (Kissinger, 2014)",
+      "consigne": null,
+      "origine": "cours",
+      "hors_cours": false,
+      "section": "b-quest-ce-quun-ordre-mondial",
+      "valide": true,
+      "bonus": null,
+      "question_suite": null,
+      "rappel": null,
+      "textes": [
+        [
+          {
+            "texte": "Tout ordre repose sur deux piliers : la "
+          },
+          {
+            "trou": "légitimité"
+          },
+          {
+            "texte": ", des règles communément acceptées qui fixent les limites de l'action permise, et l'"
+          },
+          {
+            "trou": "équilibre des puissances"
+          },
+          {
+            "texte": ", qui impose la retenue quand les règles cèdent."
+          }
+        ],
+        [
+          {
+            "texte": "L'ordre "
+          },
+          {
+            "trou": "mondial"
+          },
+          {
+            "texte": " est la conception qu'une civilisation se fait d'arrangements justes pour le monde entier ; l'ordre "
+          },
+          {
+            "trou": "international"
+          },
+          {
+            "texte": " applique ces conceptions à une partie substantielle du globe ; l'ordre "
+          },
+          {
+            "trou": "régional"
+          },
+          {
+            "texte": ", à une aire géographique définie."
+          }
+        ],
+        [
+          {
+            "texte": "Le 11 septembre "
+          },
+          {
+            "trou": "1990"
+          },
+          {
+            "texte": ", "
+          },
+          {
+            "trou": "George H. W. Bush"
+          },
+          {
+            "texte": " annonce un « "
+          },
+          {
+            "trou": "new world order"
+          },
+          {
+            "texte": " » où « le règne du droit remplace la loi de la jungle »."
+          }
+        ]
+      ],
+      "distracteurs": [
+        "la force",
+        "la démocratie",
+        "global",
+        "1991"
+      ],
+      "brut": "titre : Qu'est-ce qu'un ordre mondial ? (Kissinger, 2014)\norigine : cours\ntexte : Tout ordre repose sur deux piliers : la {légitimité}, des règles communément acceptées qui fixent les limites de l'action permise, et l'{équilibre des puissances}, qui impose la retenue quand les règles cèdent.\ntexte : L'ordre {mondial} est la conception qu'une civilisation se fait d'arrangements justes pour le monde entier ; l'ordre {international} applique ces conceptions à une partie substantielle du globe ; l'ordre {régional}, à une aire géographique définie.\ntexte : Le 11 septembre {1990}, {George H. W. Bush} annonce un « {new world order} » où « le règne du droit remplace la loi de la jungle ».\ndistracteurs : la force, la démocratie, global, 1991"
+    },
+    {
+      "id": "GEO-C6-02",
+      "type": "CLASSER",
+      "titre": "Du Tiers Monde au Sud global",
+      "consigne": null,
+      "origine": "cours",
+      "hors_cours": false,
+      "section": "le-sud-global-dun-tas-un-tout",
+      "valide": true,
+      "bonus": null,
+      "question_suite": null,
+      "rappel": null,
+      "critere": "date",
+      "sens": "chronologique",
+      "elements": [
+        {
+          "element": "Conférence de Bandung",
+          "valeur": 1955.0,
+          "valeur_texte": "1955",
+          "rang": 1
+        },
+        {
+          "element": "Nasser nationalise Suez",
+          "valeur": 1956.0,
+          "valeur_texte": "1956",
+          "rang": 2
+        },
+        {
+          "element": "Mouvement des non-alignés (Belgrade)",
+          "valeur": 1961.0,
+          "valeur_texte": "1961",
+          "rang": 3
+        },
+        {
+          "element": "Groupe des 77",
+          "valeur": 1964.0,
+          "valeur_texte": "1964",
+          "rang": 4
+        },
+        {
+          "element": "Carl Oglesby forge l'expression « Sud global »",
+          "valeur": 1969.0,
+          "valeur_texte": "1969",
+          "rang": 5
+        },
+        {
+          "element": "Nouvel ordre économique international",
+          "valeur": 1974.0,
+          "valeur_texte": "1974",
+          "rang": 6
+        },
+        {
+          "element": "Camp David",
+          "valeur": 1978.0,
+          "valeur_texte": "1978",
+          "rang": 7
+        },
+        {
+          "element": "Ligne Nord-Sud du rapport Brandt",
+          "valeur": 1980.0,
+          "valeur_texte": "1980",
+          "rang": 8
+        }
+      ],
+      "brut": "titre : Du Tiers Monde au Sud global\ncritère : date\nsens : chronologique\norigine : cours\n- Conférence de Bandung = 1955\n- Nasser nationalise Suez = 1956\n- Mouvement des non-alignés (Belgrade) = 1961\n- Groupe des 77 = 1964\n- Carl Oglesby forge l'expression « Sud global » = 1969\n- Nouvel ordre économique international = 1974\n- Camp David = 1978\n- Ligne Nord-Sud du rapport Brandt = 1980"
+    },
+    {
+      "id": "GEO-C6-03",
+      "type": "CARTE",
+      "titre": "Nord ou Sud ?",
+      "consigne": "Étape 1 : colorie les pays du Nord selon la CNUCED. Étape 2 : trace la ligne Brandt. Étape 3 : place les villes du Sud global.",
+      "origine": "cours ; localisation des villes ajoutée",
+      "hors_cours": true,
+      "section": "le-sud-global-dun-tas-un-tout",
+      "valide": true,
+      "bonus": null,
+      "question_suite": null,
+      "rappel": null,
+      "niveau": "pays",
+      "niveau_texte": "pays / ville",
+      "lieux": [
+        {
+          "element": "Nord",
+          "groupe": "CNUCED",
+          "reponses": [
+            "Amérique du Nord",
+            "Europe (Russie comprise)",
+            "Israël",
+            "Japon",
+            "Corée du Sud",
+            "Australie",
+            "Nouvelle-Zélande"
+          ],
+          "reponse_texte": "Amérique du Nord, Europe (Russie comprise), Israël, Japon, Corée du Sud, Australie, Nouvelle-Zélande",
+          "indice": null
+        },
+        {
+          "element": "Ligne Brandt",
+          "groupe": "1980",
+          "reponses": [
+            "le long du 30e parallèle",
+            "en passant sous l'Australie",
+            "la Nouvelle-Zélande"
+          ],
+          "reponse_texte": "le long du 30e parallèle, en passant sous l'Australie et la Nouvelle-Zélande",
+          "indice": null
+        },
+        {
+          "element": "Exceptions du FMI",
+          "groupe": null,
+          "reponses": [
+            "Singapour au Nord",
+            "Russie au Sud"
+          ],
+          "reponse_texte": "Singapour au Nord, Russie au Sud",
+          "indice": null
+        },
+        {
+          "element": "Bandung",
+          "groupe": "1955",
+          "reponses": [
+            "Indonésie"
+          ],
+          "reponse_texte": "Indonésie",
+          "indice": null
+        },
+        {
+          "element": "Belgrade",
+          "groupe": "1961",
+          "reponses": [
+            "Serbie"
+          ],
+          "reponse_texte": "Serbie",
+          "indice": null
+        },
+        {
+          "element": "Iekaterinbourg, 1er sommet des BRIC",
+          "groupe": "2009",
+          "reponses": [
+            "Russie"
+          ],
+          "reponse_texte": "Russie",
+          "indice": null
+        },
+        {
+          "element": "Kazan, sommet des BRICS élargis",
+          "groupe": null,
+          "reponses": [
+            "Russie"
+          ],
+          "reponse_texte": "Russie",
+          "indice": null
+        }
+      ],
+      "reglage_carte": true,
+      "brut": "titre : Nord ou Sud ?\nconsigne : Étape 1 : colorie les pays du Nord selon la CNUCED. Étape 2 : trace la ligne Brandt. Étape 3 : place les villes du Sud global.\nniveau : pays / ville\norigine : cours ; localisation des villes ajoutée\n- Nord (CNUCED) → Amérique du Nord, Europe (Russie comprise), Israël, Japon, Corée du Sud, Australie, Nouvelle-Zélande\n- Ligne Brandt (1980) → le long du 30e parallèle, en passant sous l'Australie et la Nouvelle-Zélande\n- Exceptions du FMI → Singapour au Nord, Russie au Sud\n- Bandung (1955) → Indonésie\n- Belgrade (1961) → Serbie\n- Iekaterinbourg, 1er sommet des BRIC (2009) → Russie\n- Kazan, sommet des BRICS élargis → Russie"
+    },
+    {
+      "id": "GEO-C6-04",
+      "type": "CLASSER",
+      "titre": "Un Sud de plus en plus riche (FMI, 2025)",
+      "consigne": null,
+      "origine": "cours",
+      "hors_cours": false,
+      "section": "le-sud-global-dun-tas-un-tout",
+      "valide": true,
+      "bonus": null,
+      "question_suite": "et en taux de change courants ? → le Nord reste devant : 58,7 % contre 41,3 %\nvote de l'AG de l'ONU contre l'agression russe → 141 voix (2022), puis 93 (2025)",
+      "rappel": null,
+      "critere": "part du PIB mondial en parité de pouvoir d'achat",
+      "sens": "décroissant",
+      "elements": [
+        {
+          "element": "Sud (FMI)",
+          "valeur": 60.5,
+          "valeur_texte": "60,5 %",
+          "rang": 1
+        },
+        {
+          "element": "BRICS+ avec Russie",
+          "valeur": 40.5,
+          "valeur_texte": "40,5 %",
+          "rang": 2
+        },
+        {
+          "element": "Nord (FMI)",
+          "valeur": 39.5,
+          "valeur_texte": "39,5 %",
+          "rang": 3
+        },
+        {
+          "element": "G7",
+          "valeur": 28.4,
+          "valeur_texte": "28,4 %",
+          "rang": 4
+        },
+        {
+          "element": "Chine",
+          "valeur": 19.6,
+          "valeur_texte": "19,6 %",
+          "rang": 5
+        }
+      ],
+      "brut": "titre : Un Sud de plus en plus riche (FMI, 2025)\ncritère : part du PIB mondial en parité de pouvoir d'achat\nsens : décroissant\norigine : cours\n- Sud (FMI) = 60,5 %\n- BRICS+ avec Russie = 40,5 %\n- Nord (FMI) = 39,5 %\n- G7 = 28,4 %\n- Chine = 19,6 %\nquestion bonus : et en taux de change courants ? → le Nord reste devant : 58,7 % contre 41,3 %\nquestion bonus : vote de l'AG de l'ONU contre l'agression russe → 141 voix (2022), puis 93 (2025)"
+    },
+    {
+      "id": "GEO-C6-05",
+      "type": "TRIER",
+      "titre": "Multipolaire ou bipolaire ? (Aron, 1962)",
+      "consigne": null,
+      "origine": "cours",
+      "hors_cours": false,
+      "section": "de-la-bipolarite-a-la-non-polarite",
+      "valide": true,
+      "bonus": null,
+      "question_suite": "quelle paix pour quelle époque ? → guerre froide = paix d'impuissance ; années 1990-2000 = paix d'hégémonie",
+      "rappel": null,
+      "categories": [
+        "Système multipolaire",
+        "Système bipolaire"
+      ],
+      "cartes": [
+        {
+          "texte": "Plusieurs grandes puissances comparables, comme le concert européen du XIXe siècle",
+          "categorie": "Système multipolaire"
+        },
+        {
+          "texte": "La règle : l'équilibre, pour empêcher une hégémonie",
+          "categorie": "Système multipolaire"
+        },
+        {
+          "texte": "Des alliances souples et réversibles, des buts de guerre limités",
+          "categorie": "Système multipolaire"
+        },
+        {
+          "texte": "Athènes contre Sparte ; États-Unis contre URSS",
+          "categorie": "Système bipolaire"
+        },
+        {
+          "texte": "Tout gain de l'un est une perte de l'autre",
+          "categorie": "Système bipolaire"
+        },
+        {
+          "texte": "Des blocs figés, où les petits États ont peu d'autonomie",
+          "categorie": "Système bipolaire"
+        },
+        {
+          "texte": "Plus stable selon Kenneth Waltz (1964)",
+          "categorie": "Système bipolaire"
+        }
+      ],
+      "brut": "titre : Multipolaire ou bipolaire ? (Aron, 1962)\ncatégories : Système multipolaire / Système bipolaire\norigine : cours\n- Plusieurs grandes puissances comparables, comme le concert européen du XIXe siècle → Système multipolaire\n- La règle : l'équilibre, pour empêcher une hégémonie → Système multipolaire\n- Des alliances souples et réversibles, des buts de guerre limités → Système multipolaire\n- Athènes contre Sparte ; États-Unis contre URSS → Système bipolaire\n- Tout gain de l'un est une perte de l'autre → Système bipolaire\n- Des blocs figés, où les petits États ont peu d'autonomie → Système bipolaire\n- Plus stable selon Kenneth Waltz (1964) → Système bipolaire\nquestion bonus : quelle paix pour quelle époque ? → guerre froide = paix d'impuissance ; années 1990-2000 = paix d'hégémonie"
+    },
+    {
+      "id": "GEO-C6-06",
+      "type": "TRIER",
+      "titre": "Les six faces de la mondialisation (Roberts & Lamp, 2021)",
+      "consigne": null,
+      "origine": "cours ; formulations en citations",
+      "hors_cours": false,
+      "section": "le-cube-de-roberts-et-lamp",
+      "valide": true,
+      "bonus": null,
+      "question_suite": null,
+      "rappel": "seul le récit de l'Établissement est gagnant-gagnant ; seul celui des menaces globales est perdant-perdant",
+      "categories": [
+        "Établissement",
+        "Populiste de gauche",
+        "Populiste de droite",
+        "Pouvoir des entreprises",
+        "Géoéconomique",
+        "Menaces globales"
+      ],
+      "cartes": [
+        {
+          "texte": "« Tout le monde y gagne : croissance et recul de la pauvreté, au Nord comme au Sud »",
+          "categorie": "Établissement"
+        },
+        {
+          "texte": "« Les élites s'enrichissent aux dépens des classes moyennes et populaires partout »",
+          "categorie": "Populiste de gauche"
+        },
+        {
+          "texte": "« Les ouvriers chinois ont pris les emplois des ouvriers américains »",
+          "categorie": "Populiste de droite"
+        },
+        {
+          "texte": "« Les multinationales gagnent aux dépens des travailleurs, des États et des citoyens »",
+          "categorie": "Pouvoir des entreprises"
+        },
+        {
+          "texte": "« La Chine s'est renforcée aux dépens des États-Unis »",
+          "categorie": "Géoéconomique"
+        },
+        {
+          "texte": "« Pandémies et climat : tout le monde perd, surtout les pauvres »",
+          "categorie": "Menaces globales"
+        }
+      ],
+      "brut": "titre : Les six faces de la mondialisation (Roberts & Lamp, 2021)\ncatégories : Établissement / Populiste de gauche / Populiste de droite / Pouvoir des entreprises / Géoéconomique / Menaces globales\norigine : cours ; formulations en citations\n- « Tout le monde y gagne : croissance et recul de la pauvreté, au Nord comme au Sud » → Établissement\n- « Les élites s'enrichissent aux dépens des classes moyennes et populaires partout » → Populiste de gauche\n- « Les ouvriers chinois ont pris les emplois des ouvriers américains » → Populiste de droite\n- « Les multinationales gagnent aux dépens des travailleurs, des États et des citoyens » → Pouvoir des entreprises\n- « La Chine s'est renforcée aux dépens des États-Unis » → Géoéconomique\n- « Pandémies et climat : tout le monde perd, surtout les pauvres » → Menaces globales\nrappel : seul le récit de l'Établissement est gagnant-gagnant ; seul celui des menaces globales est perdant-perdant"
+    },
+    {
+      "id": "GEO-C6-07",
+      "type": "TRIER",
+      "titre": "Âge libéral ou âge de la finitude ? (Orain, 2025)",
+      "consigne": null,
+      "origine": "cours",
+      "hors_cours": false,
+      "section": "un-capitalisme-de-la-finitude-arnaud-ora",
+      "valide": true,
+      "bonus": null,
+      "question_suite": "les trois traits de la finitude → privatisation et militarisation des mers ; refus de la concurrence ; empires territoriaux bâtis par des compagnies",
+      "rappel": null,
+      "categories": [
+        "1er âge de la finitude (XVIe s.-1815)",
+        "1er âge libéral (1815-1880)",
+        "2e âge de la finitude (1880-1945)",
+        "2e âge libéral (1945-2010)",
+        "3e âge de la finitude (depuis 2010)"
+      ],
+      "cartes": [
+        {
+          "texte": "Mercantilisme, « commerce armé » et compagnies à charte",
+          "categorie": "1er âge de la finitude (XVIe s.-1815)"
+        },
+        {
+          "texte": "Pax Britannica, libre-échange de Cobden, vapeur et télégraphe",
+          "categorie": "1er âge libéral (1815-1880)"
+        },
+        {
+          "texte": "Retour du protectionnisme, course aux empires, Mahan",
+          "categorie": "2e âge de la finitude (1880-1945)"
+        },
+        {
+          "texte": "GATT, OMC, hégémonie navale américaine, hypermondialisation",
+          "categorie": "2e âge libéral (1945-2010)"
+        },
+        {
+          "texte": "Montée navale chinoise, compagnies-États, guerre commerciale",
+          "categorie": "3e âge de la finitude (depuis 2010)"
+        }
+      ],
+      "brut": "titre : Âge libéral ou âge de la finitude ? (Orain, 2025)\ncatégories : 1er âge de la finitude (XVIe s.-1815) / 1er âge libéral (1815-1880) / 2e âge de la finitude (1880-1945) / 2e âge libéral (1945-2010) / 3e âge de la finitude (depuis 2010)\norigine : cours\n- Mercantilisme, « commerce armé » et compagnies à charte → 1er âge de la finitude (XVIe s.-1815)\n- Pax Britannica, libre-échange de Cobden, vapeur et télégraphe → 1er âge libéral (1815-1880)\n- Retour du protectionnisme, course aux empires, Mahan → 2e âge de la finitude (1880-1945)\n- GATT, OMC, hégémonie navale américaine, hypermondialisation → 2e âge libéral (1945-2010)\n- Montée navale chinoise, compagnies-États, guerre commerciale → 3e âge de la finitude (depuis 2010)\nquestion bonus : les trois traits de la finitude → privatisation et militarisation des mers ; refus de la concurrence ; empires territoriaux bâtis par des compagnies"
+    },
+    {
+      "id": "GEO-C6-08",
+      "type": "TRIER",
+      "titre": "Quel révisionnisme ?",
+      "consigne": null,
+      "origine": "cours",
+      "hors_cours": false,
+      "section": "deux-revisionnismes-contre-l-occident",
+      "valide": true,
+      "bonus": null,
+      "question_suite": null,
+      "rappel": null,
+      "categories": [
+        "Chine de Xi Jinping",
+        "Russie de Vladimir Poutine",
+        "États-Unis (depuis 2025)"
+      ],
+      "cartes": [
+        {
+          "texte": "Un révisionnisme radical dans ses buts mais indirect dans sa forme, à la Sun Tzu",
+          "categorie": "Chine de Xi Jinping"
+        },
+        {
+          "texte": "Vider le système de son contenu libéral et de son centre américain, avec le Sud global comme levier",
+          "categorie": "Chine de Xi Jinping"
+        },
+        {
+          "texte": "La « renaissance de la nation chinoise » en 2049",
+          "categorie": "Chine de Xi Jinping"
+        },
+        {
+          "texte": "Un révisionnisme armé et territorial",
+          "categorie": "Russie de Vladimir Poutine"
+        },
+        {
+          "texte": "La fin de l'URSS, « la plus grande catastrophe géopolitique du XXe siècle » (2005)",
+          "categorie": "Russie de Vladimir Poutine"
+        },
+        {
+          "texte": "Contester l'ordre de 1991 et l'élargissement de l'OTAN",
+          "categorie": "Russie de Vladimir Poutine"
+        },
+        {
+          "texte": "L'architecte de l'ordre libéral se retire de 66 organisations",
+          "categorie": "États-Unis (depuis 2025)"
+        }
+      ],
+      "brut": "titre : Quel révisionnisme ?\ncatégories : Chine de Xi Jinping / Russie de Vladimir Poutine / États-Unis (depuis 2025)\norigine : cours\n- Un révisionnisme radical dans ses buts mais indirect dans sa forme, à la Sun Tzu → Chine de Xi Jinping\n- Vider le système de son contenu libéral et de son centre américain, avec le Sud global comme levier → Chine de Xi Jinping\n- La « renaissance de la nation chinoise » en 2049 → Chine de Xi Jinping\n- Un révisionnisme armé et territorial → Russie de Vladimir Poutine\n- La fin de l'URSS, « la plus grande catastrophe géopolitique du XXe siècle » (2005) → Russie de Vladimir Poutine\n- Contester l'ordre de 1991 et l'élargissement de l'OTAN → Russie de Vladimir Poutine\n- L'architecte de l'ordre libéral se retire de 66 organisations → États-Unis (depuis 2025)"
+    },
+    {
+      "id": "GEO-C6-09",
+      "type": "TRIER",
+      "titre": "BRICS ou G7 : qui pèse le plus ? (≈ 2026)",
+      "consigne": null,
+      "origine": "cours",
+      "hors_cours": false,
+      "section": "les-clubs-revisionnistes",
+      "valide": true,
+      "bonus": null,
+      "question_suite": "l'OCS en 2026 → une « contre-OTAN eurasiatique » : 23 % du PIB et 42 % de la population mondiale",
+      "rappel": null,
+      "categories": [
+        "BRICS",
+        "G7"
+      ],
+      "cartes": [
+        {
+          "texte": "La part du PIB mondial en taux de change courants",
+          "categorie": "G7",
+          "precision": "43 % contre 28 %"
+        },
+        {
+          "texte": "La part du PIB mondial en parité de pouvoir d'achat",
+          "categorie": "BRICS",
+          "precision": "39 % contre 28 %"
+        },
+        {
+          "texte": "La part de la population mondiale",
+          "categorie": "BRICS",
+          "precision": "49 % contre 9,5 %"
+        },
+        {
+          "texte": "La part du commerce de marchandises",
+          "categorie": "G7",
+          "precision": "31 % contre 21 %"
+        }
+      ],
+      "brut": "titre : BRICS ou G7 : qui pèse le plus ? (≈ 2026)\ncatégories : BRICS / G7\norigine : cours\n- La part du PIB mondial en taux de change courants → G7 (43 % contre 28 %)\n- La part du PIB mondial en parité de pouvoir d'achat → BRICS (39 % contre 28 %)\n- La part de la population mondiale → BRICS (49 % contre 9,5 %)\n- La part du commerce de marchandises → G7 (31 % contre 21 %)\nquestion bonus : l'OCS en 2026 → une « contre-OTAN eurasiatique » : 23 % du PIB et 42 % de la population mondiale"
+    },
+    {
+      "id": "GEO-C6-10",
+      "type": "TRIER",
+      "titre": "L'autodestruction de la puissance américaine (Zakaria, 2019)",
+      "consigne": null,
+      "origine": "cours",
+      "hors_cours": false,
+      "section": "b-de-la-self-destruction-of-american-pow",
+      "valide": true,
+      "bonus": null,
+      "question_suite": null,
+      "rappel": null,
+      "categories": [
+        "L'hubris unipolaire (2003-2008)",
+        "Un modèle contesté (2009-2016)",
+        "Trump 1 : le retrait (2017-2020)",
+        "Restauration inachevée (2021-2024)",
+        "Trump 2 : la démolition (2025-2026)"
+      ],
+      "cartes": [
+        {
+          "texte": "Invasion de l'Irak sans mandat, Abou Ghraib, Guantánamo",
+          "categorie": "L'hubris unipolaire (2003-2008)"
+        },
+        {
+          "texte": "Libye : la résolution 1973 détournée ; ligne rouge syrienne non tenue ; affaire Snowden",
+          "categorie": "Un modèle contesté (2009-2016)"
+        },
+        {
+          "texte": "Sortie du TPP, de l'Unesco et de l'accord de Paris ; fin du traité FNI",
+          "categorie": "Trump 1 : le retrait (2017-2020)"
+        },
+        {
+          "texte": "Retrait chaotique d'Afghanistan ; vetos sur Gaza",
+          "categorie": "Restauration inachevée (2021-2024)"
+        },
+        {
+          "texte": "Capture de Maduro, crise du Groenland, guerre contre l'Iran sans mandat",
+          "categorie": "Trump 2 : la démolition (2025-2026)"
+        }
+      ],
+      "brut": "titre : L'autodestruction de la puissance américaine (Zakaria, 2019)\ncatégories : L'hubris unipolaire (2003-2008) / Un modèle contesté (2009-2016) / Trump 1 : le retrait (2017-2020) / Restauration inachevée (2021-2024) / Trump 2 : la démolition (2025-2026)\norigine : cours\n- Invasion de l'Irak sans mandat, Abou Ghraib, Guantánamo → L'hubris unipolaire (2003-2008)\n- Libye : la résolution 1973 détournée ; ligne rouge syrienne non tenue ; affaire Snowden → Un modèle contesté (2009-2016)\n- Sortie du TPP, de l'Unesco et de l'accord de Paris ; fin du traité FNI → Trump 1 : le retrait (2017-2020)\n- Retrait chaotique d'Afghanistan ; vetos sur Gaza → Restauration inachevée (2021-2024)\n- Capture de Maduro, crise du Groenland, guerre contre l'Iran sans mandat → Trump 2 : la démolition (2025-2026)"
+    },
+    {
+      "id": "GEO-C6-11",
+      "type": "CITER",
+      "titre": "Les 5 responsabilités de l'hégémon (Kindleberger, 1973)",
+      "consigne": null,
+      "origine": "cours",
+      "hors_cours": false,
+      "section": "le-piege-de-kindleberger-joseph-nye-2017",
+      "valide": true,
+      "bonus": null,
+      "question_suite": null,
+      "rappel": null,
+      "chrono": 75,
+      "ordre": false,
+      "reponses": [
+        {
+          "reponse": "Maintenir un marché ouvert (acheteur de dernier ressort)",
+          "variantes": [
+            "marché ouvert",
+            "acheteur de dernier ressort"
+          ]
+        },
+        {
+          "reponse": "Accorder des prêts contracycliques ou stables à long terme",
+          "variantes": [
+            "prêts",
+            "prêts contracycliques"
+          ]
+        },
+        {
+          "reponse": "Assurer des taux de change relativement stables",
+          "variantes": [
+            "taux de change",
+            "change"
+          ]
+        },
+        {
+          "reponse": "Coordonner les politiques macroéconomiques",
+          "variantes": [
+            "coordonner",
+            "politiques macroéconomiques"
+          ]
+        },
+        {
+          "reponse": "Servir de prêteur en dernier ressort",
+          "variantes": [
+            "prêteur en dernier ressort",
+            "prêteur"
+          ]
+        }
+      ],
+      "brut": "titre : Les 5 responsabilités de l'hégémon (Kindleberger, 1973)\nchrono : 75\nordre : non\norigine : cours\n- Maintenir un marché ouvert (acheteur de dernier ressort) || marché ouvert / acheteur de dernier ressort\n- Accorder des prêts contracycliques ou stables à long terme || prêts / prêts contracycliques\n- Assurer des taux de change relativement stables || taux de change / change\n- Coordonner les politiques macroéconomiques || coordonner / politiques macroéconomiques\n- Servir de prêteur en dernier ressort || prêteur en dernier ressort / prêteur"
+    },
+    {
+      "id": "GEO-C6-12",
+      "type": "TRIER",
+      "titre": "Piège de Thucydide ou piège de Kindleberger ?",
+      "consigne": null,
+      "origine": "cours",
+      "hors_cours": false,
+      "section": "le-piege-de-kindleberger-joseph-nye-2017",
+      "valide": true,
+      "bonus": null,
+      "question_suite": null,
+      "rappel": null,
+      "categories": [
+        "Piège de Thucydide (Allison)",
+        "Piège de Kindleberger (Nye)"
+      ],
+      "cartes": [
+        {
+          "texte": "Une puissance montante menace de supplanter la puissance établie",
+          "categorie": "Piège de Thucydide (Allison)"
+        },
+        {
+          "texte": "12 cas sur 16 en cinq siècles ont mené à la guerre",
+          "categorie": "Piège de Thucydide (Allison)"
+        },
+        {
+          "texte": "Le risque : une Chine trop forte",
+          "categorie": "Piège de Thucydide (Allison)"
+        },
+        {
+          "texte": "L'ancien hégémon ne veut plus fournir les biens publics mondiaux et le nouveau ne prend pas le relais",
+          "categorie": "Piège de Kindleberger (Nye)"
+        },
+        {
+          "texte": "La crise de 1929 dure parce que les États-Unis hésitent à remplacer le Royaume-Uni",
+          "categorie": "Piège de Kindleberger (Nye)"
+        },
+        {
+          "texte": "Le risque : une Chine trop faible",
+          "categorie": "Piège de Kindleberger (Nye)"
+        }
+      ],
+      "brut": "titre : Piège de Thucydide ou piège de Kindleberger ?\ncatégories : Piège de Thucydide (Allison) / Piège de Kindleberger (Nye)\norigine : cours\n- Une puissance montante menace de supplanter la puissance établie → Piège de Thucydide (Allison)\n- 12 cas sur 16 en cinq siècles ont mené à la guerre → Piège de Thucydide (Allison)\n- Le risque : une Chine trop forte → Piège de Thucydide (Allison)\n- L'ancien hégémon ne veut plus fournir les biens publics mondiaux et le nouveau ne prend pas le relais → Piège de Kindleberger (Nye)\n- La crise de 1929 dure parce que les États-Unis hésitent à remplacer le Royaume-Uni → Piège de Kindleberger (Nye)\n- Le risque : une Chine trop faible → Piège de Kindleberger (Nye)"
+    },
+    {
+      "id": "GEO-C6-13",
+      "type": "TRIER",
+      "titre": "Géopolitique ou géoéconomie ? (grille de l'EPI)",
+      "consigne": null,
+      "origine": "cours ; deux situations ajoutées",
+      "hors_cours": true,
+      "section": "exemples",
+      "valide": true,
+      "bonus": null,
+      "question_suite": null,
+      "rappel": "ressources politiques ou économiques × buts politiques ou économiques",
+      "categories": [
+        "Géopolitique réaliste",
+        "Géopolitique néo-marxiste",
+        "Guerre par l'économie",
+        "Guerre économique"
+      ],
+      "cartes": [
+        {
+          "texte": "La Première Guerre mondiale",
+          "categorie": "Géopolitique réaliste"
+        },
+        {
+          "texte": "Une invasion militaire pour sécuriser une frontière",
+          "categorie": "Géopolitique réaliste"
+        },
+        {
+          "texte": "Les guerres de l'opium (1839-1842, 1856-1860)",
+          "categorie": "Géopolitique néo-marxiste"
+        },
+        {
+          "texte": "Les sanctions européennes contre la Russie depuis 2022",
+          "categorie": "Guerre par l'économie"
+        },
+        {
+          "texte": "Un embargo pour forcer un pays à renoncer au nucléaire",
+          "categorie": "Guerre par l'économie"
+        },
+        {
+          "texte": "Les Nouvelles routes de la soie",
+          "categorie": "Guerre économique"
+        },
+        {
+          "texte": "Le « second choc chinois » : surcapacités subventionnées",
+          "categorie": "Guerre économique"
+        }
+      ],
+      "brut": "titre : Géopolitique ou géoéconomie ? (grille de l'EPI)\ncatégories : Géopolitique réaliste / Géopolitique néo-marxiste / Guerre par l'économie / Guerre économique\norigine : cours ; deux situations ajoutées\n- La Première Guerre mondiale → Géopolitique réaliste\n- Une invasion militaire pour sécuriser une frontière → Géopolitique réaliste\n- Les guerres de l'opium (1839-1842, 1856-1860) → Géopolitique néo-marxiste\n- Les sanctions européennes contre la Russie depuis 2022 → Guerre par l'économie\n- Un embargo pour forcer un pays à renoncer au nucléaire → Guerre par l'économie\n- Les Nouvelles routes de la soie → Guerre économique\n- Le « second choc chinois » : surcapacités subventionnées → Guerre économique\nrappel : ressources politiques ou économiques × buts politiques ou économiques"
+    },
+    {
+      "id": "GEO-C6-14",
+      "type": "TRIER",
+      "titre": "Quel effet de l'interdépendance ?",
+      "consigne": null,
+      "origine": "cours ; deux situations ajoutées",
+      "hors_cours": true,
+      "section": "larsenalisation-des-interdependances",
+      "valide": true,
+      "bonus": null,
+      "question_suite": null,
+      "rappel": null,
+      "categories": [
+        "Effet d'approvisionnement (Hirschman)",
+        "Effet d'influence (Hirschman)",
+        "Effet panoptique (Farrell & Newman)",
+        "Effet d'étranglement (Farrell & Newman)"
+      ],
+      "cartes": [
+        {
+          "texte": "Le commerce extérieur fournit à un pays les ressources de son potentiel militaire",
+          "categorie": "Effet d'approvisionnement (Hirschman)"
+        },
+        {
+          "texte": "L'Allemagne nazie rend dépendants de petits partenaires d'Europe centrale pour faire pression sur eux",
+          "categorie": "Effet d'influence (Hirschman)"
+        },
+        {
+          "texte": "Le Trésor américain accède aux données de SWIFT après 2001",
+          "categorie": "Effet panoptique (Farrell & Newman)"
+        },
+        {
+          "texte": "La NSA capte les informations qui passent par un câble sous-marin",
+          "categorie": "Effet panoptique (Farrell & Newman)"
+        },
+        {
+          "texte": "Des banques iraniennes exclues de SWIFT en 2012",
+          "categorie": "Effet d'étranglement (Farrell & Newman)"
+        },
+        {
+          "texte": "Huawei privé de puces en 2019-2020",
+          "categorie": "Effet d'étranglement (Farrell & Newman)"
+        }
+      ],
+      "brut": "titre : Quel effet de l'interdépendance ?\ncatégories : Effet d'approvisionnement (Hirschman) / Effet d'influence (Hirschman) / Effet panoptique (Farrell & Newman) / Effet d'étranglement (Farrell & Newman)\norigine : cours ; deux situations ajoutées\n- Le commerce extérieur fournit à un pays les ressources de son potentiel militaire → Effet d'approvisionnement (Hirschman)\n- L'Allemagne nazie rend dépendants de petits partenaires d'Europe centrale pour faire pression sur eux → Effet d'influence (Hirschman)\n- Le Trésor américain accède aux données de SWIFT après 2001 → Effet panoptique (Farrell & Newman)\n- La NSA capte les informations qui passent par un câble sous-marin → Effet panoptique (Farrell & Newman)\n- Des banques iraniennes exclues de SWIFT en 2012 → Effet d'étranglement (Farrell & Newman)\n- Huawei privé de puces en 2019-2020 → Effet d'étranglement (Farrell & Newman)"
+    },
+    {
+      "id": "GEO-C6-15",
+      "type": "RELIER",
+      "titre": "Les penseurs de l'ordre et de la géoéconomie",
+      "consigne": null,
+      "origine": "cours",
+      "hors_cours": false,
+      "section": "larsenalisation-des-interdependances",
+      "valide": true,
+      "bonus": null,
+      "question_suite": null,
+      "rappel": null,
+      "paires": [
+        {
+          "gauche": "Ian Bremmer",
+          "droite": "le « G-Zero »"
+        },
+        {
+          "gauche": "Danny Quah",
+          "droite": "le « G-Minus » et l'hyper-multipolarité"
+        },
+        {
+          "gauche": "Richard Haass (2008)",
+          "droite": "l'âge de la non-polarité"
+        },
+        {
+          "gauche": "Brad Setser (2024)",
+          "droite": "le mythe dangereux de la démondialisation"
+        },
+        {
+          "gauche": "Walter Russell Mead (2014)",
+          "droite": "« The Return of Geopolitics »"
+        },
+        {
+          "gauche": "Fareed Zakaria (2019)",
+          "droite": "l'autodestruction de la puissance américaine"
+        },
+        {
+          "gauche": "Ray Dalio",
+          "droite": "le cycle ascension-sommet-déclin des empires"
+        },
+        {
+          "gauche": "Bernard Esambert (1971)",
+          "droite": "la guerre économique : l'État général en chef, les entreprises officiers"
+        },
+        {
+          "gauche": "Edward Luttwak (1990)",
+          "droite": "la logique du conflit, la grammaire du commerce"
+        },
+        {
+          "gauche": "Blackwill & Harris (2016)",
+          "droite": "War by Other Means"
+        },
+        {
+          "gauche": "Albert Hirschman (1945)",
+          "droite": "les dépendances commerciales asymétriques"
+        },
+        {
+          "gauche": "Farrell & Newman (2019)",
+          "droite": "l'interdépendance arsenalisée"
+        }
+      ],
+      "brut": "titre : Les penseurs de l'ordre et de la géoéconomie\norigine : cours\n- Ian Bremmer ⇄ le « G-Zero »\n- Danny Quah ⇄ le « G-Minus » et l'hyper-multipolarité\n- Richard Haass (2008) ⇄ l'âge de la non-polarité\n- Brad Setser (2024) ⇄ le mythe dangereux de la démondialisation\n- Walter Russell Mead (2014) ⇄ « The Return of Geopolitics »\n- Fareed Zakaria (2019) ⇄ l'autodestruction de la puissance américaine\n- Ray Dalio ⇄ le cycle ascension-sommet-déclin des empires\n- Bernard Esambert (1971) ⇄ la guerre économique : l'État général en chef, les entreprises officiers\n- Edward Luttwak (1990) ⇄ la logique du conflit, la grammaire du commerce\n- Blackwill & Harris (2016) ⇄ War by Other Means\n- Albert Hirschman (1945) ⇄ les dépendances commerciales asymétriques\n- Farrell & Newman (2019) ⇄ l'interdépendance arsenalisée"
+    },
+    {
+      "id": "GEO-C6-16",
+      "type": "GRAPHIQUE",
+      "titre": "Les droits de douane américains sous Trump 2 (Budget Lab at Yale)",
+      "consigne": null,
+      "origine": "cours",
+      "hors_cours": false,
+      "section": "trump-2-les-droits-de-douane-comme-arme",
+      "valide": true,
+      "bonus": null,
+      "question_suite": null,
+      "rappel": null,
+      "images": [],
+      "image": "image16.png",
+      "questions": [
+        {
+          "question": "Taux effectif moyen en janvier 2025 ?",
+          "reponse": "2,4 %"
+        },
+        {
+          "question": "Quel événement fait bondir les droits en avril 2025 ?",
+          "reponse": "le Liberation Day (2 avril 2025) : 10 % universels + taux « réciproques »"
+        },
+        {
+          "question": "Niveau du pic ?",
+          "reponse": "≈ 28 %, le plus haut depuis 1903"
+        },
+        {
+          "question": "Que décide la Cour suprême le 20 février 2026 ?",
+          "reponse": "elle invalide les droits fondés sur l'IEEPA (relais par les sections 122, 301 et 338)"
+        },
+        {
+          "question": "Projection pour fin 2026 ?",
+          "reponse": "≈ 11,8 %"
+        },
+        {
+          "question": "Le déficit commercial a-t-il baissé ?",
+          "reponse": "non : résultats ambigus, le déficit atteint un plus haut depuis mars 2025"
+        }
+      ],
+      "distracteurs": true,
+      "brut": "titre : Les droits de douane américains sous Trump 2 (Budget Lab at Yale)\nimage : image16.png\norigine : cours\n- Taux effectif moyen en janvier 2025 ? → 2,4 %\n- Quel événement fait bondir les droits en avril 2025 ? → le Liberation Day (2 avril 2025) : 10 % universels + taux « réciproques »\n- Niveau du pic ? → ≈ 28 %, le plus haut depuis 1903\n- Que décide la Cour suprême le 20 février 2026 ? → elle invalide les droits fondés sur l'IEEPA (relais par les sections 122, 301 et 338)\n- Projection pour fin 2026 ? → ≈ 11,8 %\n- Le déficit commercial a-t-il baissé ? → non : résultats ambigus, le déficit atteint un plus haut depuis mars 2025"
+    },
+    {
+      "id": "GEO-C6-17",
+      "type": "CITER",
+      "titre": "Les « 3P » des chocs géopolitiques (Baldwin)",
+      "consigne": null,
+      "origine": "cours",
+      "hors_cours": false,
+      "section": "conclusion-le-retour-de-la-force-et-lage",
+      "valide": true,
+      "bonus": null,
+      "question_suite": null,
+      "rappel": null,
+      "chrono": 30,
+      "ordre": false,
+      "reponses": [
+        {
+          "reponse": "Profit (efficacité, économie, finance)",
+          "variantes": [
+            "profit"
+          ]
+        },
+        {
+          "reponse": "Power (politique, mandats)",
+          "variantes": [
+            "power",
+            "pouvoir",
+            "puissance"
+          ]
+        },
+        {
+          "reponse": "Passion (émotions, identité, griefs)",
+          "variantes": [
+            "passion",
+            "passions"
+          ]
+        }
+      ],
+      "brut": "titre : Les « 3P » des chocs géopolitiques (Baldwin)\nchrono : 30\nordre : non\norigine : cours\n- Profit (efficacité, économie, finance) || profit\n- Power (politique, mandats) || power / pouvoir / puissance\n- Passion (émotions, identité, griefs) || passion / passions"
+    }
+  ],
+  "alertes": {
+    "erreurs": [],
+    "avertissements": []
+  }
+}

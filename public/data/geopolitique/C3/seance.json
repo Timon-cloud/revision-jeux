@@ -1,0 +1,2342 @@
+{
+  "matiere": "Géopolitique",
+  "matiere_id": "geopolitique",
+  "seance": "C3",
+  "fichier": "Geopolitique_C1-C6_annote.docx",
+  "titre_cours": "Grands enjeux de géopolitique",
+  "titre_seance": "Cours 3 — Qu’est-ce que les théories des relations internationales ?",
+  "legende": {
+    "texte": [
+      "Ce document est un cours annoté pour générer des jeux de révision (type JetPunk). Il regroupe plusieurs cours de Grands enjeux de géopolitique ; chaque cours commence par son Titre et son Sous-titre.",
+      "Tout ce qui est entre [[JEU id | TYPE]] et [[/JEU]] est une annotation de jeu ; tout le reste est le cours. Chaque jeu porte sur la partie du cours juste au-dessus de lui.",
+      "Identifiants : GEO-Cn-xx (GEO = géopolitique, n = numéro du cours).",
+      "Champs communs : titre, consigne, origine (cours = tiré du cours ; ajouté = situation, donnée ou fait qui ne vient pas du cours, à vérifier).",
+      "Listes : une ligne par élément, qui commence par « - ». Images : « image » donne le nom du fichier dans word/media/ de ce .docx (ex. image5.png).",
+      "CITER = tout citer avec chrono, réservé aux listes à savoir mot pour mot. Champs : chrono (secondes), ordre (oui/non). Réponses : « - réponse || variantes acceptées séparées par / ». Correction tolérante (casse, accents, petites fautes).",
+      "TROUS = texte à trous. Les mots entre {accolades} disparaissent ; le joueur les tape ou les choisit parmi les mots retirés + distracteurs.",
+      "RELIER = deux colonnes. « - gauche ⇄ droite ».",
+      "TRIER = ranger des situations concrètes dans des catégories. « catégories : A / B » puis « - situation → catégorie ».",
+      "CLASSER = ordonner des chiffres ou des dates. Champs : critère, sens. « - élément = valeur ». Les ex aequo sont acceptés dans les deux ordres.",
+      "CAS = cas pratique à choix. Champs : énoncé, choix (« - A) … »), bonne, explication.",
+      "ANALYSE = reconstituer problème → cause → solution → résultat à partir d'étiquettes mélangées.",
+      "CALCUL = calcul express. Champs : formule, exemple, générateur (plages pour créer de nouvelles données), tolérance. Peut commencer par une étape « relier » (lignes « ⇄ »).",
+      "ERREUR = trouver l'erreur. Champs : texte, puis « - passage fautif → correction ».",
+      "CARTE = placer sur une carte. Champs : niveau (pays / zone / ville / point). « - élément → lieu ». Peut avoir plusieurs étapes (champ consigne).",
+      "SCHEMA = compléter un schéma. Champs : image (ou « à dessiner »), conseil, puis « - étiquette → emplacement ».",
+      "GRAPHIQUE = lire un graphique comme un cas pratique. Champs : image (ou « à tracer »), puis « - question → réponse ».",
+      "Champ facultatif « question bonus : question → réponse » : une question posée à la fin du jeu."
+    ],
+    "types": [
+      "CITER",
+      "TROUS",
+      "RELIER",
+      "TRIER",
+      "CLASSER",
+      "CAS",
+      "ANALYSE",
+      "CALCUL",
+      "ERREUR",
+      "CARTE",
+      "SCHEMA",
+      "GRAPHIQUE"
+    ],
+    "langue": "fr"
+  },
+  "sections": [
+    {
+      "id": "sommaire",
+      "titre": "Sommaire",
+      "niveau": 1,
+      "chemin": [
+        "Sommaire"
+      ],
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "Introduction : pourquoi théoriser la géopolitique et les relations internationales ?"
+        },
+        {
+          "type": "paragraphe",
+          "texte": "1. Les Relations internationales : une discipline théorique"
+        },
+        {
+          "type": "paragraphe",
+          "texte": "A. Qu’est-ce que les relations internationales ?"
+        },
+        {
+          "type": "paragraphe",
+          "texte": "B. Les rapports entre les Relations internationales et la géopolitique"
+        },
+        {
+          "type": "paragraphe",
+          "texte": "C. Un panorama général des théories des RI"
+        },
+        {
+          "type": "paragraphe",
+          "texte": "2. Les théories des RI insistant sur les forces matérielles"
+        },
+        {
+          "type": "paragraphe",
+          "texte": "A. Le réalisme et le néoréalisme"
+        },
+        {
+          "type": "paragraphe",
+          "texte": "B. Le libéralisme et le néolibéralisme"
+        },
+        {
+          "type": "paragraphe",
+          "texte": "C. Le marxisme et ses continuateurs"
+        },
+        {
+          "type": "paragraphe",
+          "texte": "3. Les théories des RI insistant sur les idées et les identités"
+        },
+        {
+          "type": "paragraphe",
+          "texte": "A. Le constructivisme"
+        },
+        {
+          "type": "paragraphe",
+          "texte": "B. Le constructivisme illustré"
+        },
+        {
+          "type": "paragraphe",
+          "texte": "C. Les théories critiques insistant sur les représentations"
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Conclusion : la théorie des RI en 5 minutes (S. Walt)"
+        }
+      ]
+    },
+    {
+      "id": "introduction-pourquoi-theoriser-la-geopo",
+      "titre": "Introduction : pourquoi théoriser la géopolitique et les RI ?",
+      "niveau": 1,
+      "chemin": [
+        "Introduction : pourquoi théoriser la géopolitique et les RI ?"
+      ],
+      "contenu": [
+        {
+          "type": "puce",
+          "niveau": 1,
+          "texte": "Textes de base : R. Aron, Paix et guerre entre les nations (1962) et « Qu’est-ce qu’une théorie des relations internationales ? » (Revue française de science politique, 1967) — Aron y plaide pour une théorie particulière, qui aide à comprendre les acteurs, non pour une théorie générale des RI."
+        }
+      ]
+    },
+    {
+      "id": "quest-ce-quune-theorie",
+      "titre": "Qu’est-ce qu’une théorie ?",
+      "niveau": 3,
+      "chemin": [
+        "Introduction : pourquoi théoriser la géopolitique et les RI ?",
+        "Qu’est-ce qu’une théorie ?"
+      ],
+      "contenu": [
+        {
+          "type": "citation",
+          "texte": "Une théorie est un ensemble cohérent de propositions reliant des concepts entre eux, destiné à décrire, expliquer et, éventuellement, prédire une classe de phénomènes. Elle ne permet pas de connaître la vérité mais plutôt la vérisimilitude."
+        },
+        {
+          "type": "citation",
+          "texte": "— Définition du cours GEG, SKEMA, 2026"
+        },
+        {
+          "type": "puce",
+          "niveau": 1,
+          "texte": "Vérisimilitude : proximité avec la vérité (Montaigne, puis Popper) ; les théories sont souvent fausses ou partielles mais s’approchent de mieux en mieux du réel (« vraisemblance »)."
+        },
+        {
+          "type": "puce",
+          "niveau": 1,
+          "texte": "Trois précisions :"
+        },
+        {
+          "type": "numero",
+          "texte": "Une théorie organise faits et lois : les lois établissent des régularités, les théories les expliquent"
+        },
+        {
+          "type": "numero",
+          "texte": "Une théorie est sélective : elle simplifie le réel pour le rendre intelligible"
+        },
+        {
+          "type": "numero",
+          "texte": "En sciences sociales, elle porte sur des acteurs dotés d’intentions : les faits humains « veulent dire » quelque chose → faut-il expliquer ou comprendre (Dilthey) ?"
+        }
+      ]
+    },
+    {
+      "id": "dilthey-expliquer-erklaren-vs-comprendre",
+      "titre": "Dilthey : expliquer (erklären) vs comprendre (verstehen)",
+      "niveau": 3,
+      "chemin": [
+        "Introduction : pourquoi théoriser la géopolitique et les RI ?",
+        "Qu’est-ce qu’une théorie ?",
+        "Dilthey : expliquer (erklären) vs comprendre (verstehen)"
+      ],
+      "contenu": [
+        {
+          "type": "puce",
+          "niveau": 1,
+          "texte": "Wilhelm Dilthey (1833-1911), Introduction aux sciences de l’esprit (1883) : contre le positivisme d’Auguste Comte, les sciences de l’esprit ne sont pas des sciences de la nature « immatures »."
+        },
+        {
+          "type": "tableau",
+          "lignes": [
+            [
+              "",
+              "Expliquer (Erklären)",
+              "Comprendre (Verstehen)"
+            ],
+            [
+              "Sciences",
+              "Sciences de la nature (Naturwissenschaften) : physique, biologie, géologie",
+              "Sciences de l’esprit (Geisteswissenschaften) : histoire, philologie, droit, économie"
+            ],
+            [
+              "Posture",
+              "De l’extérieur : subsumer les phénomènes sous des lois causales générales",
+              "De l’intérieur : ressaisir les significations, intentions et valeurs"
+            ],
+            [
+              "Rapport au sens",
+              "La nature est muette : la chute d’un corps ne « veut rien dire »",
+              "« La vie comprend la vie » : communauté de nature humaine entre l’interprète et son objet"
+            ],
+            [
+              "Connaître, c’est…",
+              "Ramener à des lois",
+              "Ressaisir des significations (à travers des médiations : textes, monuments)"
+            ]
+          ]
+        },
+        {
+          "type": "citation",
+          "texte": "Nous expliquons la nature, nous comprenons la vie psychique."
+        },
+        {
+          "type": "citation",
+          "texte": "— Wilhelm Dilthey, Idées concernant une psychologie descriptive et analytique, 1894"
+        }
+      ]
+    },
+    {
+      "id": "aron-disciple-de-weber-trois-raisons-de",
+      "titre": "Aron, disciple de Weber : trois raisons de théoriser (1962)",
+      "niveau": 3,
+      "chemin": [
+        "Introduction : pourquoi théoriser la géopolitique et les RI ?",
+        "Qu’est-ce qu’une théorie ?",
+        "Aron, disciple de Weber : trois raisons de théoriser (1962)"
+      ],
+      "contenu": [
+        {
+          "type": "puce",
+          "niveau": 1,
+          "texte": "D’après une typologie de Kenneth Thompson (1955), la théorie est utile :"
+        },
+        {
+          "type": "numero",
+          "texte": "Comme outil de compréhension théorique : « elle rend possible la mise en ordre des données » ;"
+        },
+        {
+          "type": "numero",
+          "texte": "Comme gage de scientificité : « les critères de sélection des problèmes […] [sont] explicitement dégagés » ;"
+        },
+        {
+          "type": "numero",
+          "texte": "Comme outil de compréhension sociologique : elle éclaire aussi « des faits contingents ou irrationnels »."
+        },
+        {
+          "type": "puce",
+          "niveau": 1,
+          "texte": "Aron est aussi le limiteur de la théorie : pas de « théorie pure des relations internationales » générale et prédictive ; il pratique l’explication compréhensive au cas par cas (régularités sociologiques + imputations singulières, « causes adéquates »)."
+        }
+      ]
+    },
+    {
+      "id": "windelband-sciences-nomothetiques-vs-idi",
+      "titre": "Windelband : sciences nomothétiques vs idiographiques (1894)",
+      "niveau": 3,
+      "chemin": [
+        "Introduction : pourquoi théoriser la géopolitique et les RI ?",
+        "Qu’est-ce qu’une théorie ?",
+        "Windelband : sciences nomothétiques vs idiographiques (1894)"
+      ],
+      "contenu": [
+        {
+          "type": "puce",
+          "niveau": 1,
+          "texte": "Wilhelm Windelband (1848-1915), discours rectoral de Strasbourg Geschichte und Naturwissenschaft (1894) : il récuse le partage de Dilthey par objets (contre-exemple : la psychologie cherche des lois) et classe les sciences par ce qu’elles visent :"
+        },
+        {
+          "type": "puce",
+          "niveau": 2,
+          "texte": "Nomothétiques (nomos, la loi) : chercher le général, la règle, la loi ;"
+        },
+        {
+          "type": "puce",
+          "niveau": 2,
+          "texte": "Idiographiques (idios, le propre) : ressaisir le singulier, ce qui n’a été qu’une fois — une connaissance de plein droit."
+        }
+      ]
+    },
+    {
+      "id": "la-boussole-epistemologique",
+      "titre": "La boussole épistémologique",
+      "niveau": 3,
+      "chemin": [
+        "Introduction : pourquoi théoriser la géopolitique et les RI ?",
+        "Qu’est-ce qu’une théorie ?",
+        "La boussole épistémologique"
+      ],
+      "contenu": [
+        {
+          "type": "puce",
+          "niveau": 1,
+          "texte": "Croisement de deux axes : mode de connaissance (expliquer / comprendre, Dilthey) × portée (nomothétique / idiographique, Windelband) → quatre cases :"
+        },
+        {
+          "type": "tableau",
+          "lignes": [
+            [
+              "Case",
+              "Principe",
+              "Exemples"
+            ],
+            [
+              "Lois causales (expliquer le régulier)",
+              "Subsumer sous une règle valant pour tous les cas",
+              "Gravitation, offre et demande ; « loi de Duverger » ; paix démocratique testée statistiquement"
+            ],
+            [
+              "Idéaltypes (comprendre le régulier)",
+              "Généraliser des raisons typiques d’agir ; le type est un étalon",
+              "Homo œconomicus, 3 légitimités de Weber ; loi de Gresham (« la mauvaise monnaie chasse la bonne »)"
+            ],
+            [
+              "Causalité adéquate (expliquer le singulier)",
+              "Raisonnement contrefactuel appuyé sur des règles d’expérience",
+              "Sarajevo 1914 = cause accidentelle ; système des alliances = cause adéquate (« l’étincelle n’est pas le combustible »)"
+            ],
+            [
+              "Compréhension historique (comprendre le singulier)",
+              "Restituer le sens d’un ensemble unique",
+              "Burckhardt et la Renaissance ; M. Bloch, Les Rois thaumaturges"
+            ]
+          ]
+        },
+        {
+          "type": "image",
+          "fichier": "image8.png"
+        },
+        {
+          "type": "legende",
+          "texte": "Boussole épistémologique : mode de connaissance et portée"
+        }
+      ]
+    },
+    {
+      "id": "1-les-relations-internationales-une-disc",
+      "titre": "1. Les Relations internationales : une discipline théorique",
+      "niveau": 1,
+      "chemin": [
+        "1. Les Relations internationales : une discipline théorique"
+      ],
+      "contenu": []
+    },
+    {
+      "id": "a-quest-ce-que-les-relations-internation",
+      "titre": "A. Qu’est-ce que les relations internationales ?",
+      "niveau": 2,
+      "chemin": [
+        "1. Les Relations internationales : une discipline théorique",
+        "A. Qu’est-ce que les relations internationales ?"
+      ],
+      "contenu": []
+    },
+    {
+      "id": "les-mots",
+      "titre": "Les mots",
+      "niveau": 3,
+      "chemin": [
+        "1. Les Relations internationales : une discipline théorique",
+        "A. Qu’est-ce que les relations internationales ?",
+        "Les mots"
+      ],
+      "contenu": [
+        {
+          "type": "puce",
+          "niveau": 1,
+          "texte": "Le terme est polysémique :"
+        },
+        {
+          "type": "puce",
+          "niveau": 2,
+          "texte": "les « relations internationales » (minuscule) : un objet relevant des pratiques politiques, les relations entre membres de sociétés — et non seulement d’États — distinctes ;"
+        },
+        {
+          "type": "puce",
+          "niveau": 2,
+          "texte": "les « Relations internationales » (majuscule) : une discipline relevant des discours savants."
+        },
+        {
+          "type": "citation",
+          "texte": "On appelle théorie des relations internationales un ensemble cohérent et systématique de propositions ayant pour but d’éclairer la sphère des relations sociales que nous nommons internationales."
+        },
+        {
+          "type": "citation",
+          "texte": "— Introduction aux relations internationales, Presses de l’Université de Montréal"
+        },
+        {
+          "type": "puce",
+          "niveau": 1,
+          "texte": "Elle propose un schéma explicatif (structure, évolution, facteurs déterminants), peut tendre à prédire et à éclairer l’action ; toute théorie implique un choix des données, d’où sa relativité."
+        }
+      ]
+    },
+    {
+      "id": "la-societe-internationale-selon-olivier",
+      "titre": "La société internationale selon Olivier Zajec (2022)",
+      "niveau": 3,
+      "chemin": [
+        "1. Les Relations internationales : une discipline théorique",
+        "A. Qu’est-ce que les relations internationales ?",
+        "La société internationale selon Olivier Zajec (2022)"
+      ],
+      "contenu": [
+        {
+          "type": "puce",
+          "niveau": 1,
+          "texte": "Société internationale : le tout qui englobe l’ensemble des relations humaines sur l’échiquier des territoires. Deux branches :"
+        },
+        {
+          "type": "puce",
+          "niveau": 2,
+          "texte": "Relations transnationales : ce qui traverse les frontières (relations globales + part transfrontalière des relations intranationales : solidarités diasporiques) ;"
+        },
+        {
+          "type": "puce",
+          "niveau": 2,
+          "texte": "Relations internationales : articulent relations interétatiques et intranationales (les États représentent des sociétés civiles spatialement situées)."
+        },
+        {
+          "type": "tableau",
+          "lignes": [
+            [
+              "",
+              "Relations globales",
+              "Relations intranationales",
+              "Relations interétatiques"
+            ],
+            [
+              "Acteurs",
+              "Système productif mondialisé, société civile extra-étatique",
+              "Sociétés civiles intra-étatiques : nations, peuples, minorités, diasporas (Kurdes, Basques)",
+              "États, groupements intergouvernementaux, système onusien (égalité souveraine)"
+            ],
+            [
+              "Critères d’analyse",
+              "Les espaces et les réseaux",
+              "Les lieux et les identités",
+              "Les territoires et les souverainetés"
+            ]
+          ]
+        },
+        {
+          "type": "puce",
+          "niveau": 1,
+          "texte": "Les relations intranationales, rattachées aux deux branches, sont la charnière : leur articulation avec les relations interétatiques est « au cœur des relations internationales »."
+        }
+      ]
+    },
+    {
+      "id": "b-les-rapports-entre-les-relations-inter",
+      "titre": "B. Les rapports entre les Relations internationales et la géopolitique",
+      "niveau": 2,
+      "chemin": [
+        "1. Les Relations internationales : une discipline théorique",
+        "B. Les rapports entre les Relations internationales et la géopolitique"
+      ],
+      "contenu": []
+    },
+    {
+      "id": "la-naissance-dune-discipline",
+      "titre": "La naissance d’une discipline",
+      "niveau": 3,
+      "chemin": [
+        "1. Les Relations internationales : une discipline théorique",
+        "B. Les rapports entre les Relations internationales et la géopolitique",
+        "La naissance d’une discipline"
+      ],
+      "contenu": [
+        {
+          "type": "puce",
+          "niveau": 1,
+          "texte": "Les RI naissent au lendemain de la Grande Guerre, non en 1945 : 1re chaire de politique internationale à Aberystwyth (pays de Galles, 1919), Chatham House (1920), Foreign Affairs (1922)."
+        },
+        {
+          "type": "puce",
+          "niveau": 1,
+          "texte": "Projet fondateur libéral-idéaliste (comprendre la guerre pour l’abolir), puis « premier grand débat » avec les réalistes (E. H. Carr, The Twenty Years’ Crisis, 1939)."
+        },
+        {
+          "type": "puce",
+          "niveau": 1,
+          "texte": "La guerre froide fait des États-Unis le centre de gravité des RI : financements fédéraux, tournant béhavioriste, émigrés fuyant le nazisme (Morgenthau, Politics Among Nations, 1948)."
+        },
+        {
+          "type": "puce",
+          "niveau": 1,
+          "texte": "Stanley Hoffmann : « une science sociale américaine » (Daedalus, 1977)."
+        }
+      ]
+    },
+    {
+      "id": "les-ri-une-geopolitique-qui-ne-dit-pas-s",
+      "titre": "Les RI, une géopolitique qui ne dit pas son nom ?",
+      "niveau": 3,
+      "chemin": [
+        "1. Les Relations internationales : une discipline théorique",
+        "B. Les rapports entre les Relations internationales et la géopolitique",
+        "Les RI, une géopolitique qui ne dit pas son nom ?"
+      ],
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "Damnatio memoriae : géopolitique compromise par la Geopolitik de Haushofer et Lebensraum nazi → taboue."
+        },
+        {
+          "type": "puce",
+          "niveau": 2,
+          "texte": "Le containment (G. Kennan, « Long Telegram » 1946, article « X » 1947) applique Mackinder et Spykman."
+        },
+        {
+          "type": "puce",
+          "niveau": 1,
+          "texte": "Retour du terme dans les années 1970 : Kissinger (États-Unis), Lacoste et Hérodote (France, 1976)"
+        },
+        {
+          "type": "tableau",
+          "lignes": [
+            [
+              "",
+              "Géopolitique",
+              "Relations internationales"
+            ],
+            [
+              "Critère",
+              "L’espace comme variable privilégiée",
+              "Le franchissement des frontières"
+            ],
+            [
+              "Objet",
+              "Rivalités de pouvoir et d’influence sur des territoires (Lacoste)",
+              "Relations de pouvoir, d’échange et de représentation entre sociétés distinctes"
+            ],
+            [
+              "Statut",
+              "Une approche, un savoir carrefour",
+              "Une discipline académique"
+            ]
+          ]
+        },
+        {
+          "type": "puce",
+          "niveau": 1,
+          "texte": "Intersection : la géopolitique des relations interétatiques — le territoire comme facteur et enjeu des conduites des États."
+        }
+      ]
+    },
+    {
+      "id": "c-un-panorama-general-des-theories-des-r",
+      "titre": "C. Un panorama général des théories des RI",
+      "niveau": 2,
+      "chemin": [
+        "1. Les Relations internationales : une discipline théorique",
+        "C. Un panorama général des théories des RI"
+      ],
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "Vision classique : S. Walt (1998) et J. Snyder (2004) — trois paradigmes : réalisme, libéralisme, constructivisme (idéalisme)."
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Chaque école a des fondateurs (founders), des continuateurs (thinkers) et des praticiens (doers) : Bismarck, Kissinger (réalisme) ; Wilson, Kofi Annan (libéralisme) ; Gandhi, mouvement altermondialiste (constructivisme)."
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Quatre représentations, triées chacune selon une question différente :"
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Arbre de questions : de quoi la réalité internationale est-elle faite ?"
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Carte des ontologies : quelles entités et forces la théorie tient-elle pour réelles ?"
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Tableau synoptique : acteur central, moteur, coopération possible, auteurs."
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Boussole épistémologique : comment la théorie prétend-elle savoir ?"
+        },
+        {
+          "type": "image",
+          "fichier": "image9.png"
+        },
+        {
+          "type": "legende",
+          "texte": "Arbre de questions des théories des RI (d’après Battistella et al., 2022 ; Munier & Claude, 2026)"
+        },
+        {
+          "type": "image",
+          "fichier": "image10.png"
+        },
+        {
+          "type": "legende",
+          "texte": "Carte des ontologies : moteur matériel / idéel × unité d’analyse étatique / trans-étatique"
+        },
+        {
+          "type": "tableau",
+          "lignes": [
+            [
+              "Théorie",
+              "Acteur central",
+              "Moteur de l’international",
+              "Coopération possible ?",
+              "Auteurs"
+            ],
+            [
+              "Réalisme classique",
+              "État",
+              "Nature humaine égoïste, quête de puissance",
+              "Marginale, précaire",
+              "Morgenthau, Aron"
+            ],
+            [
+              "Néoréalisme",
+              "État",
+              "Structure anarchique du système",
+              "Contrainte par la structure",
+              "Waltz, Walt, Mearsheimer"
+            ],
+            [
+              "Libéralisme",
+              "État, individus, sociétés",
+              "Régimes politiques, commerce, droit",
+              "Oui, par la paix démocratique",
+              "Kant, Doyle"
+            ],
+            [
+              "Néolibéralisme institutionnel",
+              "État et institutions",
+              "Interdépendance, gains absolus",
+              "Oui, par les institutions",
+              "Keohane, Nye"
+            ],
+            [
+              "École anglaise",
+              "Société d’États",
+              "Normes et intérêts partagés",
+              "Oui, société internationale (via media)",
+              "Bull, Wight"
+            ],
+            [
+              "Constructivisme",
+              "Acteurs socialisés",
+              "Idées, normes, identités",
+              "Oui, si les identités changent",
+              "Wendt, Finnemore"
+            ],
+            [
+              "Marxisme",
+              "Classes, système-monde",
+              "Exploitation, accumulation capitaliste",
+              "Non sans rupture systémique",
+              "Marx, Wallerstein"
+            ],
+            [
+              "Néo-gramscisme",
+              "Blocs historiques, forces sociales",
+              "Hégémonie : coercition et consentement",
+              "Au sein de l’ordre hégémonique",
+              "Gramsci, Cox"
+            ],
+            [
+              "Dépendance",
+              "Centre / périphérie",
+              "Échange inégal",
+              "Non dans le cadre actuel",
+              "Frank, Amin, Cardoso"
+            ],
+            [
+              "Postcolonialisme",
+              "Sociétés dominées",
+              "Héritages impériaux, régimes de représentation",
+              "Après décentrement épistémique",
+              "Said, Spivak"
+            ],
+            [
+              "Féminisme",
+              "Individus genrés",
+              "Structures patriarcales du pouvoir",
+              "Conditionnée au prisme du genre",
+              "Tickner, Enloe"
+            ]
+          ]
+        },
+        {
+          "type": "puce",
+          "niveau": 1,
+          "texte": "Réalistes et libéraux posent l’État comme un donné ; les approches idéationnelles le relativisent (central mais construit chez Wendt) ; les théories critiques le récusent ou le rétrogradent."
+        },
+        {
+          "type": "puce",
+          "niveau": 1,
+          "texte": "Prebisch (CEPAL, 1949) n’a pas de ligne propre (pas une théorie des RI) mais fournit à la dépendance la cartographie centre-périphérie."
+        },
+        {
+          "type": "image",
+          "fichier": "image11.png"
+        },
+        {
+          "type": "legende",
+          "texte": "Boussole épistémologique des théories des RI (F. Munier & Claude, 2026)"
+        }
+      ]
+    },
+    {
+      "id": "2-les-theories-des-ri-insistant-sur-les",
+      "titre": "2. Les théories des RI insistant sur les forces matérielles",
+      "niveau": 1,
+      "chemin": [
+        "2. Les théories des RI insistant sur les forces matérielles"
+      ],
+      "contenu": []
+    },
+    {
+      "id": "a-le-realisme-et-le-neorealisme",
+      "titre": "A. Le réalisme et le néoréalisme",
+      "niveau": 2,
+      "chemin": [
+        "2. Les théories des RI insistant sur les forces matérielles",
+        "A. Le réalisme et le néoréalisme"
+      ],
+      "contenu": []
+    },
+    {
+      "id": "le-realisme-classique",
+      "titre": "Le réalisme classique",
+      "niveau": 3,
+      "chemin": [
+        "2. Les théories des RI insistant sur les forces matérielles",
+        "A. Le réalisme et le néoréalisme",
+        "Le réalisme classique"
+      ],
+      "contenu": [
+        {
+          "type": "puce",
+          "niveau": 1,
+          "texte": "Filiation revendiquée : Thucydide, Machiavel, Hobbes — survie dans un monde d’incertitude sans autorité supérieure ; généalogie reconstruite au XXe siècle."
+        },
+        {
+          "type": "puce",
+          "niveau": 1,
+          "texte": "Naissance en 1939 : E. H. Carr, The Twenty Years’ Crisis"
+        },
+        {
+          "type": "puce",
+          "niveau": 1,
+          "texte": "Hans Morgenthau, Politics Among Nations (1948) : intérêts définis en termes de puissance, issus de la nature humaine ; États centraux ; anarchie = absence d’autorité mondiale (pas désordre) ; ordre par l’équilibre des puissances (balance of power), précaire ; vertu cardinale : la prudence."
+        },
+        {
+          "type": "puce",
+          "niveau": 1,
+          "texte": "John Herz : dilemme de sécurité — se protéger est perçu comme une menace par les voisins → course aux armements et instabilité."
+        }
+      ]
+    },
+    {
+      "id": "le-neorealisme",
+      "titre": "Le néoréalisme",
+      "niveau": 3,
+      "chemin": [
+        "2. Les théories des RI insistant sur les forces matérielles",
+        "A. Le réalisme et le néoréalisme",
+        "Le néoréalisme"
+      ],
+      "contenu": [
+        {
+          "type": "puce",
+          "niveau": 1,
+          "texte": "Kenneth Waltz, Man, the State and War (1959) : trois niveaux d’analyse (nature humaine, nature des États, structure du système) ; les deux premiers = causes efficientes, le troisième = cause permissive."
+        },
+        {
+          "type": "puce",
+          "niveau": 1,
+          "texte": "Theory of International Politics (1979) : théorie structurale = anarchie + distribution des capacités entre unités fonctionnellement semblables"
+        },
+        {
+          "type": "puce",
+          "niveau": 1,
+          "texte": "Self-help : Les États recherchent la survie plutôt que la puissance illimitée : réalisme défensif."
+        },
+        {
+          "type": "puce",
+          "niveau": 1,
+          "texte": "Polarité : la bipolarité est plus stable que la multipolarité ; l’unipolarité (après 1990) est la configuration la moins durable."
+        }
+      ]
+    },
+    {
+      "id": "les-recompositions-contemporaines",
+      "titre": "Les recompositions contemporaines",
+      "niveau": 3,
+      "chemin": [
+        "2. Les théories des RI insistant sur les forces matérielles",
+        "A. Le réalisme et le néoréalisme",
+        "Les recompositions contemporaines"
+      ],
+      "contenu": [
+        {
+          "type": "puce",
+          "niveau": 1,
+          "texte": "John Mearsheimer, The Tragedy of Great Power Politics (2001) : réalisme offensif — chercher la supériorité ; objectif rationnel : l’hégémonie régionale."
+        },
+        {
+          "type": "puce",
+          "niveau": 1,
+          "texte": "Stephen Walt, The Origins of Alliances (1987) : équilibre des menaces (balance of threat) — on s’allie contre le plus menaçant (puissance, proximité, capacités offensives, intentions), pas contre le plus puissant."
+        },
+        {
+          "type": "puce",
+          "niveau": 1,
+          "texte": "Réalisme néoclassique (Gideon Rose, 1998) : la structure fixe les incitations, mais la politique étrangère passe par les perceptions des dirigeants et la capacité de l’État à mobiliser ses ressources."
+        }
+      ]
+    },
+    {
+      "id": "apports-et-limites",
+      "titre": "Apports et limites",
+      "niveau": 3,
+      "chemin": [
+        "2. Les théories des RI insistant sur les forces matérielles",
+        "A. Le réalisme et le néoréalisme",
+        "Apports et limites"
+      ],
+      "contenu": [
+        {
+          "type": "puce",
+          "niveau": 1,
+          "texte": "Apports : rivalités de puissance, courses aux armements, alliances, conflits entre grandes puissances (guerre froide, rivalité sino-américaine)."
+        },
+        {
+          "type": "puce",
+          "niveau": 1,
+          "texte": "Limites : sous-estime institutions, normes, identités ; n’a pas anticipé la fin pacifique de la guerre froide ; postule l’anarchie sans l’expliquer (Wendt, 1992)."
+        },
+        {
+          "type": "puce",
+          "niveau": 1,
+          "texte": "Idée centrale : chaque État est le garant en dernier ressort de sa sécurité ; la puissance est le moyen de la survie ; le débat interne porte sur la quantité de puissance à rechercher."
+        }
+      ]
+    },
+    {
+      "id": "la-guerre-du-peloponnese-la-matrice-real",
+      "titre": "La guerre du Péloponnèse : la matrice réaliste",
+      "niveau": 3,
+      "chemin": [
+        "2. Les théories des RI insistant sur les forces matérielles",
+        "A. Le réalisme et le néoréalisme",
+        "La guerre du Péloponnèse : la matrice réaliste"
+      ],
+      "contenu": [
+        {
+          "type": "citation",
+          "texte": "En fait, la cause la plus vraie est aussi la moins avouée : c’est à mon sens que les Athéniens, en s’accroissant, donnèrent de l’appréhension aux Lacédémoniens, les contraignant ainsi à la guerre."
+        },
+        {
+          "type": "citation",
+          "texte": "— Thucydide, La Guerre du Péloponnèse, I, 23 (trad. J. de Romilly)"
+        },
+        {
+          "type": "puce",
+          "niveau": 1,
+          "texte": "Trois mécanismes : transition de puissance (Organski, Gilpin ; « piège de Thucydide » d’Allison), bipolarisation (ligue de Délos / ligue du Péloponnèse), engrenage des alliances (chain-ganging, Christensen et Snyder, 1990)."
+        }
+      ]
+    },
+    {
+      "id": "trois-cas-ou-la-grille-realiste-fait-mie",
+      "titre": "Trois cas où la grille réaliste fait mieux",
+      "niveau": 3,
+      "chemin": [
+        "2. Les théories des RI insistant sur les forces matérielles",
+        "A. Le réalisme et le néoréalisme",
+        "Trois cas où la grille réaliste fait mieux"
+      ],
+      "contenu": [
+        {
+          "type": "puce",
+          "niveau": 1,
+          "texte": "1. Rapprochement sino-américain (1972) :"
+        },
+        {
+          "type": "puce",
+          "niveau": 2,
+          "texte": "Problème : échanges quasi nuls et anticommunisme de Nixon → ni l’interdépendance ni l’affinité idéologique n’expliquent."
+        },
+        {
+          "type": "puce",
+          "niveau": 2,
+          "texte": "Explication : rupture sino-soviétique (Oussouri, mars 1969) ; diplomatie triangulaire de Kissinger ((peser sur Moscou, sortir du Vietnam) ; la Chine s’aligne contre le plus menaçant (URSS) → équilibre des menaces."
+        },
+        {
+          "type": "puce",
+          "niveau": 1,
+          "texte": "2. La course aux armements nucléaires :"
+        },
+        {
+          "type": "puce",
+          "niveau": 2,
+          "texte": "Problème : pic de plus de 60 000 têtes en 1986, après SALT I (1972) et SALT II (1979) → les traités n’ont pas arrêté la course."
+        },
+        {
+          "type": "puce",
+          "niveau": 2,
+          "texte": "Explication : dilemme de sécurité (Herz 1950, Butterfield 1951, Jervis 1978)."
+        },
+        {
+          "type": "puce",
+          "niveau": 2,
+          "texte": "Après 1987, la baisse est l’œuvre des institutions (INF, START I, SORT, New START) ; puis retrait ABM (2002), INF (2019), Ciel ouvert (2020), expiration de New START le 5 février 2026 : plus aucun traité bilatéral."
+        },
+        {
+          "type": "puce",
+          "niveau": 1,
+          "texte": "3. L’Ukraine et l’arme nucléaire (1993-1994) :"
+        },
+        {
+          "type": "puce",
+          "niveau": 2,
+          "texte": "Prédiction de Mearsheimer (Foreign Affairs, 1993) : une Ukraine dénucléarisée sera exposée à une agression russe."
+        },
+        {
+          "type": "puce",
+          "niveau": 2,
+          "texte": "Mémorandum de Budapest (5 décembre 1994) : renonciation au 3e arsenal mondial contre des garanties politiques, non contraignantes ; violées en 2014 et 2022."
+        },
+        {
+          "type": "puce",
+          "niveau": 2,
+          "texte": "Leçon : une garantie ne vaut que l’intérêt du garant."
+        }
+      ]
+    },
+    {
+      "id": "b-le-liberalisme-et-le-neoliberalisme",
+      "titre": "B. Le libéralisme et le néolibéralisme",
+      "niveau": 2,
+      "chemin": [
+        "2. Les théories des RI insistant sur les forces matérielles",
+        "B. Le libéralisme et le néolibéralisme"
+      ],
+      "contenu": []
+    },
+    {
+      "id": "le-liberalisme-classique",
+      "titre": "Le libéralisme classique",
+      "niveau": 3,
+      "chemin": [
+        "2. Les théories des RI insistant sur les forces matérielles",
+        "B. Le libéralisme et le néolibéralisme",
+        "Le libéralisme classique"
+      ],
+      "contenu": [
+        {
+          "type": "puce",
+          "niveau": 1,
+          "texte": "Préside à la naissance de la discipline après 1918 ; précurseur : Kant, Projet de paix perpétuelle (1795) — constitution républicaine (séparation des pouvoirs, ≠ démocratique), fédération d’États libres, droit cosmopolitique."
+        },
+        {
+          "type": "puce",
+          "niveau": 1,
+          "texte": "L’anarchie ne mène pas nécessairement à la guerre ; trois mécanismes :"
+        },
+        {
+          "type": "puce",
+          "niveau": 1,
+          "texte": "le commerce rend la guerre coûteuse (Montesquieu, école de Manchester) ;"
+        },
+        {
+          "type": "puce",
+          "niveau": 1,
+          "texte": "le régime politique fait supporter le coût du conflit à ceux qui le décident ;"
+        },
+        {
+          "type": "puce",
+          "niveau": 1,
+          "texte": "le droit et les institutions rendent les comportements prévisibles."
+        },
+        {
+          "type": "puce",
+          "niveau": 1,
+          "texte": "Woodrow Wilson : droit des peuples, sécurité collective (agression contre l’un = contre tous), SDN (refusée par le Sénat américain)."
+        },
+        {
+          "type": "puce",
+          "niveau": 1,
+          "texte": "1945 : Roosevelt et Churchill ; René Cassin et la DUDH ; mais le Conseil de sécurité et le veto substituent un concert des grandes puissances à la sécurité collective intégrale — sans doute la clé de la survie de l’ONU."
+        }
+      ]
+    },
+    {
+      "id": "la-paix-democratique",
+      "titre": "La paix démocratique",
+      "niveau": 3,
+      "chemin": [
+        "2. Les théories des RI insistant sur les forces matérielles",
+        "B. Le libéralisme et le néolibéralisme",
+        "La paix démocratique"
+      ],
+      "contenu": [
+        {
+          "type": "puce",
+          "niveau": 1,
+          "texte": "Michael Doyle (1983) : les démocraties consolidées ne se font pratiquement jamais la guerre entre elles — résultat dyadique (pas moins belliqueuses en général)."
+        },
+        {
+          "type": "puce",
+          "niveau": 2,
+          "texte": "Deux explications : normative (compromis, reconnaissance mutuelle) et institutionnelle (contrainte électorale, lenteur délibérative) — débat non tranché."
+        },
+        {
+          "type": "puce",
+          "niveau": 1,
+          "texte": "Moravcsik (1997) : ce sont les préférences des États, façonnées par les groupes sociaux, qui déterminent leur comportement → le libéralisme devient une théorie testable."
+        }
+      ]
+    },
+    {
+      "id": "le-neoliberalisme-institutionnel",
+      "titre": "Le néolibéralisme institutionnel",
+      "niveau": 3,
+      "chemin": [
+        "2. Les théories des RI insistant sur les forces matérielles",
+        "B. Le libéralisme et le néolibéralisme",
+        "Le néolibéralisme institutionnel"
+      ],
+      "contenu": [
+        {
+          "type": "puce",
+          "niveau": 1,
+          "texte": "Depuis les années 1970 (Keohane, Nye) : accepte des postulats réalistes (États centraux, intérêts, anarchie) — question : comment la coopération est-elle possible malgré l’anarchie ?"
+        },
+        {
+          "type": "puce",
+          "niveau": 1,
+          "texte": "Power and Interdependence (1977) : interdépendance complexe — multiplicité des canaux, absence de hiérarchie des enjeux, recul de l’utilité de la force =un idéal-type, pas une description"
+        },
+        {
+          "type": "puce",
+          "niveau": 1,
+          "texte": "After Hegemony (1984) : la coopération persiste après le déclin de l’hégémon ; les institutions réduisent les coûts de transaction, produisent de l’information, rendent l’opportunisme coûteux."
+        },
+        {
+          "type": "puce",
+          "niveau": 1,
+          "texte": "Nye : soft power (Bound to Lead, 1990) — théorie des ressources de la puissance, non de la paix → puis smart power."
+        }
+      ]
+    },
+    {
+      "id": "apports-et-limites-2",
+      "titre": "Apports et limites",
+      "niveau": 3,
+      "chemin": [
+        "2. Les théories des RI insistant sur les forces matérielles",
+        "B. Le libéralisme et le néolibéralisme",
+        "Apports et limites"
+      ],
+      "contenu": [
+        {
+          "type": "puce",
+          "niveau": 1,
+          "texte": "Apports : construction européenne, résilience des OI, échanges, paix entre démocraties, diffusion des droits humains."
+        },
+        {
+          "type": "puce",
+          "niveau": 1,
+          "texte": "Limites (objections réalistes) :"
+        },
+        {
+          "type": "puce",
+          "niveau": 1,
+          "texte": "J. Grieco (1988) : gains relatifs — un État craint de gagner moins que son rival ;"
+        },
+        {
+          "type": "puce",
+          "niveau": 1,
+          "texte": "Mearsheimer (1994) : les institutions reflètent la distribution des capacités ;"
+        },
+        {
+          "type": "puce",
+          "niveau": 1,
+          "texte": "l’interdépendance est aussi une structure de puissance : A. Hirschman (1945) → interdépendance armée (Farrell et Newman, 2019)."
+        },
+        {
+          "type": "puce",
+          "niveau": 1,
+          "texte": "Idée centrale : la guerre n’est pas la conséquence nécessaire de l’anarchie ; régime politique, échanges et institutions modifient le coût et la probabilité de la force."
+        }
+      ]
+    },
+    {
+      "id": "trois-cas-ou-la-grille-liberale-fait-mie",
+      "titre": "Trois cas où la grille libérale fait mieux",
+      "niveau": 3,
+      "chemin": [
+        "2. Les théories des RI insistant sur les forces matérielles",
+        "B. Le libéralisme et le néolibéralisme",
+        "Trois cas où la grille libérale fait mieux"
+      ],
+      "contenu": [
+        {
+          "type": "puce",
+          "niveau": 1,
+          "texte": "1. La construction européenne :"
+        },
+        {
+          "type": "puce",
+          "niveau": 2,
+          "texte": "Réalistes : paix due à la bipolarité et au « pacificateur américain » (Joffe, 1984) ; Mearsheimer prédisait (1990) qu’elle ne survivrait pas à la bipolarité → démenti."
+        },
+        {
+          "type": "puce",
+          "niveau": 2,
+          "texte": "Apport libéral : déclaration Schuman (1950), CECA (1951) rendent la guerre matériellement impraticable ; spill-over de Haas (1958, abandonné en 1975) puis Moravcsik (1998, marchandages interétatiques)."
+        },
+        {
+          "type": "puce",
+          "niveau": 2,
+          "texte": "Limite : sécurité dépendante des États-Unis ; lecture constructiviste concurrente (communauté de sécurité)."
+        },
+        {
+          "type": "puce",
+          "niveau": 1,
+          "texte": "2. La survie de l’OTAN après 1991 :"
+        },
+        {
+          "type": "puce",
+          "niveau": 2,
+          "texte": "Walt et Waltz (1993) prévoyaient sa fin ; elle s’élargit (Finlande 2023, Suède 2024) quand le pacte de Varsovie, fondé sur la contrainte, se dissout."
+        },
+        {
+          "type": "puce",
+          "niveau": 2,
+          "texte": "Apport : les institutions survivent aux circonstances qui les ont fait naître (Keohane) ; limite : elle sert la puissance américaine (Mearsheimer) ; argument plus fort pour 1991-2014."
+        },
+        {
+          "type": "puce",
+          "niveau": 1,
+          "texte": "3. La paix démocratique : régularité parmi les plus robustes ; critiques (Farber et Gowa 1995, Layne 1994, Gartzke 2007 : développement et marché) ; limite : changements de régime clandestins (Iran 1953, Guatemala 1954, Chili 1973 ; O’Rourke, 2018)."
+        }
+      ]
+    },
+    {
+      "id": "synthese-le-triangle-kantien",
+      "titre": "Synthèse : le triangle kantien",
+      "niveau": 3,
+      "chemin": [
+        "2. Les théories des RI insistant sur les forces matérielles",
+        "B. Le libéralisme et le néolibéralisme",
+        "Synthèse : le triangle kantien"
+      ],
+      "contenu": [
+        {
+          "type": "puce",
+          "niveau": 1,
+          "texte": "Russett et Oneal, Triangulating Peace (2001) : la paix durable naît de la combinaison de trois piliers qui se renforcent mutuellement : démocratie, interdépendance commerciale, organisations internationales."
+        }
+      ]
+    },
+    {
+      "id": "c-le-marxisme-et-ses-continuateurs",
+      "titre": "C. Le marxisme et ses continuateurs",
+      "niveau": 2,
+      "chemin": [
+        "2. Les théories des RI insistant sur les forces matérielles",
+        "C. Le marxisme et ses continuateurs"
+      ],
+      "contenu": [
+        {
+          "type": "puce",
+          "niveau": 1,
+          "texte": "Marx n’a pas écrit sur les RI, mais son analyse du capitalisme inspire une école qui déplace l’unité d’analyse : ni l’État ni l’individu, mais le capitalisme comme système historique mondial ; la scène internationale est structurée par la domination économique."
+        }
+      ]
+    },
+    {
+      "id": "wallerstein-et-le-systeme-monde",
+      "titre": "Wallerstein et le système-monde",
+      "niveau": 3,
+      "chemin": [
+        "2. Les théories des RI insistant sur les forces matérielles",
+        "C. Le marxisme et ses continuateurs",
+        "Wallerstein et le système-monde"
+      ],
+      "contenu": [
+        {
+          "type": "puce",
+          "niveau": 1,
+          "texte": "Immanuel Wallerstein (1930-2019), The Modern World-System (4 vol., 1974-2011)"
+        },
+        {
+          "type": "puce",
+          "niveau": 1,
+          "texte": "Deux espèces de système-monde :"
+        },
+        {
+          "type": "puce",
+          "niveau": 1,
+          "texte": "Empire-monde (une autorité politique unique : Rome, Chine impériale) ;"
+        },
+        {
+          "type": "puce",
+          "niveau": 1,
+          "texte": "Economie- monde (économie intégrée sans empire, concept de Braudel) ; nouveauté du « long XVIe siècle » (1450-1640) : l’intégration survit sans unification politique."
+        },
+        {
+          "type": "puce",
+          "niveau": 1,
+          "texte": "Division internationale du travail : centre (activités profitables), périphérie (faible valeur ajoutée), semi-périphérie (tampon)"
+        }
+      ]
+    },
+    {
+      "id": "le-cas-la-persistance-de-la-hierarchie-m",
+      "titre": "Le cas : la persistance de la hiérarchie mondiale",
+      "niveau": 3,
+      "chemin": [
+        "2. Les théories des RI insistant sur les forces matérielles",
+        "C. Le marxisme et ses continuateurs",
+        "Le cas : la persistance de la hiérarchie mondiale"
+      ],
+      "contenu": [
+        {
+          "type": "puce",
+          "niveau": 1,
+          "texte": "La théorie du commerce prédit la convergence ; or la hiérarchie tient depuis cinq siècles (exceptions : Corée du Sud, Taïwan, Chine ; piège du revenu intermédiaire)."
+        },
+        {
+          "type": "puce",
+          "niveau": 1,
+          "texte": "Les positions sont relationnelles : un système sans périphérie n’aurait plus de centre ; chaînes de marchandises (Hopkins et Wallerstein, 1977) → chaînes de valeur, « courbe du sourire »."
+        },
+        {
+          "type": "puce",
+          "niveau": 1,
+          "texte": "Arrighi, The Long Twentieth Century (1994) : chaque hégémonie passe du productif au commercial puis au financier (l’« automne » du cycle)."
+        }
+      ]
+    },
+    {
+      "id": "3-les-theories-des-ri-insistant-sur-les",
+      "titre": "3. Les théories des RI insistant sur les idées et les identités",
+      "niveau": 1,
+      "chemin": [
+        "3. Les théories des RI insistant sur les idées et les identités"
+      ],
+      "contenu": []
+    },
+    {
+      "id": "a-le-constructivisme",
+      "titre": "A. Le constructivisme",
+      "niveau": 2,
+      "chemin": [
+        "3. Les théories des RI insistant sur les idées et les identités",
+        "A. Le constructivisme"
+      ],
+      "contenu": []
+    },
+    {
+      "id": "le-geste-wendtien-la-socialisation-de-la",
+      "titre": "Le geste wendtien : la socialisation de l’anarchie",
+      "niveau": 3,
+      "chemin": [
+        "3. Les théories des RI insistant sur les idées et les identités",
+        "A. Le constructivisme",
+        "Le geste wendtien : la socialisation de l’anarchie"
+      ],
+      "contenu": [
+        {
+          "type": "puce",
+          "niveau": 1,
+          "texte": "Alexander Wendt (« The Agent-Structure Problem », 1987) : structuration de Giddens (les acteurs produisent les structures qui les contraignent) + réalisme scientifique de Bhaskar."
+        },
+        {
+          "type": "puce",
+          "niveau": 1,
+          "texte": "« Anarchy is what states make of it » (1992) : self-help et politique de puissance sont des institutions sédimentées par l’interaction ; un arsenal britannique important menace moins Washington qu’un arsenal nord-coréen dérisoire ; les identités sont endogènes."
+        },
+        {
+          "type": "puce",
+          "niveau": 1,
+          "texte": "Constructivisme modéré : garde l’État et l’anarchie, ambition d’expliquer ; questions causale et constitutive ; « terrain intermédiaire » (Adler, 1997) ; constructivisme conventionnel vs critique (Hopf, 1998)."
+        }
+      ]
+    },
+    {
+      "id": "les-trois-cultures-de-lanarchie-social-t",
+      "titre": "Les trois cultures de l’anarchie (Social Theory of International Politics, 1999)",
+      "niveau": 3,
+      "chemin": [
+        "3. Les théories des RI insistant sur les idées et les identités",
+        "A. Le constructivisme",
+        "Les trois cultures de l’anarchie (Social Theory of International Politics, 1999)"
+      ],
+      "contenu": [
+        {
+          "type": "tableau",
+          "lignes": [
+            [
+              "Culture",
+              "Rapport entre États",
+              "Conséquence"
+            ],
+            [
+              "Hobbesienne",
+              "Ennemis",
+              "La guerre est toujours possible"
+            ],
+            [
+              "Lockéenne",
+              "Rivaux se reconnaissant un droit à l’existence",
+              "Rivalité réglée"
+            ],
+            [
+              "Kantienne",
+              "Amis",
+              "Règlement pacifique, sécurité collective"
+            ]
+          ]
+        },
+        {
+          "type": "puce",
+          "niveau": 1,
+          "texte": "Trois degrés d’intériorisation : contrainte, calcul d’intérêt, légitimité → l’anarchie n’a aucune logique unique."
+        }
+      ]
+    },
+    {
+      "id": "materiel-et-ideel",
+      "titre": "Matériel et idéel",
+      "niveau": 3,
+      "chemin": [
+        "3. Les théories des RI insistant sur les idées et les identités",
+        "A. Le constructivisme",
+        "Matériel et idéel"
+      ],
+      "contenu": [
+        {
+          "type": "puce",
+          "niveau": 1,
+          "texte": "Le réel matériel n’a de sens qu’à travers des structures idéelles ; les intérêts dérivent des identités (savoir qui l’on est avant de savoir ce qu’on veut)."
+        },
+        {
+          "type": "puce",
+          "niveau": 1,
+          "texte": "Searle : brute facts vs social facts (souveraineté, monnaie, ennemi : réels par leur efficacité, dépendants de la reconnaissance)."
+        }
+      ]
+    },
+    {
+      "id": "normes-cultures-et-pratiques",
+      "titre": "Normes, cultures et pratiques",
+      "niveau": 3,
+      "chemin": [
+        "3. Les théories des RI insistant sur les idées et les identités",
+        "A. Le constructivisme",
+        "Normes, cultures et pratiques"
+      ],
+      "contenu": [
+        {
+          "type": "puce",
+          "niveau": 1,
+          "texte": "Finnemore (1996) : intérêts nationaux façonnés par les normes des OI ; avec Sikkink (1998), cycle de vie des normes : émergence (entrepreneurs de normes) → point de bascule → cascade → internalisation ; effet boomerang (Keck et Sikkink, 1998)."
+        },
+        {
+          "type": "puce",
+          "niveau": 1,
+          "texte": "Katzenstein (1996) : cultures stratégiques (pacifisme allemand, japonais) ; tabous chimique et nucléaire (Price 1997, Tannenwald 1999-2007) ; communauté de sécurité (Deutsch 1957 ; Adler et Barnett 1998)."
+        },
+        {
+          "type": "puce",
+          "niveau": 1,
+          "texte": "Tournant pratique (Pouliot, 2008) : les diplomates savent comment faire avant de savoir ce qu’ils pensent."
+        }
+      ]
+    },
+    {
+      "id": "apports-et-limites-3",
+      "titre": "Apports et limites",
+      "niveau": 3,
+      "chemin": [
+        "3. Les théories des RI insistant sur les idées et les identités",
+        "A. Le constructivisme",
+        "Apports et limites"
+      ],
+      "contenu": [
+        {
+          "type": "puce",
+          "niveau": 1,
+          "texte": "Apports : fin pacifique de la guerre froide, Europe comme communauté de sécurité, tabous, conflits identitaires, délégitimation de l’esclavage, de la conquête, des armes chimiques."
+        },
+        {
+          "type": "puce",
+          "niveau": 1,
+          "texte": "Limites :"
+        },
+        {
+          "type": "puce",
+          "niveau": 1,
+          "texte": "prédit mal quand et pourquoi les normes changent ;"
+        },
+        {
+          "type": "puce",
+          "niveau": 1,
+          "texte": "risque de circularité (identités déduites des comportements), en partie désamorcé par Kratochwil (trace probatoire des justifications) ;"
+        },
+        {
+          "type": "puce",
+          "niveau": 1,
+          "texte": "faible prise sur la coercition asymétrique ;"
+        },
+        {
+          "type": "puce",
+          "niveau": 1,
+          "texte": "longtemps centré sur les normes progressistes, tardivement sur leur érosion."
+        },
+        {
+          "type": "puce",
+          "niveau": 1,
+          "texte": "Idée centrale : le système international est un ordre social ; les États agissent selon ce qu’ils sont devenus au fil de leurs relations."
+        }
+      ]
+    },
+    {
+      "id": "b-le-constructivisme-illustre",
+      "titre": "B. Le constructivisme illustré",
+      "niveau": 2,
+      "chemin": [
+        "3. Les théories des RI insistant sur les idées et les identités",
+        "B. Le constructivisme illustré"
+      ],
+      "contenu": [
+        {
+          "type": "puce",
+          "niveau": 1,
+          "texte": "1. La fin pacifique de la guerre froide :"
+        },
+        {
+          "type": "puce",
+          "niveau": 2,
+          "texte": "Explication matérielle (Brooks et Wohlforth, 2000) : déclin économique, coût de l’empire, mondialisation de la production."
+        },
+        {
+          "type": "puce",
+          "niveau": 2,
+          "texte": "Problème : capacités militaires intactes en 1989 ; un déclin relatif peut mener à la fuite en avant (Japon 1941) → pourquoi l’URSS recule sans durcissement ?"
+        },
+        {
+          "type": "puce",
+          "niveau": 2,
+          "texte": "Apport : « nouvelle pensée » de Gorbatchev, abandon de la doctrine Brejnev, « maison commune européenne »."
+        },
+        {
+          "type": "puce",
+          "niveau": 1,
+          "texte": "2. L’Allemagne et le Japon : Waltz (1993) et Mearsheimer (1990) prédisaient leur nucléarisation → démenti ; explication : cultures stratégiques (antimilitarisme allemand, article 9 japonais) ; normes durables, non éternelles (débat européen depuis 2022)."
+        },
+        {
+          "type": "puce",
+          "niveau": 1,
+          "texte": "3. Le tabou nucléaire : non-emploi même quand l’adversaire ne pouvait riposter (Corée 1950-1953, MacArthur ; Diên Biên Phu 1954, opération Vautour) ;"
+        },
+        {
+          "type": "puce",
+          "niveau": 1,
+          "texte": "Limites : TIAN (2017, campagne ICAN, Nobel) sans aucun État doté ; signalisation nucléaire russe depuis 2022."
+        },
+        {
+          "type": "puce",
+          "niveau": 1,
+          "texte": "4. La convention d’Ottawa (mines antipersonnel) :"
+        },
+        {
+          "type": "puce",
+          "niveau": 2,
+          "texte": "Signée à Ottawa (décembre 1997), en vigueur en 1999 (interdit les mines antipersonnel (pas antichar) ; portée par les ONG (ICBL, Jody Williams, Nobel 1997) contre les grandes puissances (États-Unis, Russie, Chine non signataires)."
+        },
+        {
+          "type": "puce",
+          "niveau": 2,
+          "texte": "Résultat : plus de 160 parties, 55 millions de mines détruites, producteurs passés d’une cinquantaine à une dizaine → cycle de vie des normes."
+        },
+        {
+          "type": "puce",
+          "niveau": 2,
+          "texte": "Reflux 2025-2026 : retraits de l’Estonie, la Lettonie, la Lituanie, la Finlande et la Pologne (effectif le 20 février 2026) ; suspension ukrainienne (juillet 2025)."
+        }
+      ]
+    },
+    {
+      "id": "c-les-theories-critiques-insistant-sur-l",
+      "titre": "C. Les théories critiques insistant sur les représentations",
+      "niveau": 2,
+      "chemin": [
+        "3. Les théories des RI insistant sur les idées et les identités",
+        "C. Les théories critiques insistant sur les représentations"
+      ],
+      "contenu": []
+    },
+    {
+      "id": "le-feminisme-en-ri",
+      "titre": "Le féminisme en RI",
+      "niveau": 3,
+      "chemin": [
+        "3. Les théories des RI insistant sur les idées et les identités",
+        "C. Les théories critiques insistant sur les représentations",
+        "Le féminisme en RI"
+      ],
+      "contenu": [
+        {
+          "type": "puce",
+          "niveau": 1,
+          "texte": "Géopolitique féministe : la sécurité des individus plus que des États — « security for whom? »."
+        },
+        {
+          "type": "puce",
+          "niveau": 1,
+          "texte": "J. Ann Tickner (Millennium, 1988 ; Gender in International Relations, 1992) : les six principes de Morgenthau érigent une masculinité particulière en nature humaine universelle."
+        },
+        {
+          "type": "puce",
+          "niveau": 1,
+          "texte": "Cynthia Enloe, Bananas, Beaches and Bases (1989) : « Où sont les femmes ? » ; « le privé est international, et l’international est privé »."
+        },
+        {
+          "type": "puce",
+          "niveau": 1,
+          "texte": "Quatre courants :"
+        },
+        {
+          "type": "puce",
+          "niveau": 1,
+          "texte": "Libéral : inclure les femmes (agenda « Femmes, paix et sécurité ») ;"
+        },
+        {
+          "type": "puce",
+          "niveau": 1,
+          "texte": "Du point de vue : savoir situé des dominées (Tickner) ;"
+        },
+        {
+          "type": "puce",
+          "niveau": 1,
+          "texte": "Poststructuraliste : le genre structure le langage (Cohn, Peterson) ;"
+        },
+        {
+          "type": "puce",
+          "niveau": 1,
+          "texte": "Postcolonial : critique de la « femme du tiers-monde » victime (Mohanty)."
+        },
+        {
+          "type": "puce",
+          "niveau": 1,
+          "texte": "Quatre cas :"
+        },
+        {
+          "type": "puce",
+          "niveau": 2,
+          "texte": "Économie genrée de la puissance : bases (Okinawa, Subic Bay), accords SOFA ; viol d’Okinawa (1995) qui ébranle l’alliance."
+        },
+        {
+          "type": "puce",
+          "niveau": 2,
+          "texte": "Viol comme arme de guerre : varie selon le commandement (Wood, 2006) ; Akayesu (TPIR, 1998, génocide), Kunarac (TPIY, 2001), Statut de Rome (1998), résolutions 1325 (2000) et 1820 (2008)."
+        },
+        {
+          "type": "puce",
+          "niveau": 2,
+          "texte": "Femmes et paix durable : Liberia (Gbowee, 2003), Colombie ; + 35 % de chances qu’un accord dure 15 ans (IPI, 2015), causalité incertaine."
+        },
+        {
+          "type": "puce",
+          "niveau": 2,
+          "texte": "Langage nucléaire : Carol Cohn (1987), euphémismes (« frappes chirurgicales », « dommages collatéraux ») rendant la vulnérabilité indicible ; Cohn (pensable chez les experts) vs Tannenwald (impensable dans l’espace public)."
+        }
+      ]
+    },
+    {
+      "id": "le-postcolonialisme-dedward-said",
+      "titre": "Le postcolonialisme d’Edward Saïd",
+      "niveau": 3,
+      "chemin": [
+        "3. Les théories des RI insistant sur les idées et les identités",
+        "C. Les théories critiques insistant sur les représentations",
+        "Le postcolonialisme d’Edward Saïd"
+      ],
+      "contenu": [
+        {
+          "type": "puce",
+          "niveau": 1,
+          "texte": "Source foucaldienne : le discours (formation qui produit ses objets) et le couple savoir-pouvoir + hégémonie gramscienne définir l’Autre, c’est déjà exercer un pouvoir."
+        },
+        {
+          "type": "puce",
+          "niveau": 1,
+          "texte": "L’Orientalisme (1978) : l’Occident a construit un « Orient » exotique, irrationnel, figé dont l’infériorité justifiait la tutelle ; œuvre de critique littéraire importée ensuite dans les RI."
+        },
+        {
+          "type": "puce",
+          "niveau": 1,
+          "texte": "Paradoxe de la voix : Spivak, « Can the Subaltern Speak? » (1988) = l’intellectuel qui donne la parole au subalterne reconduit la représentation."
+        },
+        {
+          "type": "puce",
+          "niveau": 1,
+          "texte": "Cas : la souveraineté est née dans la rencontre coloniale (Anghie, 2005) : « standard de civilisation » (Gong, 1984), capitulations, mandats A, B, C ; ordre grotien double (Keene, 2002) ; prolongé par « État défaillant », « bonne gouvernance »."
+        }
+      ]
+    },
+    {
+      "id": "conclusion-la-theorie-des-ri-en-5-minute",
+      "titre": "Conclusion : la théorie des RI en 5 minutes (S. Walt)",
+      "niveau": 1,
+      "chemin": [
+        "Conclusion : la théorie des RI en 5 minutes (S. Walt)"
+      ],
+      "contenu": [
+        {
+          "type": "puce",
+          "niveau": 1,
+          "texte": "Stephen Walt (Harvard), « How to Get a B.A. in International Relations in 5 Minutes » (Foreign Policy, 2014) : cinq concepts à retenir :"
+        },
+        {
+          "type": "numero",
+          "texte": "Anarchie : pas d’autorité centrale, chacun assure sa sécurité ; « anarchy may be what states make of it, but mostly what they make of it is trouble » ;"
+        },
+        {
+          "type": "numero",
+          "texte": "Équilibre des puissances (ou des menaces) : les basculements de puissance sont dangereux ;"
+        },
+        {
+          "type": "numero",
+          "texte": "Avantage comparatif : les gains de l’échange, fondement du libre-échange et de la mondialisation ;"
+        },
+        {
+          "type": "numero",
+          "texte": "Mauvaises perceptions (bêtise) : information imparfaite, rationalité limitée — « the people in charge usually don’t know what they are doing » ;"
+        },
+        {
+          "type": "numero",
+          "texte": "Construction sociale : normes et identités ne sont ni fixes ni données ; elles évoluent par l’interaction."
+        }
+      ]
+    }
+  ],
+  "jeux": [
+    {
+      "id": "GEO-C3-01",
+      "type": "TROUS",
+      "titre": "Qu'est-ce qu'une théorie ? (à savoir par cœur)",
+      "consigne": null,
+      "origine": "cours",
+      "hors_cours": false,
+      "section": "quest-ce-quune-theorie",
+      "valide": true,
+      "bonus": null,
+      "question_suite": null,
+      "rappel": null,
+      "textes": [
+        [
+          {
+            "texte": "« Une théorie est un ensemble "
+          },
+          {
+            "trou": "cohérent"
+          },
+          {
+            "texte": " de "
+          },
+          {
+            "trou": "propositions"
+          },
+          {
+            "texte": " reliant des "
+          },
+          {
+            "trou": "concepts"
+          },
+          {
+            "texte": " entre eux, destiné à "
+          },
+          {
+            "trou": "décrire"
+          },
+          {
+            "texte": ", "
+          },
+          {
+            "trou": "expliquer"
+          },
+          {
+            "texte": " et, éventuellement, "
+          },
+          {
+            "trou": "prédire"
+          },
+          {
+            "texte": " une classe de phénomènes. Elle ne permet pas de connaître la "
+          },
+          {
+            "trou": "vérité"
+          },
+          {
+            "texte": " mais plutôt la "
+          },
+          {
+            "trou": "vérisimilitude"
+          },
+          {
+            "texte": ". » — Définition du cours, 2026"
+          }
+        ],
+        [
+          {
+            "texte": "Les lois établissent des "
+          },
+          {
+            "trou": "régularités"
+          },
+          {
+            "texte": ", les théories les "
+          },
+          {
+            "trou": "expliquent"
+          },
+          {
+            "texte": " ; une théorie est "
+          },
+          {
+            "trou": "sélective"
+          },
+          {
+            "texte": " : elle simplifie le réel."
+          }
+        ]
+      ],
+      "distracteurs": [
+        "certitude",
+        "observer",
+        "Popper",
+        "prescrire"
+      ],
+      "brut": "titre : Qu'est-ce qu'une théorie ? (à savoir par cœur)\norigine : cours\ntexte : « Une théorie est un ensemble {cohérent} de {propositions} reliant des {concepts} entre eux, destiné à {décrire}, {expliquer} et, éventuellement, {prédire} une classe de phénomènes. Elle ne permet pas de connaître la {vérité} mais plutôt la {vérisimilitude}. » — Définition du cours, 2026\ntexte : Les lois établissent des {régularités}, les théories les {expliquent} ; une théorie est {sélective} : elle simplifie le réel.\ndistracteurs : certitude, observer, Popper, prescrire"
+    },
+    {
+      "id": "GEO-C3-02",
+      "type": "TRIER",
+      "titre": "La boussole épistémologique",
+      "consigne": "Place chaque exemple dans la bonne case (Dilthey : expliquer / comprendre × Windelband : nomothétique / idiographique).",
+      "origine": "cours ; deux exemples ajoutés",
+      "hors_cours": true,
+      "section": "la-boussole-epistemologique",
+      "valide": true,
+      "bonus": null,
+      "question_suite": null,
+      "rappel": null,
+      "categories": [
+        "Lois causales (expliquer le régulier)",
+        "Idéaltypes (comprendre le régulier)",
+        "Causalité adéquate (expliquer le singulier)",
+        "Compréhension historique (comprendre le singulier)"
+      ],
+      "cartes": [
+        {
+          "texte": "La loi de l'offre et de la demande",
+          "categorie": "Lois causales (expliquer le régulier)"
+        },
+        {
+          "texte": "La paix démocratique testée statistiquement",
+          "categorie": "Lois causales (expliquer le régulier)"
+        },
+        {
+          "texte": "L'homo œconomicus",
+          "categorie": "Idéaltypes (comprendre le régulier)"
+        },
+        {
+          "texte": "Les trois légitimités de Weber",
+          "categorie": "Idéaltypes (comprendre le régulier)"
+        },
+        {
+          "texte": "Sarajevo 1914 est la cause accidentelle, le système des alliances la cause adéquate",
+          "categorie": "Causalité adéquate (expliquer le singulier)"
+        },
+        {
+          "texte": "Se demander ce qui se serait passé sans l'assassinat de l'archiduc",
+          "categorie": "Causalité adéquate (expliquer le singulier)"
+        },
+        {
+          "texte": "Marc Bloch, Les Rois thaumaturges",
+          "categorie": "Compréhension historique (comprendre le singulier)"
+        },
+        {
+          "texte": "Restituer le sens de la Renaissance italienne (Burckhardt)",
+          "categorie": "Compréhension historique (comprendre le singulier)"
+        }
+      ],
+      "brut": "titre : La boussole épistémologique\nconsigne : Place chaque exemple dans la bonne case (Dilthey : expliquer / comprendre × Windelband : nomothétique / idiographique).\ncatégories : Lois causales (expliquer le régulier) / Idéaltypes (comprendre le régulier) / Causalité adéquate (expliquer le singulier) / Compréhension historique (comprendre le singulier)\norigine : cours ; deux exemples ajoutés\n- La loi de l'offre et de la demande → Lois causales (expliquer le régulier)\n- La paix démocratique testée statistiquement → Lois causales (expliquer le régulier)\n- L'homo œconomicus → Idéaltypes (comprendre le régulier)\n- Les trois légitimités de Weber → Idéaltypes (comprendre le régulier)\n- Sarajevo 1914 est la cause accidentelle, le système des alliances la cause adéquate → Causalité adéquate (expliquer le singulier)\n- Se demander ce qui se serait passé sans l'assassinat de l'archiduc → Causalité adéquate (expliquer le singulier)\n- Marc Bloch, Les Rois thaumaturges → Compréhension historique (comprendre le singulier)\n- Restituer le sens de la Renaissance italienne (Burckhardt) → Compréhension historique (comprendre le singulier)"
+    },
+    {
+      "id": "GEO-C3-03",
+      "type": "TRIER",
+      "titre": "Globales, intranationales ou interétatiques ? (Zajec, 2022)",
+      "consigne": null,
+      "origine": "cours ; situations ajoutées",
+      "hors_cours": true,
+      "section": "la-societe-internationale-selon-olivier",
+      "valide": true,
+      "bonus": null,
+      "question_suite": null,
+      "rappel": "critères : espaces et réseaux / lieux et identités / territoires et souverainetés",
+      "categories": [
+        "Relations globales",
+        "Relations intranationales",
+        "Relations interétatiques"
+      ],
+      "cartes": [
+        {
+          "texte": "Une chaîne de production mondiale d'un smartphone",
+          "categorie": "Relations globales"
+        },
+        {
+          "texte": "Une campagne mondiale d'une ONG sur les réseaux sociaux",
+          "categorie": "Relations globales"
+        },
+        {
+          "texte": "La diaspora kurde mobilisée pour la cause de son peuple",
+          "categorie": "Relations intranationales"
+        },
+        {
+          "texte": "Les revendications des Basques",
+          "categorie": "Relations intranationales"
+        },
+        {
+          "texte": "Un vote à l'Assemblée générale de l'ONU",
+          "categorie": "Relations interétatiques"
+        },
+        {
+          "texte": "Un traité frontalier entre deux États",
+          "categorie": "Relations interétatiques"
+        }
+      ],
+      "brut": "titre : Globales, intranationales ou interétatiques ? (Zajec, 2022)\ncatégories : Relations globales / Relations intranationales / Relations interétatiques\norigine : cours ; situations ajoutées\n- Une chaîne de production mondiale d'un smartphone → Relations globales\n- Une campagne mondiale d'une ONG sur les réseaux sociaux → Relations globales\n- La diaspora kurde mobilisée pour la cause de son peuple → Relations intranationales\n- Les revendications des Basques → Relations intranationales\n- Un vote à l'Assemblée générale de l'ONU → Relations interétatiques\n- Un traité frontalier entre deux États → Relations interétatiques\nrappel : critères : espaces et réseaux / lieux et identités / territoires et souverainetés"
+    },
+    {
+      "id": "GEO-C3-04",
+      "type": "CLASSER",
+      "titre": "La naissance des Relations internationales",
+      "consigne": null,
+      "origine": "cours",
+      "hors_cours": false,
+      "section": "les-ri-une-geopolitique-qui-ne-dit-pas-s",
+      "valide": true,
+      "bonus": null,
+      "question_suite": null,
+      "rappel": null,
+      "critere": "date",
+      "sens": "chronologique",
+      "elements": [
+        {
+          "element": "1re chaire de politique internationale à Aberystwyth",
+          "valeur": 1919.0,
+          "valeur_texte": "1919",
+          "rang": 1
+        },
+        {
+          "element": "Chatham House",
+          "valeur": 1920.0,
+          "valeur_texte": "1920",
+          "rang": 2
+        },
+        {
+          "element": "Foreign Affairs",
+          "valeur": 1922.0,
+          "valeur_texte": "1922",
+          "rang": 3
+        },
+        {
+          "element": "E. H. Carr, The Twenty Years' Crisis",
+          "valeur": 1939.0,
+          "valeur_texte": "1939",
+          "rang": 4
+        },
+        {
+          "element": "Morgenthau, Politics Among Nations",
+          "valeur": 1948.0,
+          "valeur_texte": "1948",
+          "rang": 5
+        },
+        {
+          "element": "Retour du mot « géopolitique » avec Hérodote (Lacoste)",
+          "valeur": 1976.0,
+          "valeur_texte": "1976",
+          "rang": 6
+        },
+        {
+          "element": "Hoffmann : les RI, « une science sociale américaine »",
+          "valeur": 1977.0,
+          "valeur_texte": "1977",
+          "rang": 7
+        }
+      ],
+      "brut": "titre : La naissance des Relations internationales\ncritère : date\nsens : chronologique\norigine : cours\n- 1re chaire de politique internationale à Aberystwyth = 1919\n- Chatham House = 1920\n- Foreign Affairs = 1922\n- E. H. Carr, The Twenty Years' Crisis = 1939\n- Morgenthau, Politics Among Nations = 1948\n- Retour du mot « géopolitique » avec Hérodote (Lacoste) = 1976\n- Hoffmann : les RI, « une science sociale américaine » = 1977"
+    },
+    {
+      "id": "GEO-C3-05",
+      "type": "TRIER",
+      "titre": "Quelle théorie pour quels auteurs ?",
+      "consigne": null,
+      "origine": "cours",
+      "hors_cours": false,
+      "section": "c-un-panorama-general-des-theories-des-r",
+      "valide": true,
+      "bonus": null,
+      "question_suite": null,
+      "rappel": null,
+      "categories": [
+        "Réalisme classique",
+        "Néoréalisme",
+        "Libéralisme",
+        "Néolibéralisme institutionnel",
+        "École anglaise",
+        "Constructivisme",
+        "Marxisme",
+        "Néo-gramscisme",
+        "Dépendance",
+        "Postcolonialisme",
+        "Féminisme"
+      ],
+      "cartes": [
+        {
+          "texte": "Morgenthau, Aron",
+          "categorie": "Réalisme classique"
+        },
+        {
+          "texte": "Waltz, Walt, Mearsheimer",
+          "categorie": "Néoréalisme"
+        },
+        {
+          "texte": "Kant, Doyle",
+          "categorie": "Libéralisme"
+        },
+        {
+          "texte": "Keohane, Nye",
+          "categorie": "Néolibéralisme institutionnel"
+        },
+        {
+          "texte": "Bull, Wight",
+          "categorie": "École anglaise"
+        },
+        {
+          "texte": "Wendt, Finnemore",
+          "categorie": "Constructivisme"
+        },
+        {
+          "texte": "Marx, Wallerstein",
+          "categorie": "Marxisme"
+        },
+        {
+          "texte": "Gramsci, Cox",
+          "categorie": "Néo-gramscisme"
+        },
+        {
+          "texte": "Frank, Amin, Cardoso",
+          "categorie": "Dépendance"
+        },
+        {
+          "texte": "Said, Spivak",
+          "categorie": "Postcolonialisme"
+        },
+        {
+          "texte": "Tickner, Enloe",
+          "categorie": "Féminisme"
+        }
+      ],
+      "brut": "titre : Quelle théorie pour quels auteurs ?\ncatégories : Réalisme classique / Néoréalisme / Libéralisme / Néolibéralisme institutionnel / École anglaise / Constructivisme / Marxisme / Néo-gramscisme / Dépendance / Postcolonialisme / Féminisme\norigine : cours\n- Morgenthau, Aron → Réalisme classique\n- Waltz, Walt, Mearsheimer → Néoréalisme\n- Kant, Doyle → Libéralisme\n- Keohane, Nye → Néolibéralisme institutionnel\n- Bull, Wight → École anglaise\n- Wendt, Finnemore → Constructivisme\n- Marx, Wallerstein → Marxisme\n- Gramsci, Cox → Néo-gramscisme\n- Frank, Amin, Cardoso → Dépendance\n- Said, Spivak → Postcolonialisme\n- Tickner, Enloe → Féminisme"
+    },
+    {
+      "id": "GEO-C3-06",
+      "type": "RELIER",
+      "titre": "Quel moteur de l'international ?",
+      "consigne": null,
+      "origine": "cours",
+      "hors_cours": false,
+      "section": "c-un-panorama-general-des-theories-des-r",
+      "valide": true,
+      "bonus": null,
+      "question_suite": null,
+      "rappel": null,
+      "paires": [
+        {
+          "gauche": "Réalisme classique",
+          "droite": "nature humaine égoïste, quête de puissance"
+        },
+        {
+          "gauche": "Néoréalisme",
+          "droite": "structure anarchique du système"
+        },
+        {
+          "gauche": "Libéralisme",
+          "droite": "régimes politiques, commerce, droit"
+        },
+        {
+          "gauche": "Néolibéralisme institutionnel",
+          "droite": "interdépendance, gains absolus"
+        },
+        {
+          "gauche": "École anglaise",
+          "droite": "normes et intérêts partagés"
+        },
+        {
+          "gauche": "Constructivisme",
+          "droite": "idées, normes, identités"
+        },
+        {
+          "gauche": "Marxisme",
+          "droite": "exploitation, accumulation capitaliste"
+        },
+        {
+          "gauche": "Néo-gramscisme",
+          "droite": "hégémonie : coercition et consentement"
+        },
+        {
+          "gauche": "Dépendance",
+          "droite": "échange inégal centre / périphérie"
+        },
+        {
+          "gauche": "Postcolonialisme",
+          "droite": "héritages impériaux, régimes de représentation"
+        },
+        {
+          "gauche": "Féminisme",
+          "droite": "structures patriarcales du pouvoir"
+        }
+      ],
+      "brut": "titre : Quel moteur de l'international ?\norigine : cours\n- Réalisme classique ⇄ nature humaine égoïste, quête de puissance\n- Néoréalisme ⇄ structure anarchique du système\n- Libéralisme ⇄ régimes politiques, commerce, droit\n- Néolibéralisme institutionnel ⇄ interdépendance, gains absolus\n- École anglaise ⇄ normes et intérêts partagés\n- Constructivisme ⇄ idées, normes, identités\n- Marxisme ⇄ exploitation, accumulation capitaliste\n- Néo-gramscisme ⇄ hégémonie : coercition et consentement\n- Dépendance ⇄ échange inégal centre / périphérie\n- Postcolonialisme ⇄ héritages impériaux, régimes de représentation\n- Féminisme ⇄ structures patriarcales du pouvoir"
+    },
+    {
+      "id": "GEO-C3-07",
+      "type": "ANALYSE",
+      "titre": "L'Ukraine et l'arme nucléaire (1993-1994)",
+      "consigne": null,
+      "origine": "cours",
+      "hors_cours": false,
+      "section": "trois-cas-ou-la-grille-realiste-fait-mie",
+      "valide": true,
+      "bonus": null,
+      "question_suite": null,
+      "rappel": null,
+      "etapes": [
+        {
+          "case": "Problème",
+          "etiquette": "à la fin de l'URSS, l'Ukraine détient le 3e arsenal nucléaire mondial : faut-il le garder ?"
+        },
+        {
+          "case": "Cause",
+          "etiquette": "la Russie voisine reste la principale menace ; Mearsheimer (1993) prédit qu'une Ukraine dénucléarisée sera exposée à son agression"
+        },
+        {
+          "case": "Solution",
+          "etiquette": "Mémorandum de Budapest (5 décembre 1994) : l'Ukraine renonce à l'arsenal contre des garanties politiques, non contraignantes"
+        },
+        {
+          "case": "Résultat",
+          "etiquette": "garanties violées en 2014 et 2022 → une garantie ne vaut que l'intérêt du garant (grille réaliste)"
+        }
+      ],
+      "brut": "titre : L'Ukraine et l'arme nucléaire (1993-1994)\norigine : cours\n- Problème : à la fin de l'URSS, l'Ukraine détient le 3e arsenal nucléaire mondial : faut-il le garder ?\n- Cause : la Russie voisine reste la principale menace ; Mearsheimer (1993) prédit qu'une Ukraine dénucléarisée sera exposée à son agression\n- Solution : Mémorandum de Budapest (5 décembre 1994) : l'Ukraine renonce à l'arsenal contre des garanties politiques, non contraignantes\n- Résultat : garanties violées en 2014 et 2022 → une garantie ne vaut que l'intérêt du garant (grille réaliste)"
+    },
+    {
+      "id": "GEO-C3-08",
+      "type": "RELIER",
+      "titre": "Concepts et auteurs (réalisme et libéralisme)",
+      "consigne": null,
+      "origine": "cours",
+      "hors_cours": false,
+      "section": "synthese-le-triangle-kantien",
+      "valide": true,
+      "bonus": null,
+      "question_suite": null,
+      "rappel": null,
+      "paires": [
+        {
+          "gauche": "Dilemme de sécurité",
+          "droite": "John Herz"
+        },
+        {
+          "gauche": "Réalisme défensif, polarité",
+          "droite": "Kenneth Waltz"
+        },
+        {
+          "gauche": "Réalisme offensif, hégémonie régionale",
+          "droite": "John Mearsheimer"
+        },
+        {
+          "gauche": "Équilibre des menaces (balance of threat)",
+          "droite": "Stephen Walt"
+        },
+        {
+          "gauche": "Réalisme néoclassique",
+          "droite": "Gideon Rose"
+        },
+        {
+          "gauche": "Paix démocratique",
+          "droite": "Michael Doyle"
+        },
+        {
+          "gauche": "Préférences des États",
+          "droite": "Andrew Moravcsik"
+        },
+        {
+          "gauche": "Interdépendance complexe",
+          "droite": "Keohane et Nye"
+        },
+        {
+          "gauche": "Gains relatifs",
+          "droite": "Joseph Grieco"
+        },
+        {
+          "gauche": "Interdépendance armée",
+          "droite": "Farrell et Newman"
+        },
+        {
+          "gauche": "Triangle kantien (démocratie, commerce, OI)",
+          "droite": "Russett et Oneal"
+        }
+      ],
+      "brut": "titre : Concepts et auteurs (réalisme et libéralisme)\norigine : cours\n- Dilemme de sécurité ⇄ John Herz\n- Réalisme défensif, polarité ⇄ Kenneth Waltz\n- Réalisme offensif, hégémonie régionale ⇄ John Mearsheimer\n- Équilibre des menaces (balance of threat) ⇄ Stephen Walt\n- Réalisme néoclassique ⇄ Gideon Rose\n- Paix démocratique ⇄ Michael Doyle\n- Préférences des États ⇄ Andrew Moravcsik\n- Interdépendance complexe ⇄ Keohane et Nye\n- Gains relatifs ⇄ Joseph Grieco\n- Interdépendance armée ⇄ Farrell et Newman\n- Triangle kantien (démocratie, commerce, OI) ⇄ Russett et Oneal"
+    },
+    {
+      "id": "GEO-C3-09",
+      "type": "TRIER",
+      "titre": "Les trois cultures de l'anarchie (Wendt, 1999)",
+      "consigne": null,
+      "origine": "cours (définitions) ; situations ajoutées",
+      "hors_cours": true,
+      "section": "apports-et-limites-3",
+      "valide": true,
+      "bonus": null,
+      "question_suite": "la formule de Wendt (1992) → « Anarchy is what states make of it »",
+      "rappel": null,
+      "categories": [
+        "Hobbesienne (ennemis)",
+        "Lockéenne (rivaux)",
+        "Kantienne (amis)"
+      ],
+      "cartes": [
+        {
+          "texte": "Deux États qui se préparent en permanence à la guerre l'un contre l'autre",
+          "categorie": "Hobbesienne (ennemis)"
+        },
+        {
+          "texte": "Deux pays en concurrence commerciale qui reconnaissent leurs frontières mutuelles",
+          "categorie": "Lockéenne (rivaux)"
+        },
+        {
+          "texte": "La France et l'Allemagne aujourd'hui, où la guerre est impensable",
+          "categorie": "Kantienne (amis)"
+        },
+        {
+          "texte": "Un arsenal nord-coréen dérisoire inquiète plus Washington qu'un grand arsenal britannique",
+          "categorie": "Hobbesienne (ennemis)"
+        }
+      ],
+      "brut": "titre : Les trois cultures de l'anarchie (Wendt, 1999)\ncatégories : Hobbesienne (ennemis) / Lockéenne (rivaux) / Kantienne (amis)\norigine : cours (définitions) ; situations ajoutées\n- Deux États qui se préparent en permanence à la guerre l'un contre l'autre → Hobbesienne (ennemis)\n- Deux pays en concurrence commerciale qui reconnaissent leurs frontières mutuelles → Lockéenne (rivaux)\n- La France et l'Allemagne aujourd'hui, où la guerre est impensable → Kantienne (amis)\n- Un arsenal nord-coréen dérisoire inquiète plus Washington qu'un grand arsenal britannique → Hobbesienne (ennemis)\nquestion bonus : la formule de Wendt (1992) → « Anarchy is what states make of it »"
+    },
+    {
+      "id": "GEO-C3-10",
+      "type": "CITER",
+      "titre": "Le cycle de vie des normes (Finnemore et Sikkink, 1998)",
+      "consigne": null,
+      "origine": "cours",
+      "hors_cours": false,
+      "section": "apports-et-limites-3",
+      "valide": true,
+      "bonus": null,
+      "question_suite": null,
+      "rappel": null,
+      "chrono": 40,
+      "ordre": true,
+      "reponses": [
+        {
+          "reponse": "Émergence (entrepreneurs de normes)",
+          "variantes": [
+            "émergence"
+          ]
+        },
+        {
+          "reponse": "Point de bascule",
+          "variantes": [
+            "point de bascule",
+            "bascule"
+          ]
+        },
+        {
+          "reponse": "Cascade",
+          "variantes": [
+            "cascade"
+          ]
+        },
+        {
+          "reponse": "Internalisation",
+          "variantes": [
+            "internalisation"
+          ]
+        }
+      ],
+      "brut": "titre : Le cycle de vie des normes (Finnemore et Sikkink, 1998)\nchrono : 40\nordre : oui\norigine : cours\n- Émergence (entrepreneurs de normes) || émergence\n- Point de bascule || point de bascule / bascule\n- Cascade || cascade\n- Internalisation || internalisation"
+    },
+    {
+      "id": "GEO-C3-11",
+      "type": "TRIER",
+      "titre": "Quelle grille explique le mieux ?",
+      "consigne": "Pour chaque cas, choisis la théorie qui l'explique le mieux selon le cours.",
+      "origine": "cours",
+      "hors_cours": false,
+      "section": "le-postcolonialisme-dedward-said",
+      "valide": true,
+      "bonus": null,
+      "question_suite": null,
+      "rappel": null,
+      "categories": [
+        "Réalisme",
+        "Libéralisme",
+        "Constructivisme",
+        "Marxisme",
+        "Féminisme",
+        "Postcolonialisme"
+      ],
+      "cartes": [
+        {
+          "texte": "Le rapprochement sino-américain de 1972",
+          "categorie": "Réalisme"
+        },
+        {
+          "texte": "La course aux armements nucléaires (plus de 60 000 têtes en 1986)",
+          "categorie": "Réalisme"
+        },
+        {
+          "texte": "La construction européenne (Schuman, CECA)",
+          "categorie": "Libéralisme"
+        },
+        {
+          "texte": "La survie et l'élargissement de l'OTAN après 1991",
+          "categorie": "Libéralisme"
+        },
+        {
+          "texte": "La fin pacifique de la guerre froide (Gorbatchev)",
+          "categorie": "Constructivisme"
+        },
+        {
+          "texte": "L'Allemagne et le Japon ne se nucléarisent pas",
+          "categorie": "Constructivisme"
+        },
+        {
+          "texte": "Le non-emploi de l'arme nucléaire en Corée et à Diên Biên Phu",
+          "categorie": "Constructivisme"
+        },
+        {
+          "texte": "La convention d'Ottawa sur les mines antipersonnel",
+          "categorie": "Constructivisme"
+        },
+        {
+          "texte": "La hiérarchie centre / périphérie qui persiste depuis cinq siècles",
+          "categorie": "Marxisme"
+        },
+        {
+          "texte": "Les bases militaires d'Okinawa et le viol de 1995",
+          "categorie": "Féminisme"
+        },
+        {
+          "texte": "Le « standard de civilisation » et les mandats A, B, C",
+          "categorie": "Postcolonialisme"
+        }
+      ],
+      "brut": "titre : Quelle grille explique le mieux ?\nconsigne : Pour chaque cas, choisis la théorie qui l'explique le mieux selon le cours.\ncatégories : Réalisme / Libéralisme / Constructivisme / Marxisme / Féminisme / Postcolonialisme\norigine : cours\n- Le rapprochement sino-américain de 1972 → Réalisme\n- La course aux armements nucléaires (plus de 60 000 têtes en 1986) → Réalisme\n- La construction européenne (Schuman, CECA) → Libéralisme\n- La survie et l'élargissement de l'OTAN après 1991 → Libéralisme\n- La fin pacifique de la guerre froide (Gorbatchev) → Constructivisme\n- L'Allemagne et le Japon ne se nucléarisent pas → Constructivisme\n- Le non-emploi de l'arme nucléaire en Corée et à Diên Biên Phu → Constructivisme\n- La convention d'Ottawa sur les mines antipersonnel → Constructivisme\n- La hiérarchie centre / périphérie qui persiste depuis cinq siècles → Marxisme\n- Les bases militaires d'Okinawa et le viol de 1995 → Féminisme\n- Le « standard de civilisation » et les mandats A, B, C → Postcolonialisme"
+    },
+    {
+      "id": "GEO-C3-12",
+      "type": "CITER",
+      "titre": "La théorie des RI en 5 minutes (S. Walt, 2014)",
+      "consigne": null,
+      "origine": "cours",
+      "hors_cours": false,
+      "section": "conclusion-la-theorie-des-ri-en-5-minute",
+      "valide": true,
+      "bonus": null,
+      "question_suite": null,
+      "rappel": null,
+      "chrono": 60,
+      "ordre": false,
+      "reponses": [
+        {
+          "reponse": "Anarchie",
+          "variantes": [
+            "anarchie"
+          ]
+        },
+        {
+          "reponse": "Équilibre des puissances (ou des menaces)",
+          "variantes": [
+            "équilibre des puissances",
+            "équilibre des menaces",
+            "balance of power"
+          ]
+        },
+        {
+          "reponse": "Avantage comparatif",
+          "variantes": [
+            "avantage comparatif"
+          ]
+        },
+        {
+          "reponse": "Mauvaises perceptions",
+          "variantes": [
+            "mauvaises perceptions",
+            "perceptions",
+            "bêtise"
+          ]
+        },
+        {
+          "reponse": "Construction sociale",
+          "variantes": [
+            "construction sociale"
+          ]
+        }
+      ],
+      "brut": "titre : La théorie des RI en 5 minutes (S. Walt, 2014)\nchrono : 60\nordre : non\norigine : cours\n- Anarchie || anarchie\n- Équilibre des puissances (ou des menaces) || équilibre des puissances / équilibre des menaces / balance of power\n- Avantage comparatif || avantage comparatif\n- Mauvaises perceptions || mauvaises perceptions / perceptions / bêtise\n- Construction sociale || construction sociale"
+    }
+  ],
+  "alertes": {
+    "erreurs": [],
+    "avertissements": []
+  }
+}

@@ -1,0 +1,2071 @@
+{
+  "matiere": "Géopolitique",
+  "matiere_id": "geopolitique",
+  "seance": "C4",
+  "fichier": "Geopolitique_C1-C6_annote.docx",
+  "titre_cours": "Grands enjeux de géopolitique",
+  "titre_seance": "Cours 4 – Le retour de la guerre ?",
+  "legende": {
+    "texte": [
+      "Ce document est un cours annoté pour générer des jeux de révision (type JetPunk). Il regroupe plusieurs cours de Grands enjeux de géopolitique ; chaque cours commence par son Titre et son Sous-titre.",
+      "Tout ce qui est entre [[JEU id | TYPE]] et [[/JEU]] est une annotation de jeu ; tout le reste est le cours. Chaque jeu porte sur la partie du cours juste au-dessus de lui.",
+      "Identifiants : GEO-Cn-xx (GEO = géopolitique, n = numéro du cours).",
+      "Champs communs : titre, consigne, origine (cours = tiré du cours ; ajouté = situation, donnée ou fait qui ne vient pas du cours, à vérifier).",
+      "Listes : une ligne par élément, qui commence par « - ». Images : « image » donne le nom du fichier dans word/media/ de ce .docx (ex. image5.png).",
+      "CITER = tout citer avec chrono, réservé aux listes à savoir mot pour mot. Champs : chrono (secondes), ordre (oui/non). Réponses : « - réponse || variantes acceptées séparées par / ». Correction tolérante (casse, accents, petites fautes).",
+      "TROUS = texte à trous. Les mots entre {accolades} disparaissent ; le joueur les tape ou les choisit parmi les mots retirés + distracteurs.",
+      "RELIER = deux colonnes. « - gauche ⇄ droite ».",
+      "TRIER = ranger des situations concrètes dans des catégories. « catégories : A / B » puis « - situation → catégorie ».",
+      "CLASSER = ordonner des chiffres ou des dates. Champs : critère, sens. « - élément = valeur ». Les ex aequo sont acceptés dans les deux ordres.",
+      "CAS = cas pratique à choix. Champs : énoncé, choix (« - A) … »), bonne, explication.",
+      "ANALYSE = reconstituer problème → cause → solution → résultat à partir d'étiquettes mélangées.",
+      "CALCUL = calcul express. Champs : formule, exemple, générateur (plages pour créer de nouvelles données), tolérance. Peut commencer par une étape « relier » (lignes « ⇄ »).",
+      "ERREUR = trouver l'erreur. Champs : texte, puis « - passage fautif → correction ».",
+      "CARTE = placer sur une carte. Champs : niveau (pays / zone / ville / point). « - élément → lieu ». Peut avoir plusieurs étapes (champ consigne).",
+      "SCHEMA = compléter un schéma. Champs : image (ou « à dessiner »), conseil, puis « - étiquette → emplacement ».",
+      "GRAPHIQUE = lire un graphique comme un cas pratique. Champs : image (ou « à tracer »), puis « - question → réponse ».",
+      "Champ facultatif « question bonus : question → réponse » : une question posée à la fin du jeu."
+    ],
+    "types": [
+      "CITER",
+      "TROUS",
+      "RELIER",
+      "TRIER",
+      "CLASSER",
+      "CAS",
+      "ANALYSE",
+      "CALCUL",
+      "ERREUR",
+      "CARTE",
+      "SCHEMA",
+      "GRAPHIQUE"
+    ],
+    "langue": "fr"
+  },
+  "sections": [
+    {
+      "id": "sommaire",
+      "titre": "Sommaire",
+      "niveau": 1,
+      "chemin": [
+        "Sommaire"
+      ],
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "Introduction – La guerre, réalité obsolète ?"
+        },
+        {
+          "type": "paragraphe",
+          "texte": "1. La guerre, quel retour ?"
+        },
+        {
+          "type": "paragraphe",
+          "texte": "A. Qu’est-ce que la guerre ?"
+        },
+        {
+          "type": "paragraphe",
+          "texte": "B. La guerre : moins mais pire ?"
+        },
+        {
+          "type": "paragraphe",
+          "texte": "C. Depuis la fin de la guerre froide, retour ou transformation ?"
+        },
+        {
+          "type": "paragraphe",
+          "texte": "2. La guerre, quels facteurs ?"
+        },
+        {
+          "type": "paragraphe",
+          "texte": "A. La guerre, le propre de l’homme ?"
+        },
+        {
+          "type": "paragraphe",
+          "texte": "B. Des facteurs belligènes"
+        },
+        {
+          "type": "paragraphe",
+          "texte": "C. Les causes des guerres actuelles : décomposition étatique et retour des empires"
+        },
+        {
+          "type": "paragraphe",
+          "texte": "3. Et la paix ?"
+        },
+        {
+          "type": "paragraphe",
+          "texte": "A. Les facteurs stabilisateurs"
+        },
+        {
+          "type": "paragraphe",
+          "texte": "B. Le difficile chemin vers la paix"
+        },
+        {
+          "type": "paragraphe",
+          "texte": "C. « Guerre improbable, paix impossible » ?"
+        }
+      ]
+    },
+    {
+      "id": "introduction-la-guerre-realite-obsolete",
+      "titre": "Introduction – La guerre, réalité obsolète ?",
+      "niveau": 1,
+      "chemin": [
+        "Introduction – La guerre, réalité obsolète ?"
+      ],
+      "contenu": []
+    },
+    {
+      "id": "a-pourquoi-penser-la-guerre",
+      "titre": "A. Pourquoi penser la guerre ?",
+      "niveau": 2,
+      "chemin": [
+        "Introduction – La guerre, réalité obsolète ?",
+        "A. Pourquoi penser la guerre ?"
+      ],
+      "contenu": [
+        {
+          "type": "citation",
+          "texte": "« Si l’on veut la paix, il faut comprendre la guerre » — Basil Liddell Hart, Thoughts on War, 1944"
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Liddell Hart (1895-1970) : soldat, historien et stratégiste britannique, théoricien de la « grande stratégie » et de la « guerre indirecte »."
+        }
+      ]
+    },
+    {
+      "id": "b-apres-la-guerre-froide-la-fin-des-conf",
+      "titre": "B. Après la guerre froide : la fin des conflits majeurs ?",
+      "niveau": 2,
+      "chemin": [
+        "Introduction – La guerre, réalité obsolète ?",
+        "B. Après la guerre froide : la fin des conflits majeurs ?"
+      ],
+      "contenu": []
+    },
+    {
+      "id": "john-mueller-lobsolescence-de-la-guerre",
+      "titre": "John Mueller : l’obsolescence de la guerre majeure (1989)",
+      "niveau": 3,
+      "chemin": [
+        "Introduction – La guerre, réalité obsolète ?",
+        "B. Après la guerre froide : la fin des conflits majeurs ?",
+        "John Mueller : l’obsolescence de la guerre majeure (1989)"
+      ],
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "Thèse : la guerre interétatique à grande échelle entre puissances développées est devenue improbable, voire irrationnelle, depuis 1945 (sans nier guerres civiles, terrorisme, guerres locales)."
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Arguments :"
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Coût prohibitif de la guerre moderne (destructions humaines, matérielles, effondrement économique) ;"
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Paix démocratique : institutions qui freinent les décisions impulsives, règlement pacifique valorisé, citoyens hostiles à l’aventurisme militaire ;"
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Interdépendance économique : « la guerre ne paie plus » (Norman Angell) ; coût d’opportunité trop élevé, le commerce remplace la conquête ;"
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Changement des normes sociales : les sociétés occidentales valorisent la paix depuis les deux guerres mondiales ;"
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Institutions internationales qui freinent les conflits (ONU, OCDE, G20…)."
+        }
+      ]
+    },
+    {
+      "id": "francis-fukuyama-la-fin-de-lhistoire-199",
+      "titre": "Francis Fukuyama : « la fin de l’Histoire » (1990)",
+      "niveau": 3,
+      "chemin": [
+        "Introduction – La guerre, réalité obsolète ?",
+        "B. Après la guerre froide : la fin des conflits majeurs ?",
+        "Francis Fukuyama : « la fin de l’Histoire » (1990)"
+      ],
+      "contenu": [
+        {
+          "type": "citation",
+          "texte": "« Ce que nous observons n’est pas seulement la fin de la Guerre froide, mais la fin de l’Histoire comme lutte idéologique majeure, et l’universalisation de la démocratie libérale comme forme finale de gouvernement humain. » — Francis Fukuyama"
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Fin de l’Histoire au sens hégélien : non la fin des événements, mais le point final de l’évolution idéologique ; démocratie libérale + économie de marché sans alternative → la paix devient la norme."
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Trois mécanismes d’universalisation : désir de reconnaissance (seule la démocratie libérale reconnaît les hommes comme égaux), modernisation économique (le capitalisme pousse vers la démocratie), effet domino (les autocraties doivent s’ouvrir ou s’effondrer)."
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Démenti dès le milieu des années 1990 : guerres et autocraties persistent."
+        }
+      ]
+    },
+    {
+      "id": "joseph-nye-le-retour-de-lhistoire-1992",
+      "titre": "Joseph Nye : « le retour de l’Histoire » (1992)",
+      "niveau": 3,
+      "chemin": [
+        "Introduction – La guerre, réalité obsolète ?",
+        "B. Après la guerre froide : la fin des conflits majeurs ?",
+        "Joseph Nye : « le retour de l’Histoire » (1992)"
+      ],
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "« What New World Order? », Foreign Affairs, 1992 : pas de fin de l’histoire mais un retour de l’histoire et une diversité des sources de conflit."
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Le capitalisme libéral a des concurrents fragmentés : guérillas néo-maoïstes (Sentier lumineux au Pérou), fondamentalismes islamistes, nationalismes ethniques."
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Constat actuel : le taux de conflits armés a doublé depuis 2010 (Our World in Data)."
+        }
+      ]
+    },
+    {
+      "id": "1-la-guerre-quel-retour",
+      "titre": "1. La guerre, quel retour ?",
+      "niveau": 1,
+      "chemin": [
+        "1. La guerre, quel retour ?"
+      ],
+      "contenu": []
+    },
+    {
+      "id": "a-quest-ce-que-la-guerre",
+      "titre": "A. Qu’est-ce que la guerre ?",
+      "niveau": 2,
+      "chemin": [
+        "1. La guerre, quel retour ?",
+        "A. Qu’est-ce que la guerre ?"
+      ],
+      "contenu": []
+    },
+    {
+      "id": "definitions",
+      "titre": "Définitions",
+      "niveau": 3,
+      "chemin": [
+        "1. La guerre, quel retour ?",
+        "A. Qu’est-ce que la guerre ?",
+        "Définitions"
+      ],
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "Guerre"
+        },
+        {
+          "type": "citation",
+          "texte": "« Un acte de violence destiné à contraindre l’adversaire à exécuter notre volonté. » — Carl von Clausewitz, De la guerre, 1832"
+        },
+        {
+          "type": "citation",
+          "texte": "« [Un] conflit armé à grande échelle opposant au moins deux groupes humains » — Bruno Tertrais, La guerre, 2022"
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Conflit : (1) guerre, lutte armée entre plusieurs pays qui se disputent un droit ; (2) opposition de sentiments, d’opinions, d’intérêts."
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Conflictualité"
+        },
+        {
+          "type": "citation",
+          "texte": "« Alors que la guerre est censée être un état de fait manifeste et perceptible par tous, le terme de conflictualité, souvent au pluriel, permet de rendre compte des nombreux états intermédiaires existant entre la paix parfaite et la guerre totale. » — Géoconfluences"
+        }
+      ]
+    },
+    {
+      "id": "typologie-des-formes-de-guerre-our-world",
+      "titre": "Typologie des formes de guerre (Our World in Data / UCDP)",
+      "niveau": 3,
+      "chemin": [
+        "1. La guerre, quel retour ?",
+        "A. Qu’est-ce que la guerre ?",
+        "Typologie des formes de guerre (Our World in Data / UCDP)"
+      ],
+      "contenu": [
+        {
+          "type": "tableau",
+          "lignes": [
+            [
+              "Type",
+              "Définition (seuil)",
+              "Exemples"
+            ],
+            [
+              "Guerre interétatique",
+              "Entre États ; ≥ 1 000 morts/an (combats, maladies, famine inclus).",
+              "Russie-Ukraine, guerres mondiales"
+            ],
+            [
+              "Guerre intraétatique",
+              "État vs groupe armé non étatique, ou entre groupes armés ; ≥ 1 000 morts/an.",
+              "Mali vs AQMI, RDC vs M23, guerres civiles"
+            ],
+            [
+              "Guerre extraétatique",
+              "État vs région non étatique qu’il veut contrôler, ou vs colonie (indépendance) ; ≥ 1 000 morts/an.",
+              "Guerre d’Algérie, guerres d’indépendance, Gaza"
+            ],
+            [
+              "Guerre non étatique",
+              "Entre groupes armés non étatiques, dans une zone sans État ou au-delà des frontières ; ≥ 1 000 morts/an.",
+              "Daech en Syrie, al-Shabab (Somalie), Houthis, Sahel"
+            ],
+            [
+              "Violence unilatérale",
+              "Force armée d’un État ou d’un groupe contre des civils ; ≥ 25 morts civils/an (hors maladies et famine).",
+              "Saint-Barthélemy, Gaza, violences contre les civils"
+            ]
+          ]
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Trois configurations idéaltypiques (UCDP) : violence étatique (État vs État ou vs groupe armé), violence non étatique (entre groupes armés), violence unilatérale (contre les civils)."
+        }
+      ]
+    },
+    {
+      "id": "etude-de-cas-le-mali-une-guerre-composit",
+      "titre": "Étude de cas : le Mali, une guerre composite",
+      "niveau": 3,
+      "chemin": [
+        "1. La guerre, quel retour ?",
+        "A. Qu’est-ce que la guerre ?",
+        "Étude de cas : le Mali, une guerre composite"
+      ],
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "Violence étatique : État malien (appuyé par la Russie) vs djihadistes (JNIM, EIGS, AQMI) et séparatistes touaregs (CMA)."
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Violence non étatique : JNIM vs État islamique ; milices Dogon vs Peuls."
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Violence unilatérale : massacres de civils par les djihadistes comme par l’armée et ses supplétifs russes."
+        }
+      ]
+    },
+    {
+      "id": "la-situation-en-2025-ucdp",
+      "titre": "La situation en 2025 (UCDP)",
+      "niveau": 3,
+      "chemin": [
+        "1. La guerre, quel retour ?",
+        "A. Qu’est-ce que la guerre ?",
+        "La situation en 2025 (UCDP)"
+      ],
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "≈ 245 700 morts de violence organisée dans le monde."
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Violence étatique ≈ 154 000 : guerre d’Ukraine ≈ 95 000 (conflit le plus meurtrier) :"
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Violence unilatérale ≈ 77 000 (Soudan, Gaza) ; violence non étatique ≈ 15 000."
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Géographie concentrée : Europe orientale, Moyen-Orient et surtout arc de crises africain (Soudan, Sahel, RDC, Nigeria, Somalie)."
+        }
+      ]
+    },
+    {
+      "id": "la-guerre-daujourdhui-nest-pas-celle-dhi",
+      "titre": "La guerre d’aujourd’hui n’est pas celle d’hier",
+      "niveau": 3,
+      "chemin": [
+        "1. La guerre, quel retour ?",
+        "A. Qu’est-ce que la guerre ?",
+        "La guerre d’aujourd’hui n’est pas celle d’hier"
+      ],
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "Permanence de traits classiques : retour de la guerre interétatique de haute intensité (Ukraine : tranchées, artillerie, guerre de position) ; conquête territoriale, armées régulières. Guerre = « continuation de la politique par d’autres moyens » (Clausewitz)."
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Essor de la guerre hybride (Frank Hoffman, Conflict in the 21st Century: The Rise of Hybrid Wars, 2007, à partir de Hezbollah-Israël 2006 ; popularisée après la Crimée 2014) :"
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Combine moyens traditionnels et nouveaux : drones, cyberattaques, désinformation, mercenaires, coercition économique ;"
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Efface les frontières militaire/civil, État/groupes armés, guerre/paix → « zone grise »."
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Disparition des déclarations de guerre depuis la Charte des Nations unies (1945), qui interdit le recours à la force (sauf légitime défense ou mandat du Conseil de sécurité) : déclarer la guerre = avouer une agression illégale."
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Euphémismes : « action de police » (Corée, 1950), « intervention », « opération militaire spéciale » (Russie, 2022)."
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Les civils, principales victimes : ≈ 50 % en 1939-1945 (60-70 millions de morts), jusqu’à 80-90 % dans les conflits récents : Rwanda 1994, RDC (≈ 5 millions de morts)."
+        }
+      ]
+    },
+    {
+      "id": "les-nouvelles-guerres-selon-mary-kaldor",
+      "titre": "Les « nouvelles guerres » selon Mary Kaldor",
+      "niveau": 3,
+      "chemin": [
+        "1. La guerre, quel retour ?",
+        "A. Qu’est-ce que la guerre ?",
+        "Les « nouvelles guerres » selon Mary Kaldor"
+      ],
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "Mary Kaldor, New and Old Wars: Organized Violence in a Global Era (1999) : nouveau type de violence organisée après la guerre froide, dans un contexte de mondialisation et d’affaiblissement des États."
+        },
+        {
+          "type": "tableau",
+          "lignes": [
+            [
+              "Critère",
+              "Guerres anciennes (XVIIIᵉ-XXᵉ s.)",
+              "Nouvelles guerres"
+            ],
+            [
+              "Acteurs",
+              "États et armées régulières ; monopole étatique de la violence légitime.",
+              "Réseau mouvant : armées, paramilitaires, djihadistes ; l’État perd son monopole."
+            ],
+            [
+              "Buts",
+              "Intérêts géopolitiques, idéologies universalistes.",
+              "Politique de l’identité (ethnique, religieuse, communautaire), identités."
+            ],
+            [
+              "Méthodes",
+              "Bataille décisive, conquête du territoire, distinction combattants/civils.",
+              "Évitement de l’affrontement ; contrôle par la terreur : massacres, déplacements forcés."
+            ],
+            [
+              "Financement",
+              "État : impôt, économie de guerre centralisée.",
+              "Économie de guerre prédatrice et mondialisée : pillage, rançons, trafics (drogue, « diamants du sang », minerais, pétrole)."
+            ]
+          ]
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Exemples : Bosnie (cas paradigmatique, années 1990)."
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Limites : pas si « nouvelles » selon Stathis Kalyvas et Edward Newman (ciblage des civils, prédation, acteurs non étatiques déjà anciens)."
+        }
+      ]
+    },
+    {
+      "id": "etude-de-cas-lukraine-guerre-traditionne",
+      "titre": "Étude de cas : l’Ukraine, guerre traditionnelle et laboratoire",
+      "niveau": 3,
+      "chemin": [
+        "1. La guerre, quel retour ?",
+        "A. Qu’est-ce que la guerre ?",
+        "Étude de cas : l’Ukraine, guerre traditionnelle et laboratoire"
+      ],
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "Guerre traditionnelle (depuis février 2022) : deux armées régulières, front figé de ≈ 1 000 km, guerre de position et d’usure → guerre clausewitzienne au service d’un projet impérial russe."
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Laboratoire des guerres de demain :"
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Drones (reconnaissance, FPV, kamikazes) ;"
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Guerre électronique (brouillage), IA (guidage, ciblage), cyberguerre, connectivité satellitaire (Starlink, Starshield), guerre informationnelle ;"
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Dimension hybride : mercenaires (Wagner), destruction des infrastructures civiles (réseau électrique)."
+        }
+      ]
+    },
+    {
+      "id": "b-la-guerre-moins-mais-pire",
+      "titre": "B. La guerre : moins mais pire ?",
+      "niveau": 2,
+      "chemin": [
+        "1. La guerre, quel retour ?",
+        "B. La guerre : moins mais pire ?"
+      ],
+      "contenu": []
+    },
+    {
+      "id": "trois-mises-en-garde",
+      "titre": "Trois mises en garde",
+      "niveau": 3,
+      "chemin": [
+        "1. La guerre, quel retour ?",
+        "B. La guerre : moins mais pire ?",
+        "Trois mises en garde"
+      ],
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "La paix est la règle, la guerre l’exception : la grande majorité des relations bilatérales entre États sont pacifiques."
+        },
+        {
+          "type": "paragraphe",
+          "texte": "On meurt peu de la guerre : conflits et terrorisme = 0,26 % des décès mondiaux en 2023 (≈ 159 000 morts, 436/jour) sur 60 millions ; maladies cardiovasculaires 32 %, cancers 18 %."
+        },
+        {
+          "type": "paragraphe",
+          "texte": "La violence a baissé sur le long terme : Steven Pinker, The Better Angels of Our Nature (2011) : nous vivons l’époque la moins violente de l’histoire grâce à la révolution humaniste des Lumières, au commerce, aux organisations internationales et aux révolutions des droits."
+        }
+      ]
+    },
+    {
+      "id": "moins-de-guerres-mais-plus-meurtrieres",
+      "titre": "Moins de guerres, mais plus meurtrières",
+      "niveau": 3,
+      "chemin": [
+        "1. La guerre, quel retour ?",
+        "B. La guerre : moins mais pire ?",
+        "Moins de guerres, mais plus meurtrières"
+      ],
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "Létalité de l’ère industrielle : les guerres les plus meurtrières sont du XXᵉ siècle (Seconde Guerre mondiale ≈ 21-30 millions de combattants morts, Première ≈ 7-11 millions)."
+        },
+        {
+          "type": "paragraphe",
+          "texte": "La civilisation au service de la guerre : la science, la discipline et l’instruction ont permis le massacre industriel."
+        }
+      ]
+    },
+    {
+      "id": "les-sequelles-de-la-guerre",
+      "titre": "Les séquelles de la guerre",
+      "niveau": 3,
+      "chemin": [
+        "1. La guerre, quel retour ?",
+        "B. La guerre : moins mais pire ?",
+        "Les séquelles de la guerre"
+      ],
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "Séquelles de guerre : conséquences différées des actions de guerre, à toutes les échelles ; notion plus large que les « dommages de guerre » (dégâts matériels)."
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Géographiques : destructions matérielles (ex. « zone rouge » du Nord-Est de la France)."
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Économiques : destruction du PIB, de vies, de l’appareil productif, de ressources ; endettement pour financer le conflit."
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Sociopsychologiques : troubles des soldats, stress post-traumatique."
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Médicales : blessés et survivants marqués durablement par les armes employées."
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Culturelles : « brutalisation » des sociétés (George L. Mosse), esprit de revanche, société construite par et pour la guerre, destruction d’un peuple ou d’une culture."
+        }
+      ]
+    },
+    {
+      "id": "c-depuis-la-fin-de-la-guerre-froide-reto",
+      "titre": "C. Depuis la fin de la guerre froide, retour ou transformation ?",
+      "niveau": 2,
+      "chemin": [
+        "1. La guerre, quel retour ?",
+        "C. Depuis la fin de la guerre froide, retour ou transformation ?"
+      ],
+      "contenu": []
+    },
+    {
+      "id": "permanence-de-la-guerre-et-hausse-depuis",
+      "titre": "Permanence de la guerre et hausse depuis 2010",
+      "niveau": 3,
+      "chemin": [
+        "1. La guerre, quel retour ?",
+        "C. Depuis la fin de la guerre froide, retour ou transformation ?",
+        "Permanence de la guerre et hausse depuis 2010"
+      ],
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "Depuis 1989 : ≈ 3,9 millions de morts dans les conflits armés, dont la moitié en Afrique (≈ 2 millions) ; Rwanda ≈ 800 000, Syrie > 410 000, Éthiopie > 380 000."
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Nombre de conflits : 106 (1990), 132 (2000), 87 (2010, point bas), 162 (2015), 180 (2020), 195 (2025) → doublement depuis 2010."
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Hausse due surtout aux guerres civiles, aux conflits non étatiques et à la violence unilatérale ; les guerres interétatiques restent marginales → « retour de la guerre » = d’abord retour des guerres internes (États fragiles, djihadisme, ciblage des civils)."
+        },
+        {
+          "type": "image",
+          "fichier": "image12.png"
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Taux de conflits armés par type, 1989-2025 (Our World in Data / UCDP)"
+        }
+      ]
+    },
+    {
+      "id": "le-retour-recent-de-la-guerre-traditionn",
+      "titre": "Le retour récent de la guerre traditionnelle",
+      "niveau": 3,
+      "chemin": [
+        "1. La guerre, quel retour ?",
+        "C. Depuis la fin de la guerre froide, retour ou transformation ?",
+        "Le retour récent de la guerre traditionnelle"
+      ],
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "Les morts dans les conflits étatiques remontent fortement depuis 2020-2022, avec une part interétatique (Ukraine) inédite depuis la guerre Iran-Irak."
+        },
+        {
+          "type": "image",
+          "fichier": "image13.png"
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Morts dans les conflits étatiques par type, 1946-2025 (Our World in Data / UCDP)"
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Ukraine : guerre majeure en Europe ; ≈ 1,4 million de soldats tués ou blessés (≈ 1 million côté russe, ≈ 400 000 côté ukrainien, CSIS, juin 2025) ; retour de la menace nucléaire."
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Retour de la guerre totale ? (Mara Karlin, « The Return of Total War », Foreign Affairs, 2024) : après la dissuasion de la guerre froide puis la « guerre contre le terrorisme », retour d’un conflit global mobilisant de multiples États et acteurs (Ukraine, Gaza après le 7 octobre 2023)."
+        }
+      ]
+    },
+    {
+      "id": "2-la-guerre-quels-facteurs",
+      "titre": "2. La guerre, quels facteurs ?",
+      "niveau": 1,
+      "chemin": [
+        "2. La guerre, quels facteurs ?"
+      ],
+      "contenu": []
+    },
+    {
+      "id": "a-la-guerre-le-propre-de-lhomme",
+      "titre": "A. La guerre, le propre de l’homme ?",
+      "niveau": 2,
+      "chemin": [
+        "2. La guerre, quels facteurs ?",
+        "A. La guerre, le propre de l’homme ?"
+      ],
+      "contenu": []
+    },
+    {
+      "id": "hobbes-letat-de-nature-est-une-guerre-de",
+      "titre": "Hobbes : l’état de nature est une guerre de tous contre tous",
+      "niveau": 3,
+      "chemin": [
+        "2. La guerre, quels facteurs ?",
+        "A. La guerre, le propre de l’homme ?",
+        "Hobbes : l’état de nature est une guerre de tous contre tous"
+      ],
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "Thomas Hobbes, Léviathan (1651) : sans société civile, « guerre de chacun contre chacun » (bellum omnium contra omnes), chacun ayant droit sur toutes choses pour se conserver."
+        },
+        {
+          "type": "paragraphe",
+          "texte": "« L’homme est un loup pour l’homme ; coopération impossible (expérience des guerres civiles anglaises)."
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Solution : contrat social → chacun cède au souverain (le Léviathan) le monopole de la violence en échange de la sécurité."
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Hobbes = théoricien de l’absolutisme et du réalisme en relations internationales."
+        }
+      ]
+    },
+    {
+      "id": "rousseau-letat-de-nature-est-un-etat-de",
+      "titre": "Rousseau : l’état de nature est un état de paix",
+      "niveau": 3,
+      "chemin": [
+        "2. La guerre, quels facteurs ?",
+        "A. La guerre, le propre de l’homme ?",
+        "Rousseau : l’état de nature est un état de paix"
+      ],
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "Jean-Jacques Rousseau : à l’état de nature, égalité, besoins simples, amour de soi et pitié (compassion innée) ; l’homme est naturellement bon."
+        },
+        {
+          "type": "paragraphe",
+          "texte": "La propriété privée crée les inégalités, qui corrompent l’homme et donnent naissance à l’État, créé par les riches pour se protéger des pauvres."
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Solution : contrat social légitime → démocratie directe exprimant la « volonté générale » (Du contrat social, 1762)."
+        }
+      ]
+    },
+    {
+      "id": "lapport-de-larcheologie-hugo-meijer",
+      "titre": "L’apport de l’archéologie (Hugo Meijer)",
+      "niveau": 3,
+      "chemin": [
+        "2. La guerre, quels facteurs ?",
+        "A. La guerre, le propre de l’homme ?",
+        "L’apport de l’archéologie (Hugo Meijer)"
+      ],
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "Paradoxe humain : l’homme est à la fois extrêmement coopératif et capable de coalitions pour exterminer d’autres groupes."
+        },
+        {
+          "type": "paragraphe",
+          "texte": "La guerre est ancienne : violences intergroupes chez les chasseurs-cueilleurs mais aussi coopération pacifique."
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Révolution néolithique (agriculture, sédentarisation, densité, États) → intensification des conflits dans certaines régions ; grande plasticité des relations intergroupes."
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Bilan : visions hobbesienne et rousseauiste toutes deux biaisées :"
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Les hommes coopéraient (Rousseau) mais se battaient aussi pour des ressources (Hobbes) ;"
+        },
+        {
+          "type": "paragraphe",
+          "texte": "L’État a pu raréfier la guerre (Hobbes) mais c’est la démocratie, non la monarchie absolue, qui limite la conflictualité."
+        }
+      ]
+    },
+    {
+      "id": "b-des-facteurs-belligenes",
+      "titre": "B. Des facteurs belligènes",
+      "niveau": 2,
+      "chemin": [
+        "2. La guerre, quels facteurs ?",
+        "B. Des facteurs belligènes"
+      ],
+      "contenu": []
+    },
+    {
+      "id": "explication-realiste-offensive-john-mear",
+      "titre": "Explication réaliste offensive : John Mearsheimer",
+      "niveau": 3,
+      "chemin": [
+        "2. La guerre, quels facteurs ?",
+        "B. Des facteurs belligènes",
+        "Explication réaliste offensive : John Mearsheimer"
+      ],
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "Réalisme offensif : dans un système anarchique (sans autorité supérieure), les grandes puissances cherchent à maximiser leur puissance pour survivre → compétition et guerre."
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Application à l’Ukraine : « Why the Ukraine Crisis is the West’s Fault » (Foreign Affairs, 2014) : erreur fatale du sommet de Bucarest (2008), où G. W. Bush ouvre la perspective d’adhésion à l’OTAN à l’Ukraine et à la Géorgie."
+        }
+      ]
+    },
+    {
+      "id": "explication-liberale-robert-cooper",
+      "titre": "Explication libérale : Robert Cooper",
+      "niveau": 3,
+      "chemin": [
+        "2. La guerre, quels facteurs ?",
+        "B. Des facteurs belligènes",
+        "Explication libérale : Robert Cooper"
+      ],
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "Robert Cooper, The Post-Modern State and the World Order (1996) : coexistence de types d’États aux préférences différentes, source de conflits."
+        },
+        {
+          "type": "tableau",
+          "lignes": [
+            [
+              "Type d’État",
+              "État",
+              "Économie",
+              "Relations extérieures"
+            ],
+            [
+              "Prémoderne",
+              "Autoritaire et faible, contrôle qui s’effondre souvent.",
+              "Agraire",
+              "Chaotiques, impériales ou religieuses ; but : acquérir du territoire."
+            ],
+            [
+              "Moderne",
+              "Centralisé puis bureaucratique ; prend en charge éducation, santé, industrie, armée.",
+              "Agraire/commerciale puis industrielle",
+              "Relations interétatiques, nationalisme, armées de masse, guerre totale."
+            ],
+            [
+              "Postmoderne",
+              "Pouvoir diffus, démocratique, influencé par médias et opinion.",
+              "Postindustrielle, services",
+              "Transparence et vulnérabilité mutuelle, rôle des acteurs non étatiques."
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "explication-constructiviste-thomas-linde",
+      "titre": "Explication constructiviste : Thomas Lindemann",
+      "niveau": 3,
+      "chemin": [
+        "2. La guerre, quels facteurs ?",
+        "B. Des facteurs belligènes",
+        "Explication constructiviste : Thomas Lindemann"
+      ],
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "La réalité internationale est « construite » par les acteurs selon leurs normes ; l’identité nationale évolue au gré des relations entre nations (dimension intersubjective)."
+        },
+        {
+          "type": "paragraphe",
+          "texte": "L’intérêt national découle d’un « système de croyances » (image de soi et des autres), pas seulement de critères objectifs de puissance (réalistes) ou économiques (marxistes). Lindemann (2008)."
+        }
+      ]
+    },
+    {
+      "id": "le-role-des-passions-pierre-hassner",
+      "titre": "Le rôle des passions : Pierre Hassner",
+      "niveau": 3,
+      "chemin": [
+        "2. La guerre, quels facteurs ?",
+        "B. Des facteurs belligènes",
+        "Le rôle des passions : Pierre Hassner"
+      ],
+      "contenu": [
+        {
+          "type": "citation",
+          "texte": "« Ceux qui croient que les peuples suivront leurs intérêts plutôt que leurs passions n’ont rien compris au XXe siècle » — Raymond Aron, cité par Pierre Hassner"
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Trois passions (tirées des Grecs) : la peur (sécurité), l’avidité (biens matériels), l’honneur ou la vanité (gloire, reconnaissance)."
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Erreur du XVIIIᵉ siècle : croire que l’intérêt dompterait le thumos (partie colérique de l’âme)."
+        }
+      ]
+    },
+    {
+      "id": "passions-et-rationalite-limitee-christop",
+      "titre": "Passions et rationalité limitée : Christopher Clark",
+      "niveau": 3,
+      "chemin": [
+        "2. La guerre, quels facteurs ?",
+        "B. Des facteurs belligènes",
+        "Passions et rationalité limitée : Christopher Clark"
+      ],
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "Christopher Clark, Les Somnambules (2012) : 1914 résulte d’une multiplicité de facteurs (nationalismes, alliances, rivalités impériales, crises balkaniques) et d’acteurs."
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Relativise la responsabilité exclusive de l’Allemagne : tous les grands États ont contribué à l’escalade ; rôle sous-estimé du nationalisme serbe et de la question austro-hongroise."
+        },
+        {
+          "type": "paragraphe",
+          "texte": "L’Europe a marché vers la guerre « comme des somnambules » : accumulation d’erreurs, malentendus et décisions sous pression, sans plan ni fatalité."
+        }
+      ]
+    },
+    {
+      "id": "c-les-causes-des-guerres-actuelles-decom",
+      "titre": "C. Les causes des guerres actuelles : décomposition étatique et retour des empires",
+      "niveau": 2,
+      "chemin": [
+        "2. La guerre, quels facteurs ?",
+        "C. Les causes des guerres actuelles : décomposition étatique et retour des empires"
+      ],
+      "contenu": []
+    },
+    {
+      "id": "fragilite-des-etats-bertrand-badie",
+      "titre": "Fragilité des États : Bertrand Badie",
+      "niveau": 3,
+      "chemin": [
+        "2. La guerre, quels facteurs ?",
+        "C. Les causes des guerres actuelles : décomposition étatique et retour des empires",
+        "Fragilité des États : Bertrand Badie"
+      ],
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "Bertrand Badie & Dominique Vidal, Nouvelles guerres (2016) : Congo, Somalie, Nigeria, Mali, Centrafrique, Syrie, Irak, Israël-Palestine, Ukraine…"
+        },
+        {
+          "type": "paragraphe",
+          "texte": "La plupart des guerres se déroulent au Sud ; seule une minorité sont interétatiques : un État déliquescent face à des rébellions pour le pouvoir, le territoire ou les ressources."
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Divisions ethniques et religieuses, mais surtout mondialisation inégalitaire : les guerres du XXIᵉ siècle naissent de la décomposition institutionnelle et sociale, dans le cadre des rivalités de puissances."
+        }
+      ]
+    },
+    {
+      "id": "le-retour-des-empires-bruno-tertrais",
+      "titre": "Le retour des empires : Bruno Tertrais",
+      "niveau": 3,
+      "chemin": [
+        "2. La guerre, quels facteurs ?",
+        "C. Les causes des guerres actuelles : décomposition étatique et retour des empires",
+        "Le retour des empires : Bruno Tertrais"
+      ],
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "Bruno Tertrais, La guerre des mondes (2023) : la tectonique des plaques géopolitiques reprend ; Chine et Russie, « néo-empires », contestent l’ordre occidental et veulent leur « revanche »."
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Guerre multidimensionnelle (économique, technologique, informationnelle) sur des fronts variés : Ukraine, Taïwan, fonds marins, espace, cyberespace, ressources (lithium)."
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Trois idées : retour de la géopolitique (comparaison avec les années 1910, 1930, 1950) ; choc des empires entre « famille occidentale » libérale et « famille eurasiatique » autoritaire ; optimisme relatif : l’Occident garde des atouts (résilience démocratique, innovation, alliances)."
+        }
+      ]
+    },
+    {
+      "id": "3-et-la-paix",
+      "titre": "3. Et la paix ?",
+      "niveau": 1,
+      "chemin": [
+        "3. Et la paix ?"
+      ],
+      "contenu": []
+    },
+    {
+      "id": "a-les-facteurs-stabilisateurs",
+      "titre": "A. Les facteurs stabilisateurs",
+      "niveau": 2,
+      "chemin": [
+        "3. Et la paix ?",
+        "A. Les facteurs stabilisateurs"
+      ],
+      "contenu": []
+    },
+    {
+      "id": "le-fondement-liberal-john-locke",
+      "titre": "Le fondement libéral : John Locke",
+      "niveau": 3,
+      "chemin": [
+        "3. Et la paix ?",
+        "A. Les facteurs stabilisateurs",
+        "Le fondement libéral : John Locke"
+      ],
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "L’État reste utile comme arbitre impartial face aux prédateurs et aux inégalités (propriété, commerce, accumulation)."
+        },
+        {
+          "type": "paragraphe",
+          "texte": "On ne cède au souverain que le pouvoir de rendre la justice (≠ Hobbes), pouvoir limité fondé sur le consentement des gouvernés → république ou monarchie parlementaire, pas monarchie absolue."
+        },
+        {
+          "type": "paragraphe",
+          "texte": "En relations internationales : l’anarchie n’implique pas la guerre → matrice du libéralisme internationaliste (interdépendance, droit international, institutions) vs réalisme hobbesien."
+        }
+      ]
+    },
+    {
+      "id": "la-mondialisation-comme-force-pacificatr",
+      "titre": "La mondialisation comme force pacificatrice ?",
+      "niveau": 3,
+      "chemin": [
+        "3. Et la paix ?",
+        "A. Les facteurs stabilisateurs",
+        "La mondialisation comme force pacificatrice ?"
+      ],
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "Andrew Moravcsik : pour le libéralisme, la force fondamentale de la politique mondiale est la mondialisation."
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Multiplication des accords commerciaux régionaux depuis 1990 ; plus grands accords : UE, ACEUM, ZLECAf, RCEP."
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Constat empirique ambigu : l’intensité commerciale mondiale augmente depuis 1970 sans baisse nette de la conflictualité."
+        }
+      ]
+    },
+    {
+      "id": "interdependance-bilaterale-et-multilater",
+      "titre": "Interdépendance bilatérale et multilatérale",
+      "niveau": 3,
+      "chemin": [
+        "3. Et la paix ?",
+        "A. Les facteurs stabilisateurs",
+        "Interdépendance bilatérale et multilatérale"
+      ],
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "La dépendance bilatérale (A-B) réduit la probabilité de guerre en augmentant les pertes en cas de conflit."
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Mais elle est diluée si A et B commercent avec d’autres pays : le coût d’opportunité de la guerre baisse car les échanges peuvent être réorientés."
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Ce qui compte : la dépendance relative = poids du commerce bilatéral dans le commerce total :"
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Dépendance relative = (XAB + MAB) / (XA + MA)"
+        },
+        {
+          "type": "paragraphe",
+          "texte": "X_AB / M_AB : exportations / importations de A vers / depuis B ; X_A / M_A : exportations / importations totales de A ; Y_A : PIB de A (le ratio se lit aussi [(X_AB + M_AB)/Y_A] / [(X_A + M_A)/Y_A])."
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Martin, Mayer & Thoenig (2008) : le commerce bilatéral réduit la probabilité de conflit, mais quand la dépendance multilatérale augmente, la probabilité de conflit aussi ; effet surtout entre pays proches (< 1 000 km)."
+        },
+        {
+          "type": "paragraphe",
+          "texte": "1914 relu : l’interdépendance a permis d’éviter plusieurs guerres entre grandes puissances (Agadir 1911 réglée par le traité franco-allemand de novembre 1911, guerres balkaniques 1912-1913) jusqu’à Sarajevo (28 juin 1914) et l’engrenage des alliances."
+        }
+      ]
+    },
+    {
+      "id": "les-explications-realistes-de-la-paix",
+      "titre": "Les explications réalistes de la paix",
+      "niveau": 3,
+      "chemin": [
+        "3. Et la paix ?",
+        "A. Les facteurs stabilisateurs",
+        "Les explications réalistes de la paix"
+      ],
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "Équilibre des puissances : la paix tient quand aucune puissance ne domine assez pour menacer les autres ; les États s’allient pour empêcher un hégémon (ex. guerre froide)."
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Stabilité hégémonique (Charles Kindleberger, Robert Gilpin) : un hégémon fournit des biens publics internationaux (sécurité, libre-échange, monnaie stable) ; la paix car il :"
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Réduit l’incertitude (cadre prévisible : dollar, OMC) ;"
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Dissuade les rivalités par sa supériorité ;"
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Encourage la coopération (sanctions contre les « tricheurs », récompenses aux alliés)."
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Exemples : Pax Britannica (XIXᵉ s.)"
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Dissuasion nucléaire : pour Tertrais, l’arme nucléaire pacifie paradoxalement les relations entre puissances, un « bien public mondial »."
+        }
+      ]
+    },
+    {
+      "id": "b-le-difficile-chemin-vers-la-paix",
+      "titre": "B. Le difficile chemin vers la paix",
+      "niveau": 2,
+      "chemin": [
+        "3. Et la paix ?",
+        "B. Le difficile chemin vers la paix"
+      ],
+      "contenu": [
+        {
+          "type": "citation",
+          "texte": "« La paix n’est pas l’absence de guerre, c’est une vertu, un état d’esprit, une volonté de bienveillance, de confiance, de justice. » — Spinoza, Traité théologico-politique, 1670"
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Global Peace Index 2025 : en tête Islande, Irlande, Nouvelle-Zélande, Autriche, Suisse ; en queue Soudan, Ukraine, Russie (dernière, 163ᵉ)."
+        }
+      ]
+    },
+    {
+      "id": "gaston-bouthoul-avoir-la-paix-1967",
+      "titre": "Gaston Bouthoul, Avoir la paix (1967)",
+      "niveau": 3,
+      "chemin": [
+        "3. Et la paix ?",
+        "B. Le difficile chemin vers la paix",
+        "Gaston Bouthoul, Avoir la paix (1967)"
+      ],
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "La paix est fragile comme la santé : non l’absence de guerre mais un équilibre dynamique et précaire entre forces opposées."
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Rejet du pacifisme qui ignore les causes ; il faut traiter les pulsions de violence collective et les fonctions sociales de la guerre et leur trouver des substituts."
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Identifier les facteurs belligènes ; complexes psychologiques : d’Abraham (sacrifice), du bouc émissaire, de Damoclès (menace permanente)."
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Les techniques de paix (traités, institutions juridiques, politiques, religieuses) ont leurs limites : il faut gérer les tensions démographiques, économiques, psychologiques et rester vigilant face aux nouvelles technologies (nucléaire)."
+        }
+      ]
+    },
+    {
+      "id": "rodrik-walt-batir-un-ordre-mondial-plus",
+      "titre": "Rodrik & Walt : bâtir un ordre mondial plus stable",
+      "niveau": 3,
+      "chemin": [
+        "3. Et la paix ?",
+        "B. Le difficile chemin vers la paix",
+        "Rodrik & Walt : bâtir un ordre mondial plus stable"
+      ],
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "Dani Rodrik & Stephen Walt, « How to Build a Better Order », Foreign Affairs (2022) : l’ordre centré sur l’Occident ne suffit plus, il faut tenir compte des puissances non occidentales et de la diversité des modèles."
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Pas d’accord préalable sur des règles détaillées : seulement sur une approche classant les questions en quatre catégories ; régler les désaccords dans ce cadre renforce la confiance."
+        },
+        {
+          "type": "tableau",
+          "lignes": [
+            [
+              "Catégorie",
+              "Principe",
+              "Motivation / exemples"
+            ],
+            [
+              "Actions interdites",
+              "Ne pas commettre les actions prohibées par les grandes institutions multilatérales",
+              "Interdiction pour tous, absence de pertes."
+            ],
+            [
+              "Actions miroirs",
+              "Un État modifie son comportement si l’autre modifie le sien.",
+              "Concessions et gains mutuels : accords commerciaux, contrôle des armements, etc."
+            ],
+            [
+              "Actions unilatérales bénéfiques",
+              "Sans accord, chaque État adopte ses décisions tant qu’elles ne sont pas interdites.",
+              "Gain individuel sans perte pour les autres (respect de la souveraineté)."
+            ],
+            [
+              "Actions collectives",
+              "Accords multilatéraux là où c’est nécessaire.",
+              "Gains collectifs : climat, Covid-19, TNP ; éviter le free-riding."
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "c-guerre-improbable-paix-impossible",
+      "titre": "C. « Guerre improbable, paix impossible » ?",
+      "niveau": 2,
+      "chemin": [
+        "3. Et la paix ?",
+        "C. « Guerre improbable, paix impossible » ?"
+      ],
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "Réarmement en Europe : forte hausse des budgets militaires depuis 2021 (Pologne, Allemagne…) ; objectif OTAN de 3,5 % du PIB (+ 1,5 % de dépenses liées à la défense) proposé au sommet de juin 2025."
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Dépenses militaires mondiales (SIPRI) : niveau record > 2 700 Md $ en 2024, hausse continue depuis le milieu des années 2010."
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Points chauds d’escalade 2025-2026 (Global Peace Index) : Cachemire, Soudan du Sud, Éthiopie/Érythrée, RDC, Syrie ; aussi Ukraine et Sahel."
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Lawrence Freedman, The Future of War: A History (2017) : les prédictions sur la guerre future sont presque toujours fausses ; le mythe de la victoire rapide (offensive foudroyante, frappe nucléaire, cyberattaque) persiste."
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Les guerres réelles sont longues, « sales », touchent les civils ; guerre hybride, urbaine, cyber, climat s’inscrivent dans une continuité historique → la guerre future sera imprévisible, coûteuse et profondément humaine."
+        }
+      ]
+    }
+  ],
+  "jeux": [
+    {
+      "id": "GEO-C4-01",
+      "type": "RELIER",
+      "titre": "Guerre obsolète ou retour de l'Histoire ?",
+      "consigne": null,
+      "origine": "cours",
+      "hors_cours": false,
+      "section": "joseph-nye-le-retour-de-lhistoire-1992",
+      "valide": true,
+      "bonus": null,
+      "question_suite": "les 3 mécanismes d'universalisation selon Fukuyama → désir de reconnaissance, modernisation économique, effet domino",
+      "rappel": null,
+      "paires": [
+        {
+          "gauche": "Liddell Hart (1944)",
+          "droite": "« Si l'on veut la paix, il faut comprendre la guerre »"
+        },
+        {
+          "gauche": "John Mueller (1989)",
+          "droite": "l'obsolescence de la guerre majeure entre puissances développées"
+        },
+        {
+          "gauche": "Norman Angell",
+          "droite": "« la guerre ne paie plus »"
+        },
+        {
+          "gauche": "Francis Fukuyama (1990)",
+          "droite": "la fin de l'Histoire au sens hégélien"
+        },
+        {
+          "gauche": "Joseph Nye (1992)",
+          "droite": "le retour de l'Histoire et la diversité des sources de conflit"
+        }
+      ],
+      "brut": "titre : Guerre obsolète ou retour de l'Histoire ?\norigine : cours\n- Liddell Hart (1944) ⇄ « Si l'on veut la paix, il faut comprendre la guerre »\n- John Mueller (1989) ⇄ l'obsolescence de la guerre majeure entre puissances développées\n- Norman Angell ⇄ « la guerre ne paie plus »\n- Francis Fukuyama (1990) ⇄ la fin de l'Histoire au sens hégélien\n- Joseph Nye (1992) ⇄ le retour de l'Histoire et la diversité des sources de conflit\nquestion bonus : les 3 mécanismes d'universalisation selon Fukuyama → désir de reconnaissance, modernisation économique, effet domino"
+    },
+    {
+      "id": "GEO-C4-02",
+      "type": "TROUS",
+      "titre": "Définir la guerre",
+      "consigne": null,
+      "origine": "cours",
+      "hors_cours": false,
+      "section": "typologie-des-formes-de-guerre-our-world",
+      "valide": true,
+      "bonus": null,
+      "question_suite": null,
+      "rappel": null,
+      "textes": [
+        [
+          {
+            "texte": "« Un acte de "
+          },
+          {
+            "trou": "violence"
+          },
+          {
+            "texte": " destiné à "
+          },
+          {
+            "trou": "contraindre"
+          },
+          {
+            "texte": " l'adversaire à exécuter notre "
+          },
+          {
+            "trou": "volonté"
+          },
+          {
+            "texte": ". » — "
+          },
+          {
+            "trou": "Clausewitz"
+          },
+          {
+            "texte": ", De la guerre, 1832"
+          }
+        ],
+        [
+          {
+            "texte": "« [Un] conflit armé à "
+          },
+          {
+            "trou": "grande échelle"
+          },
+          {
+            "texte": " opposant au moins "
+          },
+          {
+            "trou": "deux"
+          },
+          {
+            "texte": " groupes humains. » — "
+          },
+          {
+            "trou": "Bruno Tertrais"
+          },
+          {
+            "texte": ", La guerre, 2022"
+          }
+        ],
+        [
+          {
+            "texte": "La guerre est la « continuation de la "
+          },
+          {
+            "trou": "politique"
+          },
+          {
+            "texte": " par d'autres "
+          },
+          {
+            "trou": "moyens"
+          },
+          {
+            "texte": " » (Clausewitz). La "
+          },
+          {
+            "trou": "conflictualité"
+          },
+          {
+            "texte": " désigne les états intermédiaires entre la paix parfaite et la guerre totale."
+          }
+        ]
+      ],
+      "distracteurs": [
+        "détruire",
+        "Liddell Hart",
+        "territoire",
+        "conflit"
+      ],
+      "brut": "titre : Définir la guerre\norigine : cours\ntexte : « Un acte de {violence} destiné à {contraindre} l'adversaire à exécuter notre {volonté}. » — {Clausewitz}, De la guerre, 1832\ntexte : « [Un] conflit armé à {grande échelle} opposant au moins {deux} groupes humains. » — {Bruno Tertrais}, La guerre, 2022\ntexte : La guerre est la « continuation de la {politique} par d'autres {moyens} » (Clausewitz). La {conflictualité} désigne les états intermédiaires entre la paix parfaite et la guerre totale.\ndistracteurs : détruire, Liddell Hart, territoire, conflit"
+    },
+    {
+      "id": "GEO-C4-03",
+      "type": "TRIER",
+      "titre": "Quel type de guerre ? (UCDP)",
+      "consigne": null,
+      "origine": "cours ; deux situations ajoutées",
+      "hors_cours": true,
+      "section": "typologie-des-formes-de-guerre-our-world",
+      "valide": true,
+      "bonus": null,
+      "question_suite": null,
+      "rappel": "seuil de 1 000 morts par an pour les guerres ; 25 morts civils par an pour la violence unilatérale",
+      "categories": [
+        "Guerre interétatique",
+        "Guerre intraétatique",
+        "Guerre extraétatique",
+        "Guerre non étatique",
+        "Violence unilatérale"
+      ],
+      "cartes": [
+        {
+          "texte": "Russie contre Ukraine",
+          "categorie": "Guerre interétatique"
+        },
+        {
+          "texte": "Les deux guerres mondiales",
+          "categorie": "Guerre interétatique"
+        },
+        {
+          "texte": "Le Mali contre AQMI",
+          "categorie": "Guerre intraétatique"
+        },
+        {
+          "texte": "La RDC contre le M23",
+          "categorie": "Guerre intraétatique"
+        },
+        {
+          "texte": "La guerre d'Algérie",
+          "categorie": "Guerre extraétatique"
+        },
+        {
+          "texte": "Une puissance coloniale contre un mouvement d'indépendance",
+          "categorie": "Guerre extraétatique"
+        },
+        {
+          "texte": "Daech contre d'autres groupes armés en Syrie",
+          "categorie": "Guerre non étatique"
+        },
+        {
+          "texte": "Al-Shabab en Somalie face à des milices rivales",
+          "categorie": "Guerre non étatique"
+        },
+        {
+          "texte": "Une armée massacre des villageois accusés d'aider les rebelles",
+          "categorie": "Violence unilatérale"
+        },
+        {
+          "texte": "La Saint-Barthélemy",
+          "categorie": "Violence unilatérale"
+        }
+      ],
+      "brut": "titre : Quel type de guerre ? (UCDP)\ncatégories : Guerre interétatique / Guerre intraétatique / Guerre extraétatique / Guerre non étatique / Violence unilatérale\norigine : cours ; deux situations ajoutées\n- Russie contre Ukraine → Guerre interétatique\n- Les deux guerres mondiales → Guerre interétatique\n- Le Mali contre AQMI → Guerre intraétatique\n- La RDC contre le M23 → Guerre intraétatique\n- La guerre d'Algérie → Guerre extraétatique\n- Une puissance coloniale contre un mouvement d'indépendance → Guerre extraétatique\n- Daech contre d'autres groupes armés en Syrie → Guerre non étatique\n- Al-Shabab en Somalie face à des milices rivales → Guerre non étatique\n- Une armée massacre des villageois accusés d'aider les rebelles → Violence unilatérale\n- La Saint-Barthélemy → Violence unilatérale\nrappel : seuil de 1 000 morts par an pour les guerres ; 25 morts civils par an pour la violence unilatérale"
+    },
+    {
+      "id": "GEO-C4-04",
+      "type": "TRIER",
+      "titre": "Le Mali, une guerre composite",
+      "consigne": null,
+      "origine": "cours",
+      "hors_cours": false,
+      "section": "la-situation-en-2025-ucdp",
+      "valide": true,
+      "bonus": null,
+      "question_suite": "les morts de la violence organisée en 2025 (UCDP) → ≈ 245 700 dont étatique ≈ 154 000 (Ukraine ≈ 95 000), unilatérale ≈ 77 000, non étatique ≈ 15 000",
+      "rappel": null,
+      "categories": [
+        "Violence étatique",
+        "Violence non étatique",
+        "Violence unilatérale"
+      ],
+      "cartes": [
+        {
+          "texte": "L'État malien, appuyé par la Russie, combat le JNIM et l'EIGS",
+          "categorie": "Violence étatique"
+        },
+        {
+          "texte": "L'armée malienne affronte les séparatistes touaregs de la CMA",
+          "categorie": "Violence étatique"
+        },
+        {
+          "texte": "Le JNIM combat l'État islamique",
+          "categorie": "Violence non étatique"
+        },
+        {
+          "texte": "Des milices dogon affrontent des Peuls",
+          "categorie": "Violence non étatique"
+        },
+        {
+          "texte": "Des djihadistes massacrent les habitants d'un village",
+          "categorie": "Violence unilatérale"
+        },
+        {
+          "texte": "L'armée et ses supplétifs russes tuent des civils",
+          "categorie": "Violence unilatérale"
+        }
+      ],
+      "brut": "titre : Le Mali, une guerre composite\ncatégories : Violence étatique / Violence non étatique / Violence unilatérale\norigine : cours\n- L'État malien, appuyé par la Russie, combat le JNIM et l'EIGS → Violence étatique\n- L'armée malienne affronte les séparatistes touaregs de la CMA → Violence étatique\n- Le JNIM combat l'État islamique → Violence non étatique\n- Des milices dogon affrontent des Peuls → Violence non étatique\n- Des djihadistes massacrent les habitants d'un village → Violence unilatérale\n- L'armée et ses supplétifs russes tuent des civils → Violence unilatérale\nquestion bonus : les morts de la violence organisée en 2025 (UCDP) → ≈ 245 700 dont étatique ≈ 154 000 (Ukraine ≈ 95 000), unilatérale ≈ 77 000, non étatique ≈ 15 000"
+    },
+    {
+      "id": "GEO-C4-05",
+      "type": "TRIER",
+      "titre": "Guerre ancienne ou « nouvelle guerre » ? (Kaldor, 1999)",
+      "consigne": null,
+      "origine": "cours ; formulations en situations",
+      "hors_cours": false,
+      "section": "les-nouvelles-guerres-selon-mary-kaldor",
+      "valide": true,
+      "bonus": null,
+      "question_suite": "cas paradigmatique et critique → la Bosnie (années 1990) ; pas si « nouvelles » selon Kalyvas et Newman",
+      "rappel": null,
+      "categories": [
+        "Guerre ancienne",
+        "Nouvelle guerre"
+      ],
+      "cartes": [
+        {
+          "texte": "Deux armées régulières s'affrontent ; l'État a le monopole de la violence légitime",
+          "categorie": "Guerre ancienne"
+        },
+        {
+          "texte": "Le but est un intérêt géopolitique ou une idéologie universaliste",
+          "categorie": "Guerre ancienne"
+        },
+        {
+          "texte": "On cherche la bataille décisive et on distingue combattants et civils",
+          "categorie": "Guerre ancienne"
+        },
+        {
+          "texte": "L'effort de guerre est financé par l'impôt",
+          "categorie": "Guerre ancienne"
+        },
+        {
+          "texte": "Armées, paramilitaires et djihadistes forment un réseau mouvant",
+          "categorie": "Nouvelle guerre"
+        },
+        {
+          "texte": "Les combattants mobilisent une identité ethnique ou religieuse",
+          "categorie": "Nouvelle guerre"
+        },
+        {
+          "texte": "On contrôle la population par la terreur et les déplacements forcés",
+          "categorie": "Nouvelle guerre"
+        },
+        {
+          "texte": "Le conflit se finance par les rançons et les « diamants du sang »",
+          "categorie": "Nouvelle guerre"
+        }
+      ],
+      "brut": "titre : Guerre ancienne ou « nouvelle guerre » ? (Kaldor, 1999)\ncatégories : Guerre ancienne / Nouvelle guerre\norigine : cours ; formulations en situations\n- Deux armées régulières s'affrontent ; l'État a le monopole de la violence légitime → Guerre ancienne\n- Le but est un intérêt géopolitique ou une idéologie universaliste → Guerre ancienne\n- On cherche la bataille décisive et on distingue combattants et civils → Guerre ancienne\n- L'effort de guerre est financé par l'impôt → Guerre ancienne\n- Armées, paramilitaires et djihadistes forment un réseau mouvant → Nouvelle guerre\n- Les combattants mobilisent une identité ethnique ou religieuse → Nouvelle guerre\n- On contrôle la population par la terreur et les déplacements forcés → Nouvelle guerre\n- Le conflit se finance par les rançons et les « diamants du sang » → Nouvelle guerre\nquestion bonus : cas paradigmatique et critique → la Bosnie (années 1990) ; pas si « nouvelles » selon Kalyvas et Newman"
+    },
+    {
+      "id": "GEO-C4-06",
+      "type": "TRIER",
+      "titre": "Quelles séquelles de guerre ?",
+      "consigne": null,
+      "origine": "cours ; trois situations ajoutées",
+      "hors_cours": true,
+      "section": "les-sequelles-de-la-guerre",
+      "valide": true,
+      "bonus": null,
+      "question_suite": null,
+      "rappel": "séquelles = conséquences différées, plus larges que les « dommages de guerre »",
+      "categories": [
+        "Géographiques",
+        "Économiques",
+        "Sociopsychologiques",
+        "Médicales",
+        "Culturelles"
+      ],
+      "cartes": [
+        {
+          "texte": "La « zone rouge » du Nord-Est de la France, interdite après 1918",
+          "categorie": "Géographiques"
+        },
+        {
+          "texte": "Un pays s'endette lourdement pour financer le conflit",
+          "categorie": "Économiques"
+        },
+        {
+          "texte": "Un vétéran souffre de stress post-traumatique",
+          "categorie": "Sociopsychologiques"
+        },
+        {
+          "texte": "Des survivants gardent des séquelles des armes chimiques",
+          "categorie": "Médicales"
+        },
+        {
+          "texte": "La « brutalisation » des sociétés et l'esprit de revanche (Mosse)",
+          "categorie": "Culturelles"
+        },
+        {
+          "texte": "La destruction de la culture d'un peuple",
+          "categorie": "Culturelles"
+        }
+      ],
+      "brut": "titre : Quelles séquelles de guerre ?\ncatégories : Géographiques / Économiques / Sociopsychologiques / Médicales / Culturelles\norigine : cours ; trois situations ajoutées\n- La « zone rouge » du Nord-Est de la France, interdite après 1918 → Géographiques\n- Un pays s'endette lourdement pour financer le conflit → Économiques\n- Un vétéran souffre de stress post-traumatique → Sociopsychologiques\n- Des survivants gardent des séquelles des armes chimiques → Médicales\n- La « brutalisation » des sociétés et l'esprit de revanche (Mosse) → Culturelles\n- La destruction de la culture d'un peuple → Culturelles\nrappel : séquelles = conséquences différées, plus larges que les « dommages de guerre »"
+    },
+    {
+      "id": "GEO-C4-07",
+      "type": "GRAPHIQUE",
+      "titre": "Le retour de la guerre depuis 2010 (UCDP)",
+      "consigne": null,
+      "origine": "cours",
+      "hors_cours": false,
+      "section": "le-retour-recent-de-la-guerre-traditionn",
+      "valide": true,
+      "bonus": null,
+      "question_suite": null,
+      "rappel": null,
+      "images": [
+        "image12.png",
+        "image13.png"
+      ],
+      "image": "image12.png",
+      "questions": [
+        {
+          "question": "En quelle année le nombre de conflits est-il au plus bas ?",
+          "reponse": "2010 (87 conflits)"
+        },
+        {
+          "question": "Combien de conflits en 2025 ?",
+          "reponse": "195 : un doublement depuis 2010"
+        },
+        {
+          "question": "Quel type de conflit explique surtout la hausse ?",
+          "reponse": "les guerres internes (civiles, non étatiques) et la violence unilatérale ; l'interétatique reste marginal"
+        },
+        {
+          "question": "Pourquoi les morts des conflits étatiques remontent-ils depuis 2022 ?",
+          "reponse": "la guerre d'Ukraine, une part interétatique inédite depuis la guerre Iran-Irak"
+        },
+        {
+          "question": "Combien de morts dans les conflits depuis 1989, et où ?",
+          "reponse": "≈ 3,9 millions, dont la moitié en Afrique"
+        }
+      ],
+      "distracteurs": true,
+      "brut": "titre : Le retour de la guerre depuis 2010 (UCDP)\nimage : image12.png et image13.png\norigine : cours\n- En quelle année le nombre de conflits est-il au plus bas ? → 2010 (87 conflits)\n- Combien de conflits en 2025 ? → 195 : un doublement depuis 2010\n- Quel type de conflit explique surtout la hausse ? → les guerres internes (civiles, non étatiques) et la violence unilatérale ; l'interétatique reste marginal\n- Pourquoi les morts des conflits étatiques remontent-ils depuis 2022 ? → la guerre d'Ukraine, une part interétatique inédite depuis la guerre Iran-Irak\n- Combien de morts dans les conflits depuis 1989, et où ? → ≈ 3,9 millions, dont la moitié en Afrique"
+    },
+    {
+      "id": "GEO-C4-08",
+      "type": "TRIER",
+      "titre": "Hobbes, Rousseau ou Locke ?",
+      "consigne": null,
+      "origine": "cours",
+      "hors_cours": false,
+      "section": "lapport-de-larcheologie-hugo-meijer",
+      "valide": true,
+      "bonus": null,
+      "question_suite": "le bilan de l'archéologie (Meijer) → les deux visions sont biaisées ; c'est la démocratie, non la monarchie absolue, qui limite la conflictualité",
+      "rappel": null,
+      "categories": [
+        "Hobbes",
+        "Rousseau",
+        "Locke"
+      ],
+      "cartes": [
+        {
+          "texte": "L'état de nature est une guerre de chacun contre chacun",
+          "categorie": "Hobbes"
+        },
+        {
+          "texte": "On cède au souverain le monopole de la violence en échange de la sécurité",
+          "categorie": "Hobbes"
+        },
+        {
+          "texte": "Le théoricien de l'absolutisme et du réalisme",
+          "categorie": "Hobbes"
+        },
+        {
+          "texte": "L'homme est naturellement bon, guidé par l'amour de soi et la pitié",
+          "categorie": "Rousseau"
+        },
+        {
+          "texte": "La propriété privée crée les inégalités qui corrompent l'homme",
+          "categorie": "Rousseau"
+        },
+        {
+          "texte": "La démocratie directe exprime la volonté générale",
+          "categorie": "Rousseau"
+        },
+        {
+          "texte": "On ne cède au souverain que le pouvoir de rendre la justice",
+          "categorie": "Locke"
+        },
+        {
+          "texte": "L'anarchie n'implique pas la guerre : matrice du libéralisme internationaliste",
+          "categorie": "Locke"
+        }
+      ],
+      "brut": "titre : Hobbes, Rousseau ou Locke ?\ncatégories : Hobbes / Rousseau / Locke\norigine : cours\n- L'état de nature est une guerre de chacun contre chacun → Hobbes\n- On cède au souverain le monopole de la violence en échange de la sécurité → Hobbes\n- Le théoricien de l'absolutisme et du réalisme → Hobbes\n- L'homme est naturellement bon, guidé par l'amour de soi et la pitié → Rousseau\n- La propriété privée crée les inégalités qui corrompent l'homme → Rousseau\n- La démocratie directe exprime la volonté générale → Rousseau\n- On ne cède au souverain que le pouvoir de rendre la justice → Locke\n- L'anarchie n'implique pas la guerre : matrice du libéralisme internationaliste → Locke\nquestion bonus : le bilan de l'archéologie (Meijer) → les deux visions sont biaisées ; c'est la démocratie, non la monarchie absolue, qui limite la conflictualité"
+    },
+    {
+      "id": "GEO-C4-09",
+      "type": "TRIER",
+      "titre": "Prémoderne, moderne ou postmoderne ? (Cooper, 1996)",
+      "consigne": null,
+      "origine": "cours (critères) ; situations ajoutées",
+      "hors_cours": true,
+      "section": "passions-et-rationalite-limitee-christop",
+      "valide": true,
+      "bonus": null,
+      "question_suite": null,
+      "rappel": null,
+      "categories": [
+        "État prémoderne",
+        "État moderne",
+        "État postmoderne"
+      ],
+      "cartes": [
+        {
+          "texte": "Un État faible dont le contrôle s'effondre et qui veut acquérir du territoire",
+          "categorie": "État prémoderne"
+        },
+        {
+          "texte": "Un État centralisé et nationaliste, aux armées de masse, prêt à la guerre totale",
+          "categorie": "État moderne"
+        },
+        {
+          "texte": "Un État au pouvoir diffus, démocratique, qui accepte la transparence et la vulnérabilité mutuelle",
+          "categorie": "État postmoderne"
+        },
+        {
+          "texte": "Une économie agraire et des relations extérieures chaotiques ou religieuses",
+          "categorie": "État prémoderne"
+        },
+        {
+          "texte": "Une économie industrielle et des relations strictement interétatiques",
+          "categorie": "État moderne"
+        },
+        {
+          "texte": "Une économie de services où les acteurs non étatiques pèsent",
+          "categorie": "État postmoderne"
+        }
+      ],
+      "brut": "titre : Prémoderne, moderne ou postmoderne ? (Cooper, 1996)\ncatégories : État prémoderne / État moderne / État postmoderne\norigine : cours (critères) ; situations ajoutées\n- Un État faible dont le contrôle s'effondre et qui veut acquérir du territoire → État prémoderne\n- Un État centralisé et nationaliste, aux armées de masse, prêt à la guerre totale → État moderne\n- Un État au pouvoir diffus, démocratique, qui accepte la transparence et la vulnérabilité mutuelle → État postmoderne\n- Une économie agraire et des relations extérieures chaotiques ou religieuses → État prémoderne\n- Une économie industrielle et des relations strictement interétatiques → État moderne\n- Une économie de services où les acteurs non étatiques pèsent → État postmoderne"
+    },
+    {
+      "id": "GEO-C4-10",
+      "type": "RELIER",
+      "titre": "Pourquoi la guerre ? Les explications",
+      "consigne": null,
+      "origine": "cours",
+      "hors_cours": false,
+      "section": "le-retour-des-empires-bruno-tertrais",
+      "valide": true,
+      "bonus": null,
+      "question_suite": null,
+      "rappel": null,
+      "paires": [
+        {
+          "gauche": "John Mearsheimer",
+          "droite": "réalisme offensif ; l'Ukraine, faute de l'Occident (sommet de Bucarest, 2008)"
+        },
+        {
+          "gauche": "Robert Cooper",
+          "droite": "coexistence d'États prémodernes, modernes et postmodernes"
+        },
+        {
+          "gauche": "Thomas Lindemann",
+          "droite": "l'intérêt national découle d'un « système de croyances »"
+        },
+        {
+          "gauche": "Pierre Hassner",
+          "droite": "trois passions : la peur, l'avidité, l'honneur"
+        },
+        {
+          "gauche": "Christopher Clark",
+          "droite": "1914, l'Europe marche vers la guerre « comme des somnambules »"
+        },
+        {
+          "gauche": "Badie et Vidal",
+          "droite": "guerres nées de la décomposition des États au Sud"
+        },
+        {
+          "gauche": "Bruno Tertrais (2023)",
+          "droite": "retour des empires : Chine et Russie, « néo-empires »"
+        }
+      ],
+      "brut": "titre : Pourquoi la guerre ? Les explications\norigine : cours\n- John Mearsheimer ⇄ réalisme offensif ; l'Ukraine, faute de l'Occident (sommet de Bucarest, 2008)\n- Robert Cooper ⇄ coexistence d'États prémodernes, modernes et postmodernes\n- Thomas Lindemann ⇄ l'intérêt national découle d'un « système de croyances »\n- Pierre Hassner ⇄ trois passions : la peur, l'avidité, l'honneur\n- Christopher Clark ⇄ 1914, l'Europe marche vers la guerre « comme des somnambules »\n- Badie et Vidal ⇄ guerres nées de la décomposition des États au Sud\n- Bruno Tertrais (2023) ⇄ retour des empires : Chine et Russie, « néo-empires »"
+    },
+    {
+      "id": "GEO-C4-11",
+      "type": "CALCUL",
+      "titre": "La dépendance relative",
+      "consigne": null,
+      "origine": "cours (formule) ; données ajoutées",
+      "hors_cours": true,
+      "section": "interdependance-bilaterale-et-multilater",
+      "valide": true,
+      "bonus": null,
+      "question_suite": "si A développe son commerce avec d'autres pays, que devient le risque de guerre avec B ? → il augmente : le coût d'opportunité baisse car les échanges peuvent être réorientés (Martin, Mayer & Thoenig, 2008)",
+      "rappel": null,
+      "formule": "dépendance relative de A envers B = (Xab + Mab) / (Xa + Ma)",
+      "exemple": "A exporte 40 et importe 20 avec B ; son commerce total vaut 300 → (40 + 20) / 300 = 20 %",
+      "generateur": "commerce bilatéral 5 à 200 ; commerce total 100 à 2 000 (supérieur au bilatéral)",
+      "reponse": null,
+      "paires": [],
+      "tolerance_texte": "0,5 point",
+      "tolerance": {
+        "valeur": 0.5,
+        "relative": false
+      },
+      "recette": true,
+      "brut": "titre : La dépendance relative\nformule : dépendance relative de A envers B = (Xab + Mab) / (Xa + Ma)\nexemple : A exporte 40 et importe 20 avec B ; son commerce total vaut 300 → (40 + 20) / 300 = 20 %\ngénérateur : commerce bilatéral 5 à 200 ; commerce total 100 à 2 000 (supérieur au bilatéral)\nquestion suite : si A développe son commerce avec d'autres pays, que devient le risque de guerre avec B ? → il augmente : le coût d'opportunité baisse car les échanges peuvent être réorientés (Martin, Mayer & Thoenig, 2008)\ntolérance : 0,5 point\norigine : cours (formule) ; données ajoutées"
+    },
+    {
+      "id": "GEO-C4-12",
+      "type": "TRIER",
+      "titre": "Qu'est-ce qui maintient la paix ?",
+      "consigne": null,
+      "origine": "cours ; deux situations ajoutées",
+      "hors_cours": true,
+      "section": "les-explications-realistes-de-la-paix",
+      "valide": true,
+      "bonus": null,
+      "question_suite": null,
+      "rappel": null,
+      "categories": [
+        "Interdépendance commerciale",
+        "Équilibre des puissances",
+        "Stabilité hégémonique",
+        "Dissuasion nucléaire"
+      ],
+      "cartes": [
+        {
+          "texte": "Deux pays voisins font l'essentiel de leur commerce ensemble : une guerre leur coûterait trop cher",
+          "categorie": "Interdépendance commerciale"
+        },
+        {
+          "texte": "La crise d'Agadir (1911) se règle par un traité franco-allemand",
+          "categorie": "Interdépendance commerciale"
+        },
+        {
+          "texte": "Plusieurs États s'allient pour empêcher qu'un seul domine",
+          "categorie": "Équilibre des puissances"
+        },
+        {
+          "texte": "La guerre froide : aucun des deux blocs ne peut l'emporter",
+          "categorie": "Équilibre des puissances"
+        },
+        {
+          "texte": "Un hégémon fournit la sécurité, le libre-échange et une monnaie stable",
+          "categorie": "Stabilité hégémonique"
+        },
+        {
+          "texte": "La Pax Britannica au XIXe siècle",
+          "categorie": "Stabilité hégémonique"
+        },
+        {
+          "texte": "L'arme nucléaire, « bien public mondial » selon Tertrais",
+          "categorie": "Dissuasion nucléaire"
+        }
+      ],
+      "brut": "titre : Qu'est-ce qui maintient la paix ?\ncatégories : Interdépendance commerciale / Équilibre des puissances / Stabilité hégémonique / Dissuasion nucléaire\norigine : cours ; deux situations ajoutées\n- Deux pays voisins font l'essentiel de leur commerce ensemble : une guerre leur coûterait trop cher → Interdépendance commerciale\n- La crise d'Agadir (1911) se règle par un traité franco-allemand → Interdépendance commerciale\n- Plusieurs États s'allient pour empêcher qu'un seul domine → Équilibre des puissances\n- La guerre froide : aucun des deux blocs ne peut l'emporter → Équilibre des puissances\n- Un hégémon fournit la sécurité, le libre-échange et une monnaie stable → Stabilité hégémonique\n- La Pax Britannica au XIXe siècle → Stabilité hégémonique\n- L'arme nucléaire, « bien public mondial » selon Tertrais → Dissuasion nucléaire"
+    },
+    {
+      "id": "GEO-C4-13",
+      "type": "TRIER",
+      "titre": "Les complexes de Bouthoul (Avoir la paix, 1967)",
+      "consigne": null,
+      "origine": "cours (complexes) ; situations ajoutées",
+      "hors_cours": true,
+      "section": "gaston-bouthoul-avoir-la-paix-1967",
+      "valide": true,
+      "bonus": null,
+      "question_suite": "pour Bouthoul, qu'est-ce que la paix ? → un équilibre dynamique et précaire, « fragile comme la santé », pas l'absence de guerre",
+      "rappel": null,
+      "categories": [
+        "Complexe d'Abraham",
+        "Complexe du bouc émissaire",
+        "Complexe de Damoclès"
+      ],
+      "cartes": [
+        {
+          "texte": "Une génération envoie sa jeunesse se sacrifier à la guerre",
+          "categorie": "Complexe d'Abraham"
+        },
+        {
+          "texte": "Un régime rend une minorité responsable de tous les malheurs du pays",
+          "categorie": "Complexe du bouc émissaire"
+        },
+        {
+          "texte": "Une société vit sous une menace permanente qui l'angoisse",
+          "categorie": "Complexe de Damoclès"
+        }
+      ],
+      "brut": "titre : Les complexes de Bouthoul (Avoir la paix, 1967)\ncatégories : Complexe d'Abraham / Complexe du bouc émissaire / Complexe de Damoclès\norigine : cours (complexes) ; situations ajoutées\n- Une génération envoie sa jeunesse se sacrifier à la guerre → Complexe d'Abraham\n- Un régime rend une minorité responsable de tous les malheurs du pays → Complexe du bouc émissaire\n- Une société vit sous une menace permanente qui l'angoisse → Complexe de Damoclès\nquestion bonus : pour Bouthoul, qu'est-ce que la paix ? → un équilibre dynamique et précaire, « fragile comme la santé », pas l'absence de guerre"
+    },
+    {
+      "id": "GEO-C4-14",
+      "type": "TRIER",
+      "titre": "Rodrik & Walt : dans quelle catégorie ? (2022)",
+      "consigne": null,
+      "origine": "cours ; deux situations ajoutées",
+      "hors_cours": true,
+      "section": "rodrik-walt-batir-un-ordre-mondial-plus",
+      "valide": true,
+      "bonus": null,
+      "question_suite": null,
+      "rappel": null,
+      "categories": [
+        "Actions interdites",
+        "Actions miroirs",
+        "Actions unilatérales bénéfiques",
+        "Actions collectives"
+      ],
+      "cartes": [
+        {
+          "texte": "Aucun État ne doit envahir son voisin : c'est prohibé par l'ONU",
+          "categorie": "Actions interdites"
+        },
+        {
+          "texte": "Deux pays réduisent leurs arsenaux en même temps",
+          "categorie": "Actions miroirs"
+        },
+        {
+          "texte": "Un accord commercial avec concessions réciproques",
+          "categorie": "Actions miroirs"
+        },
+        {
+          "texte": "Un pays fixe ses propres règles sur ses données tant qu'elles ne sont pas interdites",
+          "categorie": "Actions unilatérales bénéfiques"
+        },
+        {
+          "texte": "Le traité de non-prolifération (TNP)",
+          "categorie": "Actions collectives"
+        },
+        {
+          "texte": "Lutter ensemble contre le réchauffement climatique pour éviter le free-riding",
+          "categorie": "Actions collectives"
+        }
+      ],
+      "brut": "titre : Rodrik & Walt : dans quelle catégorie ? (2022)\ncatégories : Actions interdites / Actions miroirs / Actions unilatérales bénéfiques / Actions collectives\norigine : cours ; deux situations ajoutées\n- Aucun État ne doit envahir son voisin : c'est prohibé par l'ONU → Actions interdites\n- Deux pays réduisent leurs arsenaux en même temps → Actions miroirs\n- Un accord commercial avec concessions réciproques → Actions miroirs\n- Un pays fixe ses propres règles sur ses données tant qu'elles ne sont pas interdites → Actions unilatérales bénéfiques\n- Le traité de non-prolifération (TNP) → Actions collectives\n- Lutter ensemble contre le réchauffement climatique pour éviter le free-riding → Actions collectives"
+    },
+    {
+      "id": "GEO-C4-15",
+      "type": "CARTE",
+      "titre": "La carte de la guerre et de la paix (2025-2026)",
+      "consigne": "Étape 1 : place l'arc de crises africain. Étape 2 : place les points chauds d'escalade. Étape 3 : place la tête et la queue du Global Peace Index 2025.",
+      "origine": "cours",
+      "hors_cours": false,
+      "section": "c-guerre-improbable-paix-impossible",
+      "valide": true,
+      "bonus": null,
+      "question_suite": "dépenses militaires mondiales en 2024 et objectif OTAN → plus de 2 700 Md$ (record, SIPRI) ; 3,5 % du PIB + 1,5 % de dépenses liées",
+      "rappel": null,
+      "niveau": "pays",
+      "niveau_texte": "pays / zone",
+      "lieux": [
+        {
+          "element": "Arc de crises africain",
+          "groupe": null,
+          "reponses": [
+            "Soudan",
+            "Sahel",
+            "RDC",
+            "Nigeria",
+            "Somalie"
+          ],
+          "reponse_texte": "Soudan, Sahel, RDC, Nigeria, Somalie",
+          "indice": null
+        },
+        {
+          "element": "Points chauds d'escalade",
+          "groupe": null,
+          "reponses": [
+            "Cachemire",
+            "Soudan du Sud",
+            "Éthiopie / Érythrée",
+            "RDC",
+            "Syrie"
+          ],
+          "reponse_texte": "Cachemire, Soudan du Sud, Éthiopie / Érythrée, RDC, Syrie (+ Ukraine, Sahel)",
+          "indice": "+ Ukraine, Sahel"
+        },
+        {
+          "element": "Les plus pacifiques",
+          "groupe": null,
+          "reponses": [
+            "Islande (1re)",
+            "Irlande",
+            "Nouvelle-Zélande",
+            "Autriche",
+            "Suisse"
+          ],
+          "reponse_texte": "Islande (1re), Irlande, Nouvelle-Zélande, Autriche, Suisse",
+          "indice": null
+        },
+        {
+          "element": "Les moins pacifiques",
+          "groupe": null,
+          "reponses": [
+            "Soudan",
+            "Ukraine",
+            "Russie"
+          ],
+          "reponse_texte": "Soudan, Ukraine, Russie (163e et dernière)",
+          "indice": "163e et dernière"
+        }
+      ],
+      "reglage_carte": true,
+      "brut": "titre : La carte de la guerre et de la paix (2025-2026)\nconsigne : Étape 1 : place l'arc de crises africain. Étape 2 : place les points chauds d'escalade. Étape 3 : place la tête et la queue du Global Peace Index 2025.\nniveau : pays / zone\norigine : cours\n- Arc de crises africain → Soudan, Sahel, RDC, Nigeria, Somalie\n- Points chauds d'escalade → Cachemire, Soudan du Sud, Éthiopie / Érythrée, RDC, Syrie (+ Ukraine, Sahel)\n- Les plus pacifiques → Islande (1re), Irlande, Nouvelle-Zélande, Autriche, Suisse\n- Les moins pacifiques → Soudan, Ukraine, Russie (163e et dernière)\nquestion bonus : dépenses militaires mondiales en 2024 et objectif OTAN → plus de 2 700 Md$ (record, SIPRI) ; 3,5 % du PIB + 1,5 % de dépenses liées"
+    },
+    {
+      "id": "GEO-C4-16",
+      "type": "RELIER",
+      "titre": "Penser la paix",
+      "consigne": null,
+      "origine": "cours",
+      "hors_cours": false,
+      "section": "c-guerre-improbable-paix-impossible",
+      "valide": true,
+      "bonus": null,
+      "question_suite": null,
+      "rappel": null,
+      "paires": [
+        {
+          "gauche": "John Locke",
+          "droite": "l'anarchie n'implique pas la guerre"
+        },
+        {
+          "gauche": "Andrew Moravcsik",
+          "droite": "la mondialisation, force fondamentale de la politique mondiale"
+        },
+        {
+          "gauche": "Martin, Mayer & Thoenig (2008)",
+          "droite": "le commerce multilatéral accroît le risque de conflit"
+        },
+        {
+          "gauche": "Kindleberger et Gilpin",
+          "droite": "la stabilité hégémonique"
+        },
+        {
+          "gauche": "Gaston Bouthoul",
+          "droite": "la paix, « fragile comme la santé »"
+        },
+        {
+          "gauche": "Rodrik & Walt",
+          "droite": "un ordre fondé sur 4 catégories d'actions"
+        },
+        {
+          "gauche": "Lawrence Freedman",
+          "droite": "les prédictions sur la guerre future sont presque toujours fausses"
+        },
+        {
+          "gauche": "Steven Pinker",
+          "droite": "nous vivons l'époque la moins violente de l'histoire"
+        }
+      ],
+      "brut": "titre : Penser la paix\norigine : cours\n- John Locke ⇄ l'anarchie n'implique pas la guerre\n- Andrew Moravcsik ⇄ la mondialisation, force fondamentale de la politique mondiale\n- Martin, Mayer & Thoenig (2008) ⇄ le commerce multilatéral accroît le risque de conflit\n- Kindleberger et Gilpin ⇄ la stabilité hégémonique\n- Gaston Bouthoul ⇄ la paix, « fragile comme la santé »\n- Rodrik & Walt ⇄ un ordre fondé sur 4 catégories d'actions\n- Lawrence Freedman ⇄ les prédictions sur la guerre future sont presque toujours fausses\n- Steven Pinker ⇄ nous vivons l'époque la moins violente de l'histoire"
+    }
+  ],
+  "alertes": {
+    "erreurs": [],
+    "avertissements": []
+  }
+}

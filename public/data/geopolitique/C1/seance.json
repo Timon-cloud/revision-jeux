@@ -1,0 +1,2412 @@
+{
+  "matiere": "Géopolitique",
+  "matiere_id": "geopolitique",
+  "seance": "C1",
+  "fichier": "Geopolitique_C1-C6_annote.docx",
+  "titre_cours": "Grands enjeux de géopolitique",
+  "titre_seance": "Cours 1 — Qu’est-ce que la géopolitique ?",
+  "legende": {
+    "texte": [
+      "Ce document est un cours annoté pour générer des jeux de révision (type JetPunk). Il regroupe plusieurs cours de Grands enjeux de géopolitique ; chaque cours commence par son Titre et son Sous-titre.",
+      "Tout ce qui est entre [[JEU id | TYPE]] et [[/JEU]] est une annotation de jeu ; tout le reste est le cours. Chaque jeu porte sur la partie du cours juste au-dessus de lui.",
+      "Identifiants : GEO-Cn-xx (GEO = géopolitique, n = numéro du cours).",
+      "Champs communs : titre, consigne, origine (cours = tiré du cours ; ajouté = situation, donnée ou fait qui ne vient pas du cours, à vérifier).",
+      "Listes : une ligne par élément, qui commence par « - ». Images : « image » donne le nom du fichier dans word/media/ de ce .docx (ex. image5.png).",
+      "CITER = tout citer avec chrono, réservé aux listes à savoir mot pour mot. Champs : chrono (secondes), ordre (oui/non). Réponses : « - réponse || variantes acceptées séparées par / ». Correction tolérante (casse, accents, petites fautes).",
+      "TROUS = texte à trous. Les mots entre {accolades} disparaissent ; le joueur les tape ou les choisit parmi les mots retirés + distracteurs.",
+      "RELIER = deux colonnes. « - gauche ⇄ droite ».",
+      "TRIER = ranger des situations concrètes dans des catégories. « catégories : A / B » puis « - situation → catégorie ».",
+      "CLASSER = ordonner des chiffres ou des dates. Champs : critère, sens. « - élément = valeur ». Les ex aequo sont acceptés dans les deux ordres.",
+      "CAS = cas pratique à choix. Champs : énoncé, choix (« - A) … »), bonne, explication.",
+      "ANALYSE = reconstituer problème → cause → solution → résultat à partir d'étiquettes mélangées.",
+      "CALCUL = calcul express. Champs : formule, exemple, générateur (plages pour créer de nouvelles données), tolérance. Peut commencer par une étape « relier » (lignes « ⇄ »).",
+      "ERREUR = trouver l'erreur. Champs : texte, puis « - passage fautif → correction ».",
+      "CARTE = placer sur une carte. Champs : niveau (pays / zone / ville / point). « - élément → lieu ». Peut avoir plusieurs étapes (champ consigne).",
+      "SCHEMA = compléter un schéma. Champs : image (ou « à dessiner »), conseil, puis « - étiquette → emplacement ».",
+      "GRAPHIQUE = lire un graphique comme un cas pratique. Champs : image (ou « à tracer »), puis « - question → réponse ».",
+      "Champ facultatif « question bonus : question → réponse » : une question posée à la fin du jeu."
+    ],
+    "types": [
+      "CITER",
+      "TROUS",
+      "RELIER",
+      "TRIER",
+      "CLASSER",
+      "CAS",
+      "ANALYSE",
+      "CALCUL",
+      "ERREUR",
+      "CARTE",
+      "SCHEMA",
+      "GRAPHIQUE"
+    ],
+    "langue": "fr"
+  },
+  "sections": [
+    {
+      "id": "sommaire",
+      "titre": "Sommaire",
+      "niveau": 1,
+      "chemin": [
+        "Sommaire"
+      ],
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "1. Une géopolitique, des géopolitiques"
+        },
+        {
+          "type": "paragraphe",
+          "texte": "A. Une géopolitique matérialiste au service de la puissance"
+        },
+        {
+          "type": "paragraphe",
+          "texte": "B. Une géopolitique anti-déterministe en quête de compréhension"
+        },
+        {
+          "type": "paragraphe",
+          "texte": "C. Une géopolitique critique en quête de dévoilement"
+        },
+        {
+          "type": "paragraphe",
+          "texte": "2. La géopolitique, une science physique et humaine"
+        },
+        {
+          "type": "paragraphe",
+          "texte": "A. Le cadre spatial : la géographie"
+        },
+        {
+          "type": "paragraphe",
+          "texte": "B. Le cadre temporel : l’histoire"
+        },
+        {
+          "type": "paragraphe",
+          "texte": "C. Le cadre politique : agents et structures"
+        },
+        {
+          "type": "paragraphe",
+          "texte": "3. L’analyse géopolitique"
+        },
+        {
+          "type": "paragraphe",
+          "texte": "A. Notre géopolitique : une géopolitique intégrale entre rivalités et coopérations"
+        },
+        {
+          "type": "paragraphe",
+          "texte": "B. Une grille d’analyse géopolitique"
+        },
+        {
+          "type": "paragraphe",
+          "texte": "C. Le dossier ukrainien au prisme d’une matrice géopolitique"
+        }
+      ]
+    },
+    {
+      "id": "1-une-geopolitique-des-geopolitiques",
+      "titre": "1. Une géopolitique, des géopolitiques",
+      "niveau": 1,
+      "chemin": [
+        "1. Une géopolitique, des géopolitiques"
+      ],
+      "contenu": []
+    },
+    {
+      "id": "a-une-geopolitique-materialiste-au-servi",
+      "titre": "A. Une géopolitique matérialiste au service de la puissance",
+      "niveau": 2,
+      "chemin": [
+        "1. Une géopolitique, des géopolitiques",
+        "A. Une géopolitique matérialiste au service de la puissance"
+      ],
+      "contenu": []
+    },
+    {
+      "id": "un-illustre-precurseur-leibniz",
+      "titre": "Un illustre précurseur : Leibniz",
+      "niveau": 3,
+      "chemin": [
+        "1. Une géopolitique, des géopolitiques",
+        "A. Une géopolitique matérialiste au service de la puissance",
+        "Un illustre précurseur : Leibniz"
+      ],
+      "contenu": [
+        {
+          "type": "puce",
+          "niveau": 1,
+          "texte": "Leibniz (1646-1716) : polymathe (philosophe, juriste, mathématicien, diplomate), figure de la Frühaufklärung."
+        },
+        {
+          "type": "puce",
+          "niveau": 1,
+          "texte": "1679, plan d’une Encyclopédie : une section d’abord nommée « cosmopolitique » (cosmopolitica), terme raturé au profit de « géopolitique » (geopolitica) (F. Louis, 2014)."
+        },
+        {
+          "type": "puce",
+          "niveau": 1,
+          "texte": "Hésitation : cosmopolitique = harmonie du cosmos, « paix perpétuelle » ; géopolitique = frictions territoriales, rapports de force entre amis et ennemis."
+        },
+        {
+          "type": "citation",
+          "texte": "[La géopolitique] porte sur l’état de notre Terre relativement au genre humain et comprend l’histoire universelle et la géographie civile."
+        },
+        {
+          "type": "citation",
+          "texte": "— Leibniz, cité par F. Louis, Les grands théoriciens de la géopolitique, 2014"
+        },
+        {
+          "type": "puce",
+          "niveau": 1,
+          "texte": "Aparté : devise des Lumières selon Kant, « Sapere aude ! » = « Ose savoir ! » (Qu’est-ce que les Lumières ?, 1784)."
+        }
+      ]
+    },
+    {
+      "id": "caveat-theorie-pseudo-theorie-ou-doctrin",
+      "titre": "Caveat : théorie, pseudo-théorie ou doctrine ?",
+      "niveau": 3,
+      "chemin": [
+        "1. Une géopolitique, des géopolitiques",
+        "A. Une géopolitique matérialiste au service de la puissance",
+        "Caveat : théorie, pseudo-théorie ou doctrine ?"
+      ],
+      "contenu": [
+        {
+          "type": "puce",
+          "niveau": 1,
+          "texte": "Lebensraum, Heartland, Rimland, sea power : allure de lois de l’espace, mais aucune n’en est une."
+        },
+        {
+          "type": "puce",
+          "niveau": 1,
+          "texte": "Tripartition de Raymond Aron (« Qu’est-ce qu’une théorie des relations internationales ? », 1967) :"
+        },
+        {
+          "type": "tableau",
+          "lignes": [
+            [
+              "Notion",
+              "Définition (Aron, 1967)"
+            ],
+            [
+              "Théorie",
+              "Un système d’hypothèses explicites et réfutables."
+            ],
+            [
+              "Pseudo-théorie",
+              "A la forme d’une théorie sans en avoir les preuves : monocausalité, concepts élastiques, immunité à la réfutation."
+            ],
+            [
+              "Doctrine",
+              "Un conseil au prince : guide l’action et n’a « nul privilège de vérité ou de scientificité »."
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "lecole-germanique-nationaliste-et-imperi",
+      "titre": "L’école germanique : nationaliste et impérialiste",
+      "niveau": 3,
+      "chemin": [
+        "1. Une géopolitique, des géopolitiques",
+        "A. Une géopolitique matérialiste au service de la puissance",
+        "L’école germanique : nationaliste et impérialiste"
+      ],
+      "contenu": [
+        {
+          "type": "puce",
+          "niveau": 1,
+          "texte": "Nations = organismes vivants : les plus vivaces sont appelés à s’étendre au détriment des plus faibles → justification des annexions et conquêtes par le droit du plus fort."
+        },
+        {
+          "type": "tableau",
+          "lignes": [
+            [
+              "Auteur",
+              "Idées clés",
+              "Statut (Aron)"
+            ],
+            [
+              "Friedrich Ratzel (1844-1904) « le fondateur »",
+              "Pprésident de la ligue pangermaniste ; Géographie politique (1898). États = êtres vivants luttant pour leur survie ; « les frontières ne sont que le reflet ponctuel des rapports de force ». « Lois de la croissance spatiale des États » (1896) ; notion de Lebensraum nach Osten.",
+              "Pseudo-théorie scientiste (calquée sur la biologie darwinienne)"
+            ],
+            [
+              "Rudolf Kjellén (1864-1922) « le systématiseur »",
+              "Juriste suédois ; L’État comme forme de vie (1916). Terme Geopolitik : « la science de l’État en tant qu’organisme géographique » ; l’État est sacralisé.",
+              "Pseudo-théorie portant la doctrine en germe : un organisme croît ou meurt"
+            ],
+            [
+              "Karl Haushofer (1869-1946) « le doctrinaire »",
+              "Les frontières et leur signification politique (1927) Géopolitique « science appliquée et opérationnelle » pour donner à l’Allemagne « une position de force ». Proche de Rudolf Hess (jamais membre du NSDAP) ; fonde les prétentions du IIIe Reich sur la Mitteleuropa",
+              "Doctrine devenue idéologie : l’espace érigé en but suprême, celui de la conquête"
+            ]
+          ]
+        },
+        {
+          "type": "puce",
+          "niveau": 1,
+          "texte": "Généalogie du Lebensraum :"
+        },
+        {
+          "type": "puce",
+          "niveau": 2,
+          "texte": "Malthus : croissance démographique > ressources agricoles → misère ;"
+        },
+        {
+          "type": "puce",
+          "niveau": 2,
+          "texte": "Darwin : sélection naturelle, triomphe des plus forts ;"
+        },
+        {
+          "type": "puce",
+          "niveau": 2,
+          "texte": "Ratzel : la pression démographique des peuples dynamiques engendre un besoin d’espace satisfait au détriment des plus faibles ;"
+        },
+        {
+          "type": "puce",
+          "niveau": 2,
+          "texte": "Haushofer : l’Allemagne doit étendre son emprise sur la Mitteleuropa pour contrôler l’espace vital de son peuple."
+        }
+      ]
+    },
+    {
+      "id": "la-geopolitik-discipline-honnie-apres-19",
+      "titre": "La Geopolitik, discipline honnie après 1945",
+      "niveau": 3,
+      "chemin": [
+        "1. Une géopolitique, des géopolitiques",
+        "A. Une géopolitique matérialiste au service de la puissance",
+        "La Geopolitik, discipline honnie après 1945"
+      ],
+      "contenu": [
+        {
+          "type": "puce",
+          "niveau": 1,
+          "texte": "Double disqualification :"
+        },
+        {
+          "type": "puce",
+          "niveau": 2,
+          "texte": "institutionnelle : l’enseignement de la géopolitique disparaît quasiment des universités allemandes ; le mot devient tabou ;"
+        },
+        {
+          "type": "puce",
+          "niveau": 2,
+          "texte": "épistémologique : le déterminisme géographique (faire découler mécaniquement la puissance et le droit à l’expansion de données spatiales) est discrédité, comme les autres essentialismes biologisants de l’entre-deux-guerres."
+        },
+        {
+          "type": "puce",
+          "niveau": 1,
+          "texte": "Paradoxe : l’éclipse frappe le mot plus que la démarche — Mackinder et Spykman irriguent la pensée stratégique américaine sous des intitulés neutres (strategic studies, relations internationales) ; Kissinger parle encore des « geopolitical ambitions » de Moscou."
+        }
+      ]
+    },
+    {
+      "id": "lecole-anglo-saxonne-quel-espace-pour-do",
+      "titre": "L’école anglo-saxonne : quel espace pour dominer ?",
+      "niveau": 3,
+      "chemin": [
+        "1. Une géopolitique, des géopolitiques",
+        "A. Une géopolitique matérialiste au service de la puissance",
+        "L’école anglo-saxonne : quel espace pour dominer ?"
+      ],
+      "contenu": [
+        {
+          "type": "puce",
+          "niveau": 1,
+          "texte": "Partage avec l’école allemande l’idée d’impérialisme et d’expansion de la puissance ; le débat porte sur le type d’espace de la domination : terre, mer, bordure."
+        },
+        {
+          "type": "tableau",
+          "lignes": [
+            [
+              "Auteur",
+              "Œuvre et thèse",
+              "Statut (Aron)"
+            ],
+            [
+              "Alfred Mahan (1840-1914) Puissance maritime",
+              "The Influence of Sea Power upon History (1890) ; père de la doctrine maritime des États-Unis. Supériorité historique des puissances maritimes (Athènes, Gênes, Venise, Espagne, Royaume-Uni). Prospérité américaine = « insularité » + flotte marchande et militaire",
+              "Doctrine navale : un plaidoyer pour la flotte américaine habillé d’histoire"
+            ],
+            [
+              "Halford Mackinder (1861-1947) Puissance continentale",
+              "The Geographical Pivot of History (1904) ; « The Round World » (Foreign Affairs, 1943). Moteur de l’histoire : affrontement puissances maritimes / continentales ; l’avenir appartient à qui contrôle le Heartland, pivot au cœur de l’Eurasie (espace stratégique en 1943).",
+              "Pseudo-théorie doublée d’une doctrine : la causalité est invoquée, jamais démontrée"
+            ],
+            [
+              "Nicholas Spykman (1893-1943) La bordure",
+              "The Geography of the Peace (1944). Récuse l’opposition terre/mer (la technologie fait perdre au Heartland son caractère stratégique) : pour maîtriser l’Eurasie, dominer le Rimland, zone côtière entre le Heartland et les mers riveraines.",
+              "Doctrine du Rimland : même méthode que Mackinder, conclusion inverse"
+            ]
+          ]
+        },
+        {
+          "type": "citation",
+          "texte": "Qui règne sur l’Europe orientale règne sur la terre centrale. Qui règne sur la terre centrale règne sur l’île mondiale. Qui règne sur l’île mondiale règne sur le monde."
+        },
+        {
+          "type": "citation",
+          "texte": "— Halford Mackinder, formule du Heartland"
+        },
+        {
+          "type": "citation",
+          "texte": "Qui contrôle le Rimland gouverne l’Eurasie ; qui gouverne l’Eurasie contrôle les destinées du monde."
+        },
+        {
+          "type": "citation",
+          "texte": "— Nicholas Spykman, The Geography of the Peace, 1944"
+        },
+        {
+          "type": "puce",
+          "niveau": 1,
+          "texte": "Spykman : père de la doctrine réaliste (pas de paix mondiale sans communauté de valeurs → sécurité par la suprématie géopolitique), de la géopolitique américaine et, avec Mackinder, inspirateur du containment."
+        },
+        {
+          "type": "puce",
+          "niveau": 1,
+          "texte": "Critique : Jean Gottmann y voit une simple transposition de Haushofer aux États-Unis, justifiant une politique expansionniste."
+        },
+        {
+          "type": "image",
+          "fichier": "image1.png"
+        },
+        {
+          "type": "legende",
+          "texte": "Heartland de Mackinder et Rimland de Spykman (Y. Lacoste, Hérodote, 2012)"
+        }
+      ]
+    },
+    {
+      "id": "application-le-containment-1947-1989",
+      "titre": "Application : le containment (1947-1989)",
+      "niveau": 3,
+      "chemin": [
+        "1. Une géopolitique, des géopolitiques",
+        "A. Une géopolitique matérialiste au service de la puissance",
+        "Application : le containment (1947-1989)"
+      ],
+      "contenu": [
+        {
+          "type": "puce",
+          "niveau": 1,
+          "texte": "Théorie : la clé de la domination mondiale réside dans le contrôle du Rimland, l’anneau littoral de l’« île mondiale » (Spykman)."
+        },
+        {
+          "type": "puce",
+          "niveau": 1,
+          "texte": "Application : containment (endiguement) de l’URSS formulé par George Kennan (1947) ; la ligne Est-Ouest épouse la bordure de l’Eurasie, verrouillée par un chapelet de pactes :"
+        },
+        {
+          "type": "puce",
+          "niveau": 2,
+          "texte": "OTAN (1949), Pacte de Bagdad (1955, devenu CENTO en 1959, soutenu par Washington sans adhésion formelle), OTASE (Manille, 1954), ANZUS (1951) ;"
+        },
+        {
+          "type": "puce",
+          "niveau": 2,
+          "texte": "traités bilatéraux avec le Japon (1951), la Corée du Sud (1953) et Taïwan (1954)."
+        },
+        {
+          "type": "puce",
+          "niveau": 1,
+          "texte": "Limites : brèches dans le Rimland — l’Inde non alignée, l’OTASE dissoute (1977), la bascule de l’Iran (1979) ; le tiers-monde cherche une « troisième voie » (Bandung 1955, Alger 1973)."
+        }
+      ]
+    },
+    {
+      "id": "illustration-contemporaine-la-nouvelle-t",
+      "titre": "Illustration contemporaine : la nouvelle thalassocratie chinoise",
+      "niveau": 3,
+      "chemin": [
+        "1. Une géopolitique, des géopolitiques",
+        "A. Une géopolitique matérialiste au service de la puissance",
+        "Illustration contemporaine : la nouvelle thalassocratie chinoise"
+      ],
+      "contenu": [
+        {
+          "type": "puce",
+          "niveau": 1,
+          "texte": "Revendication de la « ligne en neuf traits » (1948, enrichie d’un 10e trait en 2013) sur presque toute la mer de Chine méridionale."
+        },
+        {
+          "type": "puce",
+          "niveau": 1,
+          "texte": "Objectif de prise de Taïwan ; contrôle de la « première chaîne d’îles »."
+        },
+        {
+          "type": "puce",
+          "niveau": 1,
+          "texte": "Poldérisation du récif de Fiery Cross (Spratleys) : à partir de 2014, les dragues chinoises y gagnent une île d’env. 3 km avec piste d’atterrissage et port."
+        },
+        {
+          "type": "image",
+          "fichier": "image2.png"
+        },
+        {
+          "type": "legende",
+          "texte": "Routes maritimes, ZEE conflictuelles et « première chaîne d’îles » (Le Grand Continent, 2026)"
+        }
+      ]
+    },
+    {
+      "id": "b-une-geopolitique-anti-deterministe-en",
+      "titre": "B. Une géopolitique anti-déterministe en quête de compréhension",
+      "niveau": 2,
+      "chemin": [
+        "1. Une géopolitique, des géopolitiques",
+        "B. Une géopolitique anti-déterministe en quête de compréhension"
+      ],
+      "contenu": []
+    },
+    {
+      "id": "lecole-francaise-le-possibilisme-contre",
+      "titre": "L’école française : le possibilisme contre le déterminisme",
+      "niveau": 3,
+      "chemin": [
+        "1. Une géopolitique, des géopolitiques",
+        "B. Une géopolitique anti-déterministe en quête de compréhension",
+        "L’école française : le possibilisme contre le déterminisme"
+      ],
+      "contenu": [
+        {
+          "type": "puce",
+          "niveau": 1,
+          "texte": "Longtemps jugée moins importante, mais originale : contre la géopolitique allemande, elle insiste sur le libre arbitre des acteurs et la microgéographie."
+        },
+        {
+          "type": "puce",
+          "niveau": 1,
+          "texte": "Paul Vidal de la Blache (1845-1918) : fondateur de l’école française de géographie, père de la géographie humaine et du possibilisme."
+        },
+        {
+          "type": "puce",
+          "niveau": 2,
+          "texte": "Les déterminismes naturels ne sont que des possibilités réalisées par l’action humaine (océans, montagnes, fleuves : liens ou obstacles selon les techniques)."
+        },
+        {
+          "type": "puce",
+          "niveau": 2,
+          "texte": "Jacques Ancel (1879-1943) : premier universitaire français à employer « géopolitique » dans un ouvrage éponyme (1936)."
+        },
+        {
+          "type": "puce",
+          "niveau": 2,
+          "texte": "Géographie des frontières (1936) : refus de la frontière naturelle ; la frontière naît de la rencontre de groupes humains qui atteignent un équilibre et la reconnaissent (langue, culture, représentations)."
+        },
+        {
+          "type": "puce",
+          "niveau": 1,
+          "texte": "Yves Lacoste (1929-2026) : fondateur de la revue Hérodote (1976) et de l’Institut français de géopolitique (2002) ; réintroduit le terme alors frappé d’anathème ; insiste sur les représentations de l’espace qu’ont les acteurs."
+        }
+      ]
+    },
+    {
+      "id": "limportance-capitale-des-representations",
+      "titre": "L’importance capitale des représentations",
+      "niveau": 3,
+      "chemin": [
+        "1. Une géopolitique, des géopolitiques",
+        "B. Une géopolitique anti-déterministe en quête de compréhension",
+        "L’importance capitale des représentations"
+      ],
+      "contenu": [
+        {
+          "type": "citation",
+          "texte": "Le rôle des idées - même fausses - est capital en géopolitique, car ce sont elles qui expliquent les projets et qui, autant que les données matérielles, déterminent le choix des stratégies."
+        },
+        {
+          "type": "citation",
+          "texte": "— Yves Lacoste, cité par Florian Louis, 2018"
+        }
+      ]
+    },
+    {
+      "id": "un-pas-de-cote-sociologique-le-polytheis",
+      "titre": "Un pas de côté sociologique : le « polythéisme des valeurs » (Max Weber)",
+      "niveau": 3,
+      "chemin": [
+        "1. Une géopolitique, des géopolitiques",
+        "B. Une géopolitique anti-déterministe en quête de compréhension",
+        "Un pas de côté sociologique : le « polythéisme des valeurs » (Max Weber)"
+      ],
+      "contenu": [
+        {
+          "type": "puce",
+          "niveau": 1,
+          "texte": "Max Weber (1864-1920) : père de la sociologie « compréhensive » (idéaltype, monopole de la violence physique légitime) ; concept formulé dans La vocation du savant."
+        },
+        {
+          "type": "puce",
+          "niveau": 1,
+          "texte": "La raison n’atteint la vérité que dans le champ des sciences ; face aux questions morales, politiques (donc géopolitiques), elle est démunie."
+        },
+        {
+          "type": "puce",
+          "niveau": 1,
+          "texte": "Les jugements de valeur relèvent de choix personnels (« décisionnisme ») : valeurs indécidables rationnellement → relativisme, qui peut dégénérer en « guerre des dieux »."
+        },
+        {
+          "type": "puce",
+          "niveau": 1,
+          "texte": "D’où la nécessité d’interroger les valeurs et les représentations des acteurs."
+        }
+      ]
+    },
+    {
+      "id": "un-exemple-la-geopolitique-des-emotions",
+      "titre": "Un exemple : la géopolitique des émotions (Dominique Moïsi)",
+      "niveau": 3,
+      "chemin": [
+        "1. Une géopolitique, des géopolitiques",
+        "B. Une géopolitique anti-déterministe en quête de compréhension",
+        "Un exemple : la géopolitique des émotions (Dominique Moïsi)"
+      ],
+      "contenu": [
+        {
+          "type": "puce",
+          "niveau": 1,
+          "texte": "Dominique Moïsi (1946-), Le Triomphe des émotions (2024) : trois ensembles, chacun dominé par une émotion."
+        },
+        {
+          "type": "tableau",
+          "lignes": [
+            [
+              "Ensemble",
+              "Émotion dominante",
+              "Origine"
+            ],
+            [
+              "Occident global",
+              "La peur",
+              "Peur du déclin, du terrorisme, des changements démographiques et technologiques rapides"
+            ],
+            [
+              "Orient global",
+              "La colère",
+              "Humiliation perçue, frustrations face à l’ordre mondial actuel"
+            ],
+            [
+              "Sud global",
+              "Le ressentiment (et l’espoir)",
+              "Inégalités économiques, injustices historiques ; espoir d’un avenir meilleur"
+            ]
+          ]
+        },
+        {
+          "type": "puce",
+          "niveau": 1,
+          "texte": "La peur → repli et protectionnisme ; la colère → conflits et tensions."
+        },
+        {
+          "type": "puce",
+          "niveau": 1,
+          "texte": "Remet en cause l’idée de relations internationales guidées par la seule rationalité et les intérêts stratégiques."
+        }
+      ]
+    },
+    {
+      "id": "c-une-geopolitique-critique-en-quete-de",
+      "titre": "C. Une géopolitique critique en quête de dévoilement",
+      "niveau": 2,
+      "chemin": [
+        "1. Une géopolitique, des géopolitiques",
+        "C. Une géopolitique critique en quête de dévoilement"
+      ],
+      "contenu": [
+        {
+          "type": "puce",
+          "niveau": 1,
+          "texte": "Radicalisation de l’idée de représentation : comprendre les politiques internationales par l’analyse des discours qui les sous-tendent."
+        },
+        {
+          "type": "puce",
+          "niveau": 1,
+          "texte": "Le discours géopolitique n’est pas une description neutre du monde mais un discours qui cherche à imposer sa propre vérité."
+        },
+        {
+          "type": "citation",
+          "texte": "Concisely defined, critical geopolitics seeks to reveal the hidden politics of geopolitical knowledge. (…) It treats geopolitics as a discourse (…) It treats the production of geopolitical discourses as a part of politics itself and not as a neutral and detached description of a transparent, objective reality."
+        },
+        {
+          "type": "citation",
+          "texte": "— Gearóid Ó Tuathail (Gerard Toal), The Geopolitics Reader, 1998"
+        }
+      ]
+    },
+    {
+      "id": "formalisation-les-trois-discours-geopoli",
+      "titre": "Formalisation : les trois discours géopolitiques",
+      "niveau": 3,
+      "chemin": [
+        "1. Une géopolitique, des géopolitiques",
+        "C. Une géopolitique critique en quête de dévoilement",
+        "Formalisation : les trois discours géopolitiques"
+      ],
+      "contenu": [
+        {
+          "type": "puce",
+          "niveau": 1,
+          "texte": "Chaîne : structures de l’État (histoire, géographie, identité) → culture géopolitique (imaginaires, traditions) → trois discours."
+        },
+        {
+          "type": "tableau",
+          "lignes": [
+            [
+              "",
+              "Géopolitique formelle",
+              "Géopolitique pratique",
+              "Géopolitique populaire"
+            ],
+            [
+              "Vecteurs",
+              "Think tanks, universités, textes savants (strategic studies, doctrines)",
+              "Bureaucratie de la politique étrangère, institutions politiques, discours et actions d’État",
+              "Médias de masse, cinéma, séries, romans, BD, télévision, jeux vidéo"
+            ]
+          ]
+        },
+        {
+          "type": "image",
+          "fichier": "image3.png"
+        },
+        {
+          "type": "legende",
+          "texte": "Critical geopolitics : des structures de l’État à la culture géopolitique, puis aux trois discours (Ó Tuathail et Dalby, 1998)"
+        }
+      ]
+    },
+    {
+      "id": "2-la-geopolitique-une-science-physique-e",
+      "titre": "2. La géopolitique, une science physique et humaine",
+      "niveau": 1,
+      "chemin": [
+        "2. La géopolitique, une science physique et humaine"
+      ],
+      "contenu": []
+    },
+    {
+      "id": "a-le-cadre-spatial-la-geographie",
+      "titre": "A. Le cadre spatial : la géographie",
+      "niveau": 2,
+      "chemin": [
+        "2. La géopolitique, une science physique et humaine",
+        "A. Le cadre spatial : la géographie"
+      ],
+      "contenu": [
+        {
+          "type": "puce",
+          "niveau": 1,
+          "texte": "Géographie : science sociale qui étudie le rapport des sociétés humaines à leurs espaces (du grec geographia, « écriture de la Terre ») ; longtemps simple description, elle pense aujourd’hui l’espace comme un construit des sociétés (dimension politique et culturelle)."
+        },
+        {
+          "type": "puce",
+          "niveau": 1,
+          "texte": "Père : Hérodote (v. 480 – v. 425 av. J.-C.), Enquêtes."
+        },
+        {
+          "type": "puce",
+          "niveau": 1,
+          "texte": "Yves Lacoste, La géographie, ça sert, d’abord, à faire la guerre (1976) : la « géographie des professeurs » (scolaire, rébarbative) vs la « géographie des états-majors », savoir stratégique des minorités dirigeantes."
+        }
+      ]
+    },
+    {
+      "id": "les-notions-geographiques-fondamentales",
+      "titre": "Les notions géographiques fondamentales",
+      "niveau": 3,
+      "chemin": [
+        "2. La géopolitique, une science physique et humaine",
+        "A. Le cadre spatial : la géographie",
+        "Les notions géographiques fondamentales"
+      ],
+      "contenu": [
+        {
+          "type": "puce",
+          "niveau": 1,
+          "texte": "Territoire : au sens large, une portion d’espace appropriée."
+        },
+        {
+          "type": "puce",
+          "niveau": 2,
+          "texte": "Le Berre (1995) : trois éléments — la domination (un pouvoir), l’aire contrôlée, les limites."
+        },
+        {
+          "type": "puce",
+          "niveau": 2,
+          "texte": "Baud, Bourgeat et Bras : trois sens — découpage administratif, espace étatique, espace socialisé approprié par ses habitants."
+        },
+        {
+          "type": "citation",
+          "texte": "La notion de territoire est donc à la fois juridique, sociale et culturelle, et même affective. Le territoire implique toujours une appropriation de l’espace : il est autre chose que l’espace."
+        },
+        {
+          "type": "citation",
+          "texte": "— Roger Brunet et Hervé Théry, cités par Géoconfluences"
+        },
+        {
+          "type": "puce",
+          "niveau": 1,
+          "texte": "Frontière : enveloppe externe d’un territoire, ligne continue apparue avec les États modernes westphaliens (avant : des « marches » incertaines)."
+        },
+        {
+          "type": "puce",
+          "niveau": 2,
+          "texte": "Coupure ou couture, plus ou moins fermée ; s’accompagne de discontinuités, d’effets de seuil et de gradients."
+        },
+        {
+          "type": "puce",
+          "niveau": 2,
+          "texte": "Jamais « naturelle » : toujours conventionnelle ; aussi une interface (stimulation, compétition)."
+        },
+        {
+          "type": "puce",
+          "niveau": 2,
+          "texte": "Boundary (limite administrative) vs frontier (front pionnier, F. J. Turner, 1893)."
+        },
+        {
+          "type": "puce",
+          "niveau": 1,
+          "texte": "Ressource(s) : mise en valeur d’un capital naturel ou matériel exploité par une société à un moment donné."
+        },
+        {
+          "type": "puce",
+          "niveau": 2,
+          "texte": "Pas de ressource sans besoin : toute ressource est créée, non découverte."
+        },
+        {
+          "type": "puce",
+          "niveau": 2,
+          "texte": "Logique prédatrice : extractivisme ; réserves = gisements récupérables avec les techniques et coûts du moment."
+        },
+        {
+          "type": "puce",
+          "niveau": 2,
+          "texte": "Raréfaction → conséquences géopolitiques ; Meadows (MIT), Halte à la croissance (1972)."
+        },
+        {
+          "type": "puce",
+          "niveau": 1,
+          "texte": "Flux : écoulement, transfert d’une quantité de personnes, véhicules, informations, marchandises, par un moyen de communication via un réseau."
+        },
+        {
+          "type": "puce",
+          "niveau": 2,
+          "texte": "Mesure : passagers/km, tonnes/km, débit ; trafic induit et « effet siphon » des infrastructures."
+        },
+        {
+          "type": "puce",
+          "niveau": 2,
+          "texte": "Flux tendus, juste-à-temps (JAT) ; flux immatériels (finance, information) : vitesse et instantanéité."
+        },
+        {
+          "type": "puce",
+          "niveau": 1,
+          "texte": "Choke point (passage stratégique, goulet d’étranglement) : point de passage obligé, étroit et peu profond, « talon d’Achille de l’économie mondialisée » ; suffixe -max (panamax, suezmax)."
+        },
+        {
+          "type": "puce",
+          "niveau": 2,
+          "texte": "Sur 150-180 passages, 28 de rang mondial dont 12 majeurs : Malacca, Taïwan, Pas de Calais, Gibraltar, Bosphore, Dardanelles, Bab-el-Mandeb, Suez, Macassar, Ormuz, Bonne-Espérance, Panama."
+        },
+        {
+          "type": "puce",
+          "niveau": 1,
+          "texte": "Diatope (Lacoste ; grec dia, « à travers », + topos, « lieu ») : analyse de l’imbrication d’ensembles spatiaux de tailles très différentes."
+        },
+        {
+          "type": "puce",
+          "niveau": 2,
+          "texte": "Quatre ordres de grandeur : 10 000 km (continents, océans, civilisations) ; 1 000 km (grands États, régions macro-économiques) ; 100 km (État-nation, groupe ethnolinguistique, région) ; 10 km (ville, quartiers)."
+        }
+      ]
+    },
+    {
+      "id": "b-le-cadre-temporel-lhistoire",
+      "titre": "B. Le cadre temporel : l’histoire",
+      "niveau": 2,
+      "chemin": [
+        "2. La géopolitique, une science physique et humaine",
+        "B. Le cadre temporel : l’histoire"
+      ],
+      "contenu": [
+        {
+          "type": "puce",
+          "niveau": 1,
+          "texte": "Père : Thucydide (v. 465 – v. 395 av. J.-C.), La Guerre du Péloponnèse."
+        },
+        {
+          "type": "citation",
+          "texte": "[L’histoire] est à la fois enchaînement des faits et science. Définir l’histoire, c’est ainsi distinguer la notion du temps de la science qui en découle."
+        },
+        {
+          "type": "citation",
+          "texte": "— Frédéric Sallée, La mécanique de l’histoire, 2019"
+        },
+        {
+          "type": "puce",
+          "niveau": 1,
+          "texte": "Gabriel Monod (Revue historique, 1876) fait de l’histoire une discipline : de l’archive au récit savant."
+        },
+        {
+          "type": "puce",
+          "niveau": 1,
+          "texte": "Pour le géopoliticien : des éléments de culture pour comprendre comment agissent les acteurs."
+        }
+      ]
+    },
+    {
+      "id": "braudel-les-trois-temps-de-lhistoire",
+      "titre": "Braudel : les trois temps de l’histoire",
+      "niveau": 3,
+      "chemin": [
+        "2. La géopolitique, une science physique et humaine",
+        "B. Le cadre temporel : l’histoire",
+        "Braudel : les trois temps de l’histoire"
+      ],
+      "contenu": [
+        {
+          "type": "tableau",
+          "lignes": [
+            [
+              "Temps",
+              "Nature",
+              "Image"
+            ],
+            [
+              "Temps géographique (longue durée)",
+              "Histoire « quasi immobile » de l’homme dans son rapport au milieu",
+              "Le fond de la mer"
+            ],
+            [
+              "Temps social (moyenne durée)",
+              "Histoire lentement rythmée des économies, États, sociétés, civilisations",
+              "Les vagues de fond"
+            ],
+            [
+              "Temps individuel (événementiel)",
+              "Histoire « à oscillations brèves, rapides, nerveuses »",
+              "L’agitation de surface"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "exemple-lalabama-du-cretace-a-lelection",
+      "titre": "Exemple : l’Alabama, du Crétacé à l’élection de 2020",
+      "niveau": 3,
+      "chemin": [
+        "2. La géopolitique, une science physique et humaine",
+        "B. Le cadre temporel : l’histoire",
+        "Exemple : l’Alabama, du Crétacé à l’élection de 2020"
+      ],
+      "contenu": [
+        {
+          "type": "puce",
+          "niveau": 1,
+          "texte": "Il y a 100 millions d’années, une côte dépose des sédiments → sol très fertile (Black Belt)."
+        },
+        {
+          "type": "puce",
+          "niveau": 1,
+          "texte": "→ plus grandes plantations de coton et plus forte population esclave (1860) → aujourd’hui, plus forte population noire → comtés votant démocrate dans un État très républicain."
+        },
+        {
+          "type": "puce",
+          "niveau": 1,
+          "texte": "Le temps géologique éclaire le temps politique."
+        },
+        {
+          "type": "image",
+          "fichier": "image4.png"
+        },
+        {
+          "type": "legende",
+          "texte": "How a coastline 100 million years ago influences modern election results in Alabama (Starkey Comics)"
+        }
+      ]
+    },
+    {
+      "id": "c-le-cadre-politique-agents-et-structure",
+      "titre": "C. Le cadre politique : agents et structures",
+      "niveau": 2,
+      "chemin": [
+        "2. La géopolitique, une science physique et humaine",
+        "C. Le cadre politique : agents et structures"
+      ],
+      "contenu": []
+    },
+    {
+      "id": "letat-lacteur-par-excellence",
+      "titre": "L’État, l’acteur par excellence",
+      "niveau": 3,
+      "chemin": [
+        "2. La géopolitique, une science physique et humaine",
+        "C. Le cadre politique : agents et structures",
+        "L’État, l’acteur par excellence"
+      ],
+      "contenu": [
+        {
+          "type": "puce",
+          "niveau": 1,
+          "texte": "Stato-centrisme : base de la pensée réaliste, partagé par la majorité des libéraux et des constructivistes."
+        }
+      ]
+    },
+    {
+      "id": "quest-ce-quun-etat",
+      "titre": "Qu’est-ce qu’un État ?",
+      "niveau": 3,
+      "chemin": [
+        "2. La géopolitique, une science physique et humaine",
+        "C. Le cadre politique : agents et structures",
+        "Qu’est-ce qu’un État ?"
+      ],
+      "contenu": [
+        {
+          "type": "citation",
+          "texte": "L’État est une communauté humaine qui, dans les limites d’un territoire déterminé, revendique avec succès pour son propre compte le monopole de la violence physique légitime."
+        },
+        {
+          "type": "citation",
+          "texte": "— Max Weber, Le savant et le politique, 1919"
+        },
+        {
+          "type": "puce",
+          "niveau": 1,
+          "texte": "Définition juridique — Convention de Montevideo (1933) : droit international coutumier (s’applique même aux non-signataires) ; quatre critères :"
+        },
+        {
+          "type": "numero",
+          "texte": "Être peuplé en permanence ;"
+        },
+        {
+          "type": "numero",
+          "texte": "Contrôler un territoire défini ;"
+        },
+        {
+          "type": "numero",
+          "texte": "Être doté d’un gouvernement ;"
+        },
+        {
+          "type": "numero",
+          "texte": "Être apte à entrer en relation avec les autres États."
+        },
+        {
+          "type": "tableau",
+          "lignes": [
+            [
+              "",
+              "État-nation",
+              "Nation-État",
+              "Empire"
+            ],
+            [
+              "Exemples",
+              "France, Royaume-Uni",
+              "Allemagne",
+              "Rome, Habsbourg, Ottomans, Russie"
+            ],
+            [
+              "Séquence",
+              "L’État précède la nation et la construit",
+              "La nation précède l’État et le réclame",
+              "L’État englobe des nations multiples sans les fondre"
+            ],
+            [
+              "Principe d’unité",
+              "Nation élective : « plébiscite de tous les jours » (Renan, 1882)",
+              "Nation organique : langue et culture (Fichte, 1807-1808)",
+              "Hiérarchie : « politique de la différence »"
+            ],
+            [
+              "Territoire",
+              "Homogénéisé, frontière-ligne, statut unique de citoyen",
+              "Tracé revendiqué selon l’aire linguistique → irrédentisme",
+              "Marches graduées ; centre et périphéries"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "les-etats-ne-sont-plus-les-seuls-acteurs",
+      "titre": "Les États ne sont plus les seuls acteurs",
+      "niveau": 3,
+      "chemin": [
+        "2. La géopolitique, une science physique et humaine",
+        "C. Le cadre politique : agents et structures",
+        "Les États ne sont plus les seuls acteurs"
+      ],
+      "contenu": [
+        {
+          "type": "puce",
+          "niveau": 1,
+          "texte": "Les États ont perdu le monopole de la puissance ; Peter Willetts (The Globalization of World Politics, 2011) distingue six catégories :"
+        },
+        {
+          "type": "numero",
+          "texte": "Env. 200 gouvernements (193 membres de l’ONU + Vatican et Palestine) ;"
+        },
+        {
+          "type": "numero",
+          "texte": "Env. 85 000 firmes transnationales (FTN) et 850 000 filiales ;"
+        },
+        {
+          "type": "numero",
+          "texte": "Env. 9 500 ONG régionales à influence mondiale ;"
+        },
+        {
+          "type": "numero",
+          "texte": "Env. 240 organisations internationales (ONU, OTAN, UE…) + 2 500 organisations mixtes ONG/OIG ;"
+        },
+        {
+          "type": "numero",
+          "texte": "Env. 8 000 ONG internationales (Amnesty, Greenpeace…) ;"
+        },
+        {
+          "type": "numero",
+          "texte": "Env. 7 milliards d’individus, de plus en plus acteurs mondiaux (« société-monde »)."
+        },
+        {
+          "type": "puce",
+          "niveau": 1,
+          "texte": "Distinguer échelle mondiale et espace mondial : les fumées d’une usine ne sont pas d’échelle mondiale mais agissent sur l’espace mondial (climat)."
+        },
+        {
+          "type": "puce",
+          "niveau": 1,
+          "texte": "Deux champs d’action : l’international (État souverain westphalien, territoires) et le transnational (FTN, ONG fabriquent des réseaux)."
+        },
+        {
+          "type": "puce",
+          "niveau": 1,
+          "texte": "L’État est « débordé », englobé et traversé… mais pas « dépassé »."
+        }
+      ]
+    },
+    {
+      "id": "3-lanalyse-geopolitique",
+      "titre": "3. L’analyse géopolitique",
+      "niveau": 1,
+      "chemin": [
+        "3. L’analyse géopolitique"
+      ],
+      "contenu": []
+    },
+    {
+      "id": "a-notre-geopolitique-une-geopolitique-in",
+      "titre": "A. Notre géopolitique : une géopolitique intégrale entre rivalités et coopérations",
+      "niveau": 2,
+      "chemin": [
+        "3. L’analyse géopolitique",
+        "A. Notre géopolitique : une géopolitique intégrale entre rivalités et coopérations"
+      ],
+      "contenu": []
+    },
+    {
+      "id": "deux-definitions-de-reference",
+      "titre": "Deux définitions de référence",
+      "niveau": 3,
+      "chemin": [
+        "3. L’analyse géopolitique",
+        "A. Notre géopolitique : une géopolitique intégrale entre rivalités et coopérations",
+        "Deux définitions de référence"
+      ],
+      "contenu": [
+        {
+          "type": "citation",
+          "texte": "Le terme « géopolitique » (…) désigne en premier lieu, tout ce qui concerne les rivalités de pouvoirs ou d’influences sur des territoires et des populations qui y vivent."
+        },
+        {
+          "type": "citation",
+          "texte": "— Yves Lacoste, Géopolitique. La longue histoire d’aujourd’hui, 2006"
+        },
+        {
+          "type": "puce",
+          "niveau": 1,
+          "texte": "Lacoste : considère le spectre plein de la puissance mais restreint la géopolitique aux rivalités."
+        },
+        {
+          "type": "citation",
+          "texte": "Géopolitique : c’est le domaine de l’idéologie appliquée aux territoires."
+        },
+        {
+          "type": "citation",
+          "texte": "— Thierry de Montbrial, fondateur de l’Ifri"
+        },
+        {
+          "type": "puce",
+          "niveau": 1,
+          "texte": "Montbrial : n’évoque pas la puissance mais ne restreint pas la géopolitique à la dimension rivalitaire."
+        }
+      ]
+    },
+    {
+      "id": "notre-definition-a-connaitre-par-cur",
+      "titre": "Notre définition (à connaître par cœur)",
+      "niveau": 3,
+      "chemin": [
+        "3. L’analyse géopolitique",
+        "A. Notre géopolitique : une géopolitique intégrale entre rivalités et coopérations",
+        "Notre définition (à connaître par cœur)"
+      ],
+      "contenu": [
+        {
+          "type": "citation",
+          "texte": "La géopolitique est une discipline qui étudie les rapports (rivalité & coopération) de puissance (hard et soft) dans l’espace (territoire, mer, espace extra-atmosphérique, cyberespace) considéré au prisme des idéologies et représentations des acteurs en jeu (États, firmes, autres acteurs non étatiques)."
+        },
+        {
+          "type": "citation",
+          "texte": "— Définition du cours GEG, SKEMA, 2026"
+        }
+      ]
+    },
+    {
+      "id": "une-geopolitique-au-sens-plein-geopoliti",
+      "titre": "Une géopolitique au sens plein : géopolitique traditionnelle et cosmopolitique",
+      "niveau": 3,
+      "chemin": [
+        "3. L’analyse géopolitique",
+        "A. Notre géopolitique : une géopolitique intégrale entre rivalités et coopérations",
+        "Une géopolitique au sens plein : géopolitique traditionnelle et cosmopolitique"
+      ],
+      "contenu": [
+        {
+          "type": "puce",
+          "niveau": 1,
+          "texte": "Même Spykman, pour qui le monde est un « champ de forces », reconnaît la nécessité de l’articuler avec les réseaux économiques globalisés et une société mondiale institutionnalisée."
+        },
+        {
+          "type": "puce",
+          "niveau": 1,
+          "texte": "D’où la distinction de Florian Louis (2014), héritée de Leibniz :"
+        },
+        {
+          "type": "tableau",
+          "lignes": [
+            [
+              "",
+              "Géopolitique traditionnelle",
+              "Cosmopolitique"
+            ],
+            [
+              "Définition",
+              "Rivalités de puissance dans l’espace",
+              "Coopérations de puissance dans l’espace"
+            ],
+            [
+              "Échelle",
+              "Interne à l’humanité (des hommes contre d’autres hommes)",
+              "Externe à l’humanité (l’humanité face à ce qui la dépasse)"
+            ],
+            [
+              "Objet",
+              "Les conflits (guerres, contentieux territoriaux)",
+              "Les défis (climat, pandémies, biens communs)"
+            ],
+            [
+              "Logique",
+              "Polémique (polemos, l’épreuve de force)",
+              "Irénique (eirênê, la recherche de la paix)"
+            ],
+            [
+              "Paradigme",
+              "La rivalité : jeu à somme nulle",
+              "La coopération : jeu à somme positive"
+            ],
+            [
+              "Structuration",
+              "Le plurivers (unités politiques distinctes)",
+              "L’univers (l’humanité comme totalité)"
+            ],
+            [
+              "Perspective",
+              "Schmittienne (distinction ami / ennemi)",
+              "Kantienne (Projet de paix perpétuelle, 1795)"
+            ]
+          ]
+        },
+        {
+          "type": "puce",
+          "niveau": 1,
+          "texte": "Sens plein : aucun versant n’épuise le champ ; tenir ensemble le plurivers des rivalités et l’univers des défis communs."
+        }
+      ]
+    },
+    {
+      "id": "b-une-grille-danalyse-geopolitique",
+      "titre": "B. Une grille d’analyse géopolitique",
+      "niveau": 2,
+      "chemin": [
+        "3. L’analyse géopolitique",
+        "B. Une grille d’analyse géopolitique"
+      ],
+      "contenu": [
+        {
+          "type": "puce",
+          "niveau": 1,
+          "texte": "Éléments à identifier face à toute situation :"
+        },
+        {
+          "type": "numero",
+          "texte": "L’acteur / les acteurs ;"
+        },
+        {
+          "type": "numero",
+          "texte": "Les représentations de chaque acteur / les enjeux selon lui ;"
+        },
+        {
+          "type": "numero",
+          "texte": "L’espace et ses échelles ;"
+        },
+        {
+          "type": "numero",
+          "texte": "La stratégie de puissance retenue (cf. cours 2) ;"
+        },
+        {
+          "type": "numero",
+          "texte": "Les moyens mis en œuvre (cf. cours 2) ;"
+        },
+        {
+          "type": "numero",
+          "texte": "Le résultat (si connu)."
+        }
+      ]
+    },
+    {
+      "id": "matrice-danalyse",
+      "titre": "Matrice d’analyse",
+      "niveau": 3,
+      "chemin": [
+        "3. L’analyse géopolitique",
+        "B. Une grille d’analyse géopolitique",
+        "Matrice d’analyse"
+      ],
+      "contenu": [
+        {
+          "type": "tableau",
+          "lignes": [
+            [
+              "",
+              "Géopolitique externe",
+              "Géopolitique interne",
+              "Géopolitique locale"
+            ],
+            [
+              "Acteurs",
+              "États, organisations internationales, entreprises, mouvements transnationaux",
+              "État, entreprises, mouvement rebelle, mouvement de citoyens",
+              "État, collectivités territoriales, entreprises, associations"
+            ],
+            [
+              "Enjeux et représentations",
+              "Frontière, souveraineté, territoires et ressources",
+              "Sécession / autonomie, unité nationale, territoire et ressources",
+              "Gouvernance, aménagement, territoire et ressources"
+            ],
+            [
+              "Territoire et échelles",
+              "Internationale, globale",
+              "Intranationale, interrégionale",
+              "Locale"
+            ],
+            [
+              "Stratégie de puissance",
+              "Quelle forme ? Quelle stratégie ?",
+              "Idem",
+              "Idem"
+            ],
+            [
+              "Moyens",
+              "Militaire, économique, institutionnel, technologique, culturel, normatif, juridique",
+              "Idem",
+              "Idem"
+            ],
+            [
+              "Résultat(s)",
+              "Succès / échec, complet / partiel",
+              "Idem",
+              "Idem"
+            ]
+          ]
+        },
+        {
+          "type": "puce",
+          "niveau": 1,
+          "texte": "Emboîtement possible des échelles dans les trois cas."
+        }
+      ]
+    },
+    {
+      "id": "c-le-dossier-ukrainien-au-prisme-dune-ma",
+      "titre": "C. Le dossier ukrainien au prisme d’une matrice géopolitique",
+      "niveau": 2,
+      "chemin": [
+        "3. L’analyse géopolitique",
+        "C. Le dossier ukrainien au prisme d’une matrice géopolitique"
+      ],
+      "contenu": [
+        {
+          "type": "puce",
+          "niveau": 1,
+          "texte": "Application de la matrice à six acteurs (analyse de janvier 2023) :"
+        },
+        {
+          "type": "tableau",
+          "lignes": [
+            [
+              "Acteur",
+              "Statut",
+              "Enjeux et représentations",
+              "Territoire, échelle",
+              "Stratégie de puissance",
+              "Moyens",
+              "Résultat(s)"
+            ],
+            [
+              "Russie",
+              "État belligérant, envahisseur",
+              "Redevenir la « Grande Russie » en contrôlant l’Ukraine ; empêcher son entrée dans l’UE et l’OTAN",
+              "Global : l’Ukraine, puis les pays frontaliers",
+              "Guerre d’usure pour négocier en position de force ; réaffirmer une puissance militaire et globale",
+              "Militaires (frappes sur infrastructures, Zaporijia) ; hacking ; propagande ; énergie (gaz, Nord Stream II)",
+              "Gains initiaux puis enlisement ; jeunes qui fuient ; pouvoir fragilisé mais ancré"
+            ],
+            [
+              "Ukraine",
+              "État belligérant, agressé",
+              "Contrôle du territoire, unité de la population ; affirmer l’identité ukrainienne",
+              "Territoire national : Crimée, Donbass, Louhansk",
+              "Exploiter les faiblesses russes et le soutien occidental ; reprendre la Crimée (perdue en 2014)",
+              "Militaires (équipement allié) ; hacking, renseignement",
+              "Reconquête, mais pays ravagé et dépendant des États-Unis et de l’UE"
+            ],
+            [
+              "États-Unis",
+              "Allié de l’Ukraine",
+              "Empêcher l’extension du territoire et de l’influence russes",
+              "Global",
+              "Revitaliser l’OTAN ; mainmise sur l’Occident ; industrie de l’armement ; fournisseur alternatif (GNL)",
+              "47,82 Md$ d’aide en 2022 (dont 22,87 Md$ militaires)",
+              "Emprise réaffirmée sur l’Europe et l’OTAN, au prix d’immenses dépenses"
+            ],
+            [
+              "Chine",
+              "Observateur",
+              "Observer la réaction mondiale pour envisager de reprendre Taïwan",
+              "Global et interne",
+              "Observer ; accroître la dépendance russe ; apaiser le conflit (marché européen)",
+              "Économiques (liens avec la Russie) ; diplomatiques (abstention à l’ONU)",
+              "Diplomatie peu concluante ; données sur les réactions à une annexion ; pression accrue sur Taïwan"
+            ],
+            [
+              "OTAN",
+              "Alliance politico-militaire",
+              "Paix en Europe, élargissement ; question ukrainienne ; rôle dominant des États-Unis",
+              "Global",
+              "Sanctions ; livraisons d’armes ; actions défensives ; dons technologiques",
+              "Économiques, politiques, technologiques, institutionnels, juridiques",
+              "Alliance relancée ; nouveaux membres (Finlande 2023, Suède 2024)"
+            ],
+            [
+              "UE",
+              "Union politico-économique",
+              "Paix sur le continent ; intégration de l’Ukraine",
+              "Européenne",
+              "Sanctions économiques (gel des avoirs, gaz), diplomatiques, individuelles (oligarques), contre les médias d’État russes",
+              "Économiques, politiques, institutionnels, juridiques",
+              "Aide utile, mais UE fragilisée par la flambée des prix de l’énergie"
+            ]
+          ]
+        }
+      ]
+    }
+  ],
+  "jeux": [
+    {
+      "id": "GEO-C1-01",
+      "type": "TRIER",
+      "titre": "Théorie, pseudo-théorie ou doctrine ? (Aron, 1967)",
+      "consigne": "Classe chaque énoncé ou chaque auteur selon la tripartition d'Aron.",
+      "origine": "cours ; trois énoncés ajoutés",
+      "hors_cours": true,
+      "section": "caveat-theorie-pseudo-theorie-ou-doctrin",
+      "valide": true,
+      "bonus": null,
+      "question_suite": null,
+      "rappel": null,
+      "categories": [
+        "Théorie",
+        "Pseudo-théorie",
+        "Doctrine"
+      ],
+      "cartes": [
+        {
+          "texte": "Un système d'hypothèses explicites et réfutables",
+          "categorie": "Théorie"
+        },
+        {
+          "texte": "Un texte qui explique tout par une seule cause et qu'aucun fait ne peut contredire",
+          "categorie": "Pseudo-théorie"
+        },
+        {
+          "texte": "Un conseil au prince, qui guide l'action sans « privilège de vérité »",
+          "categorie": "Doctrine"
+        },
+        {
+          "texte": "Ratzel : les États sont des êtres vivants qui luttent pour leur survie",
+          "categorie": "Pseudo-théorie"
+        },
+        {
+          "texte": "Kjellén : l'État comme organisme géographique",
+          "categorie": "Pseudo-théorie"
+        },
+        {
+          "texte": "Haushofer : la conquête de la Mitteleuropa comme but suprême",
+          "categorie": "Doctrine"
+        },
+        {
+          "texte": "Mahan : plaidoyer pour la flotte américaine habillé d'histoire",
+          "categorie": "Doctrine"
+        },
+        {
+          "texte": "Spykman : dominer le Rimland pour maîtriser l'Eurasie",
+          "categorie": "Doctrine"
+        },
+        {
+          "texte": "Mackinder : causalité du Heartland invoquée, jamais démontrée",
+          "categorie": "Pseudo-théorie"
+        }
+      ],
+      "brut": "titre : Théorie, pseudo-théorie ou doctrine ? (Aron, 1967)\nconsigne : Classe chaque énoncé ou chaque auteur selon la tripartition d'Aron.\ncatégories : Théorie / Pseudo-théorie / Doctrine\norigine : cours ; trois énoncés ajoutés\n- Un système d'hypothèses explicites et réfutables → Théorie\n- Un texte qui explique tout par une seule cause et qu'aucun fait ne peut contredire → Pseudo-théorie\n- Un conseil au prince, qui guide l'action sans « privilège de vérité » → Doctrine\n- Ratzel : les États sont des êtres vivants qui luttent pour leur survie → Pseudo-théorie\n- Kjellén : l'État comme organisme géographique → Pseudo-théorie\n- Haushofer : la conquête de la Mitteleuropa comme but suprême → Doctrine\n- Mahan : plaidoyer pour la flotte américaine habillé d'histoire → Doctrine\n- Spykman : dominer le Rimland pour maîtriser l'Eurasie → Doctrine\n- Mackinder : causalité du Heartland invoquée, jamais démontrée → Pseudo-théorie"
+    },
+    {
+      "id": "GEO-C1-02",
+      "type": "SCHEMA",
+      "titre": "Heartland et Rimland",
+      "consigne": null,
+      "origine": "cours",
+      "hors_cours": false,
+      "section": "lecole-anglo-saxonne-quel-espace-pour-do",
+      "valide": true,
+      "bonus": null,
+      "question_suite": "complète la formule de Mackinder → Qui règne sur l'Europe orientale règne sur la terre centrale ; qui règne sur la terre centrale règne sur l'île mondiale ; qui règne sur l'île mondiale règne sur le monde\ncomplète la formule de Spykman → Qui contrôle le Rimland gouverne l'Eurasie ; qui gouverne l'Eurasie contrôle les destinées du monde",
+      "rappel": null,
+      "image": "image1.png",
+      "conseil": "garder le fond de carte de l'Eurasie, masquer les mots HEARTLAND et RIMLAND et les légendes des deux tracés.",
+      "etiquettes": [
+        {
+          "etiquette": "Heartland (Mackinder, 1904)",
+          "emplacement": "zone entourée de pointillés, au cœur de l'Eurasie (Sibérie, Asie centrale)"
+        },
+        {
+          "etiquette": "Rimland (Spykman, 1944)",
+          "emplacement": "bande côtière entre le Heartland et les mers : Europe de l'Ouest, Moyen-Orient, Inde, Asie du Sud-Est, Chine côtière"
+        },
+        {
+          "etiquette": "Europe orientale",
+          "emplacement": "porte d'entrée du Heartland"
+        }
+      ],
+      "svg": "schemas/GEO-C1-02.svg",
+      "brut": "titre : Heartland et Rimland\nimage : image1.png\nconseil : garder le fond de carte de l'Eurasie, masquer les mots HEARTLAND et RIMLAND et les légendes des deux tracés.\norigine : cours\n- Heartland (Mackinder, 1904) → zone entourée de pointillés, au cœur de l'Eurasie (Sibérie, Asie centrale)\n- Rimland (Spykman, 1944) → bande côtière entre le Heartland et les mers : Europe de l'Ouest, Moyen-Orient, Inde, Asie du Sud-Est, Chine côtière\n- Europe orientale → porte d'entrée du Heartland\nquestion bonus : complète la formule de Mackinder → Qui règne sur l'Europe orientale règne sur la terre centrale ; qui règne sur la terre centrale règne sur l'île mondiale ; qui règne sur l'île mondiale règne sur le monde\nquestion bonus : complète la formule de Spykman → Qui contrôle le Rimland gouverne l'Eurasie ; qui gouverne l'Eurasie contrôle les destinées du monde"
+    },
+    {
+      "id": "GEO-C1-03",
+      "type": "CARTE",
+      "titre": "Le Rimland, hier et aujourd'hui",
+      "consigne": "Étape 1 : place les pactes du containment le long du Rimland. Étape 2 : place les brèches. Étape 3 : place les éléments de la thalassocratie chinoise.",
+      "origine": "cours ; membres des pactes ajoutés (à vérifier)",
+      "hors_cours": true,
+      "section": "illustration-contemporaine-la-nouvelle-t",
+      "valide": true,
+      "bonus": null,
+      "question_suite": null,
+      "rappel": null,
+      "niveau": "pays",
+      "niveau_texte": "zone / pays",
+      "lieux": [
+        {
+          "element": "OTAN",
+          "groupe": "1949",
+          "reponses": [
+            "Atlantique Nord : Amérique du Nord",
+            "Europe de l'Ouest"
+          ],
+          "reponse_texte": "Atlantique Nord : Amérique du Nord et Europe de l'Ouest",
+          "indice": null
+        },
+        {
+          "element": "Pacte de Bagdad",
+          "groupe": "1955, CENTO en 1959",
+          "reponses": [
+            "Turquie",
+            "Irak",
+            "Iran",
+            "Pakistan"
+          ],
+          "reponse_texte": "Turquie, Irak, Iran, Pakistan (+ Royaume-Uni)",
+          "indice": "+ Royaume-Uni"
+        },
+        {
+          "element": "OTASE",
+          "groupe": "Manille, 1954",
+          "reponses": [
+            "Asie du Sud-Est : Philippines",
+            "Thaïlande",
+            "Pakistan"
+          ],
+          "reponse_texte": "Asie du Sud-Est : Philippines, Thaïlande, Pakistan (+ États-Unis, Royaume-Uni, France, Australie, Nouvelle-Zélande)",
+          "indice": "+ États-Unis, Royaume-Uni, France, Australie, Nouvelle-Zélande"
+        },
+        {
+          "element": "ANZUS",
+          "groupe": "1951",
+          "reponses": [
+            "Australie",
+            "Nouvelle-Zélande",
+            "États-Unis"
+          ],
+          "reponse_texte": "Australie, Nouvelle-Zélande, États-Unis",
+          "indice": null
+        },
+        {
+          "element": "Traités bilatéraux",
+          "groupe": null,
+          "reponses": [
+            "Japon (1951)",
+            "Corée du Sud (1953)",
+            "Taïwan"
+          ],
+          "reponse_texte": "Japon (1951), Corée du Sud (1953), Taïwan (1954)",
+          "indice": "1954"
+        },
+        {
+          "element": "Brèche : pays non aligné",
+          "groupe": null,
+          "reponses": [
+            "Inde"
+          ],
+          "reponse_texte": "Inde",
+          "indice": null
+        },
+        {
+          "element": "Brèche : bascule de 1979",
+          "groupe": null,
+          "reponses": [
+            "Iran"
+          ],
+          "reponse_texte": "Iran",
+          "indice": null
+        },
+        {
+          "element": "Ligne en neuf traits",
+          "groupe": "1948, 10e trait en 2013",
+          "reponses": [
+            "mer de Chine méridionale"
+          ],
+          "reponse_texte": "mer de Chine méridionale",
+          "indice": null
+        },
+        {
+          "element": "Récif poldérisé de Fiery Cross",
+          "groupe": "2014",
+          "reponses": [
+            "îles Spratleys"
+          ],
+          "reponse_texte": "îles Spratleys",
+          "indice": null
+        },
+        {
+          "element": "Première chaîne d'îles",
+          "groupe": null,
+          "reponses": [
+            "Japon – Taïwan – Philippines"
+          ],
+          "reponse_texte": "Japon – Taïwan – Philippines",
+          "indice": null
+        }
+      ],
+      "reglage_carte": true,
+      "brut": "titre : Le Rimland, hier et aujourd'hui\nconsigne : Étape 1 : place les pactes du containment le long du Rimland. Étape 2 : place les brèches. Étape 3 : place les éléments de la thalassocratie chinoise.\nniveau : zone / pays\norigine : cours ; membres des pactes ajoutés (à vérifier)\n- OTAN (1949) → Atlantique Nord : Amérique du Nord et Europe de l'Ouest\n- Pacte de Bagdad (1955, CENTO en 1959) → Turquie, Irak, Iran, Pakistan (+ Royaume-Uni)\n- OTASE (Manille, 1954) → Asie du Sud-Est : Philippines, Thaïlande, Pakistan (+ États-Unis, Royaume-Uni, France, Australie, Nouvelle-Zélande)\n- ANZUS (1951) → Australie, Nouvelle-Zélande, États-Unis\n- Traités bilatéraux → Japon (1951), Corée du Sud (1953), Taïwan (1954)\n- Brèche : pays non aligné → Inde\n- Brèche : bascule de 1979 → Iran\n- Ligne en neuf traits (1948, 10e trait en 2013) → mer de Chine méridionale\n- Récif poldérisé de Fiery Cross (2014) → îles Spratleys\n- Première chaîne d'îles → Japon – Taïwan – Philippines"
+    },
+    {
+      "id": "GEO-C1-04",
+      "type": "TRIER",
+      "titre": "La géopolitique des émotions (Moïsi, 2024)",
+      "consigne": null,
+      "origine": "cours ; situations ajoutées",
+      "hors_cours": true,
+      "section": "un-exemple-la-geopolitique-des-emotions",
+      "valide": true,
+      "bonus": null,
+      "question_suite": null,
+      "rappel": "la peur mène au repli et au protectionnisme ; la colère aux conflits",
+      "categories": [
+        "Occident global : la peur",
+        "Orient global : la colère",
+        "Sud global : le ressentiment (et l'espoir)"
+      ],
+      "cartes": [
+        {
+          "texte": "Un pays européen ferme ses frontières par crainte du déclin et du terrorisme",
+          "categorie": "Occident global : la peur"
+        },
+        {
+          "texte": "Un gouvernement relève ses droits de douane pour protéger son industrie",
+          "categorie": "Occident global : la peur"
+        },
+        {
+          "texte": "Une puissance dénonce l'humiliation subie depuis la fin de la guerre froide et conteste l'ordre mondial",
+          "categorie": "Orient global : la colère"
+        },
+        {
+          "texte": "Des pays d'Afrique réclament réparation pour les injustices coloniales et espèrent un avenir meilleur",
+          "categorie": "Sud global : le ressentiment (et l'espoir)"
+        }
+      ],
+      "brut": "titre : La géopolitique des émotions (Moïsi, 2024)\ncatégories : Occident global : la peur / Orient global : la colère / Sud global : le ressentiment (et l'espoir)\norigine : cours ; situations ajoutées\n- Un pays européen ferme ses frontières par crainte du déclin et du terrorisme → Occident global : la peur\n- Un gouvernement relève ses droits de douane pour protéger son industrie → Occident global : la peur\n- Une puissance dénonce l'humiliation subie depuis la fin de la guerre froide et conteste l'ordre mondial → Orient global : la colère\n- Des pays d'Afrique réclament réparation pour les injustices coloniales et espèrent un avenir meilleur → Sud global : le ressentiment (et l'espoir)\nrappel : la peur mène au repli et au protectionnisme ; la colère aux conflits"
+    },
+    {
+      "id": "GEO-C1-05",
+      "type": "TRIER",
+      "titre": "Formelle, pratique ou populaire ? (Ó Tuathail et Dalby, 1998)",
+      "consigne": null,
+      "origine": "cours (vecteurs) ; situations ajoutées",
+      "hors_cours": true,
+      "section": "formalisation-les-trois-discours-geopoli",
+      "valide": true,
+      "bonus": null,
+      "question_suite": null,
+      "rappel": null,
+      "categories": [
+        "Géopolitique formelle",
+        "Géopolitique pratique",
+        "Géopolitique populaire"
+      ],
+      "cartes": [
+        {
+          "texte": "Un rapport de think tank sur la menace chinoise",
+          "categorie": "Géopolitique formelle"
+        },
+        {
+          "texte": "Un article de strategic studies dans une revue universitaire",
+          "categorie": "Géopolitique formelle"
+        },
+        {
+          "texte": "Le discours d'un président à l'ONU",
+          "categorie": "Géopolitique pratique"
+        },
+        {
+          "texte": "Une note du ministère des Affaires étrangères",
+          "categorie": "Géopolitique pratique"
+        },
+        {
+          "texte": "Un film hollywoodien où l'ennemi est russe",
+          "categorie": "Géopolitique populaire"
+        },
+        {
+          "texte": "Un jeu vidéo de guerre au Moyen-Orient",
+          "categorie": "Géopolitique populaire"
+        },
+        {
+          "texte": "Un journal télévisé qui présente un pays comme un « État voyou »",
+          "categorie": "Géopolitique populaire"
+        }
+      ],
+      "brut": "titre : Formelle, pratique ou populaire ? (Ó Tuathail et Dalby, 1998)\ncatégories : Géopolitique formelle / Géopolitique pratique / Géopolitique populaire\norigine : cours (vecteurs) ; situations ajoutées\n- Un rapport de think tank sur la menace chinoise → Géopolitique formelle\n- Un article de strategic studies dans une revue universitaire → Géopolitique formelle\n- Le discours d'un président à l'ONU → Géopolitique pratique\n- Une note du ministère des Affaires étrangères → Géopolitique pratique\n- Un film hollywoodien où l'ennemi est russe → Géopolitique populaire\n- Un jeu vidéo de guerre au Moyen-Orient → Géopolitique populaire\n- Un journal télévisé qui présente un pays comme un « État voyou » → Géopolitique populaire"
+    },
+    {
+      "id": "GEO-C1-06",
+      "type": "RELIER",
+      "titre": "Les penseurs de la géopolitique",
+      "consigne": null,
+      "origine": "cours",
+      "hors_cours": false,
+      "section": "formalisation-les-trois-discours-geopoli",
+      "valide": true,
+      "bonus": null,
+      "question_suite": null,
+      "rappel": null,
+      "paires": [
+        {
+          "gauche": "Leibniz (1679)",
+          "droite": "premier emploi du mot « géopolitique », préféré à « cosmopolitique »"
+        },
+        {
+          "gauche": "Ratzel",
+          "droite": "Lebensraum, les États comme êtres vivants"
+        },
+        {
+          "gauche": "Kjellén",
+          "droite": "invente le terme Geopolitik"
+        },
+        {
+          "gauche": "Haushofer",
+          "droite": "géopolitique « science appliquée » au service du IIIe Reich (Mitteleuropa)"
+        },
+        {
+          "gauche": "Mahan",
+          "droite": "supériorité des puissances maritimes (sea power)"
+        },
+        {
+          "gauche": "Mackinder",
+          "droite": "le Heartland"
+        },
+        {
+          "gauche": "Spykman",
+          "droite": "le Rimland"
+        },
+        {
+          "gauche": "Vidal de la Blache",
+          "droite": "le possibilisme"
+        },
+        {
+          "gauche": "Jacques Ancel",
+          "droite": "refus de la frontière naturelle"
+        },
+        {
+          "gauche": "Yves Lacoste",
+          "droite": "Hérodote et le rôle des représentations"
+        },
+        {
+          "gauche": "Max Weber",
+          "droite": "le polythéisme des valeurs"
+        },
+        {
+          "gauche": "Dominique Moïsi",
+          "droite": "la géopolitique des émotions"
+        },
+        {
+          "gauche": "Ó Tuathail",
+          "droite": "la géopolitique critique"
+        }
+      ],
+      "brut": "titre : Les penseurs de la géopolitique\norigine : cours\n- Leibniz (1679) ⇄ premier emploi du mot « géopolitique », préféré à « cosmopolitique »\n- Ratzel ⇄ Lebensraum, les États comme êtres vivants\n- Kjellén ⇄ invente le terme Geopolitik\n- Haushofer ⇄ géopolitique « science appliquée » au service du IIIe Reich (Mitteleuropa)\n- Mahan ⇄ supériorité des puissances maritimes (sea power)\n- Mackinder ⇄ le Heartland\n- Spykman ⇄ le Rimland\n- Vidal de la Blache ⇄ le possibilisme\n- Jacques Ancel ⇄ refus de la frontière naturelle\n- Yves Lacoste ⇄ Hérodote et le rôle des représentations\n- Max Weber ⇄ le polythéisme des valeurs\n- Dominique Moïsi ⇄ la géopolitique des émotions\n- Ó Tuathail ⇄ la géopolitique critique"
+    },
+    {
+      "id": "GEO-C1-07",
+      "type": "CARTE",
+      "titre": "Les 12 choke points majeurs",
+      "consigne": "Place chaque passage sur la carte du monde.",
+      "origine": "cours (liste) ; localisation ajoutée",
+      "hors_cours": true,
+      "section": "les-notions-geographiques-fondamentales",
+      "valide": true,
+      "bonus": null,
+      "question_suite": "pourquoi « talon d'Achille de l'économie mondialisée » ? → points de passage obligés, étroits et peu profonds",
+      "rappel": null,
+      "niveau": "ville",
+      "niveau_texte": "point",
+      "lieux": [
+        {
+          "element": "Malacca",
+          "groupe": null,
+          "reponses": [
+            "entre la Malaisie",
+            "Sumatra"
+          ],
+          "reponse_texte": "entre la Malaisie et Sumatra",
+          "indice": null
+        },
+        {
+          "element": "Détroit de Taïwan",
+          "groupe": null,
+          "reponses": [
+            "entre la Chine",
+            "Taïwan"
+          ],
+          "reponse_texte": "entre la Chine et Taïwan",
+          "indice": null
+        },
+        {
+          "element": "Pas de Calais",
+          "groupe": null,
+          "reponses": [
+            "entre la France",
+            "l'Angleterre"
+          ],
+          "reponse_texte": "entre la France et l'Angleterre",
+          "indice": null
+        },
+        {
+          "element": "Gibraltar",
+          "groupe": null,
+          "reponses": [
+            "entre l'Espagne",
+            "le Maroc"
+          ],
+          "reponse_texte": "entre l'Espagne et le Maroc",
+          "indice": null
+        },
+        {
+          "element": "Bosphore",
+          "groupe": null,
+          "reponses": [
+            "Istanbul"
+          ],
+          "reponse_texte": "Istanbul (Turquie)",
+          "indice": "Turquie"
+        },
+        {
+          "element": "Dardanelles",
+          "groupe": null,
+          "reponses": [
+            "Turquie",
+            "entre la mer de Marmara",
+            "la mer Égée"
+          ],
+          "reponse_texte": "Turquie, entre la mer de Marmara et la mer Égée",
+          "indice": null
+        },
+        {
+          "element": "Bab-el-Mandeb",
+          "groupe": null,
+          "reponses": [
+            "entre le Yémen",
+            "Djibouti"
+          ],
+          "reponse_texte": "entre le Yémen et Djibouti",
+          "indice": null
+        },
+        {
+          "element": "Canal de Suez",
+          "groupe": null,
+          "reponses": [
+            "Égypte"
+          ],
+          "reponse_texte": "Égypte",
+          "indice": null
+        },
+        {
+          "element": "Détroit de Macassar",
+          "groupe": null,
+          "reponses": [
+            "Indonésie",
+            "entre Bornéo",
+            "Sulawesi"
+          ],
+          "reponse_texte": "Indonésie, entre Bornéo et Sulawesi",
+          "indice": null
+        },
+        {
+          "element": "Ormuz",
+          "groupe": null,
+          "reponses": [
+            "entre l'Iran",
+            "Oman"
+          ],
+          "reponse_texte": "entre l'Iran et Oman",
+          "indice": null
+        },
+        {
+          "element": "Cap de Bonne-Espérance",
+          "groupe": null,
+          "reponses": [
+            "pointe de l'Afrique du Sud"
+          ],
+          "reponse_texte": "pointe de l'Afrique du Sud",
+          "indice": null
+        },
+        {
+          "element": "Canal de Panama",
+          "groupe": null,
+          "reponses": [
+            "Panama"
+          ],
+          "reponse_texte": "Panama",
+          "indice": null
+        }
+      ],
+      "reglage_carte": true,
+      "brut": "titre : Les 12 choke points majeurs\nconsigne : Place chaque passage sur la carte du monde.\nniveau : point\norigine : cours (liste) ; localisation ajoutée\n- Malacca → entre la Malaisie et Sumatra\n- Détroit de Taïwan → entre la Chine et Taïwan\n- Pas de Calais → entre la France et l'Angleterre\n- Gibraltar → entre l'Espagne et le Maroc\n- Bosphore → Istanbul (Turquie)\n- Dardanelles → Turquie, entre la mer de Marmara et la mer Égée\n- Bab-el-Mandeb → entre le Yémen et Djibouti\n- Canal de Suez → Égypte\n- Détroit de Macassar → Indonésie, entre Bornéo et Sulawesi\n- Ormuz → entre l'Iran et Oman\n- Cap de Bonne-Espérance → pointe de l'Afrique du Sud\n- Canal de Panama → Panama\nquestion bonus : pourquoi « talon d'Achille de l'économie mondialisée » ? → points de passage obligés, étroits et peu profonds"
+    },
+    {
+      "id": "GEO-C1-08",
+      "type": "TRIER",
+      "titre": "Les trois temps de Braudel",
+      "consigne": null,
+      "origine": "cours (Alabama) ; autres situations ajoutées",
+      "hors_cours": true,
+      "section": "exemple-lalabama-du-cretace-a-lelection",
+      "valide": true,
+      "bonus": null,
+      "question_suite": null,
+      "rappel": "fond de la mer / vagues de fond / agitation de surface",
+      "categories": [
+        "Temps géographique (longue durée)",
+        "Temps social (moyenne durée)",
+        "Temps individuel (événementiel)"
+      ],
+      "cartes": [
+        {
+          "texte": "Il y a 100 millions d'années, une côte dépose les sédiments du Black Belt",
+          "categorie": "Temps géographique (longue durée)"
+        },
+        {
+          "texte": "Le rapport de la Russie à ses plaines sans frontière naturelle",
+          "categorie": "Temps géographique (longue durée)"
+        },
+        {
+          "texte": "Les plantations de coton et l'esclavage dans le Black Belt au XIXe siècle",
+          "categorie": "Temps social (moyenne durée)"
+        },
+        {
+          "texte": "L'essor de l'économie-monde atlantique sur plusieurs siècles",
+          "categorie": "Temps social (moyenne durée)"
+        },
+        {
+          "texte": "Le vote démocrate de quelques comtés de l'Alabama en 2020",
+          "categorie": "Temps individuel (événementiel)"
+        },
+        {
+          "texte": "L'assassinat de l'archiduc à Sarajevo en 1914",
+          "categorie": "Temps individuel (événementiel)"
+        }
+      ],
+      "brut": "titre : Les trois temps de Braudel\ncatégories : Temps géographique (longue durée) / Temps social (moyenne durée) / Temps individuel (événementiel)\norigine : cours (Alabama) ; autres situations ajoutées\n- Il y a 100 millions d'années, une côte dépose les sédiments du Black Belt → Temps géographique (longue durée)\n- Le rapport de la Russie à ses plaines sans frontière naturelle → Temps géographique (longue durée)\n- Les plantations de coton et l'esclavage dans le Black Belt au XIXe siècle → Temps social (moyenne durée)\n- L'essor de l'économie-monde atlantique sur plusieurs siècles → Temps social (moyenne durée)\n- Le vote démocrate de quelques comtés de l'Alabama en 2020 → Temps individuel (événementiel)\n- L'assassinat de l'archiduc à Sarajevo en 1914 → Temps individuel (événementiel)\nrappel : fond de la mer / vagues de fond / agitation de surface"
+    },
+    {
+      "id": "GEO-C1-09",
+      "type": "CITER",
+      "titre": "Les 4 critères de l'État (Convention de Montevideo, 1933)",
+      "consigne": null,
+      "origine": "cours",
+      "hors_cours": false,
+      "section": "quest-ce-quun-etat",
+      "valide": true,
+      "bonus": null,
+      "question_suite": null,
+      "rappel": null,
+      "chrono": 45,
+      "ordre": false,
+      "reponses": [
+        {
+          "reponse": "Une population permanente",
+          "variantes": [
+            "peuplé",
+            "population"
+          ]
+        },
+        {
+          "reponse": "Un territoire défini",
+          "variantes": [
+            "territoire"
+          ]
+        },
+        {
+          "reponse": "Un gouvernement",
+          "variantes": [
+            "gouvernement"
+          ]
+        },
+        {
+          "reponse": "La capacité d'entrer en relation avec les autres États",
+          "variantes": [
+            "relation",
+            "relations",
+            "entrer en relation"
+          ]
+        }
+      ],
+      "brut": "titre : Les 4 critères de l'État (Convention de Montevideo, 1933)\nchrono : 45\nordre : non\norigine : cours\n- Une population permanente || peuplé / population\n- Un territoire défini || territoire\n- Un gouvernement || gouvernement\n- La capacité d'entrer en relation avec les autres États || relation / relations / entrer en relation"
+    },
+    {
+      "id": "GEO-C1-10",
+      "type": "TRIER",
+      "titre": "État-nation, Nation-État ou Empire ?",
+      "consigne": null,
+      "origine": "cours",
+      "hors_cours": false,
+      "section": "quest-ce-quun-etat",
+      "valide": true,
+      "bonus": null,
+      "question_suite": null,
+      "rappel": null,
+      "categories": [
+        "État-nation",
+        "Nation-État",
+        "Empire"
+      ],
+      "cartes": [
+        {
+          "texte": "La France, où l'État a construit la nation",
+          "categorie": "État-nation"
+        },
+        {
+          "texte": "La nation comme « plébiscite de tous les jours » (Renan)",
+          "categorie": "État-nation"
+        },
+        {
+          "texte": "L'Allemagne, où la nation a précédé l'État et l'a réclamé",
+          "categorie": "Nation-État"
+        },
+        {
+          "texte": "La nation organique fondée sur la langue et la culture (Fichte)",
+          "categorie": "Nation-État"
+        },
+        {
+          "texte": "Revendiquer un territoire selon l'aire linguistique (irrédentisme)",
+          "categorie": "Nation-État"
+        },
+        {
+          "texte": "L'Empire ottoman, qui englobe des nations sans les fondre",
+          "categorie": "Empire"
+        },
+        {
+          "texte": "Des marches graduées entre un centre et des périphéries",
+          "categorie": "Empire"
+        }
+      ],
+      "brut": "titre : État-nation, Nation-État ou Empire ?\ncatégories : État-nation / Nation-État / Empire\norigine : cours\n- La France, où l'État a construit la nation → État-nation\n- La nation comme « plébiscite de tous les jours » (Renan) → État-nation\n- L'Allemagne, où la nation a précédé l'État et l'a réclamé → Nation-État\n- La nation organique fondée sur la langue et la culture (Fichte) → Nation-État\n- Revendiquer un territoire selon l'aire linguistique (irrédentisme) → Nation-État\n- L'Empire ottoman, qui englobe des nations sans les fondre → Empire\n- Des marches graduées entre un centre et des périphéries → Empire"
+    },
+    {
+      "id": "GEO-C1-11",
+      "type": "CLASSER",
+      "titre": "Les acteurs de la scène mondiale (Willetts, 2011)",
+      "consigne": null,
+      "origine": "cours",
+      "hors_cours": false,
+      "section": "les-etats-ne-sont-plus-les-seuls-acteurs",
+      "valide": true,
+      "bonus": null,
+      "question_suite": "l'État est-il « dépassé » ? → non : « débordé », englobé et traversé, mais pas dépassé",
+      "rappel": null,
+      "critere": "nombre approximatif",
+      "sens": "décroissant",
+      "elements": [
+        {
+          "element": "Individus",
+          "valeur": 7000000000.0,
+          "valeur_texte": "≈ 7 milliards",
+          "rang": 1
+        },
+        {
+          "element": "Firmes transnationales",
+          "valeur": 85000.0,
+          "valeur_texte": "≈ 85 000",
+          "rang": 2
+        },
+        {
+          "element": "ONG régionales à influence mondiale",
+          "valeur": 9500.0,
+          "valeur_texte": "≈ 9 500",
+          "rang": 3
+        },
+        {
+          "element": "ONG internationales",
+          "valeur": 8000.0,
+          "valeur_texte": "≈ 8 000",
+          "rang": 4
+        },
+        {
+          "element": "Organisations internationales",
+          "valeur": 240.0,
+          "valeur_texte": "≈ 240",
+          "rang": 5
+        },
+        {
+          "element": "Gouvernements",
+          "valeur": 200.0,
+          "valeur_texte": "≈ 200",
+          "rang": 6
+        }
+      ],
+      "brut": "titre : Les acteurs de la scène mondiale (Willetts, 2011)\ncritère : nombre approximatif\nsens : décroissant\norigine : cours\n- Individus = ≈ 7 milliards\n- Firmes transnationales = ≈ 85 000\n- ONG régionales à influence mondiale = ≈ 9 500\n- ONG internationales = ≈ 8 000\n- Organisations internationales = ≈ 240\n- Gouvernements = ≈ 200\nquestion bonus : l'État est-il « dépassé » ? → non : « débordé », englobé et traversé, mais pas dépassé"
+    },
+    {
+      "id": "GEO-C1-12",
+      "type": "TROUS",
+      "titre": "Les définitions de la géopolitique (à savoir par cœur)",
+      "consigne": null,
+      "origine": "cours",
+      "hors_cours": false,
+      "section": "une-geopolitique-au-sens-plein-geopoliti",
+      "valide": true,
+      "bonus": null,
+      "question_suite": null,
+      "rappel": null,
+      "textes": [
+        [
+          {
+            "texte": "« La géopolitique est une discipline qui étudie les rapports ("
+          },
+          {
+            "trou": "rivalité"
+          },
+          {
+            "texte": " & "
+          },
+          {
+            "trou": "coopération"
+          },
+          {
+            "texte": ") de "
+          },
+          {
+            "trou": "puissance"
+          },
+          {
+            "texte": " ("
+          },
+          {
+            "trou": "hard"
+          },
+          {
+            "texte": " et "
+          },
+          {
+            "trou": "soft"
+          },
+          {
+            "texte": ") dans l'"
+          },
+          {
+            "trou": "espace"
+          },
+          {
+            "texte": " (territoire, mer, espace extra-atmosphérique, "
+          },
+          {
+            "trou": "cyberespace"
+          },
+          {
+            "texte": ") considéré au prisme des "
+          },
+          {
+            "trou": "idéologies"
+          },
+          {
+            "texte": " et "
+          },
+          {
+            "trou": "représentations"
+          },
+          {
+            "texte": " des acteurs en jeu (États, firmes, autres acteurs non étatiques). » — Définition du cours, 2026"
+          }
+        ],
+        [
+          {
+            "texte": "« Le terme « géopolitique » désigne en premier lieu tout ce qui concerne les "
+          },
+          {
+            "trou": "rivalités"
+          },
+          {
+            "texte": " de pouvoirs ou d'influences sur des "
+          },
+          {
+            "trou": "territoires"
+          },
+          {
+            "texte": " et des populations qui y vivent. » — "
+          },
+          {
+            "trou": "Lacoste"
+          },
+          {
+            "texte": ", 2006"
+          }
+        ],
+        [
+          {
+            "texte": "« Géopolitique : c'est le domaine de l'"
+          },
+          {
+            "trou": "idéologie"
+          },
+          {
+            "texte": " appliquée aux "
+          },
+          {
+            "trou": "territoires"
+          },
+          {
+            "texte": ". » — "
+          },
+          {
+            "trou": "Thierry de Montbrial"
+          }
+        ]
+      ],
+      "distracteurs": [
+        "domination",
+        "ressources",
+        "Haushofer",
+        "économie"
+      ],
+      "brut": "titre : Les définitions de la géopolitique (à savoir par cœur)\norigine : cours\ntexte : « La géopolitique est une discipline qui étudie les rapports ({rivalité} & {coopération}) de {puissance} ({hard} et {soft}) dans l'{espace} (territoire, mer, espace extra-atmosphérique, {cyberespace}) considéré au prisme des {idéologies} et {représentations} des acteurs en jeu (États, firmes, autres acteurs non étatiques). » — Définition du cours, 2026\ntexte : « Le terme « géopolitique » désigne en premier lieu tout ce qui concerne les {rivalités} de pouvoirs ou d'influences sur des {territoires} et des populations qui y vivent. » — {Lacoste}, 2006\ntexte : « Géopolitique : c'est le domaine de l'{idéologie} appliquée aux {territoires}. » — {Thierry de Montbrial}\ndistracteurs : domination, ressources, Haushofer, économie"
+    },
+    {
+      "id": "GEO-C1-13",
+      "type": "TRIER",
+      "titre": "Géopolitique traditionnelle ou cosmopolitique ? (F. Louis, 2014)",
+      "consigne": null,
+      "origine": "cours ; deux situations ajoutées",
+      "hors_cours": true,
+      "section": "une-geopolitique-au-sens-plein-geopoliti",
+      "valide": true,
+      "bonus": null,
+      "question_suite": null,
+      "rappel": null,
+      "categories": [
+        "Géopolitique traditionnelle",
+        "Cosmopolitique"
+      ],
+      "cartes": [
+        {
+          "texte": "Un contentieux territorial entre deux États",
+          "categorie": "Géopolitique traditionnelle"
+        },
+        {
+          "texte": "Un jeu à somme nulle",
+          "categorie": "Géopolitique traditionnelle"
+        },
+        {
+          "texte": "La distinction ami / ennemi (Schmitt)",
+          "categorie": "Géopolitique traditionnelle"
+        },
+        {
+          "texte": "Le plurivers des unités politiques",
+          "categorie": "Géopolitique traditionnelle"
+        },
+        {
+          "texte": "Une négociation mondiale sur le climat",
+          "categorie": "Cosmopolitique"
+        },
+        {
+          "texte": "Un jeu à somme positive",
+          "categorie": "Cosmopolitique"
+        },
+        {
+          "texte": "Le Projet de paix perpétuelle (Kant, 1795)",
+          "categorie": "Cosmopolitique"
+        },
+        {
+          "texte": "La logique irénique (eirênê, la recherche de la paix)",
+          "categorie": "Cosmopolitique"
+        }
+      ],
+      "brut": "titre : Géopolitique traditionnelle ou cosmopolitique ? (F. Louis, 2014)\ncatégories : Géopolitique traditionnelle / Cosmopolitique\norigine : cours ; deux situations ajoutées\n- Un contentieux territorial entre deux États → Géopolitique traditionnelle\n- Un jeu à somme nulle → Géopolitique traditionnelle\n- La distinction ami / ennemi (Schmitt) → Géopolitique traditionnelle\n- Le plurivers des unités politiques → Géopolitique traditionnelle\n- Une négociation mondiale sur le climat → Cosmopolitique\n- Un jeu à somme positive → Cosmopolitique\n- Le Projet de paix perpétuelle (Kant, 1795) → Cosmopolitique\n- La logique irénique (eirênê, la recherche de la paix) → Cosmopolitique"
+    },
+    {
+      "id": "GEO-C1-14",
+      "type": "CITER",
+      "titre": "La grille d'analyse géopolitique",
+      "consigne": null,
+      "origine": "cours",
+      "hors_cours": false,
+      "section": "matrice-danalyse",
+      "valide": true,
+      "bonus": null,
+      "question_suite": null,
+      "rappel": null,
+      "chrono": 60,
+      "ordre": true,
+      "reponses": [
+        {
+          "reponse": "Les acteurs",
+          "variantes": [
+            "acteur",
+            "acteurs"
+          ]
+        },
+        {
+          "reponse": "Les représentations et les enjeux",
+          "variantes": [
+            "représentations",
+            "enjeux"
+          ]
+        },
+        {
+          "reponse": "L'espace et ses échelles",
+          "variantes": [
+            "espace",
+            "échelles",
+            "échelle"
+          ]
+        },
+        {
+          "reponse": "La stratégie de puissance",
+          "variantes": [
+            "stratégie"
+          ]
+        },
+        {
+          "reponse": "Les moyens",
+          "variantes": [
+            "moyens"
+          ]
+        },
+        {
+          "reponse": "Le résultat",
+          "variantes": [
+            "résultat",
+            "résultats"
+          ]
+        }
+      ],
+      "brut": "titre : La grille d'analyse géopolitique\nchrono : 60\nordre : oui\norigine : cours\n- Les acteurs || acteur / acteurs\n- Les représentations et les enjeux || représentations / enjeux\n- L'espace et ses échelles || espace / échelles / échelle\n- La stratégie de puissance || stratégie\n- Les moyens || moyens\n- Le résultat || résultat / résultats"
+    },
+    {
+      "id": "GEO-C1-15",
+      "type": "TRIER",
+      "titre": "Le dossier ukrainien : quel acteur ? (janvier 2023)",
+      "consigne": "Retrouve l'acteur derrière chaque élément de la matrice.",
+      "origine": "cours",
+      "hors_cours": false,
+      "section": "c-le-dossier-ukrainien-au-prisme-dune-ma",
+      "valide": true,
+      "bonus": null,
+      "question_suite": null,
+      "rappel": null,
+      "categories": [
+        "Russie",
+        "Ukraine",
+        "États-Unis",
+        "Chine",
+        "OTAN",
+        "UE"
+      ],
+      "cartes": [
+        {
+          "texte": "Redevenir la « Grande Russie » ; guerre d'usure pour négocier en position de force",
+          "categorie": "Russie"
+        },
+        {
+          "texte": "Résultat : gains initiaux puis enlisement",
+          "categorie": "Russie"
+        },
+        {
+          "texte": "Affirmer l'identité nationale et reprendre la Crimée perdue en 2014",
+          "categorie": "Ukraine"
+        },
+        {
+          "texte": "47,82 Md$ d'aide en 2022 ; vendre du GNL comme fournisseur alternatif",
+          "categorie": "États-Unis"
+        },
+        {
+          "texte": "Observer la réaction mondiale en pensant à Taïwan ; abstention à l'ONU",
+          "categorie": "Chine"
+        },
+        {
+          "texte": "Alliance relancée, nouveaux membres : Finlande 2023, Suède 2024",
+          "categorie": "OTAN"
+        },
+        {
+          "texte": "Gel des avoirs, sanctions contre les oligarques ; fragilisée par la flambée des prix de l'énergie",
+          "categorie": "UE"
+        }
+      ],
+      "brut": "titre : Le dossier ukrainien : quel acteur ? (janvier 2023)\nconsigne : Retrouve l'acteur derrière chaque élément de la matrice.\ncatégories : Russie / Ukraine / États-Unis / Chine / OTAN / UE\norigine : cours\n- Redevenir la « Grande Russie » ; guerre d'usure pour négocier en position de force → Russie\n- Résultat : gains initiaux puis enlisement → Russie\n- Affirmer l'identité nationale et reprendre la Crimée perdue en 2014 → Ukraine\n- 47,82 Md$ d'aide en 2022 ; vendre du GNL comme fournisseur alternatif → États-Unis\n- Observer la réaction mondiale en pensant à Taïwan ; abstention à l'ONU → Chine\n- Alliance relancée, nouveaux membres : Finlande 2023, Suède 2024 → OTAN\n- Gel des avoirs, sanctions contre les oligarques ; fragilisée par la flambée des prix de l'énergie → UE"
+    }
+  ],
+  "alertes": {
+    "erreurs": [],
+    "avertissements": []
+  }
+}

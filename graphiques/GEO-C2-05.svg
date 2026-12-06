@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 560" font-family="system-ui, sans-serif">
+<defs>
+  <marker id="fl" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" fill="context-stroke"/></marker>
+  <pattern id="hachures" width="8" height="8" patternUnits="userSpaceOnUse"><path d="M4 0 V8" stroke="#555" stroke-width="1.2"/></pattern>
+</defs>
+<rect x="0" y="0" width="960" height="560" fill="#fff"/>
+<text x="480" y="28" text-anchor="middle" font-size="22" font-weight="700" fill="#222">Image des États-Unis et de la Chine dans le monde (Pew, 2023-2026)</text>
+<text x="480" y="52" text-anchor="middle" font-size="15" fill="#666">Médiane de 20 pays, en %</text>
+<path d="M90 450 H880" stroke="#e3e3e3"/><text x="80" y="455" text-anchor="end" font-size="14" fill="#777">0 %</text>
+<path d="M90 398 H880" stroke="#e3e3e3"/><text x="80" y="403" text-anchor="end" font-size="14" fill="#777">10 %</text>
+<path d="M90 346 H880" stroke="#e3e3e3"/><text x="80" y="351" text-anchor="end" font-size="14" fill="#777">20 %</text>
+<path d="M90 294 H880" stroke="#e3e3e3"/><text x="80" y="299" text-anchor="end" font-size="14" fill="#777">30 %</text>
+<path d="M90 242 H880" stroke="#e3e3e3"/><text x="80" y="247" text-anchor="end" font-size="14" fill="#777">40 %</text>
+<path d="M90 190 H880" stroke="#e3e3e3"/><text x="80" y="195" text-anchor="end" font-size="14" fill="#777">50 %</text>
+<path d="M90 138 H880" stroke="#e3e3e3"/><text x="80" y="143" text-anchor="end" font-size="14" fill="#777">60 %</text>
+<path d="M90 86 H880" stroke="#e3e3e3"/><text x="80" y="91" text-anchor="end" font-size="14" fill="#777">70 %</text>
+<text x="150" y="468" text-anchor="middle" font-size="16" fill="#333">2023</text>
+<text x="380" y="468" text-anchor="middle" font-size="16" fill="#333">2024</text>
+<text x="610" y="468" text-anchor="middle" font-size="16" fill="#333">2025</text>
+<text x="840" y="468" text-anchor="middle" font-size="16" fill="#333">2026</text>
+<path d="M150.0 148.4 L380.0 169.2 L610.0 200.4 L840.0 262.8" fill="none" stroke="#1f5fbf" stroke-width="3.5"/>
+<circle cx="150" cy="148" r="5" fill="#1f5fbf"/><text x="150" y="136" text-anchor="middle" font-size="14" font-weight="600" fill="#1f5fbf">58 %</text>
+<circle cx="380" cy="169" r="5" fill="#1f5fbf"/><text x="380" y="157" text-anchor="middle" font-size="14" font-weight="600" fill="#1f5fbf">54 %</text>
+<circle cx="610" cy="200" r="5" fill="#1f5fbf"/><text x="610" y="188" text-anchor="middle" font-size="14" font-weight="600" fill="#1f5fbf">48 %</text>
+<circle cx="840" cy="263" r="5" fill="#1f5fbf"/><text x="840" y="251" text-anchor="middle" font-size="14" font-weight="600" fill="#1f5fbf">36 %</text>
+<path d="M70 500 H110" stroke="#1f5fbf" stroke-width="3.5"/><text x="120" y="505" font-size="15" fill="#333">Opinion favorable des États-Unis</text>
+<path d="M150.0 283.6 L380.0 278.4 L610.0 252.4 L840.0 210.8" fill="none" stroke="#d7263d" stroke-width="3.5"/>
+<circle cx="150" cy="284" r="5" fill="#d7263d"/><text x="150" y="272" text-anchor="middle" font-size="14" font-weight="600" fill="#d7263d">32 %</text>
+<circle cx="380" cy="278" r="5" fill="#d7263d"/><text x="380" y="266" text-anchor="middle" font-size="14" font-weight="600" fill="#d7263d">33 %</text>
+<circle cx="610" cy="252" r="5" fill="#d7263d"/><text x="610" y="240" text-anchor="middle" font-size="14" font-weight="600" fill="#d7263d">38 %</text>
+<circle cx="840" cy="211" r="5" fill="#d7263d"/><text x="840" y="199" text-anchor="middle" font-size="14" font-weight="600" fill="#d7263d">46 %</text>
+<path d="M520 500 H560" stroke="#d7263d" stroke-width="3.5"/><text x="570" y="505" font-size="15" fill="#333">Opinion favorable de la Chine</text>
+<path d="M150.0 169.2 L380.0 205.6 L610.0 283.6 L840.0 340.8" fill="none" stroke="#1f5fbf" stroke-width="3.5" stroke-dasharray="8 6"/>
+<circle cx="150" cy="169" r="5" fill="#1f5fbf"/><text x="150" y="191" text-anchor="middle" font-size="14" font-weight="600" fill="#1f5fbf">54 % (Biden)</text>
+<circle cx="380" cy="206" r="5" fill="#1f5fbf"/><text x="380" y="228" text-anchor="middle" font-size="14" font-weight="600" fill="#1f5fbf">47 % (Biden)</text>
+<circle cx="610" cy="284" r="5" fill="#1f5fbf"/><text x="610" y="306" text-anchor="middle" font-size="14" font-weight="600" fill="#1f5fbf">32 % (Trump)</text>
+<circle cx="840" cy="341" r="5" fill="#1f5fbf"/><text x="840" y="363" text-anchor="middle" font-size="14" font-weight="600" fill="#1f5fbf">21 % (Trump)</text>
+<path d="M70 528 H110" stroke="#1f5fbf" stroke-width="3.5" stroke-dasharray="8 6"/><text x="120" y="533" font-size="15" fill="#333">Confiance dans le président américain</text>
+<path d="M150.0 351.2 L380.0 351.2 L610.0 320.0 L840.0 288.8" fill="none" stroke="#d7263d" stroke-width="3.5" stroke-dasharray="8 6"/>
+<circle cx="150" cy="351" r="5" fill="#d7263d"/><text x="150" y="373" text-anchor="middle" font-size="14" font-weight="600" fill="#d7263d">19 %</text>
+<circle cx="380" cy="351" r="5" fill="#d7263d"/><text x="380" y="373" text-anchor="middle" font-size="14" font-weight="600" fill="#d7263d">19 %</text>
+<circle cx="610" cy="320" r="5" fill="#d7263d"/><text x="610" y="342" text-anchor="middle" font-size="14" font-weight="600" fill="#d7263d">25 %</text>
+<circle cx="840" cy="289" r="5" fill="#d7263d"/><text x="840" y="311" text-anchor="middle" font-size="14" font-weight="600" fill="#d7263d">31 %</text>
+<path d="M520 528 H560" stroke="#d7263d" stroke-width="3.5" stroke-dasharray="8 6"/><text x="570" y="533" font-size="15" fill="#333">Confiance dans Xi Jinping</text>
+</svg>

@@ -1,0 +1,1833 @@
+{
+  "matiere": "Géopolitique",
+  "matiere_id": "geopolitique",
+  "seance": "C5",
+  "fichier": "Geopolitique_C1-C6_annote.docx",
+  "titre_cours": "Grands enjeux de géopolitique",
+  "titre_seance": "Cours 5 – Vers une guerre des genres ? Le genre, nouvel enjeu géopolitique",
+  "legende": {
+    "texte": [
+      "Ce document est un cours annoté pour générer des jeux de révision (type JetPunk). Il regroupe plusieurs cours de Grands enjeux de géopolitique ; chaque cours commence par son Titre et son Sous-titre.",
+      "Tout ce qui est entre [[JEU id | TYPE]] et [[/JEU]] est une annotation de jeu ; tout le reste est le cours. Chaque jeu porte sur la partie du cours juste au-dessus de lui.",
+      "Identifiants : GEO-Cn-xx (GEO = géopolitique, n = numéro du cours).",
+      "Champs communs : titre, consigne, origine (cours = tiré du cours ; ajouté = situation, donnée ou fait qui ne vient pas du cours, à vérifier).",
+      "Listes : une ligne par élément, qui commence par « - ». Images : « image » donne le nom du fichier dans word/media/ de ce .docx (ex. image5.png).",
+      "CITER = tout citer avec chrono, réservé aux listes à savoir mot pour mot. Champs : chrono (secondes), ordre (oui/non). Réponses : « - réponse || variantes acceptées séparées par / ». Correction tolérante (casse, accents, petites fautes).",
+      "TROUS = texte à trous. Les mots entre {accolades} disparaissent ; le joueur les tape ou les choisit parmi les mots retirés + distracteurs.",
+      "RELIER = deux colonnes. « - gauche ⇄ droite ».",
+      "TRIER = ranger des situations concrètes dans des catégories. « catégories : A / B » puis « - situation → catégorie ».",
+      "CLASSER = ordonner des chiffres ou des dates. Champs : critère, sens. « - élément = valeur ». Les ex aequo sont acceptés dans les deux ordres.",
+      "CAS = cas pratique à choix. Champs : énoncé, choix (« - A) … »), bonne, explication.",
+      "ANALYSE = reconstituer problème → cause → solution → résultat à partir d'étiquettes mélangées.",
+      "CALCUL = calcul express. Champs : formule, exemple, générateur (plages pour créer de nouvelles données), tolérance. Peut commencer par une étape « relier » (lignes « ⇄ »).",
+      "ERREUR = trouver l'erreur. Champs : texte, puis « - passage fautif → correction ».",
+      "CARTE = placer sur une carte. Champs : niveau (pays / zone / ville / point). « - élément → lieu ». Peut avoir plusieurs étapes (champ consigne).",
+      "SCHEMA = compléter un schéma. Champs : image (ou « à dessiner »), conseil, puis « - étiquette → emplacement ».",
+      "GRAPHIQUE = lire un graphique comme un cas pratique. Champs : image (ou « à tracer »), puis « - question → réponse ».",
+      "Champ facultatif « question bonus : question → réponse » : une question posée à la fin du jeu."
+    ],
+    "types": [
+      "CITER",
+      "TROUS",
+      "RELIER",
+      "TRIER",
+      "CLASSER",
+      "CAS",
+      "ANALYSE",
+      "CALCUL",
+      "ERREUR",
+      "CARTE",
+      "SCHEMA",
+      "GRAPHIQUE"
+    ],
+    "langue": "fr"
+  },
+  "sections": [
+    {
+      "id": "sommaire",
+      "titre": "Sommaire",
+      "niveau": 1,
+      "chemin": [
+        "Sommaire"
+      ],
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "Introduction – Pourquoi s’intéresser à la géopolitique des genres ?"
+        },
+        {
+          "type": "paragraphe",
+          "texte": "1. L’un(e) face à l’autre : inégalités et tensions"
+        },
+        {
+          "type": "paragraphe",
+          "texte": "A. Du féminisme à la géopolitique féministe"
+        },
+        {
+          "type": "paragraphe",
+          "texte": "B. Où en sont les hommes et les femmes ? La question des inégalités"
+        },
+        {
+          "type": "paragraphe",
+          "texte": "C. L’espace genré des rapports de puissance. La question des tensions"
+        },
+        {
+          "type": "paragraphe",
+          "texte": "2. L’un(e) loin de l’autre : valence et différence"
+        },
+        {
+          "type": "paragraphe",
+          "texte": "A. À l’origine, le « privilège exorbitant d’enfanter » (Françoise Héritier)"
+        },
+        {
+          "type": "paragraphe",
+          "texte": "B. L’entrée dans la « civilisation » : le grand recul des femmes"
+        },
+        {
+          "type": "paragraphe",
+          "texte": "C. La transmission de la valence différentielle des genres"
+        },
+        {
+          "type": "paragraphe",
+          "texte": "3. L’un(e) avec l’autre : mixité et égalité"
+        },
+        {
+          "type": "paragraphe",
+          "texte": "A. Les deux genres souffrent du mythe de la virilité"
+        },
+        {
+          "type": "paragraphe",
+          "texte": "B. La mixité, facteur de performance"
+        },
+        {
+          "type": "paragraphe",
+          "texte": "C. Le chemin vers l’égalité, une lutte (ou une évolution) sans perdant"
+        }
+      ]
+    },
+    {
+      "id": "introduction-pourquoi-sinteresser-a-la-g",
+      "titre": "Introduction – Pourquoi s’intéresser à la géopolitique des genres ?",
+      "niveau": 1,
+      "chemin": [
+        "Introduction – Pourquoi s’intéresser à la géopolitique des genres ?"
+      ],
+      "contenu": []
+    },
+    {
+      "id": "a-sexe-ou-genre",
+      "titre": "A. Sexe ou genre ?",
+      "niveau": 2,
+      "chemin": [
+        "Introduction – Pourquoi s’intéresser à la géopolitique des genres ?",
+        "A. Sexe ou genre ?"
+      ],
+      "contenu": [
+        {
+          "type": "tableau",
+          "lignes": [
+            [
+              "Critère",
+              "Sexe",
+              "Genre"
+            ],
+            [
+              "Nature",
+              "Biologique",
+              "Social / culturel"
+            ],
+            [
+              "Binaire / non binaire",
+              "Principalement binaire (avec des variations)",
+              "Spectre large et non binaire"
+            ],
+            [
+              "Stabilité",
+              "Relativement fixe",
+              "Fluide et contextuel"
+            ],
+            [
+              "Exemples",
+              "Chromosomes, hormones",
+              "Rôles familiaux, métiers « genrés »"
+            ]
+          ]
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Françoise Héritier (La différence des sexes, 2010) : le sexe est un donné, apparent dès la naissance ; le genre relève de la culture et concerne « la façon de penser, les comportements, les attitudes, les représentations »."
+        }
+      ]
+    },
+    {
+      "id": "b-un-fosse-grandissant-entre-jeunes-homm",
+      "titre": "B. Un fossé grandissant entre jeunes hommes et jeunes femmes",
+      "niveau": 2,
+      "chemin": [
+        "Introduction – Pourquoi s’intéresser à la géopolitique des genres ?",
+        "B. Un fossé grandissant entre jeunes hommes et jeunes femmes"
+      ],
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "Financial Times (John Burn-Murdoch, 2024) : chez les 18-29 ans, les femmes deviennent plus progressistes et les hommes plus conservateurs (Corée du Sud, États-Unis, Allemagne, Royaume-Uni)."
+        },
+        {
+          "type": "image",
+          "fichier": "image14.png"
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Idéologie politique des 18-29 ans par sexe (% progressistes – % conservateurs), Financial Times"
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Susan Faludi (Backlash: The Undeclared War Against American Women, 1991) : les avancées des droits suscitent une contre-offensive de la droite (religieuse) américaine dès les années 1990."
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Riposte française : la diplomatie féministe (Delphine O, Conférence ministérielle des diplomaties féministes) face à une « internationale réactionnaire » (Emmanuel Macron)."
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Double risque (The Economist, 2024) : guerre des sexes ou isolationnisme croissant entre hommes et femmes."
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Pendant ce temps, l’égalité femmes-hommes recule aussi en France (Les Échos, 2025) : baisse des moyens, lassitude, essor du masculinisme sur les réseaux."
+        }
+      ]
+    },
+    {
+      "id": "c-trois-visions-pour-justifier-la-parite",
+      "titre": "C. Trois visions pour justifier la parité",
+      "niveau": 2,
+      "chemin": [
+        "Introduction – Pourquoi s’intéresser à la géopolitique des genres ?",
+        "C. Trois visions pour justifier la parité"
+      ],
+      "contenu": [
+        {
+          "type": "tableau",
+          "lignes": [
+            [
+              "",
+              "Vision morale",
+              "Vision historique et anthropologique",
+              "Vision économique"
+            ],
+            [
+              "Fondement",
+              "La justice",
+              "La construction",
+              "La performance"
+            ],
+            [
+              "Formulation",
+              "Il n’est pas juste que les femmes (≈ 50 % de l’humanité) soient sous-représentées au pouvoir et moins libres.",
+              "Les différences entre hommes et femmes sont une construction historique, non un donné « naturel ».",
+              "L’égal accès au pouvoir apporte une diversité, gage de meilleures performances financières et extra-financières."
+            ],
+            [
+              "Registre",
+              "Discours féministe",
+              "Discours académique",
+              "Discours corporate"
+            ]
+          ]
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Démographie : ≈ 106 garçons pour 100 filles à la naissance, mais surmortalité masculine → 49,6 % de femmes et 50,4 % d’hommes (INED, 2020)."
+        }
+      ]
+    },
+    {
+      "id": "1-lun-e-face-a-lautre-inegalites-et-tens",
+      "titre": "1. L’un(e) face à l’autre : inégalités et tensions",
+      "niveau": 1,
+      "chemin": [
+        "1. L’un(e) face à l’autre : inégalités et tensions"
+      ],
+      "contenu": []
+    },
+    {
+      "id": "a-du-feminisme-a-la-geopolitique-feminis",
+      "titre": "A. Du féminisme à la géopolitique féministe",
+      "niveau": 2,
+      "chemin": [
+        "1. L’un(e) face à l’autre : inégalités et tensions",
+        "A. Du féminisme à la géopolitique féministe"
+      ],
+      "contenu": []
+    },
+    {
+      "id": "feminisme-et-masculinisme",
+      "titre": "Féminisme et masculinisme",
+      "niveau": 3,
+      "chemin": [
+        "1. L’un(e) face à l’autre : inégalités et tensions",
+        "A. Du féminisme à la géopolitique féministe",
+        "Féminisme et masculinisme"
+      ],
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "Féminisme (forces actives)"
+        },
+        {
+          "type": "citation",
+          "texte": "« Un ensemble de mouvements et d’idées philosophiques qui partagent un but commun : définir, promouvoir et atteindre l’égalité politique, économique, culturelle, sociale et juridique entre les femmes et les hommes. » — Oxfam"
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Masculinisme (forces réactives)"
+        },
+        {
+          "type": "citation",
+          "texte": "« Une des manifestations contemporaines de l’antiféminisme dans les pays occidentaux. Il défend l’idée que les femmes dominent désormais les hommes, lesquels sont appelés à se révolter, à organiser la résistance, à restaurer l’identité virile perdue, à revendiquer des droits, notamment en tant qu’époux divorcés et pères. » — Christine Bard, « Le masculinisme en Europe », EHNE, 2020"
+        }
+      ]
+    },
+    {
+      "id": "les-quatre-vagues-du-feminisme",
+      "titre": "Les quatre vagues du féminisme",
+      "niveau": 3,
+      "chemin": [
+        "1. L’un(e) face à l’autre : inégalités et tensions",
+        "A. Du féminisme à la géopolitique féministe",
+        "Les quatre vagues du féminisme"
+      ],
+      "contenu": [
+        {
+          "type": "tableau",
+          "lignes": [
+            [
+              "Vague",
+              "Combats",
+              "Repères et figures"
+            ],
+            [
+              "1re – fin XIXᵉ-début XXᵉ s. : suffragisme",
+              "Droit de vote, droits civiques et politiques, accès à l’éducation et à la propriété.",
+              "Sojourner Truth, Susan B. Anthony, Elizabeth Cady Stanton, Alice Paul"
+            ],
+            [
+              "2e – années 1960-1980 : égalité et droits reproductifs",
+              "« Le privé est politique » : contraception, avortement, critique du patriarcat.",
+              "Simone de Beauvoir (« On ne naît pas femme, on le devient », 1949, Roe v. Wade (1973), CEDEF (ONU, 1979)"
+            ],
+            [
+              "3e – années 1990 : intersectionnalité",
+              "Diversité des femmes, croisement des dominations (sexe, race, classe, orientation).",
+              "Rebecca Walker (1992), Kimberlé Crenshaw, Judith Butler, affaire Anita Hill (1991)"
+            ],
+            [
+              "4e – années 2010 : harcèlement et numérisation des luttes",
+              "Violences sexuelles, harcèlement de rue ; mobilisation par les réseaux sociaux.",
+              "#MeToo, #TimesUp (2018)"
+            ]
+          ]
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Modèle des vagues contesté : occidentalocentré, il invisibilise les féminismes noirs, postcoloniaux et du Sud et les luttes entre les vagues."
+        }
+      ]
+    },
+    {
+      "id": "metoo-une-bombe-a-meche-lente",
+      "titre": "#MeToo : une bombe à mèche lente",
+      "niveau": 3,
+      "chemin": [
+        "1. L’un(e) face à l’autre : inégalités et tensions",
+        "A. Du féminisme à la géopolitique féministe",
+        "#MeToo : une bombe à mèche lente"
+      ],
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "2017 : affaire Weinstein, parole des actrices visibles (Jane Fonda : un « sentiment de pouvoir tout se permettre » chez trop d’hommes, « une épidémie »)."
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Mais le mouvement Me Too a été lancé dès 2007 par Tarana Burke, militante afro-américaine, pour les victimes d’agressions sexuelles."
+        }
+      ]
+    },
+    {
+      "id": "le-feminisme-dans-les-relations-internat",
+      "titre": "Le féminisme dans les relations internationales",
+      "niveau": 3,
+      "chemin": [
+        "1. L’un(e) face à l’autre : inégalités et tensions",
+        "A. Du féminisme à la géopolitique féministe",
+        "Le féminisme dans les relations internationales"
+      ],
+      "contenu": [
+        {
+          "type": "citation",
+          "texte": "« Considérer l’agencement du monde selon les catégories de « masculinité » et de « féminité » et réfléchir à la manière dont ces catégories s’articulent en termes de hiérarchie, institutionnalisant et perpétuant certains types d’inégalités. » — Kimberly Hutchings"
+        },
+        {
+          "type": "paragraphe",
+          "texte": "L’approche féministe des RI (théorie critique) pose une question centrale : « Où sont les femmes ? » (Noah Zerbe)."
+        }
+      ]
+    },
+    {
+      "id": "b-ou-en-sont-les-hommes-et-les-femmes-la",
+      "titre": "B. Où en sont les hommes et les femmes ? La question des inégalités",
+      "niveau": 2,
+      "chemin": [
+        "1. L’un(e) face à l’autre : inégalités et tensions",
+        "B. Où en sont les hommes et les femmes ? La question des inégalités"
+      ],
+      "contenu": []
+    },
+    {
+      "id": "panorama-mondial-our-world-in-data-pnud",
+      "titre": "Panorama mondial (Our World in Data, PNUD)",
+      "niveau": 3,
+      "chemin": [
+        "1. L’un(e) face à l’autre : inégalités et tensions",
+        "B. Où en sont les hommes et les femmes ? La question des inégalités",
+        "Panorama mondial (Our World in Data, PNUD)"
+      ],
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "GDI (Gender Development Index) : rapport du développement humain des femmes à celui des hommes (santé, éducation, niveau de vie) ; < 1 = avantage aux hommes."
+        },
+        {
+          "type": "paragraphe",
+          "texte": "GII (Gender Inequality Index) : santé reproductive, autonomisation, statut économique ; de 0 à 1, plus il est élevé, plus les inégalités sont fortes (maximum en Afrique subsaharienne, au Moyen-Orient, en Asie du Sud)."
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Pouvoir politique : part des femmes au Parlement en hausse mais minoritaire ; femmes chefs de l’exécutif toujours rares."
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Pouvoir économique : entreprises dirigées par une femme le plus souvent < 30 % ; égal accès aux services financiers non garanti par la loi dans une grande partie de l’Afrique, du Moyen-Orient et de l’Asie."
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Recours juridiques : lois contre les violences domestiques et le harcèlement sexuel au travail répandues en 2023, mais absentes dans plusieurs pays (Moyen-Orient, Afrique)."
+        }
+      ]
+    },
+    {
+      "id": "des-etudes-et-des-metiers-genres",
+      "titre": "Des études et des métiers genrés",
+      "niveau": 3,
+      "chemin": [
+        "1. L’un(e) face à l’autre : inégalités et tensions",
+        "B. Où en sont les hommes et les femmes ? La question des inégalités",
+        "Des études et des métiers genrés"
+      ],
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "Corrélation négative entre féminisation d’une filière et salaire (CEPREMAP, 2025) : mathématiques, informatique, sciences de l’ingénieur peu féminisées et mieux payées ; langues, lettres, psychologie très féminisées et moins payées."
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Facteurs :"
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Moindre goût déclaré des filles pour les sciences dès le secondaire ; les filles matheuses vont plutôt vers l’économie et le commerce ;"
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Goûts plus diversifiés des étudiantes (les sciences = renoncer à d’autres domaines) ;"
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Moindre attrait pour l’informatique, le numérique et la finance ;"
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Parents plus prescriptifs pour les garçons (métiers rémunérateurs) ;"
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Préférence des femmes pour la « passion » et le « bien-être au travail » plutôt que le « salaire »."
+        }
+      ]
+    },
+    {
+      "id": "europe-et-france-lindice-eige-2024",
+      "titre": "Europe et France : l’indice EIGE 2024",
+      "niveau": 3,
+      "chemin": [
+        "1. L’un(e) face à l’autre : inégalités et tensions",
+        "B. Où en sont les hommes et les femmes ? La question des inégalités",
+        "Europe et France : l’indice EIGE 2024"
+      ],
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "Gender Equality Index (European Institute for Gender Equality, sur 100) : UE 71,0, France 76,1."
+        },
+        {
+          "type": "tableau",
+          "lignes": [
+            [
+              "Domaine",
+              "Travail",
+              "Argent",
+              "Savoir",
+              "Temps",
+              "Pouvoir",
+              "Santé"
+            ],
+            [
+              "Union européenne",
+              "74,2",
+              "83,4",
+              "64,2",
+              "68,5",
+              "61,4",
+              "88,6"
+            ],
+            [
+              "France",
+              "73,4",
+              "84,8",
+              "65,9",
+              "68,7",
+              "85,3",
+              "88,0"
+            ]
+          ]
+        },
+        {
+          "type": "paragraphe",
+          "texte": "La France se distingue surtout dans le domaine du pouvoir (85,3 contre 61,4 dans l’UE)."
+        }
+      ]
+    },
+    {
+      "id": "c-lespace-genre-des-rapports-de-puissanc",
+      "titre": "C. L’espace genré des rapports de puissance. La question des tensions",
+      "niveau": 2,
+      "chemin": [
+        "1. L’un(e) face à l’autre : inégalités et tensions",
+        "C. L’espace genré des rapports de puissance. La question des tensions"
+      ],
+      "contenu": []
+    },
+    {
+      "id": "exemple-1-la-ville-espace-des-inegalites",
+      "titre": "Exemple 1 : la ville, espace des inégalités de genre",
+      "niveau": 3,
+      "chemin": [
+        "1. L’un(e) face à l’autre : inégalités et tensions",
+        "C. L’espace genré des rapports de puissance. La question des tensions",
+        "Exemple 1 : la ville, espace des inégalités de genre"
+      ],
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "La ville n’est pas un espace neutre : construite surtout par et pour les hommes, elle est traversée et occupée différemment selon le genre (loisirs, transports, espace public)."
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Yves Raibaud (géographe, Bordeaux-Montaigne) et Pascale Lapalud (urbaniste) : équipements de loisirs publics (skateparks, city-stades) surtout utilisés par les garçons ; les femmes traversent l’espace public plus qu’elles ne l’occupent."
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Cartes mentales (Gennevilliers, 102 cartes) : les femmes s’approprient plus largement le territoire communal ; les hommes le parcourent mais en citent peu de quartiers."
+        }
+      ]
+    },
+    {
+      "id": "exemple-2-lentreprise-une-puissance-qui",
+      "titre": "Exemple 2 : l’entreprise, une puissance qui échappe aux femmes",
+      "niveau": 3,
+      "chemin": [
+        "1. L’un(e) face à l’autre : inégalités et tensions",
+        "C. L’espace genré des rapports de puissance. La question des tensions",
+        "Exemple 2 : l’entreprise, une puissance qui échappe aux femmes"
+      ],
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "Women in the Workplace 2024 (McKinsey & LeanIn) : 281 organisations (> 10 millions de salariés), > 15 000 salariés et 280 DRH interrogés."
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Décroissance hiérarchique : femmes ≈ 48 % des postes d’entrée mais ≈ 29 % du C-suite (2024) ; progrès réels mais modestes depuis 2015."
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Intersectionnalité : les femmes de couleur sont les plus sous-représentées ; les hommes blancs, ≈ un tiers des entrées, occupent plus de la moitié du C-suite → inégalités au carré."
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Les organisations ont un genre : viviers différents selon les secteurs (femmes nombreuses dans la santé ou la distribution, rares dans la tech, l’énergie, le pétrole)."
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Parité : encore 22 ans pour les femmes blanches et 48 ans pour les femmes de couleur."
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Micro-agressions (jugement remis en cause, interruptions) persistantes de 2018 à 2024 : les femmes qui en subissent sont 4,5× plus nombreuses à penser que leur genre freinera leur carrière, 4,2× plus souvent épuisées et 2,7× plus enclines à partir."
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Harcèlement sexuel aussi répandu qu’il y a six ans : ≈ 4 femmes sur 10 concernées ; 14 % des femmes ont subi une coercition sexuelle contre 2 % des hommes."
+        }
+      ]
+    },
+    {
+      "id": "2-lun-e-loin-de-lautre-valence-et-differ",
+      "titre": "2. L’un(e) loin de l’autre : valence et différence",
+      "niveau": 1,
+      "chemin": [
+        "2. L’un(e) loin de l’autre : valence et différence"
+      ],
+      "contenu": []
+    },
+    {
+      "id": "a-a-lorigine-le-privilege-exorbitant-den",
+      "titre": "A. À l’origine, le « privilège exorbitant d’enfanter » (Françoise Héritier)",
+      "niveau": 2,
+      "chemin": [
+        "2. L’un(e) loin de l’autre : valence et différence",
+        "A. À l’origine, le « privilège exorbitant d’enfanter » (Françoise Héritier)"
+      ],
+      "contenu": []
+    },
+    {
+      "id": "francoise-heritier-et-la-valence-differe",
+      "titre": "Françoise Héritier et la valence différentielle des sexes",
+      "niveau": 3,
+      "chemin": [
+        "2. L’un(e) loin de l’autre : valence et différence",
+        "A. À l’origine, le « privilège exorbitant d’enfanter » (Françoise Héritier)",
+        "Françoise Héritier et la valence différentielle des sexes"
+      ],
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "Françoise Héritier (1933-2017) : anthropologue, EHESS, succède à Claude Lévi-Strauss au Collège de France ; terrain en Haute-Volta (Burkina Faso)."
+        },
+        {
+          "type": "citation",
+          "texte": "« Partout, de tout temps et en tout lieu, le masculin est considéré comme supérieur au féminin. […] C’est ce qui me fait dire que la valence différentielle des sexes existait déjà dès le paléolithique, dès les débuts de l’humanité. » — Françoise Héritier, La plus belle histoire des femmes, 2011"
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Le positif est toujours attribué au masculin, quelle que soit la qualité : en Occident l’« actif » est valorisé et masculin ; en Inde la passivité (sérénité) est valorisée et masculine, l’activité féminine et dévalorisée."
+        }
+      ]
+    },
+    {
+      "id": "le-privilege-exorbitant-denfanter",
+      "titre": "Le privilège exorbitant d’enfanter",
+      "niveau": 3,
+      "chemin": [
+        "2. L’un(e) loin de l’autre : valence et différence",
+        "A. À l’origine, le « privilège exorbitant d’enfanter » (Françoise Héritier)",
+        "Le privilège exorbitant d’enfanter"
+      ],
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "Seules les femmes portent les enfants des deux sexes, sans que les hommes soient sûrs de leur paternité."
+        },
+        {
+          "type": "paragraphe",
+          "texte": "D’où une volonté masculine originelle de contrôler le corps des femmes et de les réduire à leur rôle de génitrice."
+        },
+        {
+          "type": "paragraphe",
+          "texte": "L’inégalité femmes-hommes est donc une construction historique, structurée dès les débuts de l’humanité ; pour Héritier, ce rapport inégalitaire est le problème politique majeur."
+        }
+      ]
+    },
+    {
+      "id": "b-lentree-dans-la-civilisation-le-grand",
+      "titre": "B. L’entrée dans la « civilisation » : le grand recul des femmes",
+      "niveau": 2,
+      "chemin": [
+        "2. L’un(e) loin de l’autre : valence et différence",
+        "B. L’entrée dans la « civilisation » : le grand recul des femmes"
+      ],
+      "contenu": []
+    },
+    {
+      "id": "une-explication-materialiste-la-division",
+      "titre": "Une explication matérialiste : la division du risque",
+      "niveau": 3,
+      "chemin": [
+        "2. L’un(e) loin de l’autre : valence et différence",
+        "B. L’entrée dans la « civilisation » : le grand recul des femmes",
+        "Une explication matérialiste : la division du risque"
+      ],
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "La division sexuée du travail serait d’abord une division du risque : les femmes étant le facteur limitant de la reproduction, confier les risques mortels aux hommes fut la meilleure réponse à la menace d’extinction démographique."
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Contre « The Myth of Man the Hunter » (Anderson, Ocobock, Lacy, 2023) et le mythe du matriarcat primitif (Bachofen) ; les exceptions existent mais ne sont pas viables sur plusieurs générations."
+        }
+      ]
+    },
+    {
+      "id": "c-la-transmission-de-la-valence-differen",
+      "titre": "C. La transmission de la valence différentielle des genres",
+      "niveau": 2,
+      "chemin": [
+        "2. L’un(e) loin de l’autre : valence et différence",
+        "C. La transmission de la valence différentielle des genres"
+      ],
+      "contenu": []
+    },
+    {
+      "id": "par-les-mythes-pandore",
+      "titre": "Par les mythes : Pandore",
+      "niveau": 3,
+      "chemin": [
+        "2. L’un(e) loin de l’autre : valence et différence",
+        "C. La transmission de la valence différentielle des genres",
+        "Par les mythes : Pandore"
+      ],
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "Créée par Zeus pour punir les hommes après le vol du feu par Prométhée ; « celle qui a tous les dons » : femme fatale."
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Dons : tissage (Athéna), musique (Apollon), beauté et désir (Aphrodite), sournoiserie, mensonge et « cœur de chienne » insatiable (Hermès), jalousie (Héra)."
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Donnée à Épiméthée, elle ouvre la jarre interdite et libère tous les maux de l’humanité ; seule l’espérance reste enfermée → la femme, source du mal."
+        }
+      ]
+    },
+    {
+      "id": "par-la-litterature-et-le-discours-politi",
+      "titre": "Par la littérature et le discours politique",
+      "niveau": 3,
+      "chemin": [
+        "2. L’un(e) loin de l’autre : valence et différence",
+        "C. La transmission de la valence différentielle des genres",
+        "Par la littérature et le discours politique"
+      ],
+      "contenu": [
+        {
+          "type": "citation",
+          "texte": "« Il n’est pas bien honnête, et pour beaucoup de causes, / Qu’une femme étudie et sache tant de choses. » — Molière, Les Femmes savantes, 1672, acte II, scène 7 (Chrysale)"
+        }
+      ]
+    },
+    {
+      "id": "par-leducation",
+      "titre": "Par l’éducation",
+      "niveau": 3,
+      "chemin": [
+        "2. L’un(e) loin de l’autre : valence et différence",
+        "C. La transmission de la valence différentielle des genres",
+        "Par l’éducation"
+      ],
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "Paradoxe : mixité et égalité progressent à l’école mais l’environnement des enfants est de plus en plus sexué (jusqu’au XIXᵉ siècle, filles et garçons étaient vêtus de la même façon jusqu’à 7-8 ans)."
+        },
+        {
+          "type": "tableau",
+          "lignes": [
+            [
+              "Filles",
+              "Garçons"
+            ],
+            [
+              "« Petites, mignonnes »",
+              "« Éveillés, costauds »"
+            ],
+            [
+              "Colère réprimée",
+              "Colère tolérée"
+            ],
+            [
+              "Propreté, interactions verbales, espace familial, tâches domestiques",
+              "Activités sportives, détachés de la sphère familiale, surveillés contre le « féminin »"
+            ],
+            [
+              "Hygiène, grâce, contrôle, ordre",
+              "Combativité, performance, esprit d’équipe"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "par-les-medias-et-la-publicite",
+      "titre": "Par les médias et la publicité",
+      "niveau": 3,
+      "chemin": [
+        "2. L’un(e) loin de l’autre : valence et différence",
+        "C. La transmission de la valence différentielle des genres",
+        "Par les médias et la publicité"
+      ],
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "Arcom (2023), publicités télévisées : part des femmes proche de la réalité (51 %), part des expertes en hausse (34 %, + 16 points depuis 2017), mais stéréotypes persistants (bricolage, voiture → hommes ; ménage, apparence → femmes) et femmes plus sexualisées."
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Publicités sexistes : 1953 (Pitney-Bowes, « Is it always illegal to kill a woman? »), 2007-2009 (Dolce & Gabbana, Sixt, Burger King)."
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Réaction : Paris interdit les publicités sexistes sur son réseau d’affichage (2017, à l’image de Londres et Genève)."
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Inversion des rôles (photographe Eli Rezkallah) : ce qui paraissait « drôle » devient choquant → révèle la normalisation du sexisme."
+        }
+      ]
+    },
+    {
+      "id": "3-lun-e-avec-lautre-mixite-et-egalite",
+      "titre": "3. L’un(e) avec l’autre : mixité et égalité",
+      "niveau": 1,
+      "chemin": [
+        "3. L’un(e) avec l’autre : mixité et égalité"
+      ],
+      "contenu": []
+    },
+    {
+      "id": "a-les-deux-genres-souffrent-du-mythe-de",
+      "titre": "A. Les deux genres souffrent du mythe de la virilité",
+      "niveau": 2,
+      "chemin": [
+        "3. L’un(e) avec l’autre : mixité et égalité",
+        "A. Les deux genres souffrent du mythe de la virilité"
+      ],
+      "contenu": []
+    },
+    {
+      "id": "le-mythe-de-la-virilite-olivia-gazale-20",
+      "titre": "Le mythe de la virilité (Olivia Gazalé, 2017)",
+      "niveau": 3,
+      "chemin": [
+        "3. L’un(e) avec l’autre : mixité et égalité",
+        "A. Les deux genres souffrent du mythe de la virilité",
+        "Le mythe de la virilité (Olivia Gazalé, 2017)"
+      ],
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "Les hommes aussi sont victimes du mythe de la virilité, « un piège pour les deux sexes »."
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Pour asseoir sa domination, l’homme a théorisé la supériorité mâle ; ce mythe a légitimé la minoration de la femme et l’oppression de l’homme par l’homme (l’étranger, le « sous-homme », l’homosexuel, l’impuissant)."
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Modèle en déconstruction depuis un siècle (« crise de la virilité ») ; la réinvention des masculinités est un progrès pour les hommes et l’avenir du féminisme."
+        }
+      ]
+    },
+    {
+      "id": "les-consequences-du-viriarcat",
+      "titre": "Les conséquences du « viriarcat »",
+      "niveau": 3,
+      "chemin": [
+        "3. L’un(e) avec l’autre : mixité et égalité",
+        "A. Les deux genres souffrent du mythe de la virilité",
+        "Les conséquences du « viriarcat »"
+      ],
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "Pour les femmes : violences spécifiques ; féminicides conjugaux en France : 148 (2006), pic de 179 (2007), 96 (2023) ; violences d’un partenaire intime très fréquentes en Afrique et en Asie du Sud."
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Pour les hommes (Robert Putnam & Richard Reeves, « Boy Crisis of 2025 », NYT) : suicides des jeunes hommes + un tiers depuis 2010, hommes = 41 % des diplômés du supérieur, solitude ; taux de suicide masculin supérieur partout (Corée du Sud en tête)."
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Pour la société (Lucile Peytavin, Le coût de la virilité) : en France, les hommes représentent 99 % des auteurs de viols, 97 % des agressions sexuelles, 96,3 % des détenus, 95 % des vols avec violence, 90 % des condamnés, 86 % des homicides, 84 % des auteurs d’accidents mortels → coût estimé à 100 milliards d’euros par an."
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Baranov, De Haas, Grosjean & Matavelli (VoxEU, 2025) : 87 000 personnes dans 70 pays ; normes masculines mesurées par le CMNI-5 (gagner, contrôle émotionnel, prise de risque, violence, domination)."
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Forte corrélation négative entre PIB par habitant et normes de genre inégalitaires ;"
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Ces normes prédisent l’offre de travail, la prise de risque, la santé et le soutien aux dirigeants autoritaires."
+        }
+      ]
+    },
+    {
+      "id": "b-la-mixite-facteur-de-performance",
+      "titre": "B. La mixité, facteur de performance",
+      "niveau": 2,
+      "chemin": [
+        "3. L’un(e) avec l’autre : mixité et égalité",
+        "B. La mixité, facteur de performance"
+      ],
+      "contenu": []
+    },
+    {
+      "id": "lobservatoire-skema-de-la-feminisation-d",
+      "titre": "L’Observatoire SKEMA de la féminisation des entreprises (2026)",
+      "niveau": 3,
+      "chemin": [
+        "3. L’un(e) avec l’autre : mixité et égalité",
+        "B. La mixité, facteur de performance",
+        "L’Observatoire SKEMA de la féminisation des entreprises (2026)"
+      ],
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "Michel Ferrary, données 2025 du CAC 40 :"
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Femmes = 7,5 % des 80 postes de PDG, président ou DG (6,25 % en 2024) : 0 PDG, 2 présidentes de conseil, 4 directrices générales ;"
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Femmes = 28,81 % des comités exécutifs (6,3 % en 2008) et 45,94 % des conseils d’administration (8,5 % en 2008) ;"
+        },
+        {
+          "type": "paragraphe",
+          "texte": "7 entreprises respectent les deux lois : Accor, BNP Paribas, Kering, Engie, Publicis, Schneider Electric, Société Générale ;"
+        },
+        {
+          "type": "paragraphe",
+          "texte": "EssilorLuxottica : 0 femme dans sa plus haute instance (plafond de verre le plus épais) ; Société Générale : femmes surreprésentées au Comex (54,55 %) ;"
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Loi Copé-Zimmermann (votée en janvier 2011) : 20 % puis 40 % de femmes dans les conseils d’administration (2014, 2017)."
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Loi Rixain (votée en décembre 2021) : 30 % de femmes dans les comités exécutifs en 2026, 40 % en 2029."
+        },
+        {
+          "type": "image",
+          "fichier": "image15.png"
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Féminisation des conseils d’administration et comités exécutifs du CAC 40, 2008-2025 (Observatoire SKEMA)"
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Rentabilité opérationnelle positivement corrélée à la féminisation du Comex (0,42), de l’encadrement (0,40) et des effectifs (0,51) → le middle management compte plus que le top management."
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Risque RSE plus faible quand la féminisation augmente (Comex 0,35 ; encadrement 0,43 ; effectifs 0,45) ; la mixité est aussi corrélée à la hausse du cours de Bourse."
+        }
+      ]
+    },
+    {
+      "id": "pourquoi-la-mixite-ameliore-la-performan",
+      "titre": "Pourquoi la mixité améliore la performance",
+      "niveau": 3,
+      "chemin": [
+        "3. L’un(e) avec l’autre : mixité et égalité",
+        "B. La mixité, facteur de performance",
+        "Pourquoi la mixité améliore la performance"
+      ],
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "Marché du travail élargi : meilleures chances de recruter les plus compétents."
+        },
+        {
+          "type": "paragraphe",
+          "texte": "La moitié des consommateurs sont des consommatrices : meilleure compréhension des clientes (market intelligence)."
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Promotion des femmes managers = facteur de motivation ; diversité = preuve d’ouverture pour les parties prenantes."
+        }
+      ]
+    },
+    {
+      "id": "une-causalite-avec-des-effets-de-seuil",
+      "titre": "Une causalité, avec des effets de seuil",
+      "niveau": 3,
+      "chemin": [
+        "3. L’un(e) avec l’autre : mixité et égalité",
+        "B. La mixité, facteur de performance",
+        "Une causalité, avec des effets de seuil"
+      ],
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "Ferrary & Déo (International Journal of Human Resource Management, 2022) : 161 entreprises du SBF 250 ; il faut au moins 30 % de femmes pour que la diversité ait un effet, et trop de femmes est aussi néfaste que trop d’hommes → c’est la diversité qui compte."
+        },
+        {
+          "type": "paragraphe",
+          "texte": "McKinsey (Diversity Matters) : l’écart de probabilité de surperformance financière entre les entreprises les plus et les moins féminisées au Comex (1er vs 4e quartile) progresse : 15 % (2015), 21 % (2018), 25 % (2020), 39 % (2023)."
+        }
+      ]
+    },
+    {
+      "id": "c-le-chemin-vers-legalite-une-lutte-ou-u",
+      "titre": "C. Le chemin vers l’égalité, une lutte (ou une évolution) sans perdant",
+      "niveau": 2,
+      "chemin": [
+        "3. L’un(e) avec l’autre : mixité et égalité",
+        "C. Le chemin vers l’égalité, une lutte (ou une évolution) sans perdant"
+      ],
+      "contenu": []
+    },
+    {
+      "id": "des-droits-acquis-sans-rien-retirer-aux",
+      "titre": "Des droits acquis sans rien retirer aux hommes",
+      "niveau": 3,
+      "chemin": [
+        "3. L’un(e) avec l’autre : mixité et égalité",
+        "C. Le chemin vers l’égalité, une lutte (ou une évolution) sans perdant",
+        "Des droits acquis sans rien retirer aux hommes"
+      ],
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "Jalons : Hubertine Auclert (suffragiste), premier vote des Françaises aux municipales d’avril 1945, manifestation pour la légalisation de l’avortement (1971)."
+        },
+        {
+          "type": "citation",
+          "texte": "« Le combat féministe n’utilisa jamais la violence. […] Une des plus grandes révolutions du XXe siècle [a eu lieu] sans que viennent la ternir le terrorisme (contre l’ordre répressif), la liquidation physique (de l’ennemi), l’exécution (du collabo, ou plutôt, de la collabo). » — Gisèle Halimi, La cause des femmes, 1992"
+        }
+      ]
+    },
+    {
+      "id": "une-progression-liee-a-la-democratie",
+      "titre": "Une progression liée à la démocratie…",
+      "niveau": 3,
+      "chemin": [
+        "3. L’un(e) avec l’autre : mixité et égalité",
+        "C. Le chemin vers l’égalité, une lutte (ou une évolution) sans perdant",
+        "Une progression liée à la démocratie…"
+      ],
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "Forte corrélation entre l’autonomisation politique des femmes et l’indice de démocratie électorale (V-Dem), de 1950 à 2025."
+        }
+      ]
+    },
+    {
+      "id": "et-a-la-societe-industrielle-vera-nikols",
+      "titre": "… et à la société industrielle (Vera Nikolski, Féminicène, 2023)",
+      "niveau": 3,
+      "chemin": [
+        "3. L’un(e) avec l’autre : mixité et égalité",
+        "C. Le chemin vers l’égalité, une lutte (ou une évolution) sans perdant",
+        "… et à la société industrielle (Vera Nikolski, Féminicène, 2023)"
+      ],
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "L’émancipation des femmes a des causes matérielles, antérieures aux revendications, toutes liées à l’abondance énergétique :"
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Baisse de la mortalité infantile (moins de grossesses) grâce à la production alimentaire, à l’hygiène (eau, égouts), aux vaccins, aux antibiotiques puis à la contraception hormonale ;"
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Mécanisation des tâches domestiques (lave-linge, réfrigérateur, cuisinière) ;"
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Tertiarisation de l’emploi, qui supprime l’avantage de la force physique."
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Conséquence : l’émancipation est menacée dans un monde de contraction énergétique ; être féministe, c’est préserver ses conditions matérielles → inciter les femmes à devenir ingénieures, médecins, industrielles, agronomes (lecture recommandée par Jean-Marc Jancovici)."
+        }
+      ]
+    }
+  ],
+  "jeux": [
+    {
+      "id": "GEO-C5-01",
+      "type": "TRIER",
+      "titre": "Sexe ou genre ?",
+      "consigne": null,
+      "origine": "cours ; deux exemples ajoutés",
+      "hors_cours": true,
+      "section": "a-sexe-ou-genre",
+      "valide": true,
+      "bonus": null,
+      "question_suite": null,
+      "rappel": null,
+      "categories": [
+        "Sexe",
+        "Genre"
+      ],
+      "cartes": [
+        {
+          "texte": "Les chromosomes et les hormones",
+          "categorie": "Sexe"
+        },
+        {
+          "texte": "Une réalité biologique, relativement fixe",
+          "categorie": "Sexe"
+        },
+        {
+          "texte": "Un « donné » apparent dès la naissance (Héritier)",
+          "categorie": "Sexe"
+        },
+        {
+          "texte": "Les métiers « genrés »",
+          "categorie": "Genre"
+        },
+        {
+          "texte": "Un spectre large, fluide et contextuel",
+          "categorie": "Genre"
+        },
+        {
+          "texte": "L'idée qu'un garçon ne doit pas pleurer",
+          "categorie": "Genre"
+        },
+        {
+          "texte": "La répartition des tâches ménagères dans un couple",
+          "categorie": "Genre"
+        }
+      ],
+      "brut": "titre : Sexe ou genre ?\ncatégories : Sexe / Genre\norigine : cours ; deux exemples ajoutés\n- Les chromosomes et les hormones → Sexe\n- Une réalité biologique, relativement fixe → Sexe\n- Un « donné » apparent dès la naissance (Héritier) → Sexe\n- Les métiers « genrés » → Genre\n- Un spectre large, fluide et contextuel → Genre\n- L'idée qu'un garçon ne doit pas pleurer → Genre\n- La répartition des tâches ménagères dans un couple → Genre"
+    },
+    {
+      "id": "GEO-C5-02",
+      "type": "TRIER",
+      "titre": "Trois visions pour justifier la parité",
+      "consigne": null,
+      "origine": "cours ; formulations en situations",
+      "hors_cours": false,
+      "section": "c-trois-visions-pour-justifier-la-parite",
+      "valide": true,
+      "bonus": null,
+      "question_suite": null,
+      "rappel": null,
+      "categories": [
+        "Vision morale",
+        "Vision historique et anthropologique",
+        "Vision économique"
+      ],
+      "cartes": [
+        {
+          "texte": "« Il n'est pas juste que la moitié de l'humanité soit sous-représentée au pouvoir »",
+          "categorie": "Vision morale"
+        },
+        {
+          "texte": "Le discours d'une militante féministe",
+          "categorie": "Vision morale"
+        },
+        {
+          "texte": "« Les différences entre hommes et femmes sont une construction, pas un donné naturel »",
+          "categorie": "Vision historique et anthropologique"
+        },
+        {
+          "texte": "Un article de recherche en anthropologie",
+          "categorie": "Vision historique et anthropologique"
+        },
+        {
+          "texte": "« Les comités de direction mixtes obtiennent de meilleurs résultats financiers »",
+          "categorie": "Vision économique"
+        },
+        {
+          "texte": "Un rapport RSE d'une grande entreprise",
+          "categorie": "Vision économique"
+        }
+      ],
+      "brut": "titre : Trois visions pour justifier la parité\ncatégories : Vision morale / Vision historique et anthropologique / Vision économique\norigine : cours ; formulations en situations\n- « Il n'est pas juste que la moitié de l'humanité soit sous-représentée au pouvoir » → Vision morale\n- Le discours d'une militante féministe → Vision morale\n- « Les différences entre hommes et femmes sont une construction, pas un donné naturel » → Vision historique et anthropologique\n- Un article de recherche en anthropologie → Vision historique et anthropologique\n- « Les comités de direction mixtes obtiennent de meilleurs résultats financiers » → Vision économique\n- Un rapport RSE d'une grande entreprise → Vision économique"
+    },
+    {
+      "id": "GEO-C5-03",
+      "type": "TROUS",
+      "titre": "Féminisme et masculinisme",
+      "consigne": null,
+      "origine": "cours",
+      "hors_cours": false,
+      "section": "feminisme-et-masculinisme",
+      "valide": true,
+      "bonus": null,
+      "question_suite": null,
+      "rappel": null,
+      "textes": [
+        [
+          {
+            "texte": "Féminisme : « Un ensemble de "
+          },
+          {
+            "trou": "mouvements"
+          },
+          {
+            "texte": " et d'idées philosophiques qui partagent un but commun : définir, promouvoir et atteindre l'"
+          },
+          {
+            "trou": "égalité"
+          },
+          {
+            "texte": " politique, économique, culturelle, sociale et juridique entre les femmes et les hommes. » — "
+          },
+          {
+            "trou": "Oxfam"
+          }
+        ],
+        [
+          {
+            "texte": "Masculinisme : « Une des manifestations contemporaines de l'"
+          },
+          {
+            "trou": "antiféminisme"
+          },
+          {
+            "texte": " dans les pays occidentaux. Il défend l'idée que les femmes "
+          },
+          {
+            "trou": "dominent"
+          },
+          {
+            "texte": " désormais les hommes, lesquels sont appelés à se "
+          },
+          {
+            "trou": "révolter"
+          },
+          {
+            "texte": " [...], à restaurer l'identité "
+          },
+          {
+            "trou": "virile"
+          },
+          {
+            "texte": " perdue. » — "
+          },
+          {
+            "trou": "Christine Bard"
+          },
+          {
+            "texte": ", 2020"
+          }
+        ]
+      ],
+      "distracteurs": [
+        "parité",
+        "supériorité",
+        "Beauvoir",
+        "ONU"
+      ],
+      "brut": "titre : Féminisme et masculinisme\norigine : cours\ntexte : Féminisme : « Un ensemble de {mouvements} et d'idées philosophiques qui partagent un but commun : définir, promouvoir et atteindre l'{égalité} politique, économique, culturelle, sociale et juridique entre les femmes et les hommes. » — {Oxfam}\ntexte : Masculinisme : « Une des manifestations contemporaines de l'{antiféminisme} dans les pays occidentaux. Il défend l'idée que les femmes {dominent} désormais les hommes, lesquels sont appelés à se {révolter} [...], à restaurer l'identité {virile} perdue. » — {Christine Bard}, 2020\ndistracteurs : parité, supériorité, Beauvoir, ONU"
+    },
+    {
+      "id": "GEO-C5-04",
+      "type": "TRIER",
+      "titre": "Quelle vague du féminisme ?",
+      "consigne": null,
+      "origine": "cours",
+      "hors_cours": false,
+      "section": "metoo-une-bombe-a-meche-lente",
+      "valide": true,
+      "bonus": null,
+      "question_suite": "qui a lancé Me Too, et quand ? → Tarana Burke, dès 2007 (l'affaire Weinstein date de 2017)",
+      "rappel": null,
+      "categories": [
+        "1re vague : suffragisme",
+        "2e vague : égalité et droits reproductifs",
+        "3e vague : intersectionnalité",
+        "4e vague : harcèlement et numérisation"
+      ],
+      "cartes": [
+        {
+          "texte": "Le droit de vote et l'accès à l'éducation",
+          "categorie": "1re vague : suffragisme"
+        },
+        {
+          "texte": "Susan B. Anthony, Elizabeth Cady Stanton, Sojourner Truth",
+          "categorie": "1re vague : suffragisme"
+        },
+        {
+          "texte": "« On ne naît pas femme, on le devient » (Beauvoir, 1949)",
+          "categorie": "2e vague : égalité et droits reproductifs"
+        },
+        {
+          "texte": "Roe v. Wade (1973) et la CEDEF (ONU, 1979)",
+          "categorie": "2e vague : égalité et droits reproductifs"
+        },
+        {
+          "texte": "« Le privé est politique » : contraception, avortement",
+          "categorie": "2e vague : égalité et droits reproductifs"
+        },
+        {
+          "texte": "Kimberlé Crenshaw et le croisement des dominations (sexe, race, classe)",
+          "categorie": "3e vague : intersectionnalité"
+        },
+        {
+          "texte": "L'affaire Anita Hill (1991), Judith Butler",
+          "categorie": "3e vague : intersectionnalité"
+        },
+        {
+          "texte": "#MeToo et #TimesUp",
+          "categorie": "4e vague : harcèlement et numérisation"
+        }
+      ],
+      "brut": "titre : Quelle vague du féminisme ?\ncatégories : 1re vague : suffragisme / 2e vague : égalité et droits reproductifs / 3e vague : intersectionnalité / 4e vague : harcèlement et numérisation\norigine : cours\n- Le droit de vote et l'accès à l'éducation → 1re vague : suffragisme\n- Susan B. Anthony, Elizabeth Cady Stanton, Sojourner Truth → 1re vague : suffragisme\n- « On ne naît pas femme, on le devient » (Beauvoir, 1949) → 2e vague : égalité et droits reproductifs\n- Roe v. Wade (1973) et la CEDEF (ONU, 1979) → 2e vague : égalité et droits reproductifs\n- « Le privé est politique » : contraception, avortement → 2e vague : égalité et droits reproductifs\n- Kimberlé Crenshaw et le croisement des dominations (sexe, race, classe) → 3e vague : intersectionnalité\n- L'affaire Anita Hill (1991), Judith Butler → 3e vague : intersectionnalité\n- #MeToo et #TimesUp → 4e vague : harcèlement et numérisation\nquestion bonus : qui a lancé Me Too, et quand ? → Tarana Burke, dès 2007 (l'affaire Weinstein date de 2017)"
+    },
+    {
+      "id": "GEO-C5-05",
+      "type": "TRIER",
+      "titre": "GDI ou GII ?",
+      "consigne": null,
+      "origine": "cours",
+      "hors_cours": false,
+      "section": "panorama-mondial-our-world-in-data-pnud",
+      "valide": true,
+      "bonus": null,
+      "question_suite": null,
+      "rappel": null,
+      "categories": [
+        "GDI (Gender Development Index)",
+        "GII (Gender Inequality Index)"
+      ],
+      "cartes": [
+        {
+          "texte": "Rapport du développement humain des femmes à celui des hommes",
+          "categorie": "GDI (Gender Development Index)"
+        },
+        {
+          "texte": "Une valeur inférieure à 1 signifie un avantage aux hommes",
+          "categorie": "GDI (Gender Development Index)"
+        },
+        {
+          "texte": "Mesure la santé reproductive, l'autonomisation et le statut économique",
+          "categorie": "GII (Gender Inequality Index)"
+        },
+        {
+          "texte": "Va de 0 à 1 : plus il est élevé, plus les inégalités sont fortes",
+          "categorie": "GII (Gender Inequality Index)"
+        },
+        {
+          "texte": "Atteint son maximum en Afrique subsaharienne, au Moyen-Orient et en Asie du Sud",
+          "categorie": "GII (Gender Inequality Index)"
+        }
+      ],
+      "brut": "titre : GDI ou GII ?\ncatégories : GDI (Gender Development Index) / GII (Gender Inequality Index)\norigine : cours\n- Rapport du développement humain des femmes à celui des hommes → GDI (Gender Development Index)\n- Une valeur inférieure à 1 signifie un avantage aux hommes → GDI (Gender Development Index)\n- Mesure la santé reproductive, l'autonomisation et le statut économique → GII (Gender Inequality Index)\n- Va de 0 à 1 : plus il est élevé, plus les inégalités sont fortes → GII (Gender Inequality Index)\n- Atteint son maximum en Afrique subsaharienne, au Moyen-Orient et en Asie du Sud → GII (Gender Inequality Index)"
+    },
+    {
+      "id": "GEO-C5-06",
+      "type": "CLASSER",
+      "titre": "L'indice EIGE 2024 : la France",
+      "consigne": null,
+      "origine": "cours",
+      "hors_cours": false,
+      "section": "europe-et-france-lindice-eige-2024",
+      "valide": true,
+      "bonus": null,
+      "question_suite": "où la France se distingue-t-elle le plus de l'UE ? → le pouvoir (85,3 contre 61,4) ; indice global France 76,1, UE 71,0",
+      "rappel": null,
+      "critere": "score de la France par domaine (sur 100)",
+      "sens": "décroissant",
+      "elements": [
+        {
+          "element": "Santé",
+          "valeur": 88.0,
+          "valeur_texte": "88,0",
+          "rang": 1
+        },
+        {
+          "element": "Pouvoir",
+          "valeur": 85.3,
+          "valeur_texte": "85,3",
+          "rang": 2
+        },
+        {
+          "element": "Argent",
+          "valeur": 84.8,
+          "valeur_texte": "84,8",
+          "rang": 3
+        },
+        {
+          "element": "Travail",
+          "valeur": 73.4,
+          "valeur_texte": "73,4",
+          "rang": 4
+        },
+        {
+          "element": "Temps",
+          "valeur": 68.7,
+          "valeur_texte": "68,7",
+          "rang": 5
+        },
+        {
+          "element": "Savoir",
+          "valeur": 65.9,
+          "valeur_texte": "65,9",
+          "rang": 6
+        }
+      ],
+      "brut": "titre : L'indice EIGE 2024 : la France\ncritère : score de la France par domaine (sur 100)\nsens : décroissant\norigine : cours\n- Santé = 88,0\n- Pouvoir = 85,3\n- Argent = 84,8\n- Travail = 73,4\n- Temps = 68,7\n- Savoir = 65,9\nquestion bonus : où la France se distingue-t-elle le plus de l'UE ? → le pouvoir (85,3 contre 61,4) ; indice global France 76,1, UE 71,0"
+    },
+    {
+      "id": "GEO-C5-07",
+      "type": "TROUS",
+      "titre": "L'entreprise, une puissance qui échappe aux femmes (McKinsey & LeanIn, 2024)",
+      "consigne": null,
+      "origine": "cours",
+      "hors_cours": false,
+      "section": "exemple-2-lentreprise-une-puissance-qui",
+      "valide": true,
+      "bonus": null,
+      "question_suite": null,
+      "rappel": null,
+      "textes": [
+        [
+          {
+            "texte": "Les femmes occupent ≈ "
+          },
+          {
+            "trou": "48"
+          },
+          {
+            "texte": " % des postes d'entrée mais ≈ "
+          },
+          {
+            "trou": "29"
+          },
+          {
+            "texte": " % du C-suite : c'est la décroissance hiérarchique."
+          }
+        ],
+        [
+          {
+            "texte": "La parité prendra encore "
+          },
+          {
+            "trou": "22"
+          },
+          {
+            "texte": " ans pour les femmes blanches et "
+          },
+          {
+            "trou": "48"
+          },
+          {
+            "texte": " ans pour les femmes de couleur : des inégalités « au carré » ("
+          },
+          {
+            "trou": "intersectionnalité"
+          },
+          {
+            "texte": ")."
+          }
+        ],
+        [
+          {
+            "texte": "Les femmes qui subissent des micro-agressions sont "
+          },
+          {
+            "trou": "4,5"
+          },
+          {
+            "texte": " fois plus nombreuses à penser que leur genre freinera leur carrière ; ≈ "
+          },
+          {
+            "trou": "4 femmes sur 10"
+          },
+          {
+            "texte": " subissent du harcèlement sexuel."
+          }
+        ]
+      ],
+      "distracteurs": [
+        "15",
+        "35",
+        "60",
+        "2 femmes sur 10"
+      ],
+      "brut": "titre : L'entreprise, une puissance qui échappe aux femmes (McKinsey & LeanIn, 2024)\norigine : cours\ntexte : Les femmes occupent ≈ {48} % des postes d'entrée mais ≈ {29} % du C-suite : c'est la décroissance hiérarchique.\ntexte : La parité prendra encore {22} ans pour les femmes blanches et {48} ans pour les femmes de couleur : des inégalités « au carré » ({intersectionnalité}).\ntexte : Les femmes qui subissent des micro-agressions sont {4,5} fois plus nombreuses à penser que leur genre freinera leur carrière ; ≈ {4 femmes sur 10} subissent du harcèlement sexuel.\ndistracteurs : 15, 35, 60, 2 femmes sur 10"
+    },
+    {
+      "id": "GEO-C5-08",
+      "type": "TRIER",
+      "titre": "Valence différentielle : vrai ou faux pour Héritier ?",
+      "consigne": null,
+      "origine": "cours",
+      "hors_cours": false,
+      "section": "une-explication-materialiste-la-division",
+      "valide": true,
+      "bonus": null,
+      "question_suite": "l'explication matérialiste du cours → une division du risque : les femmes, facteur limitant de la reproduction, sont protégées des risques mortels",
+      "rappel": null,
+      "categories": [
+        "Thèse d'Héritier",
+        "Thèse rejetée par le cours"
+      ],
+      "cartes": [
+        {
+          "texte": "Partout et de tout temps, le masculin est considéré comme supérieur au féminin",
+          "categorie": "Thèse d'Héritier"
+        },
+        {
+          "texte": "En Inde, la passivité est valorisée et considérée comme masculine",
+          "categorie": "Thèse d'Héritier"
+        },
+        {
+          "texte": "Les hommes ont voulu contrôler le corps des femmes faute d'être sûrs de leur paternité",
+          "categorie": "Thèse d'Héritier"
+        },
+        {
+          "texte": "L'inégalité est une construction historique, présente dès le paléolithique",
+          "categorie": "Thèse d'Héritier"
+        },
+        {
+          "texte": "Il a existé un matriarcat primitif (Bachofen)",
+          "categorie": "Thèse rejetée par le cours"
+        },
+        {
+          "texte": "La division sexuée du travail vient d'une infériorité naturelle des femmes",
+          "categorie": "Thèse rejetée par le cours"
+        }
+      ],
+      "brut": "titre : Valence différentielle : vrai ou faux pour Héritier ?\ncatégories : Thèse d'Héritier / Thèse rejetée par le cours\norigine : cours\n- Partout et de tout temps, le masculin est considéré comme supérieur au féminin → Thèse d'Héritier\n- En Inde, la passivité est valorisée et considérée comme masculine → Thèse d'Héritier\n- Les hommes ont voulu contrôler le corps des femmes faute d'être sûrs de leur paternité → Thèse d'Héritier\n- L'inégalité est une construction historique, présente dès le paléolithique → Thèse d'Héritier\n- Il a existé un matriarcat primitif (Bachofen) → Thèse rejetée par le cours\n- La division sexuée du travail vient d'une infériorité naturelle des femmes → Thèse rejetée par le cours\nquestion bonus : l'explication matérialiste du cours → une division du risque : les femmes, facteur limitant de la reproduction, sont protégées des risques mortels"
+    },
+    {
+      "id": "GEO-C5-09",
+      "type": "TRIER",
+      "titre": "Comment se transmet la valence différentielle ?",
+      "consigne": null,
+      "origine": "cours",
+      "hors_cours": false,
+      "section": "par-les-medias-et-la-publicite",
+      "valide": true,
+      "bonus": null,
+      "question_suite": null,
+      "rappel": null,
+      "categories": [
+        "Mythes",
+        "Littérature",
+        "Éducation",
+        "Médias et publicité"
+      ],
+      "cartes": [
+        {
+          "texte": "Pandore ouvre la jarre et libère tous les maux de l'humanité",
+          "categorie": "Mythes"
+        },
+        {
+          "texte": "« Il n'est pas bien honnête [...] qu'une femme étudie et sache tant de choses » (Molière, 1672)",
+          "categorie": "Littérature"
+        },
+        {
+          "texte": "La colère est réprimée chez les filles et tolérée chez les garçons",
+          "categorie": "Éducation"
+        },
+        {
+          "texte": "On complimente une fille parce qu'elle est « mignonne », un garçon parce qu'il est « costaud »",
+          "categorie": "Éducation"
+        },
+        {
+          "texte": "Dans les publicités télévisées, le bricolage et la voiture sont associés aux hommes (Arcom, 2023)",
+          "categorie": "Médias et publicité"
+        },
+        {
+          "texte": "Une publicité de 1953 : « Is it always illegal to kill a woman? »",
+          "categorie": "Médias et publicité"
+        }
+      ],
+      "brut": "titre : Comment se transmet la valence différentielle ?\ncatégories : Mythes / Littérature / Éducation / Médias et publicité\norigine : cours\n- Pandore ouvre la jarre et libère tous les maux de l'humanité → Mythes\n- « Il n'est pas bien honnête [...] qu'une femme étudie et sache tant de choses » (Molière, 1672) → Littérature\n- La colère est réprimée chez les filles et tolérée chez les garçons → Éducation\n- On complimente une fille parce qu'elle est « mignonne », un garçon parce qu'il est « costaud » → Éducation\n- Dans les publicités télévisées, le bricolage et la voiture sont associés aux hommes (Arcom, 2023) → Médias et publicité\n- Une publicité de 1953 : « Is it always illegal to kill a woman? » → Médias et publicité"
+    },
+    {
+      "id": "GEO-C5-10",
+      "type": "RELIER",
+      "titre": "Les dons de Pandore",
+      "consigne": null,
+      "origine": "cours",
+      "hors_cours": false,
+      "section": "par-les-medias-et-la-publicite",
+      "valide": true,
+      "bonus": null,
+      "question_suite": "que reste-t-il dans la jarre ? → l'espérance",
+      "rappel": null,
+      "paires": [
+        {
+          "gauche": "Athéna",
+          "droite": "le tissage"
+        },
+        {
+          "gauche": "Apollon",
+          "droite": "la musique"
+        },
+        {
+          "gauche": "Aphrodite",
+          "droite": "la beauté et le désir"
+        },
+        {
+          "gauche": "Hermès",
+          "droite": "la sournoiserie, le mensonge et un « cœur de chienne »"
+        },
+        {
+          "gauche": "Héra",
+          "droite": "la jalousie"
+        }
+      ],
+      "brut": "titre : Les dons de Pandore\norigine : cours\n- Athéna ⇄ le tissage\n- Apollon ⇄ la musique\n- Aphrodite ⇄ la beauté et le désir\n- Hermès ⇄ la sournoiserie, le mensonge et un « cœur de chienne »\n- Héra ⇄ la jalousie\nquestion bonus : que reste-t-il dans la jarre ? → l'espérance"
+    },
+    {
+      "id": "GEO-C5-11",
+      "type": "CLASSER",
+      "titre": "Le coût de la virilité (Peytavin)",
+      "consigne": null,
+      "origine": "cours",
+      "hors_cours": false,
+      "section": "les-consequences-du-viriarcat",
+      "valide": true,
+      "bonus": null,
+      "question_suite": "coût estimé de la virilité → 100 milliards d'euros par an\nféminicides conjugaux en France → 148 (2006), pic de 179 (2007), 96 (2023)",
+      "rappel": null,
+      "critere": "part des hommes parmi les auteurs, en France",
+      "sens": "décroissant",
+      "elements": [
+        {
+          "element": "Viols",
+          "valeur": 99.0,
+          "valeur_texte": "99 %",
+          "rang": 1
+        },
+        {
+          "element": "Agressions sexuelles",
+          "valeur": 97.0,
+          "valeur_texte": "97 %",
+          "rang": 2
+        },
+        {
+          "element": "Détenus",
+          "valeur": 96.3,
+          "valeur_texte": "96,3 %",
+          "rang": 3
+        },
+        {
+          "element": "Vols avec violence",
+          "valeur": 95.0,
+          "valeur_texte": "95 %",
+          "rang": 4
+        },
+        {
+          "element": "Condamnés",
+          "valeur": 90.0,
+          "valeur_texte": "90 %",
+          "rang": 5
+        },
+        {
+          "element": "Homicides",
+          "valeur": 86.0,
+          "valeur_texte": "86 %",
+          "rang": 6
+        },
+        {
+          "element": "Accidents mortels",
+          "valeur": 84.0,
+          "valeur_texte": "84 %",
+          "rang": 7
+        }
+      ],
+      "brut": "titre : Le coût de la virilité (Peytavin)\ncritère : part des hommes parmi les auteurs, en France\nsens : décroissant\norigine : cours\n- Viols = 99 %\n- Agressions sexuelles = 97 %\n- Détenus = 96,3 %\n- Vols avec violence = 95 %\n- Condamnés = 90 %\n- Homicides = 86 %\n- Accidents mortels = 84 %\nquestion bonus : coût estimé de la virilité → 100 milliards d'euros par an\nquestion bonus : féminicides conjugaux en France → 148 (2006), pic de 179 (2007), 96 (2023)"
+    },
+    {
+      "id": "GEO-C5-12",
+      "type": "GRAPHIQUE",
+      "titre": "La féminisation du CAC 40 (Observatoire SKEMA, 2008-2025)",
+      "consigne": null,
+      "origine": "cours",
+      "hors_cours": false,
+      "section": "lobservatoire-skema-de-la-feminisation-d",
+      "valide": true,
+      "bonus": null,
+      "question_suite": null,
+      "rappel": null,
+      "images": [],
+      "image": "image15.png",
+      "questions": [
+        {
+          "question": "Part des femmes dans les conseils d'administration en 2025 ?",
+          "reponse": "45,94 % (8,5 % en 2008)"
+        },
+        {
+          "question": "Part des femmes dans les comités exécutifs en 2025 ?",
+          "reponse": "28,81 % (6,3 % en 2008)"
+        },
+        {
+          "question": "Pourquoi les conseils progressent-ils plus vite que les Comex ?",
+          "reponse": "la loi Copé-Zimmermann (2011) impose 20 % puis 40 % de femmes dans les conseils ; la loi Rixain (2021) ne vise les Comex qu'à partir de 2026 (30 %, puis 40 % en 2029)"
+        },
+        {
+          "question": "Part des femmes parmi les PDG, présidents et DG ?",
+          "reponse": "7,5 % (0 PDG)"
+        },
+        {
+          "question": "Quelle entreprise a le plafond de verre le plus épais ?",
+          "reponse": "EssilorLuxottica (0 femme dans sa plus haute instance)"
+        }
+      ],
+      "distracteurs": true,
+      "brut": "titre : La féminisation du CAC 40 (Observatoire SKEMA, 2008-2025)\nimage : image15.png\norigine : cours\n- Part des femmes dans les conseils d'administration en 2025 ? → 45,94 % (8,5 % en 2008)\n- Part des femmes dans les comités exécutifs en 2025 ? → 28,81 % (6,3 % en 2008)\n- Pourquoi les conseils progressent-ils plus vite que les Comex ? → la loi Copé-Zimmermann (2011) impose 20 % puis 40 % de femmes dans les conseils ; la loi Rixain (2021) ne vise les Comex qu'à partir de 2026 (30 %, puis 40 % en 2029)\n- Part des femmes parmi les PDG, présidents et DG ? → 7,5 % (0 PDG)\n- Quelle entreprise a le plafond de verre le plus épais ? → EssilorLuxottica (0 femme dans sa plus haute instance)"
+    },
+    {
+      "id": "GEO-C5-13",
+      "type": "CAS",
+      "titre": "Quelle mixité rend une entreprise plus performante ?",
+      "consigne": null,
+      "origine": "cours ; options ajoutées",
+      "hors_cours": true,
+      "section": "une-causalite-avec-des-effets-de-seuil",
+      "valide": true,
+      "bonus": null,
+      "question_suite": null,
+      "rappel": null,
+      "enonce": "D'après Ferrary & Déo (2022, 161 entreprises du SBF 250), quelle entreprise a le plus de chances de profiter de la mixité ?",
+      "choix": [
+        {
+          "lettre": "A",
+          "texte": "Une entreprise avec 45 % de femmes, surtout dans le management intermédiaire"
+        },
+        {
+          "lettre": "B",
+          "texte": "Une entreprise avec 15 % de femmes, toutes au Comex"
+        },
+        {
+          "lettre": "C",
+          "texte": "Une entreprise avec 85 % de femmes"
+        },
+        {
+          "lettre": "D",
+          "texte": "Une entreprise avec 25 % de femmes réparties partout"
+        }
+      ],
+      "bonne": "A",
+      "explication": "il faut au moins 30 % de femmes pour un effet, trop de femmes est aussi néfaste que trop d'hommes, et la féminisation de l'encadrement (0,40) et des effectifs (0,51) compte plus que celle du Comex (0,42) pour la rentabilité.",
+      "brut": "titre : Quelle mixité rend une entreprise plus performante ?\nénoncé : D'après Ferrary & Déo (2022, 161 entreprises du SBF 250), quelle entreprise a le plus de chances de profiter de la mixité ?\nchoix :\n- A) Une entreprise avec 45 % de femmes, surtout dans le management intermédiaire\n- B) Une entreprise avec 15 % de femmes, toutes au Comex\n- C) Une entreprise avec 85 % de femmes\n- D) Une entreprise avec 25 % de femmes réparties partout\nbonne : A\nexplication : il faut au moins 30 % de femmes pour un effet, trop de femmes est aussi néfaste que trop d'hommes, et la féminisation de l'encadrement (0,40) et des effectifs (0,51) compte plus que celle du Comex (0,42) pour la rentabilité.\norigine : cours ; options ajoutées"
+    },
+    {
+      "id": "GEO-C5-14",
+      "type": "CITER",
+      "titre": "Les causes matérielles de l'émancipation (Nikolski, Féminicène, 2023)",
+      "consigne": null,
+      "origine": "cours",
+      "hors_cours": false,
+      "section": "et-a-la-societe-industrielle-vera-nikols",
+      "valide": true,
+      "bonus": null,
+      "question_suite": "point commun de ces causes → l'abondance énergétique ; l'émancipation est donc menacée par la contraction énergétique",
+      "rappel": null,
+      "chrono": 45,
+      "ordre": false,
+      "reponses": [
+        {
+          "reponse": "La baisse de la mortalité infantile (et la contraception)",
+          "variantes": [
+            "mortalité infantile",
+            "contraception"
+          ]
+        },
+        {
+          "reponse": "La mécanisation des tâches domestiques",
+          "variantes": [
+            "mécanisation",
+            "tâches domestiques",
+            "électroménager"
+          ]
+        },
+        {
+          "reponse": "La tertiarisation de l'emploi",
+          "variantes": [
+            "tertiarisation",
+            "services"
+          ]
+        }
+      ],
+      "brut": "titre : Les causes matérielles de l'émancipation (Nikolski, Féminicène, 2023)\nchrono : 45\nordre : non\norigine : cours\n- La baisse de la mortalité infantile (et la contraception) || mortalité infantile / contraception\n- La mécanisation des tâches domestiques || mécanisation / tâches domestiques / électroménager\n- La tertiarisation de l'emploi || tertiarisation / services\nquestion bonus : point commun de ces causes → l'abondance énergétique ; l'émancipation est donc menacée par la contraction énergétique"
+    },
+    {
+      "id": "GEO-C5-15",
+      "type": "RELIER",
+      "titre": "Les penseurs du genre",
+      "consigne": null,
+      "origine": "cours",
+      "hors_cours": false,
+      "section": "et-a-la-societe-industrielle-vera-nikols",
+      "valide": true,
+      "bonus": null,
+      "question_suite": null,
+      "rappel": null,
+      "paires": [
+        {
+          "gauche": "Françoise Héritier",
+          "droite": "la valence différentielle des sexes"
+        },
+        {
+          "gauche": "Susan Faludi (1991)",
+          "droite": "Backlash, la contre-offensive contre les droits des femmes"
+        },
+        {
+          "gauche": "Simone de Beauvoir",
+          "droite": "« On ne naît pas femme, on le devient »"
+        },
+        {
+          "gauche": "Kimberlé Crenshaw",
+          "droite": "l'intersectionnalité"
+        },
+        {
+          "gauche": "Kimberly Hutchings",
+          "droite": "le monde vu selon les catégories de masculinité et de féminité"
+        },
+        {
+          "gauche": "Yves Raibaud",
+          "droite": "la ville construite par et pour les hommes"
+        },
+        {
+          "gauche": "Olivia Gazalé",
+          "droite": "le mythe de la virilité, « un piège pour les deux sexes »"
+        },
+        {
+          "gauche": "Lucile Peytavin",
+          "droite": "le coût de la virilité"
+        },
+        {
+          "gauche": "Putnam & Reeves",
+          "droite": "la « Boy Crisis » de 2025"
+        },
+        {
+          "gauche": "Gisèle Halimi",
+          "droite": "le combat féministe n'utilisa jamais la violence"
+        },
+        {
+          "gauche": "Vera Nikolski",
+          "droite": "Féminicène, l'émancipation née de l'abondance énergétique"
+        }
+      ],
+      "brut": "titre : Les penseurs du genre\norigine : cours\n- Françoise Héritier ⇄ la valence différentielle des sexes\n- Susan Faludi (1991) ⇄ Backlash, la contre-offensive contre les droits des femmes\n- Simone de Beauvoir ⇄ « On ne naît pas femme, on le devient »\n- Kimberlé Crenshaw ⇄ l'intersectionnalité\n- Kimberly Hutchings ⇄ le monde vu selon les catégories de masculinité et de féminité\n- Yves Raibaud ⇄ la ville construite par et pour les hommes\n- Olivia Gazalé ⇄ le mythe de la virilité, « un piège pour les deux sexes »\n- Lucile Peytavin ⇄ le coût de la virilité\n- Putnam & Reeves ⇄ la « Boy Crisis » de 2025\n- Gisèle Halimi ⇄ le combat féministe n'utilisa jamais la violence\n- Vera Nikolski ⇄ Féminicène, l'émancipation née de l'abondance énergétique"
+    }
+  ],
+  "alertes": {
+    "erreurs": [],
+    "avertissements": []
+  }
+}

@@ -1,0 +1,2342 @@
+{
+  "matiere": "Géopolitique",
+  "matiere_id": "geopolitique",
+  "seance": "C2",
+  "fichier": "Geopolitique_C1-C6_annote.docx",
+  "titre_cours": "Grands enjeux de géopolitique",
+  "titre_seance": "Cours 2 — Qu’est-ce que la puissance ?",
+  "legende": {
+    "texte": [
+      "Ce document est un cours annoté pour générer des jeux de révision (type JetPunk). Il regroupe plusieurs cours de Grands enjeux de géopolitique ; chaque cours commence par son Titre et son Sous-titre.",
+      "Tout ce qui est entre [[JEU id | TYPE]] et [[/JEU]] est une annotation de jeu ; tout le reste est le cours. Chaque jeu porte sur la partie du cours juste au-dessus de lui.",
+      "Identifiants : GEO-Cn-xx (GEO = géopolitique, n = numéro du cours).",
+      "Champs communs : titre, consigne, origine (cours = tiré du cours ; ajouté = situation, donnée ou fait qui ne vient pas du cours, à vérifier).",
+      "Listes : une ligne par élément, qui commence par « - ». Images : « image » donne le nom du fichier dans word/media/ de ce .docx (ex. image5.png).",
+      "CITER = tout citer avec chrono, réservé aux listes à savoir mot pour mot. Champs : chrono (secondes), ordre (oui/non). Réponses : « - réponse || variantes acceptées séparées par / ». Correction tolérante (casse, accents, petites fautes).",
+      "TROUS = texte à trous. Les mots entre {accolades} disparaissent ; le joueur les tape ou les choisit parmi les mots retirés + distracteurs.",
+      "RELIER = deux colonnes. « - gauche ⇄ droite ».",
+      "TRIER = ranger des situations concrètes dans des catégories. « catégories : A / B » puis « - situation → catégorie ».",
+      "CLASSER = ordonner des chiffres ou des dates. Champs : critère, sens. « - élément = valeur ». Les ex aequo sont acceptés dans les deux ordres.",
+      "CAS = cas pratique à choix. Champs : énoncé, choix (« - A) … »), bonne, explication.",
+      "ANALYSE = reconstituer problème → cause → solution → résultat à partir d'étiquettes mélangées.",
+      "CALCUL = calcul express. Champs : formule, exemple, générateur (plages pour créer de nouvelles données), tolérance. Peut commencer par une étape « relier » (lignes « ⇄ »).",
+      "ERREUR = trouver l'erreur. Champs : texte, puis « - passage fautif → correction ».",
+      "CARTE = placer sur une carte. Champs : niveau (pays / zone / ville / point). « - élément → lieu ». Peut avoir plusieurs étapes (champ consigne).",
+      "SCHEMA = compléter un schéma. Champs : image (ou « à dessiner »), conseil, puis « - étiquette → emplacement ».",
+      "GRAPHIQUE = lire un graphique comme un cas pratique. Champs : image (ou « à tracer »), puis « - question → réponse ».",
+      "Champ facultatif « question bonus : question → réponse » : une question posée à la fin du jeu."
+    ],
+    "types": [
+      "CITER",
+      "TROUS",
+      "RELIER",
+      "TRIER",
+      "CLASSER",
+      "CAS",
+      "ANALYSE",
+      "CALCUL",
+      "ERREUR",
+      "CARTE",
+      "SCHEMA",
+      "GRAPHIQUE"
+    ],
+    "langue": "fr"
+  },
+  "sections": [
+    {
+      "id": "sommaire",
+      "titre": "Sommaire",
+      "niveau": 1,
+      "chemin": [
+        "Sommaire"
+      ],
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "Introduction : la puissance, notion centrale de la géopolitique"
+        },
+        {
+          "type": "paragraphe",
+          "texte": "1. La puissance : définitions et dimensions"
+        },
+        {
+          "type": "paragraphe",
+          "texte": "A. La vision traditionnelle (et réaliste) : la puissance comme domination"
+        },
+        {
+          "type": "paragraphe",
+          "texte": "B. La vision moderne (et libérale) : la puissance comme relation humaine"
+        },
+        {
+          "type": "paragraphe",
+          "texte": "C. La puissance structurelle : complémentaire ou opposée à la puissance relationnelle ?"
+        },
+        {
+          "type": "paragraphe",
+          "texte": "2. La puissance : acteurs et débats"
+        },
+        {
+          "type": "paragraphe",
+          "texte": "A. Les acteurs traditionnels"
+        },
+        {
+          "type": "paragraphe",
+          "texte": "B. La diffusion de puissance"
+        },
+        {
+          "type": "paragraphe",
+          "texte": "C. La transition de puissance"
+        },
+        {
+          "type": "paragraphe",
+          "texte": "3. La puissance : mesure et évaluation"
+        },
+        {
+          "type": "paragraphe",
+          "texte": "A. Qu’est-ce qu’une « grande puissance » ?"
+        },
+        {
+          "type": "paragraphe",
+          "texte": "B. La force n’est pas la puissance"
+        },
+        {
+          "type": "paragraphe",
+          "texte": "C. Une mesure innovante : la méthode Beckley"
+        }
+      ]
+    },
+    {
+      "id": "introduction-la-puissance-notion-central",
+      "titre": "Introduction : la puissance, notion centrale de la géopolitique",
+      "niveau": 1,
+      "chemin": [
+        "Introduction : la puissance, notion centrale de la géopolitique"
+      ],
+      "contenu": []
+    },
+    {
+      "id": "pour-les-realistes-la-monnaie-des-relati",
+      "titre": "Pour les réalistes : la « monnaie » des relations internationales",
+      "niveau": 3,
+      "chemin": [
+        "Introduction : la puissance, notion centrale de la géopolitique",
+        "Pour les réalistes : la « monnaie » des relations internationales"
+      ],
+      "contenu": [
+        {
+          "type": "citation",
+          "texte": "Realism assumes that the world is nasty and brutish and therefore states have to worry mainly about how much power they have, not behaving morally. For realists, power is the currency of international politics; one might even say that for some realists, it is the end all and be all."
+        },
+        {
+          "type": "citation",
+          "texte": "— John Mearsheimer, Theory Talks, 2012"
+        },
+        {
+          "type": "puce",
+          "niveau": 1,
+          "texte": "John Mearsheimer (1947-), université de Chicago : plus grand penseur (néo)réaliste vivant, théoricien du « réalisme offensif »."
+        }
+      ]
+    },
+    {
+      "id": "pour-les-liberaux-fondamentale-mais-pas",
+      "titre": "Pour les libéraux : fondamentale, mais pas une monnaie",
+      "niveau": 3,
+      "chemin": [
+        "Introduction : la puissance, notion centrale de la géopolitique",
+        "Pour les réalistes : la « monnaie » des relations internationales",
+        "Pour les libéraux : fondamentale, mais pas une monnaie"
+      ],
+      "contenu": [
+        {
+          "type": "citation",
+          "texte": "The great British philosopher Bertrand Russell once compared the role of power in social science to the centrality of the concept of “energy” in physics. […] Others have argued that power is to politics as money is to economics. Again, the metaphor is misleading us. Money is a liquid or fungible resource. It can be used to buy a wide variety of goods, but the resources that produce power in one relationship or context may not produce it in another."
+        },
+        {
+          "type": "citation",
+          "texte": "— Joseph Nye, The Future of Power, 2011"
+        },
+        {
+          "type": "puce",
+          "niveau": 1,
+          "texte": "La puissance n’est pas fongible : une ressource efficace dans un contexte ne l’est pas forcément dans un autre ; mais les libéraux ne réfutent pas sa centralité."
+        },
+        {
+          "type": "puce",
+          "niveau": 1,
+          "texte": "Joseph Nye (1937-2025) : doyen de la Kennedy School (Harvard) ; sous-secrétaire d’État (Carter, 1977-1981), secrétaire adjoint à la Défense (Clinton, 1994-1995) ; grande figure du libéralisme, pendant du réaliste Huntington."
+        }
+      ]
+    },
+    {
+      "id": "1-la-puissance-definitions-et-dimensions",
+      "titre": "1. La puissance : définitions et dimensions",
+      "niveau": 1,
+      "chemin": [
+        "1. La puissance : définitions et dimensions"
+      ],
+      "contenu": []
+    },
+    {
+      "id": "a-la-vision-traditionnelle-et-realiste-l",
+      "titre": "A. La vision traditionnelle (et réaliste) : la puissance comme domination",
+      "niveau": 2,
+      "chemin": [
+        "1. La puissance : définitions et dimensions",
+        "A. La vision traditionnelle (et réaliste) : la puissance comme domination"
+      ],
+      "contenu": []
+    },
+    {
+      "id": "le-dialogue-melien-de-thucydide",
+      "titre": "Le dialogue mélien de Thucydide",
+      "niveau": 3,
+      "chemin": [
+        "1. La puissance : définitions et dimensions",
+        "A. La vision traditionnelle (et réaliste) : la puissance comme domination",
+        "Le dialogue mélien de Thucydide"
+      ],
+      "contenu": [
+        {
+          "type": "puce",
+          "niveau": 1,
+          "texte": "Guerre du Péloponnèse : Athènes somme l’île neutre de Mélos de se soumettre ; Mélos refuse → cité prise, hommes massacrés."
+        },
+        {
+          "type": "puce",
+          "niveau": 1,
+          "texte": "Pour Thucydide, la nature humaine pousse à la domination."
+        },
+        {
+          "type": "citation",
+          "texte": "La justice n’intervient qu’en présence de forces égales. Dans le cas contraire, le fort fait ce qu’il peut faire et le faible subit ce qu’il doit subir."
+        },
+        {
+          "type": "citation",
+          "texte": "— Thucydide, Histoire de la guerre du Péloponnèse, livre V, 84 sq."
+        }
+      ]
+    },
+    {
+      "id": "la-definition-de-raymond-aron",
+      "titre": "La définition de Raymond Aron",
+      "niveau": 3,
+      "chemin": [
+        "1. La puissance : définitions et dimensions",
+        "A. La vision traditionnelle (et réaliste) : la puissance comme domination",
+        "La définition de Raymond Aron"
+      ],
+      "contenu": [
+        {
+          "type": "citation",
+          "texte": "J’appelle puissance sur la scène internationale la capacité d’une unité politique d’imposer sa volonté aux autres unités. En bref, la puissance n’est pas un absolu, mais une relation humaine."
+        },
+        {
+          "type": "citation",
+          "texte": "— Raymond Aron, Paix et guerre entre les nations, 1962"
+        },
+        {
+          "type": "puce",
+          "niveau": 1,
+          "texte": "Deux idées : la puissance, c’est imposer sa volonté ; elle ne se possède pas, elle s’exerce (c’est une relation)."
+        }
+      ]
+    },
+    {
+      "id": "une-vision-a-hauts-risques",
+      "titre": "Une vision à hauts risques",
+      "niveau": 3,
+      "chemin": [
+        "1. La puissance : définitions et dimensions",
+        "A. La vision traditionnelle (et réaliste) : la puissance comme domination",
+        "Une vision à hauts risques"
+      ],
+      "contenu": [
+        {
+          "type": "citation",
+          "texte": "La puissance n’est plus ce qu’elle était. (...) Les États-Unis sont au centre du paradoxe : jamais un État n’a, dans l’Histoire, accumulé autant de ressources de puissance ; jamais pourtant il ne s’est révélé aussi peu capable de maîtriser les enjeux auxquels il doit faire face."
+        },
+        {
+          "type": "citation",
+          "texte": "— Bertrand Badie, L’Impuissance de la puissance, 2004"
+        },
+        {
+          "type": "puce",
+          "niveau": 1,
+          "texte": "Badie : l’usage « mélien » de la puissance mène à l’impuissance — les armées les plus modernes échouent face aux actes de terreur élémentaires ; la domination suscite plus de contestation que d’adhésion (ex. : quand Trump « tape sur tout le monde », le monde tend à s’allier contre lui)."
+        },
+        {
+          "type": "puce",
+          "niveau": 1,
+          "texte": "Question clé : est-ce vraiment la puissance qui est en difficulté, ou plutôt la force ?"
+        }
+      ]
+    },
+    {
+      "id": "b-la-vision-moderne-et-liberale-la-puiss",
+      "titre": "B. La vision moderne (et libérale) : la puissance comme relation humaine",
+      "niveau": 2,
+      "chemin": [
+        "1. La puissance : définitions et dimensions",
+        "B. La vision moderne (et libérale) : la puissance comme relation humaine"
+      ],
+      "contenu": []
+    },
+    {
+      "id": "raymond-aron-distinguer-force-puissance",
+      "titre": "Raymond Aron : distinguer force, puissance et pouvoir",
+      "niveau": 3,
+      "chemin": [
+        "1. La puissance : définitions et dimensions",
+        "B. La vision moderne (et libérale) : la puissance comme relation humaine",
+        "Raymond Aron : distinguer force, puissance et pouvoir"
+      ],
+      "contenu": [
+        {
+          "type": "puce",
+          "niveau": 1,
+          "texte": "Paix et guerre entre les nations (1962) : Aron déplore la pauvreté de l’anglais (power), alors que le français (comme l’allemand : Macht et Kraft) distingue plusieurs réalités."
+        },
+        {
+          "type": "tableau",
+          "lignes": [
+            [
+              "Notion",
+              "Définition",
+              "Nature"
+            ],
+            [
+              "La force",
+              "Ensemble des moyens matériels et humains d’une unité politique : armements, effectifs, économie, démographie, espace",
+              "Ressource de la puissance"
+            ],
+            [
+              "La puissance",
+              "La capacité d’imposer sa volonté aux autres unités à l’aide de la force",
+              "Une relation : on est puissant par rapport à quelqu’un, dans une configuration, pour un enjeu"
+            ],
+            [
+              "Le pouvoir",
+              "L’action politique à l’intérieur d’une unité politique (« être au pouvoir »)",
+              "Cantonné à l’intérieur d’un pays"
+            ]
+          ]
+        },
+        {
+          "type": "puce",
+          "niveau": 1,
+          "texte": "La conversion de la force en puissance n’a rien de mécanique : l’écart est l’objet de la stratégie (aligner moyens et buts)."
+        },
+        {
+          "type": "puce",
+          "niveau": 2,
+          "texte": "Leçon des guerres asymétriques (Indochine, Algérie, Vietnam) : le fort militairement peut être impuissant politiquement."
+        },
+        {
+          "type": "puce",
+          "niveau": 1,
+          "texte": "La puissance n’est pas nécessairement coercitive : puissance offensive (imposer sa volonté) vs défensive (ne pas se laisser imposer celle d’autrui)."
+        }
+      ]
+    },
+    {
+      "id": "joseph-nye-une-vision-coherente-de-la-pu",
+      "titre": "Joseph Nye : une vision cohérente de la puissance relationnelle",
+      "niveau": 3,
+      "chemin": [
+        "1. La puissance : définitions et dimensions",
+        "B. La vision moderne (et libérale) : la puissance comme relation humaine",
+        "Joseph Nye : une vision cohérente de la puissance relationnelle"
+      ],
+      "contenu": [
+        {
+          "type": "citation",
+          "texte": "Power is the capacity to do things and in social situations to affect others to get the outcomes we want."
+        },
+        {
+          "type": "citation",
+          "texte": "— Joseph Nye, The Future of Power, 2011"
+        },
+        {
+          "type": "puce",
+          "niveau": 1,
+          "texte": "Différence avec Aron : s’applique à n’importe quel acteur (État, entreprise, manager, individu), pas seulement à une unité politique."
+        }
+      ]
+    },
+    {
+      "id": "realistes-vs-liberaux-jeu-a-somme-nulle",
+      "titre": "Réalistes vs libéraux : jeu à somme nulle vs jeu à somme positive",
+      "niveau": 3,
+      "chemin": [
+        "1. La puissance : définitions et dimensions",
+        "B. La vision moderne (et libérale) : la puissance comme relation humaine",
+        "Réalistes vs libéraux : jeu à somme nulle vs jeu à somme positive"
+      ],
+      "contenu": [
+        {
+          "type": "citation",
+          "texte": "We need to rethink how we conceptualise power. We often think of power as power over others, as a zero-sum game. My gain is your loss. But if power is the ability to get the outcomes we want, sometimes you can only do it by power with others, by cooperation."
+        },
+        {
+          "type": "citation",
+          "texte": "— Joseph Nye, conférence à la Central European University"
+        },
+        {
+          "type": "puce",
+          "niveau": 1,
+          "texte": "Pour Nye, la vie n’est pas un jeu à somme nulle : La puissance peut s’exercer avec les autres (power with, coopération), pas seulement sur eux (power over)."
+        }
+      ]
+    },
+    {
+      "id": "hard-et-soft-power-les-deux-visages-de-l",
+      "titre": "Hard et soft power : les deux visages de la puissance",
+      "niveau": 3,
+      "chemin": [
+        "1. La puissance : définitions et dimensions",
+        "B. La vision moderne (et libérale) : la puissance comme relation humaine",
+        "Hard et soft power : les deux visages de la puissance"
+      ],
+      "contenu": [
+        {
+          "type": "puce",
+          "niveau": 1,
+          "texte": "La puissance est une relation qui s’exerce du plus dur au plus doux selon 4 formes, appuyées sur des ressources."
+        },
+        {
+          "type": "puce",
+          "niveau": 1,
+          "texte": "Force = stock de ressources (puissance ex ante, Aron) ; puissance = flux de relations (puissance ex post, Nye)."
+        },
+        {
+          "type": "image",
+          "fichier": "image5.png"
+        },
+        {
+          "type": "legende",
+          "texte": "Le spectre de la puissance, d’après J. Nye (2011)"
+        },
+        {
+          "type": "tableau",
+          "lignes": [
+            [
+              "",
+              "Command / Coercion",
+              "Inducement",
+              "Agenda setting",
+              "Attraction / Co-opt"
+            ],
+            [
+              "Forme",
+              "Contrainte",
+              "Récompense",
+              "Persuasion",
+              "Attraction"
+            ],
+            [
+              "Image",
+              "Le bâton (stick)",
+              "La carotte (carrot)",
+              "Les mots (words)",
+              "Le miel (honey)"
+            ],
+            [
+              "Ressources",
+              "Force, sanctions",
+              "Paiements, pots-de-vin",
+              "Institutions",
+              "Valeurs, culture, politiques"
+            ],
+            [
+              "Registre",
+              "Violence (hard)",
+              "Influence (hard)",
+              "Influence (soft)",
+              "Influence (soft)"
+            ]
+          ]
+        },
+        {
+          "type": "puce",
+          "niveau": 1,
+          "texte": "Trois échelles d’acteurs : l’État (tout le spectre), le manager (surtout l’influence), l’individu (le soft power)."
+        },
+        {
+          "type": "puce",
+          "niveau": 1,
+          "texte": "Le pouvoir militaire n’est pas toujours hard (Nye) :"
+        }
+      ]
+    },
+    {
+      "id": "le-smart-power-ou-la-puissance-de-la-met",
+      "titre": "Le smart power, ou la puissance de la mètis (μῆτις, « la ruse »)",
+      "niveau": 3,
+      "chemin": [
+        "1. La puissance : définitions et dimensions",
+        "B. La vision moderne (et libérale) : la puissance comme relation humaine",
+        "Le smart power, ou la puissance de la mètis (μῆτις, « la ruse »)"
+      ],
+      "contenu": [
+        {
+          "type": "citation",
+          "texte": "Smart power is the combination of the hard power of coercion and payment with the soft power of persuasion and attraction. (…) Smart power (is) the ability to combine hard and soft power resources into effective strategies."
+        },
+        {
+          "type": "citation",
+          "texte": "— Joseph Nye, The Future of Power, 2011"
+        },
+        {
+          "type": "puce",
+          "niveau": 1,
+          "texte": "= la capacité à articuler hard et soft selon le besoin."
+        },
+        {
+          "type": "citation",
+          "texte": "[Les États-Unis doivent] avoir recours à ce qui a été appelé le smart power, l’ensemble des outils à [notre] disposition : diplomatiques, économiques, militaires, politiques, légaux et culturels – il faut choisir le bon outil, ou la bonne combinaison d’outils, la mieux adaptée à chaque situation."
+        },
+        {
+          "type": "citation",
+          "texte": "— Hillary Clinton, audition de confirmation au Sénat, janvier 2009"
+        },
+        {
+          "type": "puce",
+          "niveau": 1,
+          "texte": "1944-1947, premier grand exemple : le hard (débarquement, libération de l’Europe, 1944-1945) puis le soft (plan Marshall, European Recovery Program, 1947)."
+        },
+        {
+          "type": "puce",
+          "niveau": 1,
+          "texte": "Contre-exemple : la guerre d’Irak (2003), le hard sans le soft (Nye, Soft Power, 2004) :"
+        }
+      ]
+    },
+    {
+      "id": "linquietante-chute-du-soft-power-america",
+      "titre": "L’inquiétante chute du soft power américain sous Trump",
+      "niveau": 3,
+      "chemin": [
+        "1. La puissance : définitions et dimensions",
+        "B. La vision moderne (et libérale) : la puissance comme relation humaine",
+        "L’inquiétante chute du soft power américain sous Trump"
+      ],
+      "contenu": [
+        {
+          "type": "puce",
+          "niveau": 1,
+          "texte": "Pew Research Center, Spring 2026 Global Attitudes Survey (médiane de 20 pays) :"
+        },
+        {
+          "type": "tableau",
+          "lignes": [
+            [
+              "",
+              "2023",
+              "2024",
+              "2025",
+              "2026"
+            ],
+            [
+              "Opinion favorable des États-Unis",
+              "58 %",
+              "54 %",
+              "48 %",
+              "36 %"
+            ],
+            [
+              "Opinion favorable de la Chine",
+              "32 %",
+              "33 %",
+              "38 %",
+              "46 %"
+            ],
+            [
+              "Confiance dans le président américain",
+              "54 % (Biden)",
+              "47 % (Biden)",
+              "32 % (Trump)",
+              "21 % (Trump)"
+            ],
+            [
+              "Confiance dans Xi Jinping",
+              "19 %",
+              "19 %",
+              "25 %",
+              "31 %"
+            ]
+          ]
+        },
+        {
+          "type": "puce",
+          "niveau": 1,
+          "texte": "En 2026, la Chine est mieux perçue que les États-Unis : un renversement historique."
+        }
+      ]
+    },
+    {
+      "id": "synthese-la-puissance-selon-joseph-nye",
+      "titre": "Synthèse : la puissance selon Joseph Nye",
+      "niveau": 3,
+      "chemin": [
+        "1. La puissance : définitions et dimensions",
+        "B. La vision moderne (et libérale) : la puissance comme relation humaine",
+        "Synthèse : la puissance selon Joseph Nye"
+      ],
+      "contenu": [
+        {
+          "type": "tableau",
+          "lignes": [
+            [
+              "",
+              "Hard power (command, coercion, inducement)",
+              "Soft power (agenda setting, attraction, co-opt)"
+            ],
+            [
+              "Puissance militaire",
+              "A contraint B : opérations militaires, bases, missiles, menace d’invasion, dissuasion",
+              "A séduit B : troupes en mission humanitaire ou de protection"
+            ],
+            [
+              "Puissance économique",
+              "« Arsenalisation » de l’économie : sanctions, guerre commerciale, embargo",
+              "Aide au développement, à la reconstruction, aide militaire, préférences commerciales"
+            ],
+            [
+              "Puissance culturelle",
+              "Imposition d’une langue ou d’une religion, destruction d’une culture indigène, ingérence via les réseaux sociaux",
+              "Cinéma, littérature, musique, art de vivre, patrimoine, promotion de valeurs"
+            ]
+          ]
+        },
+        {
+          "type": "puce",
+          "niveau": 1,
+          "texte": "Au-dessus des deux : le smart power, « l’art de la stratégie » (Nye, F. Munier, 2026)."
+        }
+      ]
+    },
+    {
+      "id": "c-la-puissance-structurelle-complementai",
+      "titre": "C. La puissance structurelle : complémentaire ou opposée à la puissance relationnelle ?",
+      "niveau": 2,
+      "chemin": [
+        "1. La puissance : définitions et dimensions",
+        "C. La puissance structurelle : complémentaire ou opposée à la puissance relationnelle ?"
+      ],
+      "contenu": []
+    },
+    {
+      "id": "lapport-de-susan-strange",
+      "titre": "L’apport de Susan Strange",
+      "niveau": 3,
+      "chemin": [
+        "1. La puissance : définitions et dimensions",
+        "C. La puissance structurelle : complémentaire ou opposée à la puissance relationnelle ?",
+        "L’apport de Susan Strange"
+      ],
+      "contenu": [
+        {
+          "type": "puce",
+          "niveau": 1,
+          "texte": "Susan Strange (1923-1998) : cofondatrice de l’économie politique internationale, professeure à la LSE."
+        },
+        {
+          "type": "citation",
+          "texte": "Le pouvoir de façonner et de déterminer les structures de l’économie globale et de déterminer les structures de l’économie politique globale à l’intérieur desquelles d’autres scientifiques et autres professionnels doivent opérer."
+        },
+        {
+          "type": "citation",
+          "texte": "— Susan Strange, States and Markets, 1988"
+        },
+        {
+          "type": "puce",
+          "niveau": 1,
+          "texte": "Puissance exercée par des acteurs étatiques ou non ; une grande puissance maîtrise un certain nombre de structures :"
+        },
+        {
+          "type": "tableau",
+          "lignes": [
+            [
+              "4 structures principales",
+              "3 structures secondaires"
+            ],
+            [
+              "Sécurité",
+              "Transports et commerce (détroits stratégiques et numériques)"
+            ],
+            [
+              "Production",
+              "Énergie"
+            ],
+            [
+              "Finance",
+              "Aide publique au développement"
+            ],
+            [
+              "Savoirs",
+              ""
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "les-chokepoints-exemple-transversal-de-p",
+      "titre": "Les chokepoints, exemple transversal de puissance structurelle",
+      "niveau": 3,
+      "chemin": [
+        "1. La puissance : définitions et dimensions",
+        "C. La puissance structurelle : complémentaire ou opposée à la puissance relationnelle ?",
+        "Les chokepoints, exemple transversal de puissance structurelle"
+      ],
+      "contenu": [
+        {
+          "type": "puce",
+          "niveau": 1,
+          "texte": "Détroits stratégiques : « la puissance ne repose plus seulement sur les territoires, les ressources ou l’armée, elle dépend de la capacité à contrôler les flux » (X. Carpentier-Tanguy, Le Monde, 2026)."
+        },
+        {
+          "type": "puce",
+          "niveau": 1,
+          "texte": "Détroits numériques : les câbles sous-marins suivent les mêmes goulets ; couper 15 câbles dans la Manche ou au large de la côte Est américaine perturbe 20 à 25 % des flux mondiaux de données (Porcellacchia, Trebesch et Wache, Digital Chokepoints, 2026)."
+        }
+      ]
+    },
+    {
+      "id": "puissance-structurelle-et-relationnelle",
+      "titre": "Puissance structurelle et relationnelle s’opposent-elles ? Non",
+      "niveau": 3,
+      "chemin": [
+        "1. La puissance : définitions et dimensions",
+        "C. La puissance structurelle : complémentaire ou opposée à la puissance relationnelle ?",
+        "Puissance structurelle et relationnelle s’opposent-elles ? Non"
+      ],
+      "contenu": [
+        {
+          "type": "tableau",
+          "lignes": [
+            [
+              "Puissance relationnelle (Nye)",
+              "Puissance structurelle (Strange)"
+            ],
+            [
+              "S’exerce dans l’interaction : obtenir d’un acteur déterminé qu’il agisse autrement qu’il ne l’aurait fait",
+              "S’exerce en amont : définit le cadre normatif, institutionnel et matériel des interactions"
+            ],
+            [
+              "Puissance d’action",
+              "Puissance de position : prélève une rente sur des échanges auxquels elle ne prend pas part (ex. : le dollar)"
+            ]
+          ]
+        },
+        {
+          "type": "puce",
+          "niveau": 1,
+          "texte": "La puissance structurelle est la condition de possibilité de la puissance relationnelle."
+        }
+      ]
+    },
+    {
+      "id": "2-la-puissance-acteurs-et-debats",
+      "titre": "2. La puissance : acteurs et débats",
+      "niveau": 1,
+      "chemin": [
+        "2. La puissance : acteurs et débats"
+      ],
+      "contenu": []
+    },
+    {
+      "id": "a-les-acteurs-traditionnels",
+      "titre": "A. Les acteurs traditionnels",
+      "niveau": 2,
+      "chemin": [
+        "2. La puissance : acteurs et débats",
+        "A. Les acteurs traditionnels"
+      ],
+      "contenu": []
+    },
+    {
+      "id": "letat-egoiste-en-quete-de-puissance-hero",
+      "titre": "L’État égoïste en quête de puissance, héros des réalistes",
+      "niveau": 3,
+      "chemin": [
+        "2. La puissance : acteurs et débats",
+        "A. Les acteurs traditionnels",
+        "L’État égoïste en quête de puissance, héros des réalistes"
+      ],
+      "contenu": [
+        {
+          "type": "puce",
+          "niveau": 1,
+          "texte": "Les États restent les acteurs dominants ; pour les réalistes, l’État choisit toujours l’intérêt national."
+        },
+        {
+          "type": "citation",
+          "texte": "D’après la théorie réaliste, les principes moraux universels ne peuvent s’appliquer aux actions des États."
+        },
+        {
+          "type": "citation",
+          "texte": "— Hans Morgenthau, Politics among Nations, 1948"
+        },
+        {
+          "type": "puce",
+          "niveau": 1,
+          "texte": "Hans Morgenthau (1904-1980) : l’un des pères de la doctrine réaliste ; l’État agit au nom du principe de survie nationale."
+        }
+      ]
+    },
+    {
+      "id": "letat-altruiste-ou-pas-en-quete-de-coope",
+      "titre": "L’État altruiste (ou pas) en quête de coopération, héraut des (néo)libéraux",
+      "niveau": 3,
+      "chemin": [
+        "2. La puissance : acteurs et débats",
+        "A. Les acteurs traditionnels",
+        "L’État altruiste (ou pas) en quête de coopération, héraut des (néo)libéraux"
+      ],
+      "contenu": [
+        {
+          "type": "puce",
+          "niveau": 1,
+          "texte": "L’État reste l’acteur clé, mais peut chercher la coopération : organisations multilatérales et régionales (ONU, OMC, G20, UE, Union économique eurasiatique, Conseil de l’Europe…)."
+        },
+        {
+          "type": "puce",
+          "niveau": 1,
+          "texte": "Les deux approches sont assez proches sur la centralité de l’État."
+        }
+      ]
+    },
+    {
+      "id": "b-la-diffusion-de-puissance",
+      "titre": "B. La diffusion de puissance",
+      "niveau": 2,
+      "chemin": [
+        "2. La puissance : acteurs et débats",
+        "B. La diffusion de puissance"
+      ],
+      "contenu": [
+        {
+          "type": "puce",
+          "niveau": 1,
+          "texte": "Les États ont perdu le monopole de la puissance : ils sont débordés par une pluralité d’acteurs non étatiques."
+        }
+      ]
+    },
+    {
+      "id": "les-firmes-transnationales-sont-elles-pl",
+      "titre": "Les firmes transnationales sont-elles plus puissantes que les États ?",
+      "niveau": 3,
+      "chemin": [
+        "2. La puissance : acteurs et débats",
+        "B. La diffusion de puissance",
+        "Les firmes transnationales sont-elles plus puissantes que les États ?"
+      ],
+      "contenu": [
+        {
+          "type": "puce",
+          "niveau": 1,
+          "texte": "Plus riches que des États : revenus supérieurs au PIB de nombreux pays (ex. : Walmart). Capitalisations boursières, 1er trimestre 2026 (Md$) :"
+        },
+        {
+          "type": "tableau",
+          "lignes": [
+            [
+              "Nvidia",
+              "Apple",
+              "Alphabet",
+              "Microsoft",
+              "Amazon",
+              "TSMC",
+              "Broadcom",
+              "Meta",
+              "Tesla",
+              "Berkshire"
+            ],
+            [
+              "4 238",
+              "3 730",
+              "3 470",
+              "2 751",
+              "2 235",
+              "1 752",
+              "1 467",
+              "1 447",
+              "1 394",
+              "1 033"
+            ]
+          ]
+        },
+        {
+          "type": "puce",
+          "niveau": 2,
+          "texte": "À comparer : l’ensemble du CAC 40 ≈ 2 840 Md$ ; le PIB de l’Allemagne ≈ 5 545 Md$."
+        },
+        {
+          "type": "puce",
+          "niveau": 1,
+          "texte": "La réponse de Nye :"
+        },
+        {
+          "type": "citation",
+          "texte": "Ce que les entreprises n’ont pas, ce sont les ressources de la force. Elles n’ont pas non plus les ressources de légitimité dont disposent encore les gouvernements dans de nombreux cas. L’idée que les entreprises s’emparent du monde est donc un peu simple. […] Lorsque Google et la Chine se sont affrontés il y a un an, le gouvernement chinois a fait mieux (2010). Nous ne devons pas surestimer l’importance des entreprises […]. N’exagérons pas le déclin des gouvernements qui en résulte."
+        },
+        {
+          "type": "citation",
+          "texte": "— Joseph Nye, The Future of Power, 2011"
+        },
+        {
+          "type": "puce",
+          "niveau": 1,
+          "texte": "Ergo : les États n’ont pas perdu la puissance, mais le monopole de la puissance."
+        }
+      ]
+    },
+    {
+      "id": "le-cas-des-entreprises-de-la-tech-le-mom",
+      "titre": "Le cas des entreprises de la tech : le « moment technopolaire »",
+      "niveau": 3,
+      "chemin": [
+        "2. La puissance : acteurs et débats",
+        "B. La diffusion de puissance",
+        "Le cas des entreprises de la tech : le « moment technopolaire »"
+      ],
+      "contenu": [
+        {
+          "type": "puce",
+          "niveau": 1,
+          "texte": "Ian Bremmer, « The Technopolar Moment » (Foreign Affairs, 2021) : les géants de la tech (Amazon, Apple, Meta, Google, Twitter/X ; Alibaba, ByteDance, Tencent) rivalisent avec les États en influence géopolitique ; ils contrôlent des pans de la société, de l’économie et de la sécurité nationale."
+        },
+        {
+          "type": "puce",
+          "niveau": 2,
+          "texte": "Ex. : après l’assaut du Capitole (6 janvier 2021), Twitter suspend le compte du président en exercice, Donald Trump."
+        },
+        {
+          "type": "puce",
+          "niveau": 1,
+          "texte": "G7 d’Évian (15-17 juin 2026) : Sam Altman (OpenAI), Demis Hassabis (Google DeepMind), Dario Amodei (Anthropic), Arthur Mensch (Mistral AI), Marc Benioff (Salesforce) à la table des chefs d’État."
+        }
+      ]
+    },
+    {
+      "id": "c-la-transition-de-puissance",
+      "titre": "C. La transition de puissance",
+      "niveau": 2,
+      "chemin": [
+        "2. La puissance : acteurs et débats",
+        "C. La transition de puissance"
+      ],
+      "contenu": [
+        {
+          "type": "citation",
+          "texte": "On entend par « transition de puissance » (Power Transition) le moment où une puissance dominante le cède à une autre."
+        },
+        {
+          "type": "citation",
+          "texte": "— D’après Abramo Organski, World Politics, 1958"
+        },
+        {
+          "type": "puce",
+          "niveau": 1,
+          "texte": "Abramo Organski (1923-1998) : concept introduit contre la théorie de l’équilibre des puissances, tout en restant réaliste."
+        },
+        {
+          "type": "puce",
+          "niveau": 2,
+          "texte": "La paix est garantie par une puissance dominante (pax romana, pax britannica) ; le moment critique est celui où sa prépondérance est contestée."
+        }
+      ]
+    },
+    {
+      "id": "etats-unis-chine-vers-le-piege-de-thucyd",
+      "titre": "États-Unis / Chine : vers le piège de Thucydide ?",
+      "niveau": 3,
+      "chemin": [
+        "2. La puissance : acteurs et débats",
+        "C. La transition de puissance",
+        "États-Unis / Chine : vers le piège de Thucydide ?"
+      ],
+      "contenu": [
+        {
+          "type": "puce",
+          "niveau": 1,
+          "texte": "Graham Allison, Destined for War (2017) : quand une puissance montante menace une puissance établie, celle-ci tend à lui faire la guerre (Sparte face à Athènes)."
+        },
+        {
+          "type": "puce",
+          "niveau": 1,
+          "texte": "Sur 16 cas en 500 ans, 12 ont mené à la guerre :"
+        },
+        {
+          "type": "tableau",
+          "lignes": [
+            [
+              "#",
+              "Période",
+              "Puissance établie",
+              "Puissance montante",
+              "Résultat"
+            ],
+            [
+              "1",
+              "Fin XVe s.",
+              "Portugal",
+              "Espagne",
+              "Pas de guerre"
+            ],
+            [
+              "2",
+              "1re moitié XVIe s.",
+              "France",
+              "Habsbourg",
+              "Guerre"
+            ],
+            [
+              "3",
+              "XVIe-XVIIe s.",
+              "Habsbourg",
+              "Empire ottoman",
+              "Guerre"
+            ],
+            [
+              "4",
+              "1re moitié XVIIe s.",
+              "Habsbourg",
+              "Suède",
+              "Guerre"
+            ],
+            [
+              "5",
+              "Milieu-fin XVIIe s.",
+              "Provinces-Unies",
+              "Angleterre",
+              "Guerre"
+            ],
+            [
+              "6",
+              "Fin XVIIe-milieu XVIIIe s.",
+              "France",
+              "Grande-Bretagne",
+              "Guerre"
+            ],
+            [
+              "7",
+              "Fin XVIIIe-début XIXe s.",
+              "Royaume-Uni",
+              "France",
+              "Guerre"
+            ],
+            [
+              "8",
+              "Milieu XIXe s.",
+              "France et Royaume-Uni",
+              "Russie",
+              "Guerre"
+            ],
+            [
+              "9",
+              "Milieu XIXe s.",
+              "France",
+              "Allemagne",
+              "Guerre"
+            ],
+            [
+              "10",
+              "Fin XIXe-début XXe s.",
+              "Chine et Russie",
+              "Japon",
+              "Guerre"
+            ],
+            [
+              "11",
+              "Début XXe s.",
+              "Royaume-Uni",
+              "États-Unis",
+              "Pas de guerre"
+            ],
+            [
+              "12",
+              "Début XXe s.",
+              "Royaume-Uni (+ France, Russie)",
+              "Allemagne",
+              "Guerre"
+            ],
+            [
+              "13",
+              "Milieu XXe s.",
+              "URSS, France, Royaume-Uni",
+              "Allemagne",
+              "Guerre"
+            ],
+            [
+              "14",
+              "Milieu XXe s.",
+              "États-Unis",
+              "Japon",
+              "Guerre"
+            ],
+            [
+              "15",
+              "1940-1980",
+              "États-Unis",
+              "URSS",
+              "Pas de guerre"
+            ],
+            [
+              "16",
+              "1990-aujourd’hui",
+              "Royaume-Uni et France",
+              "Allemagne",
+              "Pas de guerre"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "pas-si-sur-selon-joseph-nye-et-le-cours",
+      "titre": "Pas si sûr, selon Joseph Nye (et le cours)",
+      "niveau": 3,
+      "chemin": [
+        "2. La puissance : acteurs et débats",
+        "C. La transition de puissance",
+        "Pas si sûr, selon Joseph Nye (et le cours)"
+      ],
+      "contenu": [
+        {
+          "type": "citation",
+          "texte": "Certains analystes affirment aujourd’hui que cette histoire se répétera au XXIe siècle, la montée en puissance de la Chine suscitant la peur aux États-Unis. Mais il s’agit là d’une mauvaise manière de faire de l’histoire. En 1900, l’Allemagne avait déjà dépassé la Grande-Bretagne sur le plan économique. Si mon analyse est correcte et que la Chine ne dépassera pas les États-Unis avant une décennie, voire deux ou trois, nous avons le temps de faire face à ce changement. Nous avons le temps de gérer la montée en puissance de la Chine sans succomber à la deuxième partie du piège thucydidien : la réaction excessive due à la peur."
+        },
+        {
+          "type": "citation",
+          "texte": "— Joseph Nye, conférence TED « Global Power Shifts »"
+        },
+        {
+          "type": "puce",
+          "niveau": 1,
+          "texte": "Autre danger : la croyance chinoise dans le déclin américain → orgueil démesuré ; chaque compromis serait lu à Pékin comme une preuve du déclin."
+        }
+      ]
+    },
+    {
+      "id": "conclusion-transition-et-diffusion-de-pu",
+      "titre": "Conclusion : transition et diffusion de puissance",
+      "niveau": 3,
+      "chemin": [
+        "2. La puissance : acteurs et débats",
+        "C. La transition de puissance",
+        "Conclusion : transition et diffusion de puissance"
+      ],
+      "contenu": [
+        {
+          "type": "tableau",
+          "lignes": [
+            [
+              "",
+              "Transition de puissance",
+              "Diffusion de puissance"
+            ],
+            [
+              "Mouvement",
+              "Horizontal : d’un État à un autre",
+              "Vertical : de l’État vers des acteurs non étatiques"
+            ],
+            [
+              "Sens dominant",
+              "D’Ouest en Est (déclin relatif occidental, essor asiatique)",
+              "Du sommet étatique vers une nébuleuse d’acteurs dispersés"
+            ],
+            [
+              "Moteur",
+              "Rattrapage économique et démographique des émergents",
+              "Révolution informationnelle, baisse du coût d’accès à la puissance"
+            ],
+            [
+              "Acteurs",
+              "États : surtout Chine, Inde, puissances asiatiques",
+              "FTN, ONG, marchés, réseaux terroristes, hackers, individus connectés"
+            ],
+            [
+              "Difficulté pour l’État",
+              "Gérer son rang relatif sans guerre hégémonique",
+              "Exercer une puissance sur des acteurs qu’il ne contrôle pas"
+            ]
+          ]
+        },
+        {
+          "type": "puce",
+          "niveau": 1,
+          "texte": "Les deux transferts sont concomitants ; pour Nye, les États-Unis surestiment la transition (la Chine) et sous-estiment la diffusion."
+        }
+      ]
+    },
+    {
+      "id": "3-la-puissance-mesure-et-evaluation",
+      "titre": "3. La puissance : mesure et évaluation",
+      "niveau": 1,
+      "chemin": [
+        "3. La puissance : mesure et évaluation"
+      ],
+      "contenu": []
+    },
+    {
+      "id": "a-quest-ce-quune-grande-puissance",
+      "titre": "A. Qu’est-ce qu’une « grande puissance » ?",
+      "niveau": 2,
+      "chemin": [
+        "3. La puissance : mesure et évaluation",
+        "A. Qu’est-ce qu’une « grande puissance » ?"
+      ],
+      "contenu": [
+        {
+          "type": "puce",
+          "niveau": 1,
+          "texte": "Notion née au début du XIXe siècle (après le congrès de Vienne), théorisée par l’historien Leopold von Ranke (« Die großen Mächte », 1833)."
+        },
+        {
+          "type": "citation",
+          "texte": "Une puissance mondiale, c’est un État qui dans le monde se distingue non seulement par son poids territorial, démographique et économique mais aussi par les moyens dont il dispose pour s’assurer d’une influence durable sur toute la planète en termes économiques, culturels et diplomatiques. Celle-ci suppose une capacité à innover en permanence, à dominer les marchés en s’appuyant sur des firmes implantées mondialement et sur des instruments monétaires universellement acceptés, à diffuser ses propres valeurs, à disposer des moyens militaires et financiers pour imposer son arbitrage dans les conflits régionaux."
+        },
+        {
+          "type": "citation",
+          "texte": "— Gérard Dorel, La puissance des États, La Documentation française, 1998"
+        },
+        {
+          "type": "puce",
+          "niveau": 1,
+          "texte": "→ Une puissance est un pays doté de ressources, de force au sens aronien."
+        }
+      ]
+    },
+    {
+      "id": "le-cinc-indicateur-composite-traditionne",
+      "titre": "Le CINC, indicateur composite traditionnel",
+      "niveau": 3,
+      "chemin": [
+        "3. La puissance : mesure et évaluation",
+        "A. Qu’est-ce qu’une « grande puissance » ?",
+        "Le CINC, indicateur composite traditionnel"
+      ],
+      "contenu": [
+        {
+          "type": "puce",
+          "niveau": 1,
+          "texte": "CINC (Composite Index of National Capability) : créé en 1963 par J. David Singer (projet Correlates of War) ; moyenne des parts mondiales d’un pays dans six composantes :"
+        },
+        {
+          "type": "tableau",
+          "lignes": [
+            [
+              "Sigle",
+              "Composante",
+              "Dimension"
+            ],
+            [
+              "TPR",
+              "Population totale",
+              "Démographique"
+            ],
+            [
+              "UPR",
+              "Population urbaine",
+              "Démographique"
+            ],
+            [
+              "ISPR",
+              "Production de fer et d’acier",
+              "Industrielle"
+            ],
+            [
+              "ECR",
+              "Consommation d’énergie primaire",
+              "Industrielle"
+            ],
+            [
+              "MER",
+              "Dépenses militaires",
+              "Militaire"
+            ],
+            [
+              "MPR",
+              "Effectifs militaires",
+              "Militaire"
+            ]
+          ]
+        },
+        {
+          "type": "puce",
+          "niveau": 1,
+          "texte": "CINC = (TPR + UPR + ISPR + ECR + MER + MPR) / 6"
+        },
+        {
+          "type": "image",
+          "fichier": "image6.png"
+        },
+        {
+          "type": "legende",
+          "texte": "Les dix premiers pays selon le CINC (1816-2012)"
+        },
+        {
+          "type": "puce",
+          "niveau": 1,
+          "texte": "Et si le CINC disait vrai ? Selon lui, la Chine est déjà la première puissance mondiale → question de la pertinence des indicateurs bruts."
+        }
+      ]
+    },
+    {
+      "id": "b-la-force-nest-pas-la-puissance",
+      "titre": "B. La force n’est pas la puissance",
+      "niveau": 2,
+      "chemin": [
+        "3. La puissance : mesure et évaluation",
+        "B. La force n’est pas la puissance"
+      ],
+      "contenu": [
+        {
+          "type": "puce",
+          "niveau": 1,
+          "texte": "Puissance économique : le classement des 10 plus grandes économies (1960-2024) montre la remontée de la Chine, mais la taille du PIB ne suffit pas à dire qui est puissant."
+        },
+        {
+          "type": "puce",
+          "niveau": 1,
+          "texte": "Puissance militaire : classement Global Firepower 2026 (plus l’indice est proche de 0, plus le pays est puissant) :"
+        },
+        {
+          "type": "tableau",
+          "lignes": [
+            [
+              "1",
+              "2",
+              "3",
+              "4",
+              "5",
+              "6",
+              "7",
+              "8",
+              "9",
+              "10",
+              "… 20"
+            ],
+            [
+              "États-Unis",
+              "Russie",
+              "Chine",
+              "Inde",
+              "Corée du Sud",
+              "France",
+              "Japon",
+              "Royaume-Uni",
+              "Turquie",
+              "Italie",
+              "Ukraine"
+            ],
+            [
+              "0,0741",
+              "0,0791",
+              "0,0919",
+              "0,1346",
+              "0,1642",
+              "0,1798",
+              "0,1876",
+              "0,1881",
+              "0,1975",
+              "0,2211",
+              "0,3691"
+            ]
+          ]
+        },
+        {
+          "type": "puce",
+          "niveau": 1,
+          "texte": "Mesurer la puissance militaire… à ses risques et périls : en 2022, la Russie, 2e puissance militaire mondiale, envahit l’Ukraine, classée 22e, sans prendre Kyiv. La force n’est pas la puissance."
+        }
+      ]
+    },
+    {
+      "id": "le-pape-combien-de-divisions-staline-mes",
+      "titre": "« Le pape, combien de divisions ? » (Staline) : mesurer le soft power",
+      "niveau": 3,
+      "chemin": [
+        "3. La puissance : mesure et évaluation",
+        "B. La force n’est pas la puissance",
+        "« Le pape, combien de divisions ? » (Staline) : mesurer le soft power"
+      ],
+      "contenu": [
+        {
+          "type": "puce",
+          "niveau": 1,
+          "texte": "Le soft power est encore plus difficile à mesurer ; le Soft Power 30 (Portland, 2019) combine :"
+        },
+        {
+          "type": "puce",
+          "niveau": 2,
+          "texte": "des données objectives : gouvernement (20,8 %), engagement (20,6 %), entreprises (18,7 %), éducation (14,3 %), numérique (13,1 %), culture (12,5 %) ;"
+        },
+        {
+          "type": "puce",
+          "niveau": 2,
+          "texte": "des sondages : politique étrangère (31 %), convivialité (20,6 %), qualité de vie (15,3 %), cuisine (12 %), produits tech (8,3 %), luxe (7,6 %), culture (5,2 %)."
+        },
+        {
+          "type": "puce",
+          "niveau": 1,
+          "texte": "Classement 2019 : 1. France, 2. Royaume-Uni, 3. Allemagne, 4. Suède, 5. États-Unis, 6. Suisse, 7. Canada, 8. Japon."
+        }
+      ]
+    },
+    {
+      "id": "c-une-mesure-innovante-la-methode-de-mic",
+      "titre": "C. Une mesure innovante : la méthode de Michael Beckley",
+      "niveau": 2,
+      "chemin": [
+        "3. La puissance : mesure et évaluation",
+        "C. Une mesure innovante : la méthode de Michael Beckley"
+      ],
+      "contenu": [
+        {
+          "type": "puce",
+          "niveau": 1,
+          "texte": "Michael Beckley : politologue américain (Tufts), directeur de l’Asia Program du Foreign Policy Research Institute ; « The Power of Nations. Measuring What Matters », International Security, 2018."
+        }
+      ]
+    },
+    {
+      "id": "le-probleme-des-indicateurs-bruts",
+      "titre": "Le problème des indicateurs bruts",
+      "niveau": 3,
+      "chemin": [
+        "3. La puissance : mesure et évaluation",
+        "C. Une mesure innovante : la méthode de Michael Beckley",
+        "Le problème des indicateurs bruts"
+      ],
+      "contenu": [
+        {
+          "type": "puce",
+          "niveau": 1,
+          "texte": "La plupart des analystes mesurent la puissance avec des indicateurs bruts (PIB, R&D, production, dépenses militaires), surtout le PIB, qui ne déduit pas les coûts :"
+        },
+        {
+          "type": "puce",
+          "niveau": 2,
+          "texte": "Coûts de production : dépenser augmente toujours le PIB, même en pure perte ;"
+        },
+        {
+          "type": "puce",
+          "niveau": 2,
+          "texte": "Coûts de la protection sociale : nourrir une immense population compte comme production → un pays peuplé et pauvre affiche un gros PIB ;"
+        },
+        {
+          "type": "puce",
+          "niveau": 2,
+          "texte": "Dépenses de sécurité : le PIB ne distingue pas « les armes et le beurre » ; il compte un goulag comme un centre d’innovation."
+        }
+      ]
+    },
+    {
+      "id": "la-solution-des-indicateurs-nets",
+      "titre": "La solution : des indicateurs nets",
+      "niveau": 3,
+      "chemin": [
+        "3. La puissance : mesure et évaluation",
+        "C. Une mesure innovante : la méthode de Michael Beckley",
+        "La solution : des indicateurs nets"
+      ],
+      "contenu": [
+        {
+          "type": "puce",
+          "niveau": 1,
+          "texte": "Sur une suggestion de l’historien Paul Bairoch, combiner le PIB (taille brute) et le PIB par habitant (efficacité économique et militaire) ; diviser par la population contrôle les coûts de bien-être et de sécurité."
+        },
+        {
+          "type": "puce",
+          "niveau": 1,
+          "texte": "Indice de Beckley : Puissance = PIB × (PIB / habitant) → puissance ex ante en ressources nettes, tenant compte de la taille et de l’efficacité."
+        }
+      ]
+    },
+    {
+      "id": "verification-historique",
+      "titre": "Vérification historique",
+      "niveau": 3,
+      "chemin": [
+        "3. La puissance : mesure et évaluation",
+        "C. Une mesure innovante : la méthode de Michael Beckley",
+        "Vérification historique"
+      ],
+      "contenu": [
+        {
+          "type": "tableau",
+          "lignes": [
+            [
+              "Rivalité",
+              "PIB",
+              "CINC",
+              "PIB × PIB/hab",
+              "Ce qui s’est passé"
+            ],
+            [
+              "Japon / Chine, 1930",
+              "Japon ≈ 30 % Chine ≈ 70 %",
+              "Japon ≈ 23 % Chine ≈ 77 %",
+              "Japon ≈ 58 % Chine ≈ 42 %",
+              "Le Japon domine et envahit la Chine"
+            ],
+            [
+              "États-Unis / URSS, 1975",
+              "EU ≈ 74 % URSS ≈ 26 %",
+              "EU ≈ 45 % URSS ≈ 55 %",
+              "EU ≈ 89 % URSS ≈ 11 %",
+              "Les États-Unis l’emportent dans la guerre froide"
+            ]
+          ]
+        },
+        {
+          "type": "puce",
+          "niveau": 1,
+          "texte": "Le PIB et le CINC désignaient le mauvais vainqueur ; l’indice de Beckley donne le bon (parts relatives approximatives, d’après Beckley, 2018)."
+        }
+      ]
+    },
+    {
+      "id": "etats-unis-chine-la-messe-nest-pas-dite",
+      "titre": "États-Unis / Chine : la messe n’est pas dite",
+      "niveau": 3,
+      "chemin": [
+        "3. La puissance : mesure et évaluation",
+        "C. Une mesure innovante : la méthode de Michael Beckley",
+        "États-Unis / Chine : la messe n’est pas dite"
+      ],
+      "contenu": [
+        {
+          "type": "image",
+          "fichier": "image7.png"
+        },
+        {
+          "type": "legende",
+          "texte": "Indice de Beckley, États-Unis / Chine, 1978-2026, échelle logarithmique (F. Munier & Claude, 2026)"
+        },
+        {
+          "type": "puce",
+          "niveau": 1,
+          "texte": "1978 (réformes de Deng) : écart de 6,49 points de log → États-Unis 658 fois plus puissants."
+        },
+        {
+          "type": "puce",
+          "niveau": 1,
+          "texte": "2026 : écart de 0,93 point → États-Unis 2,5 fois plus puissants."
+        },
+        {
+          "type": "puce",
+          "niveau": 1,
+          "texte": "La Chine rattrape vite mais n’a pas dépassé les États-Unis (repères : tournée du Sud 1992, OMC 2001, crise de 2008, guerre commerciale 2018)."
+        }
+      ]
+    }
+  ],
+  "jeux": [
+    {
+      "id": "GEO-C2-01",
+      "type": "TRIER",
+      "titre": "Force, puissance ou pouvoir ? (Aron)",
+      "consigne": null,
+      "origine": "cours (définitions) ; situations ajoutées",
+      "hors_cours": true,
+      "section": "raymond-aron-distinguer-force-puissance",
+      "valide": true,
+      "bonus": null,
+      "question_suite": "pourquoi le fort peut-il être impuissant ? → la conversion de la force en puissance n'a rien de mécanique (guerres asymétriques : Indochine, Algérie, Vietnam)",
+      "rappel": null,
+      "categories": [
+        "La force",
+        "La puissance",
+        "Le pouvoir"
+      ],
+      "cartes": [
+        {
+          "texte": "Un pays possède 3 000 chars, 1 million de soldats et une grande économie",
+          "categorie": "La force"
+        },
+        {
+          "texte": "Une démographie et un territoire immenses",
+          "categorie": "La force"
+        },
+        {
+          "texte": "Un pays obtient d'un voisin qu'il renonce à rejoindre une alliance",
+          "categorie": "La puissance"
+        },
+        {
+          "texte": "Un petit État résiste aux pressions d'un grand et garde sa politique (puissance défensive)",
+          "categorie": "La puissance"
+        },
+        {
+          "texte": "Un parti gagne les élections et forme le gouvernement",
+          "categorie": "Le pouvoir"
+        }
+      ],
+      "brut": "titre : Force, puissance ou pouvoir ? (Aron)\ncatégories : La force / La puissance / Le pouvoir\norigine : cours (définitions) ; situations ajoutées\n- Un pays possède 3 000 chars, 1 million de soldats et une grande économie → La force\n- Une démographie et un territoire immenses → La force\n- Un pays obtient d'un voisin qu'il renonce à rejoindre une alliance → La puissance\n- Un petit État résiste aux pressions d'un grand et garde sa politique (puissance défensive) → La puissance\n- Un parti gagne les élections et forme le gouvernement → Le pouvoir\nquestion bonus : pourquoi le fort peut-il être impuissant ? → la conversion de la force en puissance n'a rien de mécanique (guerres asymétriques : Indochine, Algérie, Vietnam)"
+    },
+    {
+      "id": "GEO-C2-02",
+      "type": "TROUS",
+      "titre": "Définir la puissance",
+      "consigne": null,
+      "origine": "cours",
+      "hors_cours": false,
+      "section": "joseph-nye-une-vision-coherente-de-la-pu",
+      "valide": true,
+      "bonus": null,
+      "question_suite": null,
+      "rappel": null,
+      "textes": [
+        [
+          {
+            "texte": "« J'appelle puissance sur la scène internationale la capacité d'une "
+          },
+          {
+            "trou": "unité politique"
+          },
+          {
+            "texte": " d'"
+          },
+          {
+            "trou": "imposer sa volonté"
+          },
+          {
+            "texte": " aux autres unités. En bref, la puissance n'est pas un "
+          },
+          {
+            "trou": "absolu"
+          },
+          {
+            "texte": ", mais une "
+          },
+          {
+            "trou": "relation humaine"
+          },
+          {
+            "texte": ". » — "
+          },
+          {
+            "trou": "Raymond Aron"
+          },
+          {
+            "texte": ", Paix et guerre entre les nations, "
+          },
+          {
+            "trou": "1962"
+          }
+        ],
+        [
+          {
+            "texte": "« Power is the capacity to do things and in social situations to "
+          },
+          {
+            "trou": "affect others"
+          },
+          {
+            "texte": " to get the "
+          },
+          {
+            "trou": "outcomes"
+          },
+          {
+            "texte": " we want. » — "
+          },
+          {
+            "trou": "Joseph Nye"
+          },
+          {
+            "texte": ", The Future of Power, 2011"
+          }
+        ],
+        [
+          {
+            "texte": "« Le fort fait ce qu'il "
+          },
+          {
+            "trou": "peut"
+          },
+          {
+            "texte": " faire et le faible "
+          },
+          {
+            "trou": "subit"
+          },
+          {
+            "texte": " ce qu'il doit subir. » — "
+          },
+          {
+            "trou": "Thucydide"
+          },
+          {
+            "texte": ", dialogue mélien"
+          }
+        ]
+      ],
+      "distracteurs": [
+        "ressource",
+        "possession",
+        "Mearsheimer",
+        "1948"
+      ],
+      "brut": "titre : Définir la puissance\norigine : cours\ntexte : « J'appelle puissance sur la scène internationale la capacité d'une {unité politique} d'{imposer sa volonté} aux autres unités. En bref, la puissance n'est pas un {absolu}, mais une {relation humaine}. » — {Raymond Aron}, Paix et guerre entre les nations, {1962}\ntexte : « Power is the capacity to do things and in social situations to {affect others} to get the {outcomes} we want. » — {Joseph Nye}, The Future of Power, 2011\ntexte : « Le fort fait ce qu'il {peut} faire et le faible {subit} ce qu'il doit subir. » — {Thucydide}, dialogue mélien\ndistracteurs : ressource, possession, Mearsheimer, 1948"
+    },
+    {
+      "id": "GEO-C2-03",
+      "type": "SCHEMA",
+      "titre": "Le spectre de la puissance (Nye, 2011)",
+      "consigne": null,
+      "origine": "cours",
+      "hors_cours": false,
+      "section": "hard-et-soft-power-les-deux-visages-de-l",
+      "valide": true,
+      "bonus": null,
+      "question_suite": null,
+      "rappel": null,
+      "image": "image5.png",
+      "conseil": "redessiner l'axe du hard au soft sans textes ; le joueur place les 4 formes, leur image et leurs ressources.",
+      "etiquettes": [
+        {
+          "etiquette": "Command / Coercion",
+          "emplacement": "tout à gauche (hard) ; contrainte ; le bâton ; force, sanctions ; violence"
+        },
+        {
+          "etiquette": "Inducement",
+          "emplacement": "2e position (hard) ; récompense ; la carotte ; paiements, pots-de-vin ; influence"
+        },
+        {
+          "etiquette": "Agenda setting",
+          "emplacement": "3e position (soft) ; persuasion ; les mots ; institutions ; influence"
+        },
+        {
+          "etiquette": "Attraction / Co-opt",
+          "emplacement": "tout à droite (soft) ; attraction ; le miel ; valeurs, culture, politiques ; influence"
+        },
+        {
+          "etiquette": "Force = stock de ressources, puissance ex ante (Aron)",
+          "emplacement": "sous le schéma, à gauche"
+        },
+        {
+          "etiquette": "Puissance = flux de relations, puissance ex post (Nye)",
+          "emplacement": "sous le schéma, à droite"
+        }
+      ],
+      "svg": "schemas/GEO-C2-03.svg",
+      "brut": "titre : Le spectre de la puissance (Nye, 2011)\nimage : image5.png\nconseil : redessiner l'axe du hard au soft sans textes ; le joueur place les 4 formes, leur image et leurs ressources.\norigine : cours\n- Command / Coercion → tout à gauche (hard) ; contrainte ; le bâton ; force, sanctions ; violence\n- Inducement → 2e position (hard) ; récompense ; la carotte ; paiements, pots-de-vin ; influence\n- Agenda setting → 3e position (soft) ; persuasion ; les mots ; institutions ; influence\n- Attraction / Co-opt → tout à droite (soft) ; attraction ; le miel ; valeurs, culture, politiques ; influence\n- Force = stock de ressources, puissance ex ante (Aron) → sous le schéma, à gauche\n- Puissance = flux de relations, puissance ex post (Nye) → sous le schéma, à droite"
+    },
+    {
+      "id": "GEO-C2-04",
+      "type": "TRIER",
+      "titre": "Hard, soft ou smart power ?",
+      "consigne": null,
+      "origine": "cours ; trois situations ajoutées",
+      "hors_cours": true,
+      "section": "le-smart-power-ou-la-puissance-de-la-met",
+      "valide": true,
+      "bonus": null,
+      "question_suite": "quel exemple de hard sans soft cite Nye ? → la guerre d'Irak (2003)",
+      "rappel": null,
+      "categories": [
+        "Hard power",
+        "Soft power",
+        "Smart power"
+      ],
+      "cartes": [
+        {
+          "texte": "Une menace d'invasion et la dissuasion nucléaire",
+          "categorie": "Hard power"
+        },
+        {
+          "texte": "Des sanctions, une guerre commerciale, un embargo (« arsenalisation » de l'économie)",
+          "categorie": "Hard power"
+        },
+        {
+          "texte": "Imposer une langue ou détruire une culture indigène",
+          "categorie": "Hard power"
+        },
+        {
+          "texte": "Des troupes en mission humanitaire",
+          "categorie": "Soft power"
+        },
+        {
+          "texte": "Une aide à la reconstruction et des préférences commerciales",
+          "categorie": "Soft power"
+        },
+        {
+          "texte": "Le succès mondial du cinéma et de la musique d'un pays",
+          "categorie": "Soft power"
+        },
+        {
+          "texte": "Le débarquement (1944) puis le plan Marshall (1947)",
+          "categorie": "Smart power"
+        },
+        {
+          "texte": "Un pays combine aide militaire, accords commerciaux et bourses d'études selon chaque partenaire",
+          "categorie": "Smart power"
+        }
+      ],
+      "brut": "titre : Hard, soft ou smart power ?\ncatégories : Hard power / Soft power / Smart power\norigine : cours ; trois situations ajoutées\n- Une menace d'invasion et la dissuasion nucléaire → Hard power\n- Des sanctions, une guerre commerciale, un embargo (« arsenalisation » de l'économie) → Hard power\n- Imposer une langue ou détruire une culture indigène → Hard power\n- Des troupes en mission humanitaire → Soft power\n- Une aide à la reconstruction et des préférences commerciales → Soft power\n- Le succès mondial du cinéma et de la musique d'un pays → Soft power\n- Le débarquement (1944) puis le plan Marshall (1947) → Smart power\n- Un pays combine aide militaire, accords commerciaux et bourses d'études selon chaque partenaire → Smart power\nquestion bonus : quel exemple de hard sans soft cite Nye ? → la guerre d'Irak (2003)"
+    },
+    {
+      "id": "GEO-C2-05",
+      "type": "GRAPHIQUE",
+      "titre": "La chute du soft power américain (Pew, 2026)",
+      "consigne": null,
+      "origine": "cours",
+      "hors_cours": false,
+      "section": "linquietante-chute-du-soft-power-america",
+      "valide": true,
+      "bonus": null,
+      "question_suite": null,
+      "rappel": null,
+      "images": [],
+      "image": null,
+      "trace": true,
+      "questions": [
+        {
+          "question": "Opinion favorable des États-Unis : 2023",
+          "reponse": "2026 ? → 58 % → 36 %"
+        },
+        {
+          "question": "Opinion favorable de la Chine : 2023",
+          "reponse": "2026 ? → 32 % → 46 %"
+        },
+        {
+          "question": "En quelle année la Chine devient-elle mieux perçue que les États-Unis ?",
+          "reponse": "2026 (46 % contre 36 %) : un renversement historique"
+        },
+        {
+          "question": "Confiance dans le président américain en 2026 ?",
+          "reponse": "21 % (Trump), contre 54 % pour Biden en 2023"
+        },
+        {
+          "question": "Confiance dans Xi Jinping en 2026 ?",
+          "reponse": "31 %"
+        }
+      ],
+      "distracteurs": true,
+      "brut": "titre : La chute du soft power américain (Pew, 2026)\nimage : à tracer à partir du tableau du cours (4 courbes, 2023–2026)\norigine : cours\n- Opinion favorable des États-Unis : 2023 → 2026 ? → 58 % → 36 %\n- Opinion favorable de la Chine : 2023 → 2026 ? → 32 % → 46 %\n- En quelle année la Chine devient-elle mieux perçue que les États-Unis ? → 2026 (46 % contre 36 %) : un renversement historique\n- Confiance dans le président américain en 2026 ? → 21 % (Trump), contre 54 % pour Biden en 2023\n- Confiance dans Xi Jinping en 2026 ? → 31 %"
+    },
+    {
+      "id": "GEO-C2-06",
+      "type": "CITER",
+      "titre": "Les structures de la puissance structurelle (Strange, 1988)",
+      "consigne": null,
+      "origine": "cours",
+      "hors_cours": false,
+      "section": "lapport-de-susan-strange",
+      "valide": true,
+      "bonus": null,
+      "question_suite": null,
+      "rappel": null,
+      "chrono": 75,
+      "ordre": false,
+      "reponses": [
+        {
+          "reponse": "Sécurité (principale)",
+          "variantes": [
+            "sécurité"
+          ]
+        },
+        {
+          "reponse": "Production (principale)",
+          "variantes": [
+            "production"
+          ]
+        },
+        {
+          "reponse": "Finance (principale)",
+          "variantes": [
+            "finance"
+          ]
+        },
+        {
+          "reponse": "Savoirs (principale)",
+          "variantes": [
+            "savoirs",
+            "savoir",
+            "connaissance"
+          ]
+        },
+        {
+          "reponse": "Transports et commerce (secondaire)",
+          "variantes": [
+            "transports",
+            "commerce"
+          ]
+        },
+        {
+          "reponse": "Énergie (secondaire)",
+          "variantes": [
+            "énergie"
+          ]
+        },
+        {
+          "reponse": "Aide publique au développement (secondaire)",
+          "variantes": [
+            "aide",
+            "APD",
+            "aide au développement"
+          ]
+        }
+      ],
+      "brut": "titre : Les structures de la puissance structurelle (Strange, 1988)\nchrono : 75\nordre : non\norigine : cours\n- Sécurité (principale) || sécurité\n- Production (principale) || production\n- Finance (principale) || finance\n- Savoirs (principale) || savoirs / savoir / connaissance\n- Transports et commerce (secondaire) || transports / commerce\n- Énergie (secondaire) || énergie\n- Aide publique au développement (secondaire) || aide / APD / aide au développement"
+    },
+    {
+      "id": "GEO-C2-07",
+      "type": "TRIER",
+      "titre": "Puissance relationnelle ou structurelle ?",
+      "consigne": null,
+      "origine": "cours ; situations ajoutées",
+      "hors_cours": true,
+      "section": "puissance-structurelle-et-relationnelle",
+      "valide": true,
+      "bonus": null,
+      "question_suite": null,
+      "rappel": "relationnelle = puissance d'action, dans l'interaction ; structurelle = puissance de position, en amont, condition de possibilité de la relationnelle",
+      "categories": [
+        "Relationnelle (Nye)",
+        "Structurelle (Strange)"
+      ],
+      "cartes": [
+        {
+          "texte": "Les États-Unis prélèvent une rente sur des échanges en dollars auxquels ils ne participent pas",
+          "categorie": "Structurelle (Strange)"
+        },
+        {
+          "texte": "Contrôler les câbles sous-marins de la Manche",
+          "categorie": "Structurelle (Strange)"
+        },
+        {
+          "texte": "Fixer les règles de l'OMC qui encadrent tous les échanges",
+          "categorie": "Structurelle (Strange)"
+        },
+        {
+          "texte": "Obtenir d'un pays précis qu'il vote une résolution à l'ONU",
+          "categorie": "Relationnelle (Nye)"
+        },
+        {
+          "texte": "Menacer un voisin de sanctions pour qu'il retire ses troupes",
+          "categorie": "Relationnelle (Nye)"
+        }
+      ],
+      "brut": "titre : Puissance relationnelle ou structurelle ?\ncatégories : Relationnelle (Nye) / Structurelle (Strange)\norigine : cours ; situations ajoutées\n- Les États-Unis prélèvent une rente sur des échanges en dollars auxquels ils ne participent pas → Structurelle (Strange)\n- Contrôler les câbles sous-marins de la Manche → Structurelle (Strange)\n- Fixer les règles de l'OMC qui encadrent tous les échanges → Structurelle (Strange)\n- Obtenir d'un pays précis qu'il vote une résolution à l'ONU → Relationnelle (Nye)\n- Menacer un voisin de sanctions pour qu'il retire ses troupes → Relationnelle (Nye)\nrappel : relationnelle = puissance d'action, dans l'interaction ; structurelle = puissance de position, en amont, condition de possibilité de la relationnelle"
+    },
+    {
+      "id": "GEO-C2-08",
+      "type": "CLASSER",
+      "titre": "Plus riches que des États ? (1er trimestre 2026)",
+      "consigne": null,
+      "origine": "cours",
+      "hors_cours": false,
+      "section": "les-firmes-transnationales-sont-elles-pl",
+      "valide": true,
+      "bonus": null,
+      "question_suite": "la réponse de Nye → les entreprises n'ont ni la force ni la légitimité des États : les États ont perdu le monopole de la puissance, pas la puissance",
+      "rappel": null,
+      "critere": "capitalisation boursière ou PIB (Md$)",
+      "sens": "décroissant",
+      "elements": [
+        {
+          "element": "PIB de l'Allemagne",
+          "valeur": 5545.0,
+          "valeur_texte": "5 545",
+          "rang": 1
+        },
+        {
+          "element": "Nvidia",
+          "valeur": 4238.0,
+          "valeur_texte": "4 238",
+          "rang": 2
+        },
+        {
+          "element": "Apple",
+          "valeur": 3730.0,
+          "valeur_texte": "3 730",
+          "rang": 3
+        },
+        {
+          "element": "Alphabet",
+          "valeur": 3470.0,
+          "valeur_texte": "3 470",
+          "rang": 4
+        },
+        {
+          "element": "CAC 40 (ensemble)",
+          "valeur": 2840.0,
+          "valeur_texte": "2 840",
+          "rang": 5
+        },
+        {
+          "element": "Microsoft",
+          "valeur": 2751.0,
+          "valeur_texte": "2 751",
+          "rang": 6
+        },
+        {
+          "element": "Amazon",
+          "valeur": 2235.0,
+          "valeur_texte": "2 235",
+          "rang": 7
+        },
+        {
+          "element": "TSMC",
+          "valeur": 1752.0,
+          "valeur_texte": "1 752",
+          "rang": 8
+        },
+        {
+          "element": "Meta",
+          "valeur": 1447.0,
+          "valeur_texte": "1 447",
+          "rang": 9
+        },
+        {
+          "element": "Berkshire",
+          "valeur": 1033.0,
+          "valeur_texte": "1 033",
+          "rang": 10
+        }
+      ],
+      "brut": "titre : Plus riches que des États ? (1er trimestre 2026)\ncritère : capitalisation boursière ou PIB (Md$)\nsens : décroissant\norigine : cours\n- PIB de l'Allemagne = 5 545\n- Nvidia = 4 238\n- Apple = 3 730\n- Alphabet = 3 470\n- CAC 40 (ensemble) = 2 840\n- Microsoft = 2 751\n- Amazon = 2 235\n- TSMC = 1 752\n- Meta = 1 447\n- Berkshire = 1 033\nquestion bonus : la réponse de Nye → les entreprises n'ont ni la force ni la légitimité des États : les États ont perdu le monopole de la puissance, pas la puissance"
+    },
+    {
+      "id": "GEO-C2-09",
+      "type": "TRIER",
+      "titre": "Le piège de Thucydide : guerre ou pas ? (Allison, 2017)",
+      "consigne": "12 cas sur 16 ont mené à la guerre. Retrouve les 4 exceptions.",
+      "origine": "cours",
+      "hors_cours": false,
+      "section": "etats-unis-chine-vers-le-piege-de-thucyd",
+      "valide": true,
+      "bonus": null,
+      "question_suite": null,
+      "rappel": null,
+      "categories": [
+        "Guerre",
+        "Pas de guerre"
+      ],
+      "cartes": [
+        {
+          "texte": "Portugal / Espagne (fin XVe s.)",
+          "categorie": "Pas de guerre"
+        },
+        {
+          "texte": "France / Habsbourg (1re moitié XVIe s.)",
+          "categorie": "Guerre"
+        },
+        {
+          "texte": "Habsbourg / Empire ottoman (XVIe-XVIIe s.)",
+          "categorie": "Guerre"
+        },
+        {
+          "texte": "Provinces-Unies / Angleterre (XVIIe s.)",
+          "categorie": "Guerre"
+        },
+        {
+          "texte": "Royaume-Uni / France (fin XVIIIe-début XIXe s.)",
+          "categorie": "Guerre"
+        },
+        {
+          "texte": "France / Allemagne (milieu XIXe s.)",
+          "categorie": "Guerre"
+        },
+        {
+          "texte": "Chine et Russie / Japon (fin XIXe-début XXe s.)",
+          "categorie": "Guerre"
+        },
+        {
+          "texte": "Royaume-Uni / États-Unis (début XXe s.)",
+          "categorie": "Pas de guerre"
+        },
+        {
+          "texte": "Royaume-Uni (+ France, Russie) / Allemagne (début XXe s.)",
+          "categorie": "Guerre"
+        },
+        {
+          "texte": "États-Unis / Japon (milieu XXe s.)",
+          "categorie": "Guerre"
+        },
+        {
+          "texte": "États-Unis / URSS (1940-1980)",
+          "categorie": "Pas de guerre"
+        },
+        {
+          "texte": "Royaume-Uni et France / Allemagne (1990-aujourd'hui)",
+          "categorie": "Pas de guerre"
+        }
+      ],
+      "brut": "titre : Le piège de Thucydide : guerre ou pas ? (Allison, 2017)\nconsigne : 12 cas sur 16 ont mené à la guerre. Retrouve les 4 exceptions.\ncatégories : Guerre / Pas de guerre\norigine : cours\n- Portugal / Espagne (fin XVe s.) → Pas de guerre\n- France / Habsbourg (1re moitié XVIe s.) → Guerre\n- Habsbourg / Empire ottoman (XVIe-XVIIe s.) → Guerre\n- Provinces-Unies / Angleterre (XVIIe s.) → Guerre\n- Royaume-Uni / France (fin XVIIIe-début XIXe s.) → Guerre\n- France / Allemagne (milieu XIXe s.) → Guerre\n- Chine et Russie / Japon (fin XIXe-début XXe s.) → Guerre\n- Royaume-Uni / États-Unis (début XXe s.) → Pas de guerre\n- Royaume-Uni (+ France, Russie) / Allemagne (début XXe s.) → Guerre\n- États-Unis / Japon (milieu XXe s.) → Guerre\n- États-Unis / URSS (1940-1980) → Pas de guerre\n- Royaume-Uni et France / Allemagne (1990-aujourd'hui) → Pas de guerre"
+    },
+    {
+      "id": "GEO-C2-10",
+      "type": "TRIER",
+      "titre": "Transition ou diffusion de puissance ?",
+      "consigne": null,
+      "origine": "cours ; situations ajoutées",
+      "hors_cours": true,
+      "section": "conclusion-transition-et-diffusion-de-pu",
+      "valide": true,
+      "bonus": null,
+      "question_suite": "selon Nye, laquelle les États-Unis sous-estiment-ils ? → la diffusion (ils surestiment la transition)",
+      "rappel": null,
+      "categories": [
+        "Transition de puissance",
+        "Diffusion de puissance"
+      ],
+      "cartes": [
+        {
+          "texte": "La Chine rattrape les États-Unis par la croissance et la démographie",
+          "categorie": "Transition de puissance"
+        },
+        {
+          "texte": "Un mouvement horizontal, d'un État à un autre, d'Ouest en Est",
+          "categorie": "Transition de puissance"
+        },
+        {
+          "texte": "Le risque principal est une guerre hégémonique",
+          "categorie": "Transition de puissance"
+        },
+        {
+          "texte": "Twitter suspend le compte du président Trump après le 6 janvier 2021",
+          "categorie": "Diffusion de puissance"
+        },
+        {
+          "texte": "Des dirigeants d'OpenAI, Anthropic et Mistral à la table du G7 d'Évian (2026)",
+          "categorie": "Diffusion de puissance"
+        },
+        {
+          "texte": "Un groupe de hackers paralyse les hôpitaux d'un pays",
+          "categorie": "Diffusion de puissance"
+        }
+      ],
+      "brut": "titre : Transition ou diffusion de puissance ?\ncatégories : Transition de puissance / Diffusion de puissance\norigine : cours ; situations ajoutées\n- La Chine rattrape les États-Unis par la croissance et la démographie → Transition de puissance\n- Un mouvement horizontal, d'un État à un autre, d'Ouest en Est → Transition de puissance\n- Le risque principal est une guerre hégémonique → Transition de puissance\n- Twitter suspend le compte du président Trump après le 6 janvier 2021 → Diffusion de puissance\n- Des dirigeants d'OpenAI, Anthropic et Mistral à la table du G7 d'Évian (2026) → Diffusion de puissance\n- Un groupe de hackers paralyse les hôpitaux d'un pays → Diffusion de puissance\nquestion bonus : selon Nye, laquelle les États-Unis sous-estiment-ils ? → la diffusion (ils surestiment la transition)"
+    },
+    {
+      "id": "GEO-C2-11",
+      "type": "CALCUL",
+      "titre": "Le CINC (Singer, 1963)",
+      "consigne": "Étape 1 : relier chaque sigle à sa composante. Étape 2 : calculer le CINC d'un pays.",
+      "origine": "cours (formule) ; données ajoutées",
+      "hors_cours": true,
+      "section": "le-cinc-indicateur-composite-traditionne",
+      "valide": true,
+      "bonus": null,
+      "question_suite": null,
+      "rappel": null,
+      "formule": "CINC = (TPR + UPR + ISPR + ECR + MER + MPR) / 6, chaque terme étant la part mondiale du pays",
+      "exemple": "parts 18 %, 20 %, 50 %, 25 %, 13 %, 10 % → CINC = 136 / 6 ≈ 22,7 %",
+      "generateur": "6 parts mondiales entre 1 et 55 %",
+      "reponse": null,
+      "paires": [
+        {
+          "gauche": "TPR",
+          "droite": "population totale (démographique)"
+        },
+        {
+          "gauche": "UPR",
+          "droite": "population urbaine (démographique)"
+        },
+        {
+          "gauche": "ISPR",
+          "droite": "production de fer et d'acier (industrielle)"
+        },
+        {
+          "gauche": "ECR",
+          "droite": "consommation d'énergie primaire (industrielle)"
+        },
+        {
+          "gauche": "MER",
+          "droite": "dépenses militaires (militaire)"
+        },
+        {
+          "gauche": "MPR",
+          "droite": "effectifs militaires (militaire)"
+        }
+      ],
+      "tolerance_texte": "0,1 point",
+      "tolerance": {
+        "valeur": 0.1,
+        "relative": false
+      },
+      "recette": true,
+      "brut": "titre : Le CINC (Singer, 1963)\nconsigne : Étape 1 : relier chaque sigle à sa composante. Étape 2 : calculer le CINC d'un pays.\norigine : cours (formule) ; données ajoutées\n- TPR ⇄ population totale (démographique)\n- UPR ⇄ population urbaine (démographique)\n- ISPR ⇄ production de fer et d'acier (industrielle)\n- ECR ⇄ consommation d'énergie primaire (industrielle)\n- MER ⇄ dépenses militaires (militaire)\n- MPR ⇄ effectifs militaires (militaire)\nformule : CINC = (TPR + UPR + ISPR + ECR + MER + MPR) / 6, chaque terme étant la part mondiale du pays\nexemple : parts 18 %, 20 %, 50 %, 25 %, 13 %, 10 % → CINC = 136 / 6 ≈ 22,7 %\ngénérateur : 6 parts mondiales entre 1 et 55 %\ntolérance : 0,1 point"
+    },
+    {
+      "id": "GEO-C2-12",
+      "type": "CLASSER",
+      "titre": "Global Firepower 2026",
+      "consigne": null,
+      "origine": "cours",
+      "hors_cours": false,
+      "section": "b-la-force-nest-pas-la-puissance",
+      "valide": true,
+      "bonus": null,
+      "question_suite": "quelle leçon tirer de l'invasion de l'Ukraine (2022) ? → la Russie, 2e, n'a pas pris Kyiv face à l'Ukraine, classée bien plus bas (20e dans le tableau du cours, 22e dans son texte) : la force n'est pas la puissance",
+      "rappel": null,
+      "critere": "rang (plus l'indice est proche de 0, plus le pays est puissant)",
+      "sens": "du plus puissant au moins puissant",
+      "elements": [
+        {
+          "element": "États-Unis",
+          "valeur": 0.0741,
+          "valeur_texte": "0,0741",
+          "rang": 1
+        },
+        {
+          "element": "Russie",
+          "valeur": 0.0791,
+          "valeur_texte": "0,0791",
+          "rang": 2
+        },
+        {
+          "element": "Chine",
+          "valeur": 0.0919,
+          "valeur_texte": "0,0919",
+          "rang": 3
+        },
+        {
+          "element": "Inde",
+          "valeur": 0.1346,
+          "valeur_texte": "0,1346",
+          "rang": 4
+        },
+        {
+          "element": "Corée du Sud",
+          "valeur": 0.1642,
+          "valeur_texte": "0,1642",
+          "rang": 5
+        },
+        {
+          "element": "France",
+          "valeur": 0.1798,
+          "valeur_texte": "0,1798",
+          "rang": 6
+        },
+        {
+          "element": "Japon",
+          "valeur": 0.1876,
+          "valeur_texte": "0,1876",
+          "rang": 7
+        },
+        {
+          "element": "Royaume-Uni",
+          "valeur": 0.1881,
+          "valeur_texte": "0,1881",
+          "rang": 8
+        },
+        {
+          "element": "Turquie",
+          "valeur": 0.1975,
+          "valeur_texte": "0,1975",
+          "rang": 9
+        },
+        {
+          "element": "Italie",
+          "valeur": 0.2211,
+          "valeur_texte": "0,2211",
+          "rang": 10
+        }
+      ],
+      "brut": "titre : Global Firepower 2026\ncritère : rang (plus l'indice est proche de 0, plus le pays est puissant)\nsens : du plus puissant au moins puissant\norigine : cours\n- États-Unis = 0,0741\n- Russie = 0,0791\n- Chine = 0,0919\n- Inde = 0,1346\n- Corée du Sud = 0,1642\n- France = 0,1798\n- Japon = 0,1876\n- Royaume-Uni = 0,1881\n- Turquie = 0,1975\n- Italie = 0,2211\nquestion bonus : quelle leçon tirer de l'invasion de l'Ukraine (2022) ? → la Russie, 2e, n'a pas pris Kyiv face à l'Ukraine, classée bien plus bas (20e dans le tableau du cours, 22e dans son texte) : la force n'est pas la puissance"
+    },
+    {
+      "id": "GEO-C2-13",
+      "type": "CLASSER",
+      "titre": "Le Soft Power 30 (Portland, 2019)",
+      "consigne": null,
+      "origine": "cours",
+      "hors_cours": false,
+      "section": "le-pape-combien-de-divisions-staline-mes",
+      "valide": true,
+      "bonus": null,
+      "question_suite": null,
+      "rappel": null,
+      "critere": "rang",
+      "sens": "du 1er au 8e",
+      "elements": [
+        {
+          "element": "France",
+          "valeur": 1.0,
+          "valeur_texte": "1",
+          "rang": 1
+        },
+        {
+          "element": "Royaume-Uni",
+          "valeur": 2.0,
+          "valeur_texte": "2",
+          "rang": 2
+        },
+        {
+          "element": "Allemagne",
+          "valeur": 3.0,
+          "valeur_texte": "3",
+          "rang": 3
+        },
+        {
+          "element": "Suède",
+          "valeur": 4.0,
+          "valeur_texte": "4",
+          "rang": 4
+        },
+        {
+          "element": "États-Unis",
+          "valeur": 5.0,
+          "valeur_texte": "5",
+          "rang": 5
+        },
+        {
+          "element": "Suisse",
+          "valeur": 6.0,
+          "valeur_texte": "6",
+          "rang": 6
+        },
+        {
+          "element": "Canada",
+          "valeur": 7.0,
+          "valeur_texte": "7",
+          "rang": 7
+        },
+        {
+          "element": "Japon",
+          "valeur": 8.0,
+          "valeur_texte": "8",
+          "rang": 8
+        }
+      ],
+      "brut": "titre : Le Soft Power 30 (Portland, 2019)\ncritère : rang\nsens : du 1er au 8e\norigine : cours\n- France = 1\n- Royaume-Uni = 2\n- Allemagne = 3\n- Suède = 4\n- États-Unis = 5\n- Suisse = 6\n- Canada = 7\n- Japon = 8"
+    },
+    {
+      "id": "GEO-C2-14",
+      "type": "CALCUL",
+      "titre": "L'indice de Beckley",
+      "consigne": null,
+      "origine": "cours (formule et exemple) ; générateur ajouté",
+      "hors_cours": true,
+      "section": "etats-unis-chine-la-messe-nest-pas-dite",
+      "valide": true,
+      "bonus": null,
+      "question_suite": "Japon/Chine 1930 et États-Unis/URSS 1975 → le PIB et le CINC désignaient le mauvais vainqueur ; l'indice de Beckley désigne le bon (Japon ≈ 58 %, États-Unis ≈ 89 %)",
+      "rappel": null,
+      "formule": "puissance = PIB × (PIB / habitant) ; un écart de x points de log (népérien) = un rapport de eˣ",
+      "exemple": "1978 : écart de 6,49 → e^6,49 ≈ 658 (États-Unis 658 fois plus puissants) ; 2026 : écart de 0,93 → e^0,93 ≈ 2,5",
+      "generateur": "étape 1 : deux pays fictifs avec PIB (100 à 30 000 Md$) et population (5 à 1 500 M) → calculer l'indice et dire lequel est le plus puissant ; étape 2 : écart de log entre 0,5 et 7 → rapport",
+      "reponse": null,
+      "paires": [],
+      "tolerance_texte": "2 %",
+      "tolerance": {
+        "valeur": 2.0,
+        "relative": true
+      },
+      "recette": true,
+      "brut": "titre : L'indice de Beckley\nformule : puissance = PIB × (PIB / habitant) ; un écart de x points de log (népérien) = un rapport de eˣ\nexemple : 1978 : écart de 6,49 → e^6,49 ≈ 658 (États-Unis 658 fois plus puissants) ; 2026 : écart de 0,93 → e^0,93 ≈ 2,5\ngénérateur : étape 1 : deux pays fictifs avec PIB (100 à 30 000 Md$) et population (5 à 1 500 M) → calculer l'indice et dire lequel est le plus puissant ; étape 2 : écart de log entre 0,5 et 7 → rapport\ntolérance : 2 %\norigine : cours (formule et exemple) ; générateur ajouté\nquestion bonus : Japon/Chine 1930 et États-Unis/URSS 1975 → le PIB et le CINC désignaient le mauvais vainqueur ; l'indice de Beckley désigne le bon (Japon ≈ 58 %, États-Unis ≈ 89 %)"
+    }
+  ],
+  "alertes": {
+    "erreurs": [],
+    "avertissements": []
+  }
+}

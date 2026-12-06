@@ -422,6 +422,689 @@
       ]
     },
     {
+      "id": "geopolitique",
+      "nom": "Géopolitique",
+      "seances": [
+        {
+          "id": "C1",
+          "titre": "Cours 1 — Qu’est-ce que la géopolitique ?",
+          "titre_cours": "Grands enjeux de géopolitique",
+          "langue": "fr",
+          "chemin": "data/geopolitique/C1/seance.json",
+          "jeux": [
+            {
+              "id": "GEO-C1-01",
+              "type": "TRIER",
+              "titre": "Théorie, pseudo-théorie ou doctrine ? (Aron, 1967)",
+              "hors_cours": true,
+              "valide": true
+            },
+            {
+              "id": "GEO-C1-02",
+              "type": "SCHEMA",
+              "titre": "Heartland et Rimland",
+              "hors_cours": false,
+              "valide": true
+            },
+            {
+              "id": "GEO-C1-03",
+              "type": "CARTE",
+              "titre": "Le Rimland, hier et aujourd'hui",
+              "hors_cours": true,
+              "valide": true
+            },
+            {
+              "id": "GEO-C1-04",
+              "type": "TRIER",
+              "titre": "La géopolitique des émotions (Moïsi, 2024)",
+              "hors_cours": true,
+              "valide": true
+            },
+            {
+              "id": "GEO-C1-05",
+              "type": "TRIER",
+              "titre": "Formelle, pratique ou populaire ? (Ó Tuathail et Dalby, 1998)",
+              "hors_cours": true,
+              "valide": true
+            },
+            {
+              "id": "GEO-C1-06",
+              "type": "RELIER",
+              "titre": "Les penseurs de la géopolitique",
+              "hors_cours": false,
+              "valide": true
+            },
+            {
+              "id": "GEO-C1-07",
+              "type": "CARTE",
+              "titre": "Les 12 choke points majeurs",
+              "hors_cours": true,
+              "valide": true
+            },
+            {
+              "id": "GEO-C1-08",
+              "type": "TRIER",
+              "titre": "Les trois temps de Braudel",
+              "hors_cours": true,
+              "valide": true
+            },
+            {
+              "id": "GEO-C1-09",
+              "type": "CITER",
+              "titre": "Les 4 critères de l'État (Convention de Montevideo, 1933)",
+              "hors_cours": false,
+              "valide": true
+            },
+            {
+              "id": "GEO-C1-10",
+              "type": "TRIER",
+              "titre": "État-nation, Nation-État ou Empire ?",
+              "hors_cours": false,
+              "valide": true
+            },
+            {
+              "id": "GEO-C1-11",
+              "type": "CLASSER",
+              "titre": "Les acteurs de la scène mondiale (Willetts, 2011)",
+              "hors_cours": false,
+              "valide": true
+            },
+            {
+              "id": "GEO-C1-12",
+              "type": "TROUS",
+              "titre": "Les définitions de la géopolitique (à savoir par cœur)",
+              "hors_cours": false,
+              "valide": true
+            },
+            {
+              "id": "GEO-C1-13",
+              "type": "TRIER",
+              "titre": "Géopolitique traditionnelle ou cosmopolitique ? (F. Louis, 2014)",
+              "hors_cours": true,
+              "valide": true
+            },
+            {
+              "id": "GEO-C1-14",
+              "type": "CITER",
+              "titre": "La grille d'analyse géopolitique",
+              "hors_cours": false,
+              "valide": true
+            },
+            {
+              "id": "GEO-C1-15",
+              "type": "TRIER",
+              "titre": "Le dossier ukrainien : quel acteur ? (janvier 2023)",
+              "hors_cours": false,
+              "valide": true
+            }
+          ]
+        },
+        {
+          "id": "C2",
+          "titre": "Cours 2 — Qu’est-ce que la puissance ?",
+          "titre_cours": "Grands enjeux de géopolitique",
+          "langue": "fr",
+          "chemin": "data/geopolitique/C2/seance.json",
+          "jeux": [
+            {
+              "id": "GEO-C2-01",
+              "type": "TRIER",
+              "titre": "Force, puissance ou pouvoir ? (Aron)",
+              "hors_cours": true,
+              "valide": true
+            },
+            {
+              "id": "GEO-C2-02",
+              "type": "TROUS",
+              "titre": "Définir la puissance",
+              "hors_cours": false,
+              "valide": true
+            },
+            {
+              "id": "GEO-C2-03",
+              "type": "SCHEMA",
+              "titre": "Le spectre de la puissance (Nye, 2011)",
+              "hors_cours": false,
+              "valide": true
+            },
+            {
+              "id": "GEO-C2-04",
+              "type": "TRIER",
+              "titre": "Hard, soft ou smart power ?",
+              "hors_cours": true,
+              "valide": true
+            },
+            {
+              "id": "GEO-C2-05",
+              "type": "GRAPHIQUE",
+              "titre": "La chute du soft power américain (Pew, 2026)",
+              "hors_cours": false,
+              "valide": true
+            },
+            {
+              "id": "GEO-C2-06",
+              "type": "CITER",
+              "titre": "Les structures de la puissance structurelle (Strange, 1988)",
+              "hors_cours": false,
+              "valide": true
+            },
+            {
+              "id": "GEO-C2-07",
+              "type": "TRIER",
+              "titre": "Puissance relationnelle ou structurelle ?",
+              "hors_cours": true,
+              "valide": true
+            },
+            {
+              "id": "GEO-C2-08",
+              "type": "CLASSER",
+              "titre": "Plus riches que des États ? (1er trimestre 2026)",
+              "hors_cours": false,
+              "valide": true
+            },
+            {
+              "id": "GEO-C2-09",
+              "type": "TRIER",
+              "titre": "Le piège de Thucydide : guerre ou pas ? (Allison, 2017)",
+              "hors_cours": false,
+              "valide": true
+            },
+            {
+              "id": "GEO-C2-10",
+              "type": "TRIER",
+              "titre": "Transition ou diffusion de puissance ?",
+              "hors_cours": true,
+              "valide": true
+            },
+            {
+              "id": "GEO-C2-11",
+              "type": "CALCUL",
+              "titre": "Le CINC (Singer, 1963)",
+              "hors_cours": true,
+              "valide": true
+            },
+            {
+              "id": "GEO-C2-12",
+              "type": "CLASSER",
+              "titre": "Global Firepower 2026",
+              "hors_cours": false,
+              "valide": true
+            },
+            {
+              "id": "GEO-C2-13",
+              "type": "CLASSER",
+              "titre": "Le Soft Power 30 (Portland, 2019)",
+              "hors_cours": false,
+              "valide": true
+            },
+            {
+              "id": "GEO-C2-14",
+              "type": "CALCUL",
+              "titre": "L'indice de Beckley",
+              "hors_cours": true,
+              "valide": true
+            }
+          ]
+        },
+        {
+          "id": "C3",
+          "titre": "Cours 3 — Qu’est-ce que les théories des relations internationales ?",
+          "titre_cours": "Grands enjeux de géopolitique",
+          "langue": "fr",
+          "chemin": "data/geopolitique/C3/seance.json",
+          "jeux": [
+            {
+              "id": "GEO-C3-01",
+              "type": "TROUS",
+              "titre": "Qu'est-ce qu'une théorie ? (à savoir par cœur)",
+              "hors_cours": false,
+              "valide": true
+            },
+            {
+              "id": "GEO-C3-02",
+              "type": "TRIER",
+              "titre": "La boussole épistémologique",
+              "hors_cours": true,
+              "valide": true
+            },
+            {
+              "id": "GEO-C3-03",
+              "type": "TRIER",
+              "titre": "Globales, intranationales ou interétatiques ? (Zajec, 2022)",
+              "hors_cours": true,
+              "valide": true
+            },
+            {
+              "id": "GEO-C3-04",
+              "type": "CLASSER",
+              "titre": "La naissance des Relations internationales",
+              "hors_cours": false,
+              "valide": true
+            },
+            {
+              "id": "GEO-C3-05",
+              "type": "TRIER",
+              "titre": "Quelle théorie pour quels auteurs ?",
+              "hors_cours": false,
+              "valide": true
+            },
+            {
+              "id": "GEO-C3-06",
+              "type": "RELIER",
+              "titre": "Quel moteur de l'international ?",
+              "hors_cours": false,
+              "valide": true
+            },
+            {
+              "id": "GEO-C3-07",
+              "type": "ANALYSE",
+              "titre": "L'Ukraine et l'arme nucléaire (1993-1994)",
+              "hors_cours": false,
+              "valide": true
+            },
+            {
+              "id": "GEO-C3-08",
+              "type": "RELIER",
+              "titre": "Concepts et auteurs (réalisme et libéralisme)",
+              "hors_cours": false,
+              "valide": true
+            },
+            {
+              "id": "GEO-C3-09",
+              "type": "TRIER",
+              "titre": "Les trois cultures de l'anarchie (Wendt, 1999)",
+              "hors_cours": true,
+              "valide": true
+            },
+            {
+              "id": "GEO-C3-10",
+              "type": "CITER",
+              "titre": "Le cycle de vie des normes (Finnemore et Sikkink, 1998)",
+              "hors_cours": false,
+              "valide": true
+            },
+            {
+              "id": "GEO-C3-11",
+              "type": "TRIER",
+              "titre": "Quelle grille explique le mieux ?",
+              "hors_cours": false,
+              "valide": true
+            },
+            {
+              "id": "GEO-C3-12",
+              "type": "CITER",
+              "titre": "La théorie des RI en 5 minutes (S. Walt, 2014)",
+              "hors_cours": false,
+              "valide": true
+            }
+          ]
+        },
+        {
+          "id": "C4",
+          "titre": "Cours 4 – Le retour de la guerre ?",
+          "titre_cours": "Grands enjeux de géopolitique",
+          "langue": "fr",
+          "chemin": "data/geopolitique/C4/seance.json",
+          "jeux": [
+            {
+              "id": "GEO-C4-01",
+              "type": "RELIER",
+              "titre": "Guerre obsolète ou retour de l'Histoire ?",
+              "hors_cours": false,
+              "valide": true
+            },
+            {
+              "id": "GEO-C4-02",
+              "type": "TROUS",
+              "titre": "Définir la guerre",
+              "hors_cours": false,
+              "valide": true
+            },
+            {
+              "id": "GEO-C4-03",
+              "type": "TRIER",
+              "titre": "Quel type de guerre ? (UCDP)",
+              "hors_cours": true,
+              "valide": true
+            },
+            {
+              "id": "GEO-C4-04",
+              "type": "TRIER",
+              "titre": "Le Mali, une guerre composite",
+              "hors_cours": false,
+              "valide": true
+            },
+            {
+              "id": "GEO-C4-05",
+              "type": "TRIER",
+              "titre": "Guerre ancienne ou « nouvelle guerre » ? (Kaldor, 1999)",
+              "hors_cours": false,
+              "valide": true
+            },
+            {
+              "id": "GEO-C4-06",
+              "type": "TRIER",
+              "titre": "Quelles séquelles de guerre ?",
+              "hors_cours": true,
+              "valide": true
+            },
+            {
+              "id": "GEO-C4-07",
+              "type": "GRAPHIQUE",
+              "titre": "Le retour de la guerre depuis 2010 (UCDP)",
+              "hors_cours": false,
+              "valide": true
+            },
+            {
+              "id": "GEO-C4-08",
+              "type": "TRIER",
+              "titre": "Hobbes, Rousseau ou Locke ?",
+              "hors_cours": false,
+              "valide": true
+            },
+            {
+              "id": "GEO-C4-09",
+              "type": "TRIER",
+              "titre": "Prémoderne, moderne ou postmoderne ? (Cooper, 1996)",
+              "hors_cours": true,
+              "valide": true
+            },
+            {
+              "id": "GEO-C4-10",
+              "type": "RELIER",
+              "titre": "Pourquoi la guerre ? Les explications",
+              "hors_cours": false,
+              "valide": true
+            },
+            {
+              "id": "GEO-C4-11",
+              "type": "CALCUL",
+              "titre": "La dépendance relative",
+              "hors_cours": true,
+              "valide": true
+            },
+            {
+              "id": "GEO-C4-12",
+              "type": "TRIER",
+              "titre": "Qu'est-ce qui maintient la paix ?",
+              "hors_cours": true,
+              "valide": true
+            },
+            {
+              "id": "GEO-C4-13",
+              "type": "TRIER",
+              "titre": "Les complexes de Bouthoul (Avoir la paix, 1967)",
+              "hors_cours": true,
+              "valide": true
+            },
+            {
+              "id": "GEO-C4-14",
+              "type": "TRIER",
+              "titre": "Rodrik & Walt : dans quelle catégorie ? (2022)",
+              "hors_cours": true,
+              "valide": true
+            },
+            {
+              "id": "GEO-C4-15",
+              "type": "CARTE",
+              "titre": "La carte de la guerre et de la paix (2025-2026)",
+              "hors_cours": false,
+              "valide": true
+            },
+            {
+              "id": "GEO-C4-16",
+              "type": "RELIER",
+              "titre": "Penser la paix",
+              "hors_cours": false,
+              "valide": true
+            }
+          ]
+        },
+        {
+          "id": "C5",
+          "titre": "Cours 5 – Vers une guerre des genres ? Le genre, nouvel enjeu géopolitique",
+          "titre_cours": "Grands enjeux de géopolitique",
+          "langue": "fr",
+          "chemin": "data/geopolitique/C5/seance.json",
+          "jeux": [
+            {
+              "id": "GEO-C5-01",
+              "type": "TRIER",
+              "titre": "Sexe ou genre ?",
+              "hors_cours": true,
+              "valide": true
+            },
+            {
+              "id": "GEO-C5-02",
+              "type": "TRIER",
+              "titre": "Trois visions pour justifier la parité",
+              "hors_cours": false,
+              "valide": true
+            },
+            {
+              "id": "GEO-C5-03",
+              "type": "TROUS",
+              "titre": "Féminisme et masculinisme",
+              "hors_cours": false,
+              "valide": true
+            },
+            {
+              "id": "GEO-C5-04",
+              "type": "TRIER",
+              "titre": "Quelle vague du féminisme ?",
+              "hors_cours": false,
+              "valide": true
+            },
+            {
+              "id": "GEO-C5-05",
+              "type": "TRIER",
+              "titre": "GDI ou GII ?",
+              "hors_cours": false,
+              "valide": true
+            },
+            {
+              "id": "GEO-C5-06",
+              "type": "CLASSER",
+              "titre": "L'indice EIGE 2024 : la France",
+              "hors_cours": false,
+              "valide": true
+            },
+            {
+              "id": "GEO-C5-07",
+              "type": "TROUS",
+              "titre": "L'entreprise, une puissance qui échappe aux femmes (McKinsey & LeanIn, 2024)",
+              "hors_cours": false,
+              "valide": true
+            },
+            {
+              "id": "GEO-C5-08",
+              "type": "TRIER",
+              "titre": "Valence différentielle : vrai ou faux pour Héritier ?",
+              "hors_cours": false,
+              "valide": true
+            },
+            {
+              "id": "GEO-C5-09",
+              "type": "TRIER",
+              "titre": "Comment se transmet la valence différentielle ?",
+              "hors_cours": false,
+              "valide": true
+            },
+            {
+              "id": "GEO-C5-10",
+              "type": "RELIER",
+              "titre": "Les dons de Pandore",
+              "hors_cours": false,
+              "valide": true
+            },
+            {
+              "id": "GEO-C5-11",
+              "type": "CLASSER",
+              "titre": "Le coût de la virilité (Peytavin)",
+              "hors_cours": false,
+              "valide": true
+            },
+            {
+              "id": "GEO-C5-12",
+              "type": "GRAPHIQUE",
+              "titre": "La féminisation du CAC 40 (Observatoire SKEMA, 2008-2025)",
+              "hors_cours": false,
+              "valide": true
+            },
+            {
+              "id": "GEO-C5-13",
+              "type": "CAS",
+              "titre": "Quelle mixité rend une entreprise plus performante ?",
+              "hors_cours": true,
+              "valide": true
+            },
+            {
+              "id": "GEO-C5-14",
+              "type": "CITER",
+              "titre": "Les causes matérielles de l'émancipation (Nikolski, Féminicène, 2023)",
+              "hors_cours": false,
+              "valide": true
+            },
+            {
+              "id": "GEO-C5-15",
+              "type": "RELIER",
+              "titre": "Les penseurs du genre",
+              "hors_cours": false,
+              "valide": true
+            }
+          ]
+        },
+        {
+          "id": "C6",
+          "titre": "Cours 6 – Où en sommes-nous ? Un panorama géopolitique du monde actuel",
+          "titre_cours": "Grands enjeux de géopolitique",
+          "langue": "fr",
+          "chemin": "data/geopolitique/C6/seance.json",
+          "jeux": [
+            {
+              "id": "GEO-C6-01",
+              "type": "TROUS",
+              "titre": "Qu'est-ce qu'un ordre mondial ? (Kissinger, 2014)",
+              "hors_cours": false,
+              "valide": true
+            },
+            {
+              "id": "GEO-C6-02",
+              "type": "CLASSER",
+              "titre": "Du Tiers Monde au Sud global",
+              "hors_cours": false,
+              "valide": true
+            },
+            {
+              "id": "GEO-C6-03",
+              "type": "CARTE",
+              "titre": "Nord ou Sud ?",
+              "hors_cours": true,
+              "valide": true
+            },
+            {
+              "id": "GEO-C6-04",
+              "type": "CLASSER",
+              "titre": "Un Sud de plus en plus riche (FMI, 2025)",
+              "hors_cours": false,
+              "valide": true
+            },
+            {
+              "id": "GEO-C6-05",
+              "type": "TRIER",
+              "titre": "Multipolaire ou bipolaire ? (Aron, 1962)",
+              "hors_cours": false,
+              "valide": true
+            },
+            {
+              "id": "GEO-C6-06",
+              "type": "TRIER",
+              "titre": "Les six faces de la mondialisation (Roberts & Lamp, 2021)",
+              "hors_cours": false,
+              "valide": true
+            },
+            {
+              "id": "GEO-C6-07",
+              "type": "TRIER",
+              "titre": "Âge libéral ou âge de la finitude ? (Orain, 2025)",
+              "hors_cours": false,
+              "valide": true
+            },
+            {
+              "id": "GEO-C6-08",
+              "type": "TRIER",
+              "titre": "Quel révisionnisme ?",
+              "hors_cours": false,
+              "valide": true
+            },
+            {
+              "id": "GEO-C6-09",
+              "type": "TRIER",
+              "titre": "BRICS ou G7 : qui pèse le plus ? (≈ 2026)",
+              "hors_cours": false,
+              "valide": true
+            },
+            {
+              "id": "GEO-C6-10",
+              "type": "TRIER",
+              "titre": "L'autodestruction de la puissance américaine (Zakaria, 2019)",
+              "hors_cours": false,
+              "valide": true
+            },
+            {
+              "id": "GEO-C6-11",
+              "type": "CITER",
+              "titre": "Les 5 responsabilités de l'hégémon (Kindleberger, 1973)",
+              "hors_cours": false,
+              "valide": true
+            },
+            {
+              "id": "GEO-C6-12",
+              "type": "TRIER",
+              "titre": "Piège de Thucydide ou piège de Kindleberger ?",
+              "hors_cours": false,
+              "valide": true
+            },
+            {
+              "id": "GEO-C6-13",
+              "type": "TRIER",
+              "titre": "Géopolitique ou géoéconomie ? (grille de l'EPI)",
+              "hors_cours": true,
+              "valide": true
+            },
+            {
+              "id": "GEO-C6-14",
+              "type": "TRIER",
+              "titre": "Quel effet de l'interdépendance ?",
+              "hors_cours": true,
+              "valide": true
+            },
+            {
+              "id": "GEO-C6-15",
+              "type": "RELIER",
+              "titre": "Les penseurs de l'ordre et de la géoéconomie",
+              "hors_cours": false,
+              "valide": true
+            },
+            {
+              "id": "GEO-C6-16",
+              "type": "GRAPHIQUE",
+              "titre": "Les droits de douane américains sous Trump 2 (Budget Lab at Yale)",
+              "hors_cours": false,
+              "valide": true
+            },
+            {
+              "id": "GEO-C6-17",
+              "type": "CITER",
+              "titre": "Les « 3P » des chocs géopolitiques (Baldwin)",
+              "hors_cours": false,
+              "valide": true
+            }
+          ]
+        }
+      ]
+    },
+    {
       "id": "marketing",
       "nom": "Marketing",
       "seances": [

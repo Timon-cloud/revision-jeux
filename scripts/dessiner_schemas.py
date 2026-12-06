@@ -6,7 +6,9 @@ acceptées : plusieurs numéros quand des étiquettes sont interchangeables
 (les 10 pétales de la fleur). Les courbes sont calculées ici, puis le fichier
 SVG est écrit ; on peut ensuite le retoucher à la main.
 """
+import json
 import math
+import subprocess
 from pathlib import Path
 
 DOSSIER = Path(__file__).resolve().parent.parent / "schemas"
@@ -197,4 +199,89 @@ for i in range(5):
     c += zone(i, 15 + 200 * i, 140, 170, 70)
 c += zone(5, 405, 15, 190, 70) + zone(6, 330, 310, 340, 60)
 ecrire("MK-CM4-04", 1000, 385, c)
+
+# --- Géopolitique (non encore validés) -----------------------------------------------
+
+def fond_de_carte(vue, l, h, points):
+    """Tracé des pays (Natural Earth) et position des points, avec la projection du jeu CARTE."""
+    sortie = subprocess.run(["node", str(Path(__file__).parent / "fond_de_carte.mjs"),
+                             json.dumps({"vue": vue, "l": l, "h": h, "points": points})],
+                            capture_output=True, text=True, check=True)
+    return json.loads(sortie.stdout)
+
+
+def zone_centree(etiquettes, x, y, l, h):
+    return zone(etiquettes, x - l / 2, y - h / 2, l, h)
+
+
+# GEO-C1-02 : Heartland et Rimland. Fond de carte de l'Eurasie sans aucun nom ;
+# le Heartland en pointillés, le Rimland en bande côtière, l'Europe orientale en tirets.
+heartland = [[30, 60], [40, 68], [60, 72], [90, 73], [115, 70], [122, 60], [115, 50], [100, 45], [80, 42],
+             [62, 40], [48, 45], [35, 52], [30, 60]]
+rimland = [[-8, 43], [0, 48], [12, 47], [24, 41], [34, 36], [44, 31], [54, 26], [64, 25], [74, 19], [84, 22],
+           [94, 20], [101, 14], [107, 18], [113, 23], [119, 30], [122, 38], [128, 44]]
+europe_or = [[20, 55], [33, 55], [35, 47], [22, 45], [20, 55]]
+reperes = [[82, 61], [80, 21.5], [27, 50.5]]
+f = fond_de_carte([-12, 5, 150, 75], 960, 620, heartland + rimland + europe_or + reperes)
+pts = f["points"]
+ph, pr, pe, pz = pts[:len(heartland)], pts[len(heartland):len(heartland) + len(rimland)], \
+    pts[len(heartland) + len(rimland):-3], pts[-3:]
+c = '<clipPath id="cadre-carte"><rect x="0" y="0" width="960" height="620"/></clipPath>\n'
+c += '<g clip-path="url(#cadre-carte)"><rect x="0" y="0" width="960" height="620" fill="#dfe9f3"/>\n'
+c += f'<path d="{f["d"]}" fill="#f3f1ea" stroke="#9a968c" stroke-width="0.7"/>\n'
+c += f'<path d="{trace(pr)}" fill="none" stroke="#e8893a" stroke-opacity="0.45" stroke-width="38" stroke-linecap="round" stroke-linejoin="round"/>\n'
+c += f'<path d="{trace(ph)} Z" fill="#7a5c99" fill-opacity="0.12" stroke="#222" stroke-width="6" stroke-dasharray="0.1 13" stroke-linecap="round"/>\n'
+c += f'<path d="{trace(pe)} Z" fill="#2a7f62" fill-opacity="0.15" stroke="#2a7f62" stroke-width="3" stroke-dasharray="9 6"/>\n'
+c += '</g>\n'
+c += zone_centree(0, *pz[0], 210, 54) + zone_centree(1, *pz[1], 210, 54) + zone_centree(2, *pz[2], 170, 50)
+ecrire("GEO-C1-02", 960, 620, c)
+
+# GEO-C2-03 : le spectre de la puissance (Nye). Un axe du hard (à gauche) au soft (à droite),
+# 4 graduations ; sous le schéma, Force (Aron) à gauche et Puissance (Nye) à droite.
+c = '<rect x="150" y="20" width="790" height="250" fill="#fff" stroke="#333" stroke-width="2"/>\n'
+c += '<g stroke="#333" stroke-width="2" fill="none">\n'
+c += '<path d="M200 70 H900"/><path d="M550 50 V255" stroke-dasharray="5 5"/>\n'
+c += '<path d="M205 200 H895" marker-start="url(#fl)" marker-end="url(#fl)" stroke-width="3"/>\n'
+for x in (270, 430, 660, 820):
+    c += f'<path d="M{x} 190 V210" stroke-width="5"/>\n'
+c += '</g>\n'
+c += '<g font-size="22" font-style="italic" fill="#333" text-anchor="middle"><text x="375" y="60">Hard</text><text x="725" y="60">Soft</text></g>\n'
+for i, x in enumerate((270, 430, 660, 820)):
+    c += zone_centree(i, x, 132, 150, 70)
+c += '<g fill="none" stroke="#c0392b" stroke-width="2"><path d="M160 290 Q160 310 260 310 Q330 310 335 330 Q340 310 410 310 Q510 310 510 290"/>'
+c += '<path d="M590 290 Q590 310 690 310 Q760 310 765 330 Q770 310 840 310 Q930 310 930 290"/></g>\n'
+c += zone(4, 150, 340, 370, 90) + zone(5, 585, 340, 370, 90)
+ecrire("GEO-C2-03", 960, 445, c)
+
+# GEO-C2-05 : graphique « à tracer » à partir du tableau du cours (Pew, médiane de 20 pays).
+# Écrit dans graphiques/ : c'est un graphique de jeu GRAPHIQUE, pas un schéma à compléter.
+ANNEES = [2023, 2024, 2025, 2026]
+SERIES = [  # (nom, valeurs, couleur, tirets, étiquettes)
+    ("Opinion favorable des États-Unis", [58, 54, 48, 36], "#1f5fbf", "", None),
+    ("Opinion favorable de la Chine", [32, 33, 38, 46], "#d7263d", "", None),
+    ("Confiance dans le président américain", [54, 47, 32, 21], "#1f5fbf", "8 6", ["Biden", "Biden", "Trump", "Trump"]),
+    ("Confiance dans Xi Jinping", [19, 19, 25, 31], "#d7263d", "8 6", None),
+]
+gx = lambda i: 150 + 230 * i
+gy = lambda v: 450 - v * 5.2
+c = '<rect x="0" y="0" width="960" height="560" fill="#fff"/>\n'
+c += '<text x="480" y="28" text-anchor="middle" font-size="22" font-weight="700" fill="#222">Image des États-Unis et de la Chine dans le monde (Pew, 2023-2026)</text>\n'
+c += '<text x="480" y="52" text-anchor="middle" font-size="15" fill="#666">Médiane de 20 pays, en %</text>\n'
+for v in range(0, 71, 10):
+    c += f'<path d="M90 {gy(v):.0f} H880" stroke="#e3e3e3"/><text x="80" y="{gy(v) + 5:.0f}" text-anchor="end" font-size="14" fill="#777">{v} %</text>\n'
+for i, a in enumerate(ANNEES):
+    c += f'<text x="{gx(i)}" y="468" text-anchor="middle" font-size="16" fill="#333">{a}</text>\n'
+for k, (nom, vals, coul, tirets, etiq) in enumerate(SERIES):
+    pts = [(gx(i), gy(v)) for i, v in enumerate(vals)]
+    c += f'<path d="{trace(pts)}" fill="none" stroke="{coul}" stroke-width="3.5"' + (f' stroke-dasharray="{tirets}"' if tirets else "") + '/>\n'
+    for i, (x, y) in enumerate(pts):
+        dessus = k in (0, 1)  # séries du haut : étiquette au-dessus ; du bas : en dessous
+        texte = f'{vals[i]} %' + (f' ({etiq[i]})' if etiq else "")
+        c += f'<circle cx="{x}" cy="{y:.0f}" r="5" fill="{coul}"/>'
+        c += f'<text x="{x}" y="{y + (-12 if dessus else 22):.0f}" text-anchor="middle" font-size="14" font-weight="600" fill="{coul}">{texte}</text>\n'
+    lx, ly = 70 + 450 * (k % 2), 500 + 28 * (k // 2)
+    c += f'<path d="M{lx} {ly} H{lx + 40}" stroke="{coul}" stroke-width="3.5"' + (f' stroke-dasharray="{tirets}"' if tirets else "") + '/>'
+    c += f'<text x="{lx + 50}" y="{ly + 5}" font-size="15" fill="#333">{nom}</text>\n'
+graphique = TETE.format(l=960, h=560) + c + "</svg>\n"
+(DOSSIER.parent / "graphiques" / "GEO-C2-05.svg").write_text(graphique, encoding="utf-8")
 print("Schémas écrits dans", DOSSIER)

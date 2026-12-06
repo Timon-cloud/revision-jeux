@@ -12,7 +12,7 @@
     "build": "tsc --noEmit && vite build",
     "preview": "vite preview",
     "test": "vitest run",
-    "e2e": "node tests/e2e-citer.cjs && node tests/e2e-relier.cjs && node tests/e2e-trier.cjs && node tests/e2e-trous.cjs && node tests/e2e-classer.cjs && node tests/e2e-cas.cjs && node tests/e2e-analyse.cjs && node tests/e2e-erreur.cjs && node tests/e2e-calcul.cjs && node tests/e2e-graphique.cjs && node tests/e2e-carte.cjs && node tests/e2e-schema.cjs && node tests/e2e-marketing.cjs"
+    "e2e": "node tests/e2e-citer.cjs && node tests/e2e-relier.cjs && node tests/e2e-trier.cjs && node tests/e2e-trous.cjs && node tests/e2e-classer.cjs && node tests/e2e-cas.cjs && node tests/e2e-analyse.cjs && node tests/e2e-erreur.cjs && node tests/e2e-calcul.cjs && node tests/e2e-graphique.cjs && node tests/e2e-carte.cjs && node tests/e2e-schema.cjs && node tests/e2e-marketing.cjs && node tests/e2e-geopolitique.cjs"
   },
   "devDependencies": {
     "@types/d3-geo": "^3.1.1",

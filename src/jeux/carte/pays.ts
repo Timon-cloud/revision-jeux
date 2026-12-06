@@ -1,5 +1,6 @@
 // Noms français des pays de la carte (les données Natural Earth sont en anglais).
-// Pays d'Europe, de ses voisins et d'Amérique du Nord ; les autres gardent leur nom anglais.
+// Europe et voisins, Amérique du Nord, et les pays cités dans les cours de géopolitique ;
+// les autres gardent leur nom anglais.
 
 import { langueActuelle } from "../../commun/langue";
 
@@ -24,6 +25,16 @@ export const NOMS_FR: Record<string, string> = {
   "Iraq": "Irak", "Iran": "Iran", "Saudi Arabia": "Arabie saoudite",
   "Canada": "Canada", "Mexico": "Mexique", "United States of America": "États-Unis",
   "Cuba": "Cuba", "Bahamas": "Bahamas", "Guatemala": "Guatemala", "Belize": "Belize",
+  "China": "Chine", "Japan": "Japon", "South Korea": "Corée du Sud", "North Korea": "Corée du Nord",
+  "Taiwan": "Taïwan", "Philippines": "Philippines", "Thailand": "Thaïlande", "Vietnam": "Viêt Nam",
+  "Malaysia": "Malaisie", "Indonesia": "Indonésie", "Singapore": "Singapour", "India": "Inde",
+  "Pakistan": "Pakistan", "Afghanistan": "Afghanistan", "Mongolia": "Mongolie",
+  "Australia": "Australie", "New Zealand": "Nouvelle-Zélande",
+  "Sudan": "Soudan", "S. Sudan": "Soudan du Sud", "Ethiopia": "Éthiopie", "Eritrea": "Érythrée",
+  "Somalia": "Somalie", "Somaliland": "Somaliland", "Dem. Rep. Congo": "RDC", "Nigeria": "Nigeria",
+  "Mali": "Mali", "Burkina Faso": "Burkina Faso", "Niger": "Niger", "Chad": "Tchad", "Mauritania": "Mauritanie",
+  "Yemen": "Yémen", "Oman": "Oman", "Djibouti": "Djibouti", "South Africa": "Afrique du Sud",
+  "Panama": "Panama", "Brazil": "Brésil",
 };
 
 // Dans une séance en anglais, on garde le nom anglais de la carte.

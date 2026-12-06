@@ -10,7 +10,7 @@
 // « Londres–Barcelone » est une ligne : on touche ses deux extrémités.
 // La zone affichée, l'encart et les villes viennent de cartes/<séance>.ts.
 
-import { geoArea, geoAzimuthalEqualArea, geoConicEqualArea, geoPath, type GeoProjection } from "d3-geo";
+import { geoArea, geoAzimuthalEqualArea, geoCentroid, geoContains, geoConicEqualArea, geoPath, type GeoProjection } from "d3-geo";
 import { select } from "d3-selection";
 import { zoom, type ZoomTransform } from "d3-zoom";
 import type { Feature, FeatureCollection, Geometry, MultiPolygon, Polygon } from "geojson";
@@ -61,7 +61,7 @@ function ancrage(p: Pays): [number, number] | null {
     poly = morceaux.reduce((a, b) => (geoArea(b) > geoArea(a) ? b : a));
   }
   if (!poly) return null;
-  return geoPath().centroid(poly as never) as [number, number]; // en degrés : chemin sans projection
+  return geoCentroid(poly as never) as [number, number]; // centre sur la sphère (juste même pour la Russie)
 }
 
 const memeNom = (a: string, b: string) => normaliser(a) === normaliser(b);
@@ -100,6 +100,8 @@ export const carte: Moteur<JeuCarte> = {
       return { total: 0, arreter: () => ({ score: 0, total: 0, lignes: [] }) };
     }
     const parVille = jeu.niveau === "ville";
+    // Un élément peut mêler pays et points (réglage `cibles`) : chaque lieu dit lui-même ce qu'il est.
+    const estVille = (c: Cible) => !!c.villes;
     const villes = reglage.villes ?? [];
     let actif = false;
     let points = 0;
@@ -113,7 +115,21 @@ export const carte: Moteur<JeuCarte> = {
       };
       const nouvelle = (cle: string, lieu: string, extra: Partial<Cible>): Cible =>
         ({ cle, etape: e, lieu, touchees: new Set(), etat: cles && !cles.includes(cle) ? "deja-su" : null, ...extra });
-      if (parVille) {
+      const definies = reglage.cibles?.[l.element];
+      if (definies) {
+        e.cibles = definies.map((d, j) => {
+          if ("ville" in d) {
+            const v = villeDe(villes, d.ville);
+            if (!v) throw new Error(`${jeu.id} : point « ${d.ville} » absent des villes du réglage`);
+            return nouvelle(`${i}-${j}`, v.nom, { villes: [v] });
+          }
+          return nouvelle(`${i}-${j}`, d.nom ?? d.pays.map(nomFr).join(t(" ou ")), { pays: new Set(), noms: d.pays });
+        });
+      } else if (parVille && reglage.lieuEstElement) {
+        const v = villeDe(villes, l.element);
+        if (!v) throw new Error(`${jeu.id} : lieu « ${l.element} » absent de cartes/${ctx.seance.seance}.ts`);
+        e.cibles = [nouvelle(String(i), v.nom, { villes: [v] })];
+      } else if (parVille) {
         e.cibles = l.reponses.map((r, j) => {
           const bouts = r.split(/\s*[–—]\s*/);
           const vs = (bouts.length === 2 ? bouts : [r]).map((b) => villeDe(villes, b));
@@ -126,7 +142,8 @@ export const carte: Moteur<JeuCarte> = {
       }
       return e;
     });
-    const aJouer = melanger(etapes.filter((e) => e.cibles.some((c) => c.etat === null)));
+    const aJouables = etapes.filter((e) => e.cibles.some((c) => c.etat === null));
+    const aJouer = reglage.ordre ? aJouables : melanger(aJouables);
     const cibles = aJouer.flatMap((e) => e.cibles.filter((c) => c.etat === null));
     let courante = 0;
 
@@ -202,8 +219,8 @@ export const carte: Moteur<JeuCarte> = {
           calqueEncart, pastillesEncart, titre);
         svg.append(encart);
       }
-      if (!parVille) calquePays.classList.add("cliquable"), calqueEncart.classList.add("cliquable");
-      for (const v of parVille ? villes : []) {
+      if (etapes.some((e) => e.cibles.some((c) => c.pays))) calquePays.classList.add("cliquable"), calqueEncart.classList.add("cliquable");
+      for (const v of villes) {
         const [x, y] = projPrincipale([v.lon, v.lat])!;
         const g = s("g", { class: "ville", transform: `translate(${x},${y})`, "data-ville": v.nom });
         g.append(s("circle", { r: 16, class: "ville-zone" }), s("circle", { r: 6, class: "ville-point" }));
@@ -251,14 +268,14 @@ export const carte: Moteur<JeuCarte> = {
       const couleur = COULEURS[c.etape.groupe ?? ""] ?? "gris";
       const g = s("g", { class: `pastille ${couleur} ${c.etat}`, transform: `translate(${x},${y})` + (calque === calquePastilles ? ` scale(${1 / echelle})` : "") });
       const t = s("text", { x: 9, y: dy + 4 });
-      t.textContent = c.etape.element;
+      t.textContent = c.etape.cibles.length > 1 ? c.lieu : c.etape.element;
       g.append(s("circle", { cx: 0, cy: dy, r: 6 }), t);
       calque.append(g);
     }
 
     function marquer(c: Cible, etat: NonNullable<Cible["etat"]>) {
       c.etat = etat;
-      if (parVille) {
+      if (estVille(c)) {
         for (const v of c.villes!) {
           const g = elementsVilles.get(v);
           if (!g) continue;
@@ -287,7 +304,7 @@ export const carte: Moteur<JeuCarte> = {
       const restantes = e.cibles.filter((c) => c.etat === null);
       const total = e.cibles.length;
       nomEl.textContent = e.element + (e.groupe ? ` (${e.groupe})` : "");
-      progression.textContent = parVille && total > 1 ? t(total > 1 ? "— {a} / {n} trouvés" : "— {a} / {n} trouvé", { a: total - restantes.length, n: total }) : "";
+      progression.textContent = total > 1 ? t(total > 1 ? "— {a} / {n} trouvés" : "— {a} / {n} trouvé", { a: total - restantes.length, n: total }) : "";
       boutonIndice.hidden = !e.indice || e.indiceVu;
     }
 
@@ -318,27 +335,34 @@ export const carte: Moteur<JeuCarte> = {
         e.erreurs = 0;
         suivante();
       } else {
-        message.textContent = parVille ? t("Non (essai {e} / {n})", { e: e.erreurs, n: ESSAIS }) : t("{p} : non (essai {e} / {n})", { p: nom, e: e.erreurs, n: ESSAIS });
+        message.textContent = e.cibles.some((c) => c.etat === null && estVille(c)) ? t("Non (essai {e} / {n})", { e: e.erreurs, n: ESSAIS }) : t("{p} : non (essai {e} / {n})", { p: nom, e: e.erreurs, n: ESSAIS });
       }
     }
 
     function cliquerPays(nomAnglais: string) {
-      if (!actif || parVille) return;
-      const c = aJouer[courante]?.cibles[0];
-      if (!c || c.etat !== null) return;
-      if (c.pays!.has(nomAnglais)) {
+      const e = aJouer[courante];
+      if (!actif || !e) return;
+      const c = e.cibles.find((x) => x.etat === null && x.pays?.has(nomAnglais));
+      if (c) {
         message.textContent = t("{p} : oui !", { p: nomFr(nomAnglais) }) + (c.etape.info ? ` — ${c.etape.info}` : "");
         trouver(c);
-      } else {
+      } else if (e.cibles.some((x) => x.etat === null && x.pays) && !e.cibles.some((x) => x.pays?.has(nomAnglais))) {
+        // Un pays déjà trouvé pour cet élément ne compte pas comme une erreur ;
+        // et quand on cherche un point, toucher un pays ne compte pas non plus.
         rater(nomFr(nomAnglais));
         flash(elementsPays.get(nomAnglais) ?? []);
       }
     }
 
     function cliquerVille(v: Ville) {
-      if (!actif || !parVille) return;
       const e = aJouer[courante];
-      if (!e) return;
+      if (!actif || !e) return;
+      // On cherche un pays : le point touché vaut un toucher du pays où il se trouve.
+      if (!e.cibles.some((x) => x.etat === null && estVille(x))) {
+        const p = monde.find((x) => geoContains(x, [v.lon, v.lat]));
+        if (p) cliquerPays(p.properties.name);
+        return;
+      }
       const g = elementsVilles.get(v)!;
       const c = e.cibles.find((x) => x.etat === null && x.villes!.includes(v) && !x.touchees.has(v));
       // Une ville déjà trouvée ne compte pas comme une erreur (mais elle peut resservir :
@@ -351,7 +375,7 @@ export const carte: Moteur<JeuCarte> = {
       }
       c.touchees.add(v);
       if (c.touchees.size === c.villes!.length) {
-        message.textContent = t("Oui !");
+        message.textContent = t("Oui !") + (c.etape.info ? ` — ${c.etape.info}` : "");
         trouver(c);
       } else {
         g.classList.add("touchee");

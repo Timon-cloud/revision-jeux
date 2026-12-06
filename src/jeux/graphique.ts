@@ -15,6 +15,8 @@ import type { Moteur } from "./moteur";
 const fichiers = import.meta.glob<{ default: Record<string, string[][]> }>("../../graphiques/*.ts", { eager: true });
 // Les identifiants de jeux sont uniques : on réunit tous les fichiers.
 const DISTRACTEURS: Record<string, string[][]> = Object.assign({}, ...Object.values(fichiers).map((m) => m.default));
+// Graphiques absents du cours (« image : à tracer ») : tracés à la main dans graphiques/<id>.svg.
+const TRACES = import.meta.glob<string>("../../graphiques/*.svg", { query: "?raw", import: "default", eager: true });
 
 interface Etat {
   cle: string;
@@ -87,12 +89,19 @@ export const graphique: Moteur<JeuGraphique> = {
         return e;
       });
 
-    const image = jeu.image
-      ? h("a", { class: "graphique-image", href: urlImage(ctx.seance, jeu.image), target: "_blank", title: t("Agrandir") },
-          h("img", { src: urlImage(ctx.seance, jeu.image), alt: jeu.titre ?? "Graphique" }))
-      : null;
+    const fichiersImages = jeu.images?.length ? jeu.images : jeu.image ? [jeu.image] : [];
+    const images: HTMLElement[] = fichiersImages.map((f) =>
+      h("a", { class: "graphique-image", href: urlImage(ctx.seance, f), target: "_blank", title: t("Agrandir") },
+        h("img", { src: urlImage(ctx.seance, f), alt: jeu.titre ?? "Graphique" })));
+    const trace = TRACES[`../../graphiques/${jeu.id}.svg`];
+    if (trace) {
+      const cadre = h("div", { class: "graphique-image graphique-trace" });
+      cadre.innerHTML = trace;
+      images.push(cadre);
+    }
     zone.append(
-      ...(image ? [image, h("p", { class: "discret legende-image" }, t("Touche le graphique pour l'agrandir."))] : []),
+      ...images,
+      ...(fichiersImages.length ? [h("p", { class: "discret legende-image" }, t("Touche le graphique pour l'agrandir."))] : []),
       ...etats.map((e) => e.el),
     );
 

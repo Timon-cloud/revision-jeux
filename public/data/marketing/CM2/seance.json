@@ -1263,6 +1263,7 @@
       "bonus": null,
       "question_suite": null,
       "rappel": null,
+      "images": [],
       "image": "image5.png",
       "questions": [
         {

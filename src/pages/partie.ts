@@ -153,7 +153,8 @@ export function lancerPartie(conteneur: HTMLElement, seance: Seance, jeu: Jeu, o
     });
 
     // CALCUL pose déjà la question de suite pendant la partie : inutile de la répéter.
-    const pourAllerPlusLoin = [jeu.bonus, jeu.type === "CALCUL" ? null : jeu.question_suite].filter(Boolean) as string[];
+    const pourAllerPlusLoin = [jeu.bonus, ...(jeu.type === "CALCUL" ? [] : (jeu.question_suite ?? "").split("\n"))]
+      .filter(Boolean) as string[];
 
     return h("section", { class: "fin" },
       h("h2", {}, raison === "gagne" && erreurs.length ? t("Terminé") : titres[raison]),

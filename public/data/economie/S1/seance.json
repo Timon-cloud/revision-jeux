@@ -2657,6 +2657,7 @@
       "exemple": "180 sièges, vol de 1 000 km, coût total 7 200 € → ASK = 180 000 ; CASK = 0,04 €",
       "generateur": "sièges 150 à 220 ; distance 500 à 2 500 km ; CASK visé 0,04 à 0,16 € (coût total = CASK × ASK)",
       "reponse": null,
+      "paires": [],
       "tolerance_texte": "1 %",
       "tolerance": {
         "valeur": 1.0,
@@ -2677,6 +2678,7 @@
       "bonus": null,
       "question_suite": null,
       "rappel": null,
+      "images": [],
       "image": "image3.png",
       "questions": [
         {
@@ -3230,6 +3232,7 @@
       "exemple": "Air France : RSKO 0,13 − CSKO 0,16 = −0,03 → déficitaire sur le moyen-courrier",
       "generateur": "piocher une compagnie dans le tableau CSKO/RSKO 2024 du cours (section 2.B) ; demander la marge puis « rentable / à l'équilibre / déficitaire »",
       "reponse": "valeur exacte du tableau",
+      "paires": [],
       "tolerance_texte": "0",
       "tolerance": {
         "valeur": 0.0,
@@ -3370,6 +3373,7 @@
       "exemple": "P 200 → 180 (−10 %) ; Q 100 → 140 (+40 %) → e = −4 : demande élastique",
       "generateur": "P de départ 50 à 500 ; baisse de 5 à 30 % ; hausse de Q de 0 à 60 %",
       "reponse": null,
+      "paires": [],
       "tolerance_texte": "0,1",
       "tolerance": {
         "valeur": 0.1,
@@ -3653,6 +3657,7 @@
       "exemple": "a = 200, c = 40 → N = 1 : P = 120 ; N = 3 : P = 80 ; N = 9 : P = 56",
       "generateur": "a 100 à 500 ; c 10 à 30 % de a ; N 1 à 10",
       "reponse": null,
+      "paires": [],
       "tolerance_texte": "1 %",
       "tolerance": {
         "valeur": 1.0,
@@ -3760,6 +3765,7 @@
       "exemple": "CASK Ryanair 4 c ; CASK Air France 12 c ; Ryanair fixe son prix de monopole à 6 c → Air France perdrait 6 c par km → elle sort de la ligne",
       "generateur": "CASK entrant 3 à 5 c ; CASK historique 8 à 14 c ; prix de l'entrant entre les deux",
       "reponse": null,
+      "paires": [],
       "tolerance_texte": null,
       "tolerance": null,
       "recette": true,
@@ -4317,6 +4323,7 @@
       "exemple": "a = 500, prix 200, Q = 100 → (500 − 200) × 100 / 2 = 15 000 €",
       "generateur": "a 200 à 800 ; prix 20 à 60 % de a ; Q 50 à 300",
       "reponse": null,
+      "paires": [],
       "tolerance_texte": "0",
       "tolerance": {
         "valeur": 0.0,
@@ -4337,6 +4344,7 @@
       "bonus": null,
       "question_suite": null,
       "rappel": null,
+      "images": [],
       "image": "image7.png",
       "questions": [
         {

@@ -1355,6 +1355,7 @@
       "exemple": "3 lines with 2, 1 and 2 products → width = 3 ; depths = 2, 1, 2 ; length = 5",
       "generateur": "2 à 6 lignes ; 1 à 6 produits par ligne ; afficher l'organigramme et demander largeur, profondeur d'une ligne tirée au hasard, longueur",
       "reponse": null,
+      "paires": [],
       "tolerance_texte": "0",
       "tolerance": {
         "valeur": 0.0,
@@ -1433,6 +1434,7 @@
       "bonus": null,
       "question_suite": null,
       "rappel": null,
+      "images": [],
       "image": "image8.png",
       "questions": [
         {

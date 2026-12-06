@@ -1524,6 +1524,7 @@
       "exemple": "200 answers: 110 promoters, 50 passives, 40 detractors → NPS = 55% − 20% = +35 ; €60,000 spent for 1,500 new customers → CAC = €40",
       "generateur": "NPS : 100 à 1 000 réponses, répartition aléatoire des notes 0–10 ; CAC : dépense 5 000 à 500 000 €, 100 à 20 000 nouveaux clients",
       "reponse": null,
+      "paires": [],
       "tolerance_texte": "1 point pour le NPS ; 1 % pour le CAC",
       "tolerance": {
         "valeur": 1.0,

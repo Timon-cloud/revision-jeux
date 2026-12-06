@@ -193,7 +193,7 @@ def analyser_jeu(id_jeu: str, type_jeu: str, lignes: list[str], section: str | N
                  images: set[str], seance: str, rapport: Rapport) -> dict:
     champs, sous_listes, items = lire_champs(id_jeu, lignes, rapport)
     for cle, vals in champs.items():
-        if len(vals) > 1 and not (type_jeu == "TROUS" and cle == "texte"):
+        if len(vals) > 1 and not (type_jeu == "TROUS" and cle == "texte") and cle != "question suite":
             rapport.avert(id_jeu, f"champ « {cle} » présent {len(vals)} fois : seule la dernière valeur est gardée")
 
     jeu = {
@@ -211,7 +211,8 @@ def analyser_jeu(id_jeu: str, type_jeu: str, lignes: list[str], section: str | N
     jeu["hors_cours"] = "ajouté" in (jeu["origine"] or "").lower()
     # Champs facultatifs, acceptés pour tous les types, affichés après la correction.
     jeu["bonus"] = un(champs, "bonus")
-    jeu["question_suite"] = un(champs, "question suite")
+    # Plusieurs questions bonus possibles : une par ligne.
+    jeu["question_suite"] = "\n".join(champs.get("question suite", [])) or None
     jeu["rappel"] = un(champs, "rappel")  # aide-mémoire affiché sous la consigne
 
     nb_erreurs_avant = len(rapport.erreurs)
@@ -361,6 +362,10 @@ def analyser_selon_type(id_jeu, t, champs, sous_listes, items, images, seance, r
             v = nombre(p[1])
             if v is None:
                 rapport.erreur(id_jeu, f"valeur non numérique : « {p[1]} »")
+            elif re.search(r"\bmilliards?\b|\bMd", p[1]):
+                v *= 1e9
+            elif re.search(r"\bmillions?\b", p[1]):
+                v *= 1e6
             d["elements"].append({"element": p[0], "valeur": v, "valeur_texte": p[1]})
         # L'ordre de la liste dans le .docx est l'ordre attendu : on vérifie qu'il est cohérent.
         vals = [e["valeur"] for e in d["elements"] if e["valeur"] is not None]
@@ -409,6 +414,8 @@ def analyser_selon_type(id_jeu, t, champs, sous_listes, items, images, seance, r
     elif t == "CALCUL":
         for cle in ("formule", "exemple", "générateur", "réponse", "tolérance"):
             d[slug(cle).replace("-", "_")] = un(champs, cle)
+        # Étape « relier » facultative avant le calcul : « - sigle ⇄ définition ».
+        d["paires"] = [{"gauche": p[0], "droite": p[1]} for p in (couper_fleche(it, "⇄") for it in items) if p]
         tol = d.pop("tolerance")
         d["tolerance_texte"] = tol
         if tol is None:
@@ -440,9 +447,13 @@ def analyser_selon_type(id_jeu, t, champs, sous_listes, items, images, seance, r
 
     elif t == "CARTE":
         niveau_brut = un(champs, "niveau") or ""
-        niveau = "pays" if niveau_brut.lower().startswith("pays") else "ville" if niveau_brut.lower().startswith("ville") else None
+        # « pays », « zone » (un ensemble de pays) → on touche des pays ;
+        # « ville », « point » (un détroit, un canal…) → on touche des points.
+        # « pays / ville », « zone / pays »… : niveau mixte, décrit lieu par lieu dans cartes/<séance>.ts.
+        mots = set(re.findall(r"pays|zone|ville|point", niveau_brut.lower()))
+        niveau = "pays" if mots & {"pays", "zone"} else "ville" if mots else None
         if niveau is None:
-            rapport.erreur(id_jeu, f"niveau inconnu : « {niveau_brut} » (attendu pays ou ville)")
+            rapport.erreur(id_jeu, f"niveau inconnu : « {niveau_brut} » (attendu pays, zone, ville ou point)")
         d["niveau"] = niveau
         d["niveau_texte"] = niveau_brut
         d["lieux"] = []
@@ -490,7 +501,22 @@ def analyser_selon_type(id_jeu, t, champs, sous_listes, items, images, seance, r
         d["_champs_utilises"] = ["image", "conseil"]
 
     elif t == "GRAPHIQUE":
-        d["image"] = ref_image(id_jeu, un(champs, "image"), images, rapport)
+        valeur_image = un(champs, "image") or ""
+        d["images"] = []
+        if valeur_image.lower().startswith(("à tracer", "a tracer")):
+            # Graphique sans image dans le cours : il est tracé à la main dans graphiques/<id>.svg.
+            d["image"] = None
+            d["trace"] = (DOSSIER_GRAPHIQUES / f"{id_jeu}.svg").exists()
+            if not d["trace"]:
+                rapport.avert(id_jeu, f"graphique à tracer : graphiques/{id_jeu}.svg")
+        else:
+            # Plusieurs images possibles : « image12.png et image13.png ».
+            refs = re.findall(r"image\d+\.\w+", valeur_image) if re.search(r"\bet\b|,", valeur_image) else []
+            if len(refs) > 1:
+                d["images"] = [n for n in (ref_image(id_jeu, r, images, rapport) for r in refs) if n]
+                d["image"] = d["images"][0] if d["images"] else None
+            else:
+                d["image"] = ref_image(id_jeu, valeur_image, images, rapport)
         d["questions"] = []
         for it in items:
             p = couper_fleche(it, "→")
@@ -541,7 +567,7 @@ def identifier(fichier: Path) -> tuple[str, str]:
     return matiere, seance
 
 
-RE_SEANCE_SOUS_TITRE = re.compile(r"^(CM|TD|TP|S[ée]ance|S)\s*(\d+)", re.IGNORECASE)
+RE_SEANCE_SOUS_TITRE = re.compile(r"^(CM|TD|TP|S[ée]ance|S|Cours)\s*(\d+)", re.IGNORECASE)
 
 
 def traiter_fichier(fichier: Path) -> list[tuple[dict, Rapport]]:
@@ -569,7 +595,7 @@ def traiter_fichier(fichier: Path) -> list[tuple[dict, Rapport]]:
         sous_titre = next((nettoyer(b.text) for b in morceau if isinstance(b, Paragraph) and b.style is not None
                            and b.style.name == "Subtitle"), "")
         m = RE_SEANCE_SOUS_TITRE.match(sous_titre)
-        seance = (m.group(1).upper().replace("SÉANCE", "S").replace("SEANCE", "S") + m.group(2)) if m else f"{seance_fichier}-{k + 1}"
+        seance = (m.group(1).upper().replace("SÉANCE", "S").replace("SEANCE", "S").replace("COURS", "C") + m.group(2)) if m else f"{seance_fichier}-{k + 1}"
         res, rapport = traiter_seance(fichier, matiere, seance, morceau, images, legende)
         legende = legende or res["legende"]
         resultats.append((res, rapport))

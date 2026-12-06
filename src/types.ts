@@ -104,12 +104,15 @@ export interface JeuCalcul extends JeuBase {
   generateur: string | null;
   reponse: string | null;
   tolerance: { valeur: number; relative: boolean } | null;
+  paires?: { gauche: string; droite: string }[]; // étape « relier » facultative
   recette: boolean; // une recette existe dans recettes/<séance>.ts
 }
 
 export interface JeuGraphique extends JeuBase {
   type: "GRAPHIQUE";
   image: string | null;
+  images?: string[]; // plusieurs images (la première est aussi dans `image`)
+  trace?: boolean; // graphique tracé à la main : graphiques/<id>.svg
   questions: { question: string; reponse: string }[];
   distracteurs: boolean; // des mauvaises réponses existent dans graphiques/<séance>.ts
 }
